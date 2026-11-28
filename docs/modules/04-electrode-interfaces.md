@@ -72,6 +72,12 @@ A parallel-plate expression `C = epsilon A/d` is useful for dimensional intuitio
 
 Do not equate a model's layers with permanent material walls. A liquid interface is dynamic. Spatial order can coexist with rapid molecular exchange, and the relation between that order and a specific sensing function requires separate evidence.
 
+[![A schematic negatively charged electrode is adjacent to an electrolyte enriched in positive countercharge near the surface; positive and negative ions remain farther away.](../assets/figures/f04-double-layer.svg)](../assets/figures/f04-double-layer.svg)
+
+**Read the interface.** Original qualitative illustration of interfacial charge redistribution. The positions are not a simulation, ions are not fixed in place, and the symbols are not a quantitative ion-count or molecular-structure model. The sketch does not establish any analyte-specific recognition. Select the image for its full-size version.
+
+**Explain:** why can charging this interface produce external current without consuming an equivalent amount of analyte?
+
 ### Worked example 1: Charging without chemical conversion
 
 Assume an illustrative area-specific capacitance of `20 µF/cm²` and a planar area of `0.10 cm²`. Then total capacitance is `2.0 µF`. For a small 50 mV change over a region where capacitance is approximately constant:
@@ -129,6 +135,12 @@ R_ct = RT/(n F i0)
 ```
 
 Here `i0` is total exchange current, not current density. If current density `j0` is used, the area-normalized resistance is `RT/(nFj0)` in Ω m². Confusing these forms creates area-scaling errors. The circuit's relaxation timescale is `R_ct C_dl` when the ideal model applies.
+
+[![An ohmic resistance is in series with two parallel branches: charge-transfer resistance in one branch and double-layer capacitance in the other.](../assets/figures/f04-parallel-pathways.svg)](../assets/figures/f04-parallel-pathways.svg)
+
+**Read the topology.** Original rendering of the ideal circuit already defined above. Both parallel branches experience the same interfacial voltage; their currents add. `Rct` is a local linearized reaction term and `Cdl` is a charging term, not a unique microscopic interpretation. Select the image for its full-size version.
+
+**Predict:** at sufficiently high frequency, which ideal parallel branch offers the smaller impedance, and what series contribution remains?
 
 The broader interpretation and limitations of equivalent circuits are discussed in [Lazanas and Prodromidis' EIS tutorial](https://pmc.ncbi.nlm.nih.gov/articles/PMC10288619/), with a [published correction](https://pubmed.ncbi.nlm.nih.gov/39995601/). Module 06 develops the measurements that test such a circuit.
 

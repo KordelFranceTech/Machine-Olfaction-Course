@@ -73,6 +73,12 @@ Technical differences and independent implementation do not establish legal clea
 
 ## Milestones and decision gates
 
+[![A requirements table connects timing, uncertainty, and runtime questions to illustrative budgets and corresponding evidence.](../assets/figures/f18-requirement-evidence.svg)](../assets/figures/f18-requirement-evidence.svg)
+
+*Original Module 18 conceptual planning aid with invented budgets. The values are examples, not required design specifications. Open the image for a larger view.*
+
+**Read the visual:** Which number in your dossier still lacks a measurement that could test it?
+
 | Stage | Required artifact | Gate question |
 | --- | --- | --- |
 | 1. Intended use | One-page problem statement and operating envelope | Is the output meaningful and testable? |

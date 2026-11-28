@@ -119,6 +119,12 @@ partial c/partial t = D partial²c/partial x²
 
 Boundary conditions are essential. Is the outer edge held at a fixed concentration? Is the electrode a perfect sink? Is the film sealed? Does the surface react at a finite rate? The same differential equation produces very different signals under different boundary conditions.
 
+[![Concentration starts at zero at a perfectly consuming electrode and approaches the initial bulk concentration farther away. At later times, the depleted region extends farther into the solution.](../assets/figures/f03-diffusion-profiles.svg)](../assets/figures/f03-diffusion-profiles.svg)
+
+**Read the boundary conditions.** Original analytical profiles `c/c₀ = erf[x/(2√(Dt))]` for an initially uniform, semi-infinite solution with a perfect sink at `x = 0`, fixed `D = 10⁻¹⁰ m²/s`, and no convection or migration. The drawn curves are model outputs, not experimental measurements. Select the image for its full-size version.
+
+**Explain:** why can concentration farther from the surface fall while the concentration exactly at the ideal sink remains zero?
+
 The dimensional timescale for diffusion across a length `L` is:
 
 ```text
@@ -132,6 +138,12 @@ The numerical prefactor depends on geometry and how response time is defined. Us
 Let `D = 1 × 10^-10 m²/s`, an illustrative slow-liquid value. For `L = 10 µm`, the diffusion timescale is `1 s`. For `L = 100 µm`, it is `100 s`. A tenfold increase in thickness causes a hundredfold increase in this timescale.
 
 If the film also increases capacity tenfold, the design tradeoff becomes visible: more storage does not necessarily provide faster or more useful sensing. Thickness variation across a manufactured surface can produce a distribution of relaxation times even when the chemistry is identical.
+
+[![On logarithmic axes, the diffusion scale L squared over D rises from one second at ten micrometres to one hundred seconds at one hundred micrometres for a constant diffusion coefficient.](../assets/figures/f03-thickness-timescale.svg)](../assets/figures/f03-thickness-timescale.svg)
+
+**Read the scaling.** Original plot of `L²/D` using the worked example’s fixed diffusion coefficient. Both axes are logarithmic. The curve is a dimensional timescale, not an exact 90% response-time prediction. Select the image for its full-size version.
+
+**Predict:** if thickness doubles while the diffusion coefficient halves, by what factor does this timescale increase?
 
 <a id="section-convection-and-electromigration"></a>
 

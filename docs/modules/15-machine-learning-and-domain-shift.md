@@ -75,6 +75,10 @@ Assume 20 exposures, each divided into 100 adjacent windows. A row-level split c
 
 Even the group split leaves uncertainty when there are only four test exposures. If all four are correct, that is encouraging but not a precise estimate of reliability. The evaluation should report four independent test exposures, not claim certainty from hundreds of overlapping windows.
 
+[![Six exposure rows each contain ten time windows. In a row split, every exposure has both training and test windows; in the grouped split, four full exposures train and two entirely different exposures test.](../assets/figures/f15-exposure-splits.svg)](../assets/figures/f15-exposure-splits.svg)
+
+**Count experiments, not windows.** Original conceptual diagram. The six exposures and ten windows per exposure are reduced illustrative counts, separate from the numerical example above. Colors mark training and test membership; exposure identity stays fixed along a row. Holding out an exposure tests transfer to an unseen exposure, but does not automatically test transfer to a new device or site. **Predict:** how should the grouping change if the intended use requires a new manufacturing lot? Select the figure to open it at full size.
+
 <a id="section-build-a-simple-baseline-that-can-fail-transparently"></a>
 
 ## Build a simple baseline that can fail transparently

@@ -115,6 +115,12 @@ If the ratio falls to 10, the potential becomes `E° + 0.05916 V`. The change is
 
 For a two-electron reaction with the same quotient structure, each decade would contribute about 29.58 mV. Real multistep reactions can involve proton coupling, intermediates, or changing activities; the simple slope must not be applied without the balanced reaction.
 
+[![Equilibrium potential relative to the standard potential increases linearly with log activity ratio, with a slope of 59.16 millivolts per decade for one electron and half that for two.](../assets/figures/f02-nernst-ratio.svg)](../assets/figures/f02-nernst-ratio.svg)
+
+**Read the slope.** Original plot of the stated Nernst equation for `Ox + n e⁻ ⇌ Red` at 298.15 K. The horizontal axis is logarithmic. It describes equilibrium activity dependence; it is not a measured gas-sensor calibration. Select the image for its full-size version.
+
+**Predict:** how would the plotted voltage difference change if both activities doubled while their ratio stayed constant?
+
 <a id="section-potential-exists-between-two-points"></a>
 
 ## Potential exists between two points

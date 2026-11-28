@@ -143,6 +143,12 @@ print(f"half-code theoretical bound: {half_code_error_ppm:.6f} ppm")
 
 ## What to observe
 
+[![A 2 ppm inlet pulse produces a delayed effective response approaching 1.8 ppm. Valid inferred values track that response, with missing readings at the injected disconnection and clipping events.](assets/figures/integrated-response.svg)](assets/figures/integrated-response.svg)
+
+*Original plot generated from the exact synthetic code above. The effective state includes the invented 90% recovery and two first-order response stages. Colored markers show valid estimates; missing fault readings are not zeroes. Open the image for a larger view.*
+
+**Read the visual:** why can the estimate agree with the effective state while disagreeing with the instantaneous inlet concentration?
+
 The inlet steps to 2 ppm, but the effective signal approaches 1.8 ppm because of the invented 90% recovery. The two dynamic stages delay the rise and produce a tail after the inlet returns to zero. At 28 s, disconnection yields no concentration. At 45 s, a deliberately excessive current yields a clipped status and no concentration. Neither becomes a numeric zero or a confident negative.
 
 At 20 s, the humidity term changes the raw current. Because this synthetic model supplies the exact coefficient and an error-free RH measurement, the inverse removes that term. This ideal success is a useful baseline for deliberately breaking the assumptions. It is not evidence that humidity compensation is easy in a real device.

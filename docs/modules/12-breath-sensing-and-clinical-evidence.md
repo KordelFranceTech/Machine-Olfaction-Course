@@ -126,6 +126,13 @@ PPV = (0.90 × 0.20) / [(0.90 × 0.20) + (0.05 × 0.80)]
 
 This arithmetic is why performance in a referral clinic cannot be directly translated into population-screening predictive values. It also shows why a positive research signal should not be presented as an individual diagnosis.
 
+<!-- teaching-visual:f12-natural-frequencies -->
+[![A synthetic cohort of 10000 people splits into 100 with a condition and 9900 without it. Ninety of those with the condition and 495 of those without it test positive. Only 90 of the 585 positive results are true positives, giving 15.4 percent positive predictive value.](../assets/figures/f12-natural-frequencies.svg)](../assets/figures/f12-natural-frequencies.svg)
+
+**Count people before interpreting percentages.** Original natural-frequency diagram using the invented cohort above: `1%` prevalence, `90%` sensitivity, and `95%` specificity. Box areas are schematic and are not proportional to population sizes. These are classroom assumptions, not observed performance or a clinical recommendation. Select the figure to open it at full size.
+
+**Pause and predict:** At the same assumed sensitivity and specificity, which branch grows when prevalence rises to 20%, and why does the fraction of true positives among all positives increase?
+
 <a id="section-5-study-design-that-tests-generalization"></a>
 
 ## 5. Study design that tests generalization

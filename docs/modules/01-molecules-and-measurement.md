@@ -112,6 +112,12 @@ A one-litre gas volume contains `4.087 × 10^-8 mol` of A, or approximately `2.4
 
 These are constructed teaching values, not specifications for a particular analyte or device. Constants can be checked against [NIST's fundamental physical constants](https://www.nist.gov/pml/fundamental-physical-constants).
 
+[![An ideal-gas conversion chain from 1 micromole per mole to 0.1013 pascals, 40.87 micromoles per cubic metre, and 2.46 times 10 to the sixteenth molecules in one litre.](../assets/figures/f01-amount-to-molecules.svg)](../assets/figures/f01-amount-to-molecules.svg)
+
+**Read the conversion chain.** Original analytical illustration of the worked example at 298.15 K and 101325 Pa. Each arrow changes the quantity being expressed; the amount fraction itself is dimensionless. These are teaching conditions, not device specifications. Select the image for its full-size version.
+
+**Predict:** if pressure is halved while temperature, volume, and amount fraction remain fixed, which quantities in the diagram halve?
+
 <a id="section-humidity-changes-both-the-sample-and-the-sensor"></a>
 
 ## Humidity changes both the sample and the sensor

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="417.6pt" viewBox="0 0 720 417.6" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">From amount fraction to molecular count</title>
+<desc id="figure-description">Ideal-gas calculation for 1 micromole per mole at 298.15 K and 101325 Pa. One litre contains approximately 2.46e16 analyte molecules.</desc>
+ <title>From amount fraction to molecular count</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>From amount fraction to molecular count</dc:title>
+    <dc:description>Ideal-gas calculation for 1 micromole per mole at 298.15 K and 101325 Pa. One litre contains approximately 2.46e16 analyte molecules.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 417.6 
+L 720 417.6 
+L 720 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.702219 179.421988 
+L 204.348105 179.421988 
+Q 211.4881 179.421988 211.4881 173.031287 
+L 211.4881 103.372654 
+Q 211.4881 96.981953 204.348105 96.981953 
+L 33.702219 96.981953 
+Q 26.562224 96.981953 26.562224 103.372654 
+L 26.562224 173.031287 
+Q 26.562224 179.421988 33.702219 179.421988 
+z
+" clip-path="url(#pd23cf8ad99)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 276.462056 179.421988 
+L 447.107941 179.421988 
+Q 454.247937 179.421988 454.247937 173.031287 
+L 454.247937 103.372654 
+Q 454.247937 96.981953 447.107941 96.981953 
+L 276.462056 96.981953 
+Q 269.322061 96.981953 269.322061 103.372654 
+L 269.322061 173.031287 
+Q 269.322061 179.421988 276.462056 179.421988 
+z
+" clip-path="url(#pd23cf8ad99)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 512.081898 179.421988 
+L 682.727783 179.421988 
+Q 689.867778 179.421988 689.867778 173.031287 
+L 689.867778 103.372654 
+Q 689.867778 96.981953 682.727783 96.981953 
+L 512.081898 96.981953 
+Q 504.941903 96.981953 504.941903 103.372654 
+L 504.941903 173.031287 
+Q 504.941903 179.421988 512.081898 179.421988 
+z
+" clip-path="url(#pd23cf8ad99)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 213.485765 138.521506 
+Q 240.046005 138.521506 264.593783 138.521506 
+" clip-path="url(#pd23cf8ad99)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 258.593783 135.521506 
+L 264.593783 138.521506 
+L 258.593783 141.521506 
+z
+" clip-path="url(#pd23cf8ad99)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 456.246037 138.521506 
+Q 479.23686 138.521506 500.215221 138.521506 
+" clip-path="url(#pd23cf8ad99)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 494.215221 135.521506 
+L 500.215221 138.521506 
+L 494.215221 141.521506 
+z
+" clip-path="url(#pd23cf8ad99)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 197.922109 335.994146 
+L 522.077891 335.994146 
+Q 529.217886 335.994146 529.217886 329.603446 
+L 529.217886 269.530862 
+Q 529.217886 263.140162 522.077891 263.140162 
+L 197.922109 263.140162 
+Q 190.782114 263.140162 190.782114 269.530862 
+L 190.782114 329.603446 
+Q 190.782114 335.994146 197.922109 335.994146 
+z
+" clip-path="url(#pd23cf8ad99)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 595.428268 182.512237 
+Q 542.784843 220.641305 491.771278 257.589884 
+" clip-path="url(#pd23cf8ad99)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 498.390352 256.499994 
+L 491.771278 257.589884 
+L 494.87081 251.640691 
+z
+" clip-path="url(#pd23cf8ad99)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif" transform="translate(66.449303 134.51058)">Amount fraction</text>
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif" transform="translate(68.844146 149.067736)">x = 1 µmol/mol</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif" transform="translate(311.225155 134.51058)">Partial pressure</text>
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif" transform="translate(315.660389 149.067736)">p = 0.1013 Pa</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(530.36609 134.794533)">Amount concentration</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(540.909215 148.231908)">c = 40.87 µmol/m³</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="240.048081" y="128.935455" transform="rotate(-0 240.048081 128.935455)">× P</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="479.23792" y="128.935455" transform="rotate(-0 479.23792 128.935455)">÷ RT</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="63.111242" transform="rotate(-0 360 63.111242)">Ideal gas at 298.15 K and 101 325 Pa</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif" transform="translate(291.8475 295.875763)">In 1 litre: 40.87 nmol</text>
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif" transform="translate(279.888516 310.43292)">≈ 2.46 × 10¹⁶ molecules</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="542.783877" y="211.055954" transform="rotate(-0 542.783877 211.055954)">× volume</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="392.232309" transform="rotate(-0 360 392.232309)">A small fraction is not necessarily a small molecular count.</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 700 16px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="15.15774" transform="rotate(-0 360 15.15774)">One amount fraction, several useful quantities</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd23cf8ad99">
+   <rect x="3.00024" y="31.15774" width="713.99952" height="383.44202"/>
+  </clipPath>
+ </defs>
+</svg>

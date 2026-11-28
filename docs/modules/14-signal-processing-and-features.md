@@ -150,6 +150,10 @@ A Savitzky-Golay filter estimates local polynomial behavior and can estimate der
 
 Forward-backward filtering uses data from both temporal directions. It is useful for some offline analyses, but future samples contribute to earlier output values. A zero-phase trace cannot establish the latency of a causal online detector. [SciPy, forward-backward filtering](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.filtfilt.html)
 
+[![A step at 2 seconds is followed by a first-order response with a 2-second time constant and then a slower 11-sample causal average. The unfiltered response reaches 90 percent 4.61 seconds after arrival.](../assets/figures/f14-causal-delay.svg)](../assets/figures/f14-causal-delay.svg)
+
+**Follow the delay.** Original model plot, with normalized gain, a step arriving at 2 s, a first-order time constant of 2 s, 10 Hz sampling, and an 11-point causal moving average initialized with zero prehistory. No measurement noise is added: this isolates the temporal distortion. The average has 0.5 s group delay, but a threshold-crossing delay need not equal its group delay. **Predict:** which curve should define the latency of a detector that actually uses the filtered signal? Select the figure to open it at full size.
+
 <a id="section-features-should-express-a-testable-hypothesis"></a>
 
 ## Features should express a testable hypothesis

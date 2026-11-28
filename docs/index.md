@@ -12,6 +12,12 @@ title: 'Electrochemical sensing and machine olfaction'
 
 # Electrochemical sensing and machine olfaction
 
+**Learn how molecules become measurements, and how measurements become useful decisions.**
+
+[![Conceptual artwork of teal and amber molecular motifs approaching a liquid interface, where a luminous ripple becomes an abstract electrical signal.](assets/figures/molecules-to-signal-hero.png)](assets/figures/molecules-to-signal-hero.png)
+
+*From an invisible chemical world to a measurable signal. Original AI-generated conceptual artwork; molecular motifs, scale, light, and waveform are illustrative, not a simulation or device design.*
+
 <!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
@@ -23,8 +29,6 @@ title: 'Electrochemical sensing and machine olfaction'
 
 </details>
 <!-- course-toc:end -->
-
-**Learn how molecules become measurements, and how measurements become useful decisions.**
 
 A camera receives light. A microphone receives pressure waves. A chemical sensor must do something more physically intimate: bring molecules to a material, allow a molecular interaction, and measure the resulting change. The chemistry, plumbing, electronics, and inference all become part of the instrument.
 
@@ -41,6 +45,12 @@ This curriculum develops those connections at university engineering level. Its 
 <a id="section-the-learning-tree"></a>
 
 ## The learning tree
+
+[![Five linked questions connect a defined measurand, interfacial interaction, electrical measurement, calibrated interpretation, and an independent challenge.](assets/figures/learning-chain.svg)](assets/figures/learning-chain.svg)
+
+*Original conceptual map. This is a sequence of reasoning questions, not a physical device layout. Open the image for a larger view.*
+
+**Read the visual:** where would you place a control that tests whether humidity explains a response?
 
 ```text
 Electrochemical sensing and machine olfaction
@@ -78,6 +88,10 @@ The branches share a trunk: an end-to-end measurement chain. A sophisticated cla
 ## What you will be able to do
 
 By the end, you should be able to derive a simple electrochemical response model, design a sampling path around its assumptions, choose an electrical measurement mode, construct an uncertainty budget, evaluate an array's information content, and defend a validation plan. You should also be able to read a new paper and identify which part of that chain it actually demonstrates.
+
+[![A known concentration pulse and the delayed measured state follow different curves, with explicit missing readings during simulated instrument faults.](assets/figures/integrated-response.svg)](assets/figures/integrated-response.svg)
+
+*One question you will learn to answer: does the signal represent the sample now, or its recent history? This original synthetic-model plot previews the [integrated worked example](integrated-example.md); the curves are not measured device performance.*
 
 The program includes:
 

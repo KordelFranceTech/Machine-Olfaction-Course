@@ -158,6 +158,12 @@ phase ≈ -44.4 degrees
 
 The high-frequency intercept is 100 Ω and the low-frequency intercept is 10100 Ω. If the measured frequency range never reaches either side of the arc, resistance estimates can be poorly constrained even when the fitted curve appears smooth.
 
+[![An ideal Nyquist semicircle has high-frequency intercept 0.1 kiloohms, low-frequency intercept 10.1 kiloohms, and apex at 5.1 minus j5.0 kiloohms. A highlighted one-to-ten-hertz segment misses both intercepts.](../assets/figures/f06-nyquist-bandwidth.svg)](../assets/figures/f06-nyquist-bandwidth.svg)
+
+**Read the arc and its missing information.** Original analytical plot of the worked-example circuit: `Rₛ = 100 Ω`, `Rct = 10 kΩ`, `Cdl = 10 µF`. The vertical coordinate is **negative** imaginary impedance. The highlighted 1–10 Hz interval demonstrates incomplete frequency coverage; no measurement noise is included. Select the image for its full-size version.
+
+**Predict:** doubling `Cdl` leaves this ideal arc’s intercepts unchanged. What happens to the frequency at its apex?
+
 <a id="section-diffusion-impedance-and-nonideal-capacitance"></a>
 
 ## Diffusion impedance and nonideal capacitance

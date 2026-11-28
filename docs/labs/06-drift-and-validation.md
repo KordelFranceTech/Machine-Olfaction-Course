@@ -44,6 +44,12 @@ The lab constructs two deliberately simple worlds. Their simplicity makes the fa
 
 ## Part A: exposure leakage
 
+[![A row-wise split puts windows from every exposure into both train and test sets; a group split holds complete exposures out.](../assets/figures/f15-exposure-splits.svg)](../assets/figures/f15-exposure-splits.svg)
+
+*Original conceptual split diagram shared with Module 15. Each row is one exposure and each tile a time window; colors indicate split membership, not prediction quality. Open the image for a larger view.*
+
+**Read the visual:** Which split can test performance on a previously unseen exposure?
+
 Each synthetic exposure has eight windows. The input feature is dominated by the exposure number. The class alternates across exposures, and there is no transferable chemical feature. A nearest-neighbor classifier can memorize the class of an exposure if other windows from that exposure are already in training.
 
 Compare a split that places windows from every exposure into training with a split that holds out entire future exposures. The algorithm is unchanged. Only the question asked by the test changes.

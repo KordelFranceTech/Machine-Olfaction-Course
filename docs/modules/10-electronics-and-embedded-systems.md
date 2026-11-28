@@ -85,6 +85,13 @@ Two-electrode measurements can be appropriate in some systems, but the measured 
 
 The application note [AN-1563: Optimizing the AD5940 for Electrochemical Measurements](https://www.analog.com/en/resources/app-notes/an-1563.html) is useful for seeing how a real AFE implements measurement paths and calibration. Its device-specific capabilities do not remove the need to validate the complete cell and wiring arrangement.
 
+<!-- teaching-visual:f10-electrode-roles -->
+[![Functional diagram of a conventional three-electrode measurement. A controller drives the counter electrode, senses reference potential with little current, and regulates the working-electrode potential relative to the reference. A separate readout measures working-electrode current.](../assets/figures/f10-electrode-roles.svg)](../assets/figures/f10-electrode-roles.svg)
+
+**Separate the three electrode roles.** Original conceptual diagram of conventional electrochemical measurement. CE supplies current, RE provides a low-current potential reference, and WE hosts the measured process. Arrows identify control and measurement functions; they are not a wiring schematic, electron-flow convention, or physical layout. A complete implementation must establish the WE potential and close the electrical current path. Select the figure to open it at full size.
+
+**Pause and predict:** If the reference input began drawing appreciable current, which assumption in this separation of roles would become unreliable?
+
 <a id="section-3-current-to-voltage-conversion-and-dynamic-range"></a>
 
 ## 3. Current-to-voltage conversion and dynamic range

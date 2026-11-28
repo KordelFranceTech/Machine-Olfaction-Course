@@ -92,6 +92,13 @@ condensed water ≈ 0.02285 mol per mol dry gas
 
 The result establishes a condensation risk; it does not predict where droplets appear, how fast they grow, or how an analyte partitions into them. Those require heat-transfer, surface, and solubility information. In particular, a sensor inside a housing may be colder than the temperature probe installed at the inlet.
 
+<!-- teaching-visual:f08-condensation-balance -->
+[![A dry-gas water balance follows a hypothetical sample cooled from 34 degrees Celsius and 90 percent RH to equilibrium at 22 degrees Celsius. Per mole of dry gas, 0.04965 mole of inlet water divides into 0.02680 mole in outlet gas and 0.02285 mole of liquid.](../assets/figures/f08-condensation-balance.svg)](../assets/figures/f08-condensation-balance.svg)
+
+**Conserve the dry gas while water changes phase.** Original balance diagram using the rounded values in the worked example at approximately `101.3 kPa`. The arrows represent an equilibrium accounting exercise, not a prescribed apparatus. The picture does not model droplet nucleation, heat-transfer rate, or analyte partitioning into condensate. Select the figure to open it at full size.
+
+**Pause and predict:** Why does subtracting the inlet and outlet *wet mole fractions* fail to give the condensate amount on this conserved dry-gas basis?
+
 <a id="section-3-how-water-changes-an-electrochemical-measurement"></a>
 
 ## 3. How water changes an electrochemical measurement

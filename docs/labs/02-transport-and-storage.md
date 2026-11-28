@@ -79,6 +79,12 @@ For loss rates 0, 0.05, and 0.25 per second, recovery is respectively 1, 0.8333,
 
 ## Tasks
 
+[![A retention curve crosses a 95 percent criterion; a second panel shows how contamination can partly hide loss of the original analyte.](../assets/figures/f09-storage-background.svg)](../assets/figures/f09-storage-background.svg)
+
+*Original Module 09 model illustration. Its parameters illustrate the mechanism; use the values in this lab for your numerical answers. Open the image for a larger view.*
+
+**Read the visual:** Can a stable total response establish that the original sample composition was preserved?
+
 1. Derive the steady-state value by setting `dc/dt=0`.
 2. Derive the complete step response using an integrating factor or separation after shifting by the steady state.
 3. Increase flow to 10 mL/s at fixed volume and `k=0.05/s`. Calculate recovery and time constant. Explain what the model omits about pressure drop and power.

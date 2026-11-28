@@ -183,6 +183,12 @@ Suppose two synthetic candidate films give the following measurements under the 
 
 The ratio of blank standard deviation to response slope is `0.25 µmol/mol` for A and `0.10 µmol/mol` for B. This is a local noise-equivalent concentration estimate under a linear model, not a validated detection limit. Candidate A has the larger slope, but B offers a better combination of local signal-to-noise, recovery, and humidity stability in this constructed example.
 
+[![Candidate A has noise-equivalent concentration 0.25 micromoles per mole and recovery time 180 seconds, while candidate B has 0.10 micromoles per mole and 25 seconds.](../assets/figures/f05-material-tradeoffs.svg)](../assets/figures/f05-material-tradeoffs.svg)
+
+**Read competing requirements.** Original visualization of the synthetic table above. Lower values are preferable on these two axes. A’s larger raw response slope does not overcome its larger blank variability in this example. The left-hand ratio is not a validated detection limit. Select the image for its full-size version.
+
+**Explain:** what additional evidence would be needed before selecting B for an actual humid-gas application?
+
 Do not hide tradeoffs inside one weighted score before the requirements are clear. For a fast-changing plume, recovery may be decisive. For a slowly varying process, long-term drift may matter more. A Pareto comparison identifies candidates for which improving one requirement worsens another.
 
 <a id="section-film-retention-and-reproducibility"></a>

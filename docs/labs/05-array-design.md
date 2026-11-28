@@ -87,6 +87,12 @@ The diverse matrix gives estimates close to `[1,2]` after a small disturbance. T
 
 ## Tasks and reasoning
 
+[![Two panels compare separated response directions with nearly parallel directions, showing how similar mixtures become difficult to distinguish.](../assets/figures/f13-array-directions.svg)](../assets/figures/f13-array-directions.svg)
+
+*Original analytical illustration of synthetic sensitivity matrices from Module 13. Arrows describe response directions, not a sensor-board arrangement. Open the image for a larger view.*
+
+**Read the visual:** Why can small response errors cause large inferred concentration errors in the right panel?
+
 **1. Calculate determinants.** They are 0.98, 0.01, and zero. Determinant magnitude depends on scaling and is not a universal conditioning metric, but it is enough to expose the contrast in these equally scaled examples.
 
 **2. Interpret the negative estimate.** It is a symptom of an ill-conditioned inverse problem under disturbance, not evidence that a gas has negative concentration. Possible remedies include a better response basis, more independent measurements, justified constraints, or reporting that the mixture is not identifiable.
