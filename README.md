@@ -1,4 +1,4 @@
-# Electrochemical sensing and machine olfaction
+# Machine Olfaction & Molecular Sensing Course
 
 Access the course site here: https://kordelfrancetech.github.io/Machine-Olfaction-Course/
 
