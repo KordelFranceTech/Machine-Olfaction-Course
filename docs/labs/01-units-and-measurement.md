@@ -45,6 +45,12 @@ The invented scenario uses a generic species at 2 ppm by mole, 100 kPa, and 298.
 
 ## Model
 
+[![Amount fraction becomes partial pressure, amount concentration, and molecule count only after pressure, temperature, and volume are specified.](../assets/figures/f01-amount-to-molecules.svg)](../assets/figures/f01-amount-to-molecules.svg)
+
+*This original Module 01 illustration assumes an ideal gas at 298.15 K and 101325 Pa. Its 1 litre example is a unit-conversion reference, not a measured sample. Open the image for a larger view.*
+
+**Read the visual:** Which arrow changes if the pressure changes while amount fraction stays fixed?
+
 ```text
 n_total = P*Q*t/(R*T)
 n_target = x*n_total

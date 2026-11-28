@@ -38,6 +38,7 @@ Use this page as the course directory. Your browser's Find command can search th
 - [Getting started and prerequisite diagnostic](getting-started.md)
 - [Course plan, outcomes, and semester schedule](curriculum.md)
 - [Glossary: definitions across disciplines](glossary.md)
+- [Visual guide: original figures, assumptions, and learning routes](references/visual-guide.md)
 - [Mathematics reference: equations, assumptions, and units](math-reference.md)
 - [Teaching guide: pacing and discussion](teaching-guide.md)
 - [Site map and subject finder](navigation.md)

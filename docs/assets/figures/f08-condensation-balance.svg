@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="446.4pt" viewBox="0 0 792 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Cooling and a dry-gas water balance</title>
+<desc id="figure-description">Original balance diagram using rounded classroom values. At approximately 101.3 kPa, cooling a 34 C, 90 percent RH sample to saturated gas at 22 C leaves 0.02680 mol gaseous water and condenses 0.02285 mol per mol dry gas. Equilibrium assumed; droplet kinetics and analyte partitioning are not modeled.</desc>
+ <title>Cooling and a dry-gas water balance</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Cooling and a dry-gas water balance</dc:title>
+    <dc:description>Original balance diagram using rounded classroom values. At approximately 101.3 kPa, cooling a 34 C, 90 percent RH sample to saturated gas at 22 C leaves 0.02680 mol gaseous water and condenses 0.02285 mol per mol dry gas. Equilibrium assumed; droplet kinetics and analyte partitioning are not modeled.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 446.4 
+L 792 446.4 
+L 792 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.078229 279.877092 
+L 228.582102 279.877092 
+Q 236.442097 279.877092 236.442097 273.006392 
+L 236.442097 129.408755 
+Q 236.442097 122.538054 228.582102 122.538054 
+L 21.078229 122.538054 
+Q 13.218234 122.538054 13.218234 129.408755 
+L 13.218234 273.006392 
+Q 13.218234 279.877092 21.078229 279.877092 
+z
+" clip-path="url(#p1108d77c68)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 288.318066 248.958941 
+L 432.941977 248.958941 
+Q 440.801973 248.958941 440.801973 242.08824 
+L 440.801973 160.326906 
+Q 440.801973 153.456206 432.941977 153.456206 
+L 288.318066 153.456206 
+Q 280.458071 153.456206 280.458071 160.326906 
+L 280.458071 242.08824 
+Q 280.458071 248.958941 288.318066 248.958941 
+z
+" clip-path="url(#p1108d77c68)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 500.537936 193.993338 
+L 770.921771 193.993338 
+Q 778.781766 193.993338 778.781766 187.122638 
+L 778.781766 84.749203 
+Q 778.781766 77.878502 770.921771 77.878502 
+L 500.537936 77.878502 
+Q 492.677941 77.878502 492.677941 84.749203 
+L 492.677941 187.122638 
+Q 492.677941 193.993338 500.537936 193.993338 
+z
+" clip-path="url(#p1108d77c68)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 500.537936 376.066897 
+L 770.921771 376.066897 
+Q 778.781766 376.066897 778.781766 369.196196 
+L 778.781766 266.822761 
+Q 778.781766 259.952061 770.921771 259.952061 
+L 500.537936 259.952061 
+Q 492.677941 259.952061 492.677941 266.822761 
+L 492.677941 369.196196 
+Q 492.677941 376.066897 500.537936 376.066897 
+z
+" clip-path="url(#p1108d77c68)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 236.870598 201.207573 
+Q 258.451169 201.207573 278.01928 201.207573 
+" clip-path="url(#p1108d77c68)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 272.01928 198.207573 
+L 278.01928 201.207573 
+L 272.01928 204.207573 
+z
+" clip-path="url(#p1108d77c68)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 440.757933 199.919631 
+Q 466.738319 178.02034 491.179966 157.418077 
+" clip-path="url(#p1108d77c68)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 484.658837 158.991251 
+L 491.179966 157.418077 
+L 488.525828 163.578885 
+z
+" clip-path="url(#p1108d77c68)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 440.208875 202.949518 
+Q 466.73877 250.159201 492.282754 295.614466 
+" clip-path="url(#p1108d77c68)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 491.958669 288.914095 
+L 492.282754 295.614466 
+L 486.728006 291.853511 
+z
+" clip-path="url(#p1108d77c68)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(107.772353 177.644073)">INLET</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(78.453916 191.081448)">34 °C · 90% RH</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(124.830166 204.518823)"/>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(83.671103 217.956198)">1 mol dry gas</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(60.992978 231.393573)">+ 0.04965 mol water</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(314.717834 197.800136)">COOL TO 22 °C</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(328.230022 211.237511)">Equilibrate</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(597.682354 125.809795)">OUTLET GAS</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(594.570791 139.24717)">1 mol dry gas</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(571.892666 152.684545)">+ 0.02680 mol water</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(574.683604 307.883354)">CONDENSED LIQUID</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(578.827354 321.320729)">0.02285 mol water</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(588.420791 334.758104)">per mol dry gas</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(297.901875 415.944871)">Gas + liquid water = inlet water.</text>
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(190.815938 429.382246)">Total gas moles change; dry-gas moles provide the conserved basis.</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 700 16px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="15.15774" transform="rotate(-0 396 15.15774)">Cooling can change the phase of the sample</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1108d77c68">
+   <rect x="3.00024" y="31.15774" width="785.99952" height="412.24202"/>
+  </clipPath>
+ </defs>
+</svg>

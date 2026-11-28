@@ -99,6 +99,12 @@ The fit should yield a slope near 2 nA/cu and an unknown estimate near 3 cu. The
 
 ## Worked interpretation
 
+[![A calibration line maps response back to concentration; separate bars compare the standard-uncertainty contributions from response, intercept, and slope.](../assets/figures/f11-calibration-uncertainty.svg)](../assets/figures/f11-calibration-uncertainty.svg)
+
+*Original Module 11 synthetic illustration. These illustrative uncertainty contributions are not fitted confidence intervals from this lab. Open the image for a larger view.*
+
+**Read the visual:** Which contribution would repeated response measurements reduce, and which would they leave unresolved?
+
 A small blank fluctuation can coexist with poor between-run reproducibility. The `3*s_blank/m` calculation illustrates a common convention; it does not establish false-positive and false-negative probabilities for the whole method. The calibration contains few low-level measurements and no independent recovery, selectivity, storage, or device-to-device assessment.
 
 A 0.5 nA offset produces approximately 0.25 cu error at every concentration in this linear model. Repeating the unknown many times reduces independent random scatter but does not remove that offset. A new-day blank or check standard can detect some changes, though a zero check alone cannot establish that gain and selectivity remain stable.

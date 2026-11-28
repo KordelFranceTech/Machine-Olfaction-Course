@@ -88,6 +88,12 @@ The peak frequency is approximately 15.9155 Hz. At that frequency the point is `
 
 ## Worked reasoning
 
+[![An ideal impedance semicircle has a peak at 1.59 Hz; a highlighted limited-frequency arc samples only part of the full response.](../assets/figures/f06-nyquist-bandwidth.svg)](../assets/figures/f06-nyquist-bandwidth.svg)
+
+*Original analytical circuit response shared with Module 06. Here Rs = 100 ohms, Rct = 10000 ohms, and C = 10 microfarads, matching the initial lab model. Open the image for a larger view.*
+
+**Read the visual:** Which features would become difficult to estimate if you retained only the highlighted frequency interval?
+
 Writing `x=omega*R_ct*C` gives `Re(Z)=R_s+R_ct/(1+x^2)` and `-Im(Z)=R_ct*x/(1+x^2)`. The semicircle's center lies at `R_s+R_ct/2` and its radius is `R_ct/2`. Increasing capacitance by ten shifts the characteristic frequency downward by ten while retaining the ideal circle's diameter.
 
 At high frequency, the parallel branch tends toward the capacitor impedance. A parameter that scarcely changes the predicted output relative to uncertainty is poorly constrained. More decimal places in a nonlinear fit do not solve that problem. Access to lower frequencies may help, provided the physical system remains stationary long enough to measure them.

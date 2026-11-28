@@ -134,6 +134,13 @@ The `k = 2` expanded uncertainty is not automatically an exact 95% interval. Cov
 
 The slope contribution dominates this example. Collecting thousands more readings of the unknown would not eliminate it. Better reference information or a better calibration design could matter more than faster sampling.
 
+<!-- teaching-visual:f11-calibration-uncertainty -->
+[![The analytical line y equals 2 plus 0.25 times concentration maps a response of 27 nanoamperes to 100 ppb. Bars show standard uncertainty contributions of 2.0 ppb from response, 1.2 ppb from offset, and 4.0 ppb from slope. Their quadrature total is 4.63 ppb.](../assets/figures/f11-calibration-uncertainty.svg)](../assets/figures/f11-calibration-uncertainty.svg)
+
+**Invert the line, then inspect the budget.** Original plots of the hypothetical calibration and independent-input uncertainty example above. The line is an assumed model, not a regression fitted to experimental data. Bar lengths are contributions to standard uncertainty, not variances or confidence intervals; they combine in quadrature only under the stated independence and local-linear assumptions. Select the figure to open it at full size.
+
+**Pause and predict:** If averaging made the response contribution negligible, would the concentration uncertainty approach zero? Estimate its remaining value from the other two bars.
+
 <a id="section-5-detection-and-quantification-are-different-decisions"></a>
 
 ## 5. Detection and quantification are different decisions

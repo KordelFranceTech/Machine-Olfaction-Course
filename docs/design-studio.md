@@ -180,6 +180,12 @@ Your artifact is the final dossier: problem statement, public scientific basis, 
 
 ## Example requirements-to-test matrix
 
+[![Three example requirements connect a timing budget, uncertainty budget, and runtime calculation to the evidence needed to test each.](assets/figures/f18-requirement-evidence.svg)](assets/figures/f18-requirement-evidence.svg)
+
+*Original conceptual illustration with synthetic budgets, shared with Module 18. Use it to organize your own requirements and evidence, not as a prescribed set of device specifications.*
+
+**Read the visual:** name a condition that could invalidate each budget even if its arithmetic is correct.
+
 The requirements below are an optional menu. Select applicable rows, omit unrelated functions, and choose quantitative limits justified by the project. The rows do not prescribe a combined device architecture.
 
 | Requirement | Design consequence | Verification evidence |

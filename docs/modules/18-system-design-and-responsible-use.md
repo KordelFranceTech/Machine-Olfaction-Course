@@ -123,6 +123,10 @@ This is not a complete uncertainty budget if systematic model discrepancy or cov
 
 For timing, suppose transport requires 1.5 s, the sensing stage needs 4 s to reach the decision criterion, processing requires 0.1 s, and communication adds up to 0.4 s. A conservative serial budget is 6.0 s. Some stages overlap, but credit for overlap requires a defined timeline and evidence. The sample interval alone does not describe result latency.
 
+[![Three rows connect timing, uncertainty, and runtime questions to the module’s illustrative budgets and to measurements that would test those budgets.](../assets/figures/f18-requirement-evidence.svg)](../assets/figures/f18-requirement-evidence.svg)
+
+**Turn arithmetic into a test plan.** Original traceability diagram using this module's synthetic examples: a 6.0 s serial delay budget, 9.27% combined relative standard uncertainty under independence, and 14.8 h idealized runtime. These are calculations, not measured performance or a prescribed hardware architecture. Correlation, model error, overlapping stages, and changing operating conditions require additional evidence. **Try it:** select one row and specify a failure condition that its proposed test must reveal. Select the figure to open it at full size.
+
 <a id="section-treat-alerts-as-decisions-with-consequences"></a>
 
 ## Treat alerts as decisions with consequences

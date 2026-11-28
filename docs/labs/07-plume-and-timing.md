@@ -122,6 +122,12 @@ Minor changes in the last printed digit can occur if sampling or floating-point 
 
 ## Explain the apparent reversed direction
 
+[![Two response plots compare matched time constants with a slower upstream sensor. Gas arrives downstream 0.50 seconds later in both, but the slower upstream response reverses the order of 50 percent threshold crossings.](../assets/figures/timing-mismatch.svg)](../assets/figures/timing-mismatch.svg)
+
+*Original analytical plot of this lab’s noiseless first-order model. Dots mark exact 50% crossings; printed code results use sampled crossings. Physical arrival order is unchanged. Open the image for a larger view.*
+
+**Read the visual:** predict what increasing the threshold from 50% to 90% will do to the mismatch error before running the extension.
+
 The upstream sensor in the third case is slow. The downstream sensor sees the concentration step later but crosses half of its final response earlier. The naive negative speed is therefore an instrument-response artifact. It does not mean that the gas traveled upstream.
 
 The matched case works because both response delays cancel under the deliberately ideal assumptions. That cancellation can fail if the signals have different shapes, the channels saturate differently, or baseline and gain changes alter threshold interpretation. Matching nominal sensor models is not the same as matching every physical response kernel.

@@ -102,6 +102,10 @@ Use the following ladder when reviewing a proposed capability:
 
 A study can be excellent at one level without completing the others. The purpose of the ladder is to choose the next experiment, not to dismiss exploratory work. Keep “consistent with” distinct from “uniquely establishes.” A current change consistent with binding may also be consistent with conductivity, temperature, or electrode-condition changes.
 
+[![Six evidence levels connect physical hypothesis, material observation, sensor demonstration, interference and repeatability studies, external system validation, and operational evidence to different experimental questions.](../assets/figures/f17-evidence-ladder.svg)](../assets/figures/f17-evidence-ladder.svg)
+
+**Match the conclusion to the evidence.** Original conceptual diagram of the six levels described above. The sequence is a reading aid, not a quantitative maturity score, certification pathway, or requirement that every project investigate every level. **Try it:** choose one cited paper, identify the question it directly answers, and propose one experiment needed before advancing to a broader conclusion. Select the figure to open it at full size.
+
 <a id="section-compare-numbers-only-after-comparing-definitions"></a>
 
 ## Compare numbers only after comparing definitions

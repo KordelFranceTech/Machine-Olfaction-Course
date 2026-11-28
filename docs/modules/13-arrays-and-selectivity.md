@@ -127,6 +127,10 @@ Cov(c_hat) approximately equals inverse(transpose(S) inverse(Sigma) S)
 
 This covariance expression assumes the model and `S` are known, errors are approximately Gaussian with the specified covariance, and the inverse exists. Calibration uncertainty and model discrepancy add further uncertainty. The matrix inside the inverse is a local information measure: good array design makes difficult concentration directions distinguishable relative to noise.
 
+[![Two response-space plots compare distinct unit-concentration vectors, with condition number 1.67, against nearly parallel vectors, with condition number about 402.](../assets/figures/f13-array-directions.svg)](../assets/figures/f13-array-directions.svg)
+
+**Read the geometry.** Original synthetic illustration of the two sensitivity matrices above. Each arrow is the response to 1 ppm of one analyte; both channels use the same arbitrary response-unit scale. Nearly parallel columns make distinct mixtures difficult to separate in the presence of noise. These condition numbers depend on the stated scaling. **Predict:** would multiplying both channels by the same gain fix the nearly parallel case? Select the figure to open it at full size.
+
 <a id="section-redundant-channels-and-diverse-channels-serve-different-purposes"></a>
 
 ## Redundant channels and diverse channels serve different purposes

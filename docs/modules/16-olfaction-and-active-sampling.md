@@ -147,6 +147,10 @@ naive inferred speed = 0.10/2.579 = 0.0388 m/s
 
 The naive estimate is wrong by more than a factor of five, although the electronics could timestamp every sample perfectly. Swapping the slow and fast sensors can even reverse the sign of the apparent lag. Calibration of sensor dynamics is essential, and uncertainty in that calibration must enter the velocity estimate.
 
+[![Inputs at two locations are separated by 0.50 second, but first-order output traces with 2-second and 5-second time constants cross 50 percent 2.58 seconds apart.](../assets/figures/f16-response-mismatch.svg)](../assets/figures/f16-response-mismatch.svg)
+
+**Separate arrival from response.** Original analytic rendering of the worked step example: uniform transport, identical step amplitude, synchronized clocks, and first-order time constants of 2 s and 5 s. The input lag is 0.50 s, whereas the output 50% crossing lag is 2.58 s. This is a controlled step calculation, not a simulated turbulent plume or a localization result. **Predict:** what happens to the apparent crossing order if the two time constants are exchanged? Select the figure to open it at full size.
+
 For `u = d/Delta_t`, independent small uncertainties give:
 
 ```text

@@ -115,6 +115,13 @@ b/k = 0.5/0.015 = 33.3 units
 
 The measured concentration rises despite simultaneous target loss. A recovery calculation could look reassuring while the sample is being replaced by container background. The distinction requires a matched blank and a chemically appropriate reference, not just repeated readings of the same bag.
 
+<!-- teaching-visual:f09-storage-background -->
+[![An ideal storage-loss curve falls below 95 percent recovery at 3.42 hours. In a second panel, original sample concentration decreases while constant background adds analyte, causing the measured total to rise.](../assets/figures/f09-storage-background.svg)](../assets/figures/f09-storage-background.svg)
+
+**Separate survival from the measured total.** Original analytical plots for `k = 0.015 h^-1`. The left panel excludes background and leakage. The right panel uses the worked example `c_0 = 20` teaching units and a constant background source of `0.5 units/h`; its total is the sum of the original-sample and accumulated-background contributions. The same analyte can be lost and added simultaneously. Select the figure to open it at full size.
+
+**Pause and predict:** Which observation would reveal the orange total to be misleading: another repeat of the stored sample, or a matched storage blank—and why?
+
 <a id="section-4-compressible-reservoirs-change-the-flow-problem"></a>
 
 ## 4. Compressible reservoirs change the flow problem

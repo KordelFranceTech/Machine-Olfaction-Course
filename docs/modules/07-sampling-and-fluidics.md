@@ -189,6 +189,13 @@ After the pulse, that concentration decays with the same time constant in this r
 
 This distinction matters when comparing sensor papers. One reported response time may start at a valve command; another may start when reference gas actually reaches the sensing surface. Both are interpretable only if their timing conventions are explicit.
 
+<!-- teaching-visual:f07-chamber-response -->
+[![Two analytical concentration traces compare an inlet step and a one-second pulse with an ideal mixed chamber. A sustained step reaches 90 percent after 6.91 seconds; a one-second pulse reaches only 28.3 percent of inlet amplitude before decaying.](../assets/figures/f07-chamber-response.svg)](../assets/figures/f07-chamber-response.svg)
+
+**Read the response shape.** Original analytical plots for the worked example: `V = 4 mL`, `Q = 80 mL/min`, and `tau = 3 s`. The chamber is initially blank and perfectly mixed; wall uptake and electrode kinetics are excluded. Dashed orange traces are the inlet, and solid teal traces are the chamber concentration. The two panels use identical axes so that peak attenuation is visible. Select the figure to open it at full size.
+
+**Pause and predict:** If the ADC samples ten times faster, which of these curves changes—and which physical time constant remains unchanged?
+
 <a id="section-7-build-a-validation-plan-from-independent-observations"></a>
 
 ## 7. Build a validation plan from independent observations

@@ -98,3 +98,6 @@ pre code { padding: 0; background: none; color: inherit; white-space: pre; overf
   a, a:visited { color: #000; }
   pre, code, .highlight, .highlighter-rouge .highlight, .highlight [class], table, table th, table td, table tr:nth-child(even) { color: #000; background: #fff; }
 }
+
+// Original teaching figures remain legible when opened at full size.
+.page-content img { display: block; width: 100%; height: auto; margin: 1.5rem auto .75rem; border: 1px solid #33454e; border-radius: 8px; }

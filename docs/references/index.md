@@ -38,6 +38,7 @@ The bibliography is organized around engineering questions rather than a single 
 
 | Reading map | Questions it addresses |
 | --- | --- |
+| [Visual guide](visual-guide.md) | How can diagrams and plots help you reason about the models, and where can you find each visual? |
 | [Fundamentals](fundamentals.md) | What drives electrochemistry? How do interfaces and ionic media behave? What can electrical methods establish? |
 | [Systems and validation](systems-and-validation.md) | How do sampling, conditioning, storage, electronics, uncertainty, and clinical study design affect a result? |
 | [Olfaction and data](olfaction-and-data.md) | What do arrays add? What can biological coding teach us? Which contemporary research and datasets are informative? |
