@@ -55,6 +55,10 @@ c_est = [(V_bias - V_digitized)/R_feedback - b - h*(RH-RH_reference)]/g
 
 The simulator knows the inlet history for evaluation. The inversion function never receives that truth. Its estimate is of the delayed effective state. Dividing by sample-path recovery estimates inlet concentration only after equilibration under this model; it cannot undo a transient simply by multiplication.
 
+[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-navigation.png)
+
+*Conceptual artwork · A mobile robot needs to distinguish acquisition time from the history contained in a reading. The code below models two response stages but no robot motion; the glow and wisps are artistic metaphors, not a computed trajectory.*
+
 <a id="section-complete-runnable-example"></a>
 
 ## Complete runnable example
@@ -154,6 +158,9 @@ The inlet steps to 2 ppm, but the effective signal approaches 1.8 ppm because of
 At 20 s, the humidity term changes the raw current. Because this synthetic model supplies the exact coefficient and an error-free RH measurement, the inverse removes that term. This ideal success is a useful baseline for deliberately breaking the assumptions. It is not evidence that humidity compensation is easy in a real device.
 
 The quantization-only error bound is approximately 0.001144 ppm of the effective state. It is emphatically not a detection limit: the model contains no analog noise, calibration uncertainty, cross-sensitivity, reference instability, reference-concentration uncertainty, or material drift.
+
+> **Did you know?** A robot can receive a numerically accurate estimate of a delayed sensor state. That is still different from the inlet concentration at the robot’s current position and instant. The code’s distinction between inlet truth and effective state helps expose this timing question before any motion model is added.
+{: .learning-break}
 
 <a id="section-experiments-that-turn-the-example-into-engineering"></a>
 

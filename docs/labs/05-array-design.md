@@ -47,6 +47,9 @@ A_duplicate = [[1.0, 1.0], [2.0, 2.0]]
 
 The first matrix provides substantially different response directions. The second is invertible but nearly redundant. The third is rank deficient.
 
+> **Pause and predict** Treat the candidate matrices as possible response models for a proposed robot’s array. Before running the calculation, choose which is most sensitive to the opposing disturbances, and distinguish an unstable estimate from a mixture with no unique solution.
+{: .learning-break}
+
 <a id="section-calculation"></a>
 
 ## Calculation
@@ -102,6 +105,10 @@ The diverse matrix gives estimates close to `[1,2]` after a small disturbance. T
 **4. Distinguish voting from quantification.** A majority vote can improve a binary decision when channel errors are sufficiently independent and their individual performance is adequate. It does not by itself identify a mixture, correct concentration bias, or reject a common contaminant affecting every channel.
 
 **5. Add a nuisance variable.** Extend `c` to include humidity. Explain why two independent outputs cannot generally identify three unconstrained unknowns. A humidity measurement can supply additional information, but its error and the validity of the response model must be included.
+
+[![Conceptual quadruped robot in a woodland scene with artistic colored wisps suggesting environmental variation.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+
+*Conceptual artwork · An imagined field robot gives the array exercise an application context, not a validated platform. Carry the mathematical lesson into a challenge where shared humidity and background changes can affect several channels at once.*
 
 <a id="section-experimental-extension-on-paper"></a>
 

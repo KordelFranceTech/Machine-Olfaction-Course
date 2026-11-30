@@ -66,6 +66,9 @@ The [NIST Chemistry WebBook water entry](https://webbook.nist.gov/cgi/cbook.cgi?
 
 The dew point is the temperature at which the current water partial pressure equals the saturation vapor pressure. Cooling below that point creates a liquid phase if nucleation and surfaces permit. Once droplets form, the sample is no longer a simple gas mixture: soluble analytes can partition into the liquid, particles can be captured, and wetted surfaces acquire new memory effects.
 
+> **Pause and predict** Keep water partial pressure fixed and cool the gas. Relative humidity rises because saturation vapor pressure falls; after condensation begins, a single gas-phase composition no longer describes all the material present.
+{: .learning-break}
+
 <a id="section-2-worked-example-cooling-a-humid-gas"></a>
 
 ## 2. Worked example: cooling a humid gas
@@ -121,6 +124,10 @@ response = b + s_c c + s_h h + s_ch c h + error
 
 Here `h` is a clearly defined humidity variable, ideally with temperature and pressure recorded. The interaction term means humidity changes the analyte sensitivity itself. Calibrating humidity at zero analyte and then applying the correction everywhere misses that interaction.
 
+[![Droplets on glass illuminated against a dark background.](../assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/water-and-surfaces.png)
+
+*Conceptual artwork · Water can create a new liquid phase and a new surface history. A clearer electrical trace does not by itself establish unchanged analyte delivery.*
+
 <a id="section-4-filtration-and-drying-solve-different-problems"></a>
 
 ## 4. Filtration and drying solve different problems
@@ -141,6 +148,9 @@ Humidity treatment can involve several strategies:
 | Computational compensation | Retains the original sample path | Is the model valid across environmental conditions? |
 
 The original comparison by [Sang-Woo Lee and colleagues](https://doi.org/10.3390/chemosensors11030188) found that VOC recovery depended on both the moisture-removal device and the compounds tested. Its results justify testing analyte recovery; they do not establish a universally best dryer for every sensor, concentration, or mixture.
+
+> **Notice this** Removing particles and removing vapor are different operations. Decide which chemical inventory belongs to the measurand before choosing a treatment that changes the sample.
+{: .learning-break}
 
 <a id="section-5-worked-example-dilution-and-a-misleading-recovery-value"></a>
 
@@ -168,6 +178,10 @@ u(f)/f = 1.98%
 ```
 
 This is already a meaningful uncertainty before accounting for reference concentration, mixing completeness, or detector calibration. Flow correlations can change the result; shared calibration errors should not be treated as independent merely because two meters are present.
+
+[![A generic wheeled inspection robot in an industrial passage with pipes and changing light.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+
+*Conceptual robotics artwork · A robot may encounter changing environments during one mission. Humidity, dilution, and recovery belong in the interpretation before a response is attributed to a target; the scene is not a validated inspection system.*
 
 <a id="section-6-recovery-blanks-capacity-and-history"></a>
 
@@ -198,6 +212,9 @@ Build a factorial design: multiple target concentrations crossed with multiple h
 
 For a computational activity, generate data from the interaction model in Section 3. Train one regression with only concentration and humidity, and another with their interaction. Test both at humidity values held out from training. Interpret the result as a model-adequacy demonstration, not evidence that the synthetic coefficients describe a real material.
 
+> **Why it matters** Imagine a robot collects every positive sample in a humid area and every control in a dry area. A classifier could learn the environment instead of the target chemistry; crossing humidity with target concentration tests that alternative explanation.
+{: .learning-break}
+
 <a id="section-8-research-reading-and-evidence-discipline"></a>
 
 ## 8. Research reading and evidence discipline
@@ -211,6 +228,9 @@ The [ERS technical standard](https://doi.org/10.1183/13993003.00965-2016) offers
 ## Design decision carried forward
 
 In the [design studio](../design-studio.md), choose whether the student project retains, controls, dilutes, or removes water, and whether particulate filtration is needed for its stated measurand. Compare an unconditioned path with a proposed conditioning path using the same hypothetical sample composition. The deliverable is a water balance, a condensation-risk calculation, a component-order diagram, and an analyte-recovery validation matrix. Specify capacity and pressure-drop changes over component life. Required evidence includes independent downstream analyte measurement, humidity and temperature at relevant locations, and blanks before and after exposure. Reject a conditioning choice if it improves electrical stability while destroying the information needed for the intended measurement. Pass the resulting flow, humidity, and recovery constraints to the storage and calibration stages.
+
+> **Pause and predict** Would you accept a conditioning stage that reduces baseline noise but removes most of the target? Revisit the measurand and recovery requirement: electrical stability is useful only if the remaining sample still supports the intended decision.
+{: .learning-break}
 
 <a id="section-9-exercises-and-worked-answers"></a>
 

@@ -54,6 +54,9 @@ Each synthetic exposure has eight windows. The input feature is dominated by the
 
 Compare a split that places windows from every exposure into training with a split that holds out entire future exposures. The algorithm is unchanged. Only the question asked by the test changes.
 
+> **Pause and predict** Think of each exposure as a robot’s collection stop: adjacent windows from that stop share its circumstances. In Part A, predict what holding out a complete new exposure will reveal before changing the model or features.
+{: .learning-break}
+
 <a id="section-part-b-additive-drift-and-a-reference-blank"></a>
 
 ## Part B: additive drift and a reference blank
@@ -138,6 +141,10 @@ B: future raw accuracy     = 0.500
 B: future corrected score  = 1.000
 ```
 
+[![Conceptual wheeled inspection robot in a dark industrial service corridor with pipes and warm reflected light.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+
+*Conceptual artwork · Imagine evaluating a robot on a genuinely new inspection run. This conceptual platform demonstrates no sensing capability: the lab asks whether the test information is independent, rather than whether a familiar route produces a high score.*
+
 <a id="section-interpret-the-results"></a>
 
 ## Interpret the results
@@ -159,6 +166,9 @@ The distinction between group-aware and time-aware evaluation is supported by th
 5. Introduce a third unknown class. Add an abstention rule chosen on development data, then report both coverage and accepted-case accuracy.
 
 For extension 3, one possible model is `raw = gain(batch)*chemical_signal + blank + noise`. Estimate the gain with independent reference concentrations rather than future test labels. If gain becomes small relative to noise, even a perfectly known correction amplifies uncertainty.
+
+> **Notice this** The constructed blank observes an additive offset. If you change the simulation so that sensitivity also changes, identify which extra reference information is needed rather than assuming the same correction still applies.
+{: .learning-break}
 
 <a id="section-deliverable-and-assessment"></a>
 

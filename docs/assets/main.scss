@@ -101,3 +101,35 @@ pre code { padding: 0; background: none; color: inherit; white-space: pre; overf
 
 // Original teaching figures remain legible when opened at full size.
 .page-content img { display: block; width: 100%; height: auto; margin: 1.5rem auto .75rem; border: 1px solid #33454e; border-radius: 8px; }
+
+// Short, substantive pauses between concepts; the label remains real text.
+.page-content .learning-break {
+  margin: 1.8rem 0;
+  padding: 1.15rem 1.35rem;
+  border: 1px solid #294347;
+  border-left: 3px solid #e5ad66;
+  border-radius: 0 8px 8px 0;
+  background: linear-gradient(115deg, #102023, #0b1012);
+  color: #d4dfe0;
+  font-size: 1rem;
+  line-height: 1.65;
+  letter-spacing: normal;
+}
+.learning-break p { margin-bottom: .65rem; }
+.learning-break p:last-child { margin-bottom: 0; }
+.learning-break > p:first-child > strong:first-child {
+  display: block;
+  margin-bottom: .4rem;
+  color: #f1c48f;
+  font-size: .8rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+@media (max-width: 600px) {
+  .page-content .learning-break { padding: 1rem; }
+}
+@media print {
+  .page-content .learning-break { background: #fff; color: #000; border-color: #555; break-inside: avoid; }
+  .learning-break > p:first-child > strong:first-child { color: #000; }
+  .page-content img { break-inside: avoid; }
+}

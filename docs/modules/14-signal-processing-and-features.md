@@ -68,6 +68,9 @@ This representation is deliberately explicit about where time enters. The inlet 
 
 Preserve the raw values and instrument settings. A feature table should link back to the exact measurement segment and processing version. Never replace a saturated sample with an ordinary numerical value without also preserving the saturation flag. Missing samples, clipped peaks, and a genuine zero response represent different physical situations.
 
+> **Notice this** The first filter in the pipeline is physical: the sample path and interface already reshape the signal. A digital feature should therefore be tied to the full measurement chain, not only to the final plotted curve.
+{: .learning-break}
+
 <a id="section-baselines-are-measurements-not-constants-of-nature"></a>
 
 ## Baselines are measurements, not constants of nature
@@ -101,6 +104,10 @@ q = 0.200
 
 The relative response has about 11.7% relative standard uncertainty. Treating the baseline as exact would underestimate uncertainty. If `x` and `b` share errors, add the covariance term `2*(dq/dx)*(dq/db)*Cov(x,b)`; its sign and magnitude matter.
 
+[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+
+*Conceptual artwork · An imagined rover makes response history a spatial question: which past exposure contributed to the current reading? The surrounding glow and wisps invite questions about sampling choices; they are not a computed trajectory or a demonstrated localization result.*
+
 <a id="section-first-order-dynamics-useful-model-limited-interpretation"></a>
 
 ## First-order dynamics: useful model, limited interpretation
@@ -130,6 +137,9 @@ The sampling frequency must support the fastest information-bearing signal and t
 Consider 60 Hz interference sampled at 50 Hz. It can appear as a 10 Hz component because frequencies separated by integer multiples of the sampling rate become indistinguishable after sampling. A digital filter applied afterward cannot determine which pre-sampling frequency produced the samples. Good instrument design controls aliasing before conversion.
 
 Record actual timestamps, not just an assumed sample interval. Wireless transport can deliver packets in bursts. Arrival time at a computer is not necessarily acquisition time. Feature extraction should detect missing intervals and avoid treating interpolation as newly observed evidence.
+
+> **Pause and predict** Two traces can contain the same number of samples yet carry different temporal information. If the physical response takes several seconds, what new chemical detail would a much faster sampling clock actually reveal?
+{: .learning-break}
 
 <a id="section-filtering-trades-variance-for-temporal-detail"></a>
 
@@ -171,6 +181,10 @@ Choose features before looking at the final test labels. If a feature is selecte
 
 A public chemical-sensor dataset can contain extracted features rather than raw time series. The published UCI concentration extension describes a 128-feature representation formed from 16 channels. A benchmark using those features evaluates decisions after the original extraction process; it cannot independently validate a new raw-signal filter. [UCI, concentration-annotated drift dataset](https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations)
 
+[![Abstract conceptual particles and luminous motion trails against a dark field, representing processes at different time scales.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+
+*Conceptual artwork · Different processes can overlap in one response. Selecting a feature is a hypothesis about which part of that response carries useful information.*
+
 <a id="section-impedance-features-and-model-fitting"></a>
 
 ## Impedance features and model fitting
@@ -197,6 +211,9 @@ A classifier could use this complex value directly, fit the circuit, or use seve
 Use three tests. First, pass synthetic signals with known amplitude, delay, and noise through the code to measure numerical distortion. Second, compare repeated real measurements and blanks to estimate reproducibility. Third, evaluate the frozen pipeline on independent exposures, devices, and days. These tests address different questions and should not be substituted for one another.
 
 For temporal features, report errors in seconds as well as classification performance. For amplitude features, report the calibration domain and propagated uncertainty. For dropped or invalid samples, report the rejection rate. A model that succeeds only after discarding difficult records needs its exclusions stated in the result.
+
+> **Why it matters** A moving robot can assign a delayed response to the wrong location if it ignores measurement history. Keep acquisition time, processing delay, and uncertainty with each feature before combining that feature with a position record.
+{: .learning-break}
 
 <a id="section-design-decision-carried-forward"></a>
 

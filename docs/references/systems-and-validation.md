@@ -45,6 +45,10 @@ The worked numerical examples in the lessons are original teaching examples with
 
 **S04 · United States Environmental Protection Agency. *Method TO-15A: Determination of Volatile Organic Compounds (VOCs) in Air Collected in Specially Prepared Canisters and Analyzed by Gas Chromatography–Mass Spectrometry (GC–MS)* (September 2019).** [Official method collection](https://www.epa.gov/amtic/compendium-methods-determination-toxic-organic-compounds-ambient-air); [official text record](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100YDPO.txt). **Use:** a mature example of linking sampling, container quality, calibration, and analytical control. **Limit:** it is a specified canister/GC–MS method, not a certification route for an unrelated electrochemical system. **Access basis:** official method listing and indexed method text. **Course connection:** modules 07–09.
 
+[![Beads of condensation on glass make an otherwise subtle environmental change visible.](../assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/water-and-surfaces.png)
+
+*Conceptual artwork · Water is part of the sample story. A conditioning study needs to account for what is removed, what remains, and how target recovery is checked.*
+
 <a id="section-water-and-sample-conditioning"></a>
 
 ## Water and sample conditioning
@@ -61,6 +65,9 @@ The worked numerical examples in the lessons are original teaching examples with
 
 **S08 · Mochalski, P., King, J., Unterkofler, K., and Amann, A. “Stability of selected volatile breath constituents in Tedlar, Kynar and Flexfilm sampling bags.” *Analyst* 138, 1405–1418 (2013).** DOI: [10.1039/C2AN36193K](https://doi.org/10.1039/C2AN36193K). **Use:** original comparison of storage behavior across materials and compounds. **Limit:** tested conditions and fill fractions must accompany any performance comparison. **Access basis:** indexed author-manuscript metadata and abstract. **Course connection:** module 09; distinguish leakage, chemical loss, and background.
 
+> **Did you know?** A stored sample can change through loss and through added background. Reading only a recovery percentage can hide that distinction; compare the study’s blanks, holding conditions, and compound-specific observations.
+{: .learning-break}
+
 <a id="section-electronics-and-instrumentation"></a>
 
 ## Electronics and instrumentation
@@ -72,6 +79,10 @@ The worked numerical examples in the lessons are original teaching examples with
 **S11 · Analog Devices. “AN-1563: Optimizing the AD5940 for Electrochemical Measurements” (2019).** [Read the application note](https://www.analog.com/en/resources/app-notes/an-1563.html). **Use:** device-specific implementation of electrochemical measurements and electrical calibration. **Limit:** electrical-path calibration does not validate a chemical mechanism. **Access basis:** official application note. **Course connection:** module 10.
 
 **S12 · Analog Devices. “Transimpedance Amplifier Noise Considerations” (18 February 2015).** [Read the technical article](https://www.analog.com/en/resources/technical-articles/transimpedance-amplifier-noise-considerations.html). **Use:** relationships among amplifier noise, feedback resistance, capacitance, and bandwidth. **Limit:** examples address particular amplifiers; the course's numerical budget uses independently chosen teaching values. **Access basis:** official article text. **Course connection:** module 10.
+
+[![Unlabelled glass vessels arranged on a dark laboratory bench for comparison.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · Instrument specifications become useful within a complete measurement model. The next readings connect indications, reference values, checks, and uncertainty.*
 
 <a id="section-calibration-and-metrology"></a>
 
@@ -96,6 +107,9 @@ The worked numerical examples in the lessons are original teaching examples with
 **S19 · Bossuyt, P. M., Reitsma, J. B., Bruns, D. E., et al. “STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies.” *BMJ* 351, h5527 (2015).** DOI: [10.1136/bmj.h5527](https://doi.org/10.1136/bmj.h5527); [open article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4623764/). **Use:** transparent reporting of diagnostic-accuracy studies. **Limit:** reporting completeness is distinct from study validity. **Access basis:** open article. **Course connection:** module 12.
 
 **S20 · Collins, G. S., Moons, K. G. M., Dhiman, P., et al. “TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods.” *BMJ* 385, e078378 (2024).** DOI: [10.1136/bmj-2023-078378](https://doi.org/10.1136/bmj-2023-078378); [open article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11019967/). **Use:** prediction-model reporting across regression and machine learning. **Limit:** a reporting guideline is not a performance guarantee. **Access basis:** primary publication metadata and accessible article record. **Course connection:** module 12.
+
+> **Notice this** A reporting framework and an independent validation study contribute different evidence. Use the framework to inspect what was reported, then examine whether the study population and evaluation support the intended use.
+{: .learning-break}
 
 **S21 · Lee, M.-R., Kao, M.-H., Hsieh, Y.-C., et al. “Cross-site validation of lung cancer diagnosis by electronic nose with deep learning: a multicenter prospective study.” *Respiratory Research* 25, 203 (2024).** DOI: [10.1186/s12931-024-02840-z](https://doi.org/10.1186/s12931-024-02840-z); [PubMed record](https://pubmed.ncbi.nlm.nih.gov/38730430/). **Use:** original evidence of the difficulty of transferring an electronic-nose model across sites. **Limit:** distinguish augmentation, adaptation, and independent evaluation; results are not transferable specifications for another sensor. **Access basis:** publication abstract and bibliographic record. **Course connection:** module 12.
 

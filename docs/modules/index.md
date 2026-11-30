@@ -55,6 +55,10 @@ Connect molecular interactions to observables while testing competing explanatio
 
 **Practice:** [Lab 03: impedance](../labs/03-impedance-and-identifiability.md). **Reading:** [Foundations bibliography](../references/fundamentals.md).
 
+[![A four-legged field robot stands in woodland with conceptual chemical wisps in the surrounding air.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+
+*Conceptual artwork · A moving platform adds a practical question: what sample actually reaches the measurement? Follow the next lessons through transport and sample integrity. The visible wisps are artistic, not measured gas trajectories.*
+
 <a id="section-part-3-the-integrity-of-a-sample"></a>
 
 ## Part 3: the integrity of a sample
@@ -90,6 +94,9 @@ Determine what an array can identify and what a model can legitimately generaliz
 15. [Machine learning and domain shift](15-machine-learning-and-domain-shift.md): grouped evaluation, drift, calibration transfer, and unknown inputs.
 
 **Practice:** [Lab 05: arrays](../labs/05-array-design.md) and [Lab 06: drift](../labs/06-drift-and-validation.md).
+
+> **Pause and predict** A robot stops moving, but its sensor trace continues to change. Choose a feature from that trace and propose a transport or response process that could explain the change without a new target concentration. Carry that alternative into the dynamic-sensing lessons.
+{: .learning-break}
 
 <a id="section-part-6-dynamic-sensing-research-and-independent-design"></a>
 

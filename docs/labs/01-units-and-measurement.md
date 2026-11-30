@@ -91,6 +91,10 @@ assert 1.2e-5 < charge/duration_s < 1.4e-5
 
 Expected scale: roughly 4 nanomoles delivered, 2.4 quadrillion molecules, and 13 microamperes of mean current under the deliberately extreme complete-conversion assumption. A real measured current may be much smaller, larger because of background reactions, or unrelated to this direct-conversion model. Never treat the upper bound as a sensitivity specification.
 
+[![Familiar coffee and citrus aroma sources in an atmospheric still life.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+
+*Conceptual artwork · A recognizable source does not tell us how many molecules reach the inlet. Use the mass balance before interpreting the electrical output.*
+
 <a id="section-tasks"></a>
 
 ## Tasks
@@ -108,6 +112,9 @@ Expected scale: roughly 4 nanomoles delivered, 2.4 quadrillion molecules, and 13
 At 20 ppb, mole fraction is one hundredth of the starting value, so amount and the hypothetical charge are one hundredth as large. For the original case, 1 microcoulomb divided by about 389 microcoulombs gives an apparent fraction near 0.00257, or 0.257%. This fraction combines every unmodeled process between inlet and charge integration.
 
 The dry-to-wet conversion is `x_wet = x_dry*(1-y_water)` when the dry mixture's relative composition is preserved. Thus 2 ppm dry becomes 1.9 ppm wet for 5% water. Removing moisture can change both concentration basis and analyte recovery; those effects need separate treatment.
+
+> **Pause and predict** Double the flow while keeping concentration and exposure duration fixed. The delivered amount doubles in this model, but the measured current need not double unless the capture, reaction, and background assumptions also hold.
+{: .learning-break}
 
 <a id="section-failure-analysis"></a>
 

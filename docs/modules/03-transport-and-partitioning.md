@@ -64,6 +64,10 @@ Bulk gas
 
 Each arrow can impose delay or loss. The pathway also works in reverse during recovery. A material that strongly accumulates a compound can improve the amount present near the electrode but can retain it long after the external concentration falls. Sensitivity and recovery time can therefore compete.
 
+[![A generic quadruped robot in woodland with artistic teal and amber wisps suggesting an invisible chemical environment.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+
+*Conceptual robotics artwork · For a moving robot, the sample reaching the instrument has a transport history. The illuminated wisps are artistic cues, not measured gas trajectories or a demonstrated search capability.*
+
 <a id="section-conservation-comes-before-fitting"></a>
 
 ## Conservation comes before fitting
@@ -98,6 +102,9 @@ y(t) = 1 - [tau_1 exp(-t/tau_1) - tau_2 exp(-t/tau_2)]
 ```
 
 For `tau_1 = 3 s` and `tau_2 = 2 s`, `y(10 s) ≈ 0.9065`. The combined 90% response is near 9.8 s. Cascaded dynamics can conceal a material improvement unless the flow path is characterized independently.
+
+> **Pause and predict** A moving robot records ten times faster while its chamber volume and flow stay fixed. Does the gas arrive sooner? The extra samples describe the same physical turnover more densely, so assigning each reading to the robot’s current location still requires attention to transport history.
+{: .learning-break}
 
 <a id="section-diffusion-motion-down-a-concentration-gradient"></a>
 
@@ -200,6 +207,10 @@ The liquid concentration is about five times the gas concentration on the same m
 
 At low concentration, this linear relation can be useful. At higher loading, chemical reaction, association, saturation, or nonideal behavior may invalidate it. If the material changes composition as it absorbs water, the partition coefficient itself can change during an experiment.
 
+[![Luminous particles distributed across an abstract dark field.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+
+*Conceptual artwork · Equilibrium partitioning describes where molecules can accumulate. Transport describes how quickly that distribution is approached; these are different design questions.*
+
 <a id="section-ideal-diffusion-limited-current-after-a-potential-step"></a>
 
 ## Ideal diffusion-limited current after a potential step
@@ -229,6 +240,9 @@ Gas-side transfer, interface partitioning, liquid transport, and reaction can al
 
 A useful experiment varies one transport condition. If response changes strongly with flow at fixed composition, gas delivery may matter. If response time scales with film thickness squared, diffusion is a candidate explanation. Neither observation alone proves a unique mechanism; adsorption kinetics, thermal effects, or morphology changes may correlate with the manipulated variable.
 
+> **Notice this** A response that changes with flow points toward delivery as a possible limitation. It does not identify one unique mechanism: compare predicted changes with independent transport observations before assigning the effect to the electrode.
+{: .learning-break}
+
 <a id="section-adsorption-and-memory"></a>
 
 ## Adsorption and memory
@@ -251,6 +265,9 @@ A downstream algorithm cannot fully reconstruct concentration information that h
 **Decision:** choose a sample-path volume, flow regime, and film transport scale consistent with the required response and recovery times. **Criteria:** chamber turnover, diffusion time, partitioning, wall loss, and analyte consumption. **Evidence:** a material balance, a dimensional timescale table, and a proposed independent measurement of the sampling-path response.
 
 **Artifact:** a transport budget assigning a delay or response contribution to each stage, with assumptions and uncertainty. Include a blank-flush test and a recovery criterion. Carry this budget into the [design studio](../design-studio.md) before choosing an acquisition rate; rapid digitization cannot undo slow unknown transport.
+
+> **Why it matters** The blank after an exposure contains information about the previous sample. A long recovery tail can reveal retained material that a single end-of-exposure reading would hide.
+{: .learning-break}
 
 <a id="section-problems-and-worked-answers"></a>
 

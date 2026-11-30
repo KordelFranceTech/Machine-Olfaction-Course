@@ -68,6 +68,10 @@ Use this page as the course directory. Your browser's Find command can search th
 - [17. Research frontiers and how to read the evidence](modules/17-research-frontiers.md) — research, technology comparison, evidence.
 - [18. Complete system design and responsible use](modules/18-system-design-and-responsible-use.md) — requirements, budgets, failure states, system design.
 
+[![A generic four-legged robot explores a woodland scene with artistic colored wisps in the air.](assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-field-explorer.png)
+
+*Conceptual artwork · From molecules to sensing actions: use this directory to connect field-inspired questions with models, calculations, and evidence. The imagined robot and wisps are a learning prompt, not a demonstrated field system.*
+
 <a id="section-laboratories"></a>
 
 ## Laboratories

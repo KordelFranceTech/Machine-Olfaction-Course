@@ -50,6 +50,10 @@ The concentration unit is a fictitious arbitrary concentration unit, abbreviated
 | 6 | 13.1 |
 | 7 | 14.9 |
 
+[![A generic robot arm holding a closed vial near laboratory glassware, illustrating automated laboratory work.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+
+*Conceptual robotics artwork · Repeated robotic handling would still leave the calibration question: does the same response relationship hold today? The new-day offset in this exercise is synthetic; no robot performance is implied.*
+
 <a id="section-calculation"></a>
 
 ## Calculation
@@ -110,6 +114,9 @@ A small blank fluctuation can coexist with poor between-run reproducibility. The
 A 0.5 nA offset produces approximately 0.25 cu error at every concentration in this linear model. Repeating the unknown many times reduces independent random scatter but does not remove that offset. A new-day blank or check standard can detect some changes, though a zero check alone cannot establish that gain and selectivity remain stable.
 
 For homoscedastic least squares, `cov(b,m)=-xb*s^2/Sxx`. Ignoring this term while propagating slope and intercept independently can produce misleading intervals. The leverage term in the code comes from the fitted response variance at a specified concentration; inverse calibration also requires attention to its nonlinear character when slope uncertainty is substantial.
+
+> **Notice this** An automated laboratory can repeat a measurement many times while retaining the same shared calibration offset. Averaging reduces independent scatter, so ask what a new blank or check standard would reveal before asking a robot for more repeats.
+{: .learning-break}
 
 <a id="section-design-decision-carried-forward"></a>
 

@@ -46,6 +46,10 @@ Z(f) = R_s + R_ct / (1 + j*2*pi*f*R_ct*C)
 
 The numerical choices `R_s=100 Ω`, `R_ct=10000 Ω`, and `C=1 µF` describe an educational electrical model. They are not a chemical device recipe. The model contains no diffusion element and cannot establish which species is present.
 
+[![A notebook and inspection lens representing a careful examination of evidence.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+
+*Conceptual artwork · The useful question is what the observation can distinguish. A precise numerical fit cannot recover a parameter the measured range barely senses.*
+
 <a id="section-calculation"></a>
 
 ## Calculation
@@ -73,6 +77,9 @@ assert abs(-z(peak).imag-5000.0) < 1e-8
 
 The peak frequency is approximately 15.9155 Hz. At that frequency the point is `(5100,5000)` when plotted as real impedance versus negative imaginary impedance. At low frequency the real part approaches 10,100 Ω; at high frequency it approaches 100 Ω. Doubling `R_ct` produces a large low-frequency change but a very small change at 10 kHz.
 
+> **Pause and predict** Imagine doubling charge-transfer resistance while retaining only very high-frequency measurements. If the predicted change is smaller than measurement uncertainty, adding fitted decimal places cannot make that parameter well constrained.
+{: .learning-break}
+
 <a id="section-tasks"></a>
 
 ## Tasks
@@ -90,7 +97,7 @@ The peak frequency is approximately 15.9155 Hz. At that frequency the point is `
 
 [![An ideal impedance semicircle has a peak at 1.59 Hz; a highlighted limited-frequency arc samples only part of the full response.](../assets/figures/f06-nyquist-bandwidth.svg)](../assets/figures/f06-nyquist-bandwidth.svg)
 
-*Original analytical circuit response shared with Module 06. Here Rs = 100 ohms, Rct = 10000 ohms, and C = 10 microfarads, matching the initial lab model. Open the image for a larger view.*
+*Original analytical circuit response shared with Module 06. Here Rs = 100 ohms, Rct = 10000 ohms, and C = 10 microfarads: the capacitance is ten times the lab's initial 1 microfarad value, so the arc peak occurs at one tenth of the initial peak frequency. Open the image for a larger view.*
 
 **Read the visual:** Which features would become difficult to estimate if you retained only the highlighted frequency interval?
 

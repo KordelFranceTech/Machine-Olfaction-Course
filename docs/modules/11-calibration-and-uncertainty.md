@@ -70,6 +70,10 @@ The slope `s` is analytical sensitivity in this model. It is not diagnostic sens
 
 The [NIST/SEMATECH calibration-model guidance](https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc365.htm) emphasizes model assessment from calibration data. A high coefficient of determination does not by itself show that residuals are small enough, unbiased, or appropriate for the intended range.
 
+[![Conceptual laboratory robot arm holding a closed unlabelled vial among ordinary glassware on a dark bench.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+
+*Conceptual artwork · An imagined laboratory assistant introduces the distinction between repeated handling and independent reference preparation. The artwork demonstrates no assay or sensing capability; calibration still requires known inputs, deliberate variation, and uncertainty.*
+
 <a id="section-2-build-a-calibration-experiment-not-just-a-line"></a>
 
 ## 2. Build a calibration experiment, not just a line
@@ -106,6 +110,9 @@ u(c)^2 = sum_i [g_i^2 u(x_i)^2]
 Here `g_i` are the derivatives above. Slope and intercept from the same regression are generally correlated. Ignoring their covariance is not automatically conservative. Reference concentration uncertainty, recovery, and environmental corrections may introduce additional inputs and dependencies.
 
 The [JCGM publications page](https://www.bipm.org/en/committees/jc/jcgm/publications) lists the GUM suite, including JCGM 100:2008 and its 2026 amendment. The familiar first-order propagation method remains a useful teaching starting point; consult the current suite and relevant supplements for a real application, particularly when models are nonlinear or distributions are asymmetric.
+
+> **Pause and predict** Imagine a laboratory robot repeating the same measurement many times while using one uncertain calibration slope. Which uncertainty can averaging reduce, and which would require better reference information or an independent preparation?
+{: .learning-break}
 
 <a id="section-4-worked-example-a-numerical-uncertainty-budget"></a>
 
@@ -171,6 +178,10 @@ Repeated decisions also matter. If independent blank decisions each have false-p
 
 Real continuous signals are often correlated, so this independent calculation is not a field prediction. It does show why per-window error rates and per-hour alarm rates answer different questions. Validate the actual temporal decision logic, including persistence rules and hysteresis.
 
+[![Conceptual still life of coffee, citrus, and herbs, representing ordinary sources within a complex chemical environment.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+
+*Conceptual artwork · Real samples bring backgrounds and mixtures. A pure-target calibration is a starting point for testing interference, rather than evidence about every possible environment.*
+
 <a id="section-7-precision-bias-selectivity-and-drift"></a>
 
 ## 7. Precision, bias, selectivity, and drift
@@ -198,6 +209,9 @@ A calibration fitted on one sensor may fail on another because its area, baselin
 Hold out entire devices, days, batches, or sites according to the deployment question. A random split of adjacent time points can make the test set nearly duplicate the training set. The most useful validation set is often the one that deliberately challenges a plausible source of failure.
 
 Predefine recalibration triggers. Examples include control-sample deviations, module replacement, operation outside the validated range, or detected changes in response dynamics. The trigger should state what evidence restores validity. “Recalibrate whenever results look wrong” invites selective correction after seeing the desired answer.
+
+> **Did you know?** A blank can remain reassuringly stable while sensitivity changes. Zero concentration constrains the offset; reference measurements away from zero are needed to examine the response slope.
+{: .learning-break}
 
 <a id="section-9-design-decision-carried-forward"></a>
 

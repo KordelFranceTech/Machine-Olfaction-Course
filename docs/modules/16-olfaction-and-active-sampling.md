@@ -69,6 +69,10 @@ molecules in air
 
 Mammalian odorant receptors are G protein-coupled receptors. Insect receptor families include different architectures; do not describe every biological olfactory receptor as a mammalian-style GPCR. A biohybrid device must identify which biological component it uses and how recognition reaches an electrical output. [Sato et al., 2008](https://www.nature.com/articles/nature06850)
 
+[![Conceptual quadruped robot standing in woodland among imagined colored airborne wisps, with no exposed sensing hardware.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+
+*Conceptual artwork · This imagined field robot is not a validated olfactory platform. Biological sensing motivates questions about movement, access, and timing; translating those ideas into a robot still requires an independently tested measurement model.*
+
 <a id="section-structure-function-and-device-performance-are-separate-evidence-layers"></a>
 
 ## Structure, function, and device performance are separate evidence layers
@@ -103,6 +107,9 @@ Use synthetic `K_d = 2 micromolar`. At `c = 0.2 micromolar`, occupancy is 0.091;
 
 The gas-phase concentration cannot be inserted into this equation without a partition or transport relationship. A statement such as “the receptor responds at a liquid concentration” is not automatically an airborne detection limit.
 
+> **Did you know?** A concentration at a binding site and a concentration in air are different quantities. Connecting them requires a transport or partition model before an affinity result can support an airborne measurement claim.
+{: .learning-break}
+
 <a id="section-a-plume-is-a-moving-intermittent-concentration-field"></a>
 
 ## A plume is a moving, intermittent concentration field
@@ -125,6 +132,10 @@ y_i(t) = integral from s=0 to infinity of
 ```
 
 The response kernel `h_i` represents the combined sampling and sensing process when a linear approximation is reasonable. Motion, spatial averaging, nonlinear chemistry, and saturation may require a richer model. Even this simple expression shows why a delayed reading belongs to a past exposure history, not necessarily the sensor's current location.
+
+[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+
+*Conceptual artwork · Where to move and when to sample can change the information available. The glow and wisps are visual metaphors, not an optimized path, a concentration field, or a demonstrated source-finding capability.*
 
 <a id="section-time-of-arrival-estimates-have-demanding-assumptions"></a>
 
@@ -178,6 +189,9 @@ expected information gain(action)
 ```
 
 Two equally likely source locations have entropy 1 bit. If an ideal action always distinguishes them, expected posterior entropy is zero and the action gains 1 bit. Real sensors miss encounters and produce false positives, so the expected gain is smaller. A model that ignores missed detections may become confidently wrong after a quiet period.
+
+> **Pause and predict** A search robot pauses after recording no encounter. How should its next sampling decision change if brief plumes can be missed, airflow can carry the plume elsewhere, or the current reading still contains a response to its previous position?
+{: .learning-break}
 
 <a id="section-data-and-ground-truth-for-localization-research"></a>
 

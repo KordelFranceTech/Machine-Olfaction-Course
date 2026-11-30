@@ -90,6 +90,10 @@ Delta Q = C Delta E
 
 The external circuit supplies charge even if no sustained analyte redox reaction occurs. Dividing this charge by `F` would give an electron-equivalent amount, but that does not mean the same amount of analyte has reacted. The interpretation of charge requires a reaction and a Faradaic-efficiency model.
 
+[![Light playing across water droplets and a glass surface.](../assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/water-and-surfaces.png)
+
+*Conceptual artwork · Interfaces deserve their own model. This ordinary wet surface is a visual analogy, not a representation of an electrode double layer.*
+
 <a id="section-faradaic-and-non-faradaic-pathways"></a>
 
 ## Faradaic and non-Faradaic pathways
@@ -113,6 +117,9 @@ Increasing scan rate therefore increases charging current. Faradaic peaks can al
 Using `C = 2.0 µF`, a ramp at `0.10 V/s` produces `0.20 µA` of ideal charging current. A ramp at `1.0 V/s` produces `2.0 µA`. If the chemical signal of interest is only `0.10 µA`, charging cannot be ignored merely because the electrode is small.
 
 Suppose a blank subtraction removes most charging but the capacitance changes by 5% between blank and sample. At `1.0 V/s`, the residual charging contribution is `0.10 µA`, equal to the stated chemical signal. A reproducible blank is necessary, but an imperfectly matched blank can leave a structured artifact.
+
+> **Pause and predict** What happens to ideal charging current when the potential ramp becomes ten times faster? It grows tenfold if capacitance stays constant, so a larger current need not mean more analyte reacted.
+{: .learning-break}
 
 <a id="section-equivalent-circuits-are-models-of-behavior"></a>
 
@@ -169,6 +176,9 @@ Electrode count and electrode geometry answer different questions. In a three-el
 
 The same material can produce different signals in these configurations. Comparing raw impedance or current across geometries without a physical normalization is often misleading. Definitions of electrode systems are given in [IUPAC's electrochemical terminology recommendations](https://doi.org/10.1515/pac-2018-0109).
 
+> **Why it matters** Electrode geometry changes both what can be controlled and how the signal is interpreted. State the current path and area convention before comparing nominally similar films across devices.
+{: .learning-break}
+
 <a id="section-surface-adsorption-and-competitive-interactions"></a>
 
 ## Surface adsorption and competitive interactions
@@ -183,6 +193,10 @@ theta_B = K_B c_B/(1 + K_A c_A + K_B c_B)
 The expressions assume a common set of independent sites and equilibrium behavior. They are teaching models, not universal descriptions of complex films. They demonstrate why an interferent can suppress a target response even if the interferent produces little signal by itself: it occupies shared capacity.
 
 For `K_A c_A = 1` and no B, `theta_A = 0.5`. With `K_B c_B = 8`, `theta_A = 0.1`. A single-analyte calibration can therefore overpredict the response in a mixture by a large factor. The appropriate test includes mixtures and realistic background conditions.
+
+[![A leaf, notebook, and lens suggesting several ways to inspect the same subject.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+
+*Conceptual artwork · A current trace, a surface image, and a mixture experiment answer different questions. Combining evidence makes a mechanism more testable.*
 
 <a id="section-what-direct-structural-evidence-can-establish"></a>
 
@@ -199,6 +213,9 @@ An engineering inference from this work is that flat, homogeneous-surface models
 **Decision:** choose an electrode topology and a candidate electrical observable that can be interpreted under realistic background changes. **Criteria:** accessible area, charging current, current path, film coverage, reference arrangement, and separation of bulk and interface effects. **Evidence:** a calculated charging background and at least two competing physical explanations for the anticipated signal.
 
 **Artifact:** an interface model with a labeled equivalent circuit, an area convention, and a control experiment that can reject one explanation. Record which fitted parameters would remain ambiguous. Integrate this model with the [design studio](../design-studio.md), rather than treating an electrical response as molecular identification by itself.
+
+> **Notice this** An interferent can suppress a target response without producing much signal of its own. In the simple competitive model, occupying shared surface capacity is enough; mixture tests therefore reveal behavior that isolated exposures can miss.
+{: .learning-break}
 
 <a id="section-problems-and-worked-answers"></a>
 

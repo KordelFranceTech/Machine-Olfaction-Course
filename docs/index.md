@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 'Electrochemical sensing and machine olfaction'
+title: 'Machine Olfaction & Molecular Sensing Course'
 ---
 
 <a id="page-top"></a>
@@ -101,6 +101,10 @@ The program includes:
 - A mathematics reference, glossary, instructor guide, and assessments with solutions.
 - Annotated references and a guide to public data, including explicit limits on transferring results between sensing technologies.
 
+[![A generic four-legged exploration robot on a forest floor, surrounded by artistic teal and amber wisps representing an invisible chemical environment.](assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-field-explorer.png)
+
+*Conceptual robotics artwork · What would a robot need to know before following a chemical signal? Transport, response time, uncertainty, and the next sampling action all enter the decision. Original AI-generated scene; the robot and visible wisps are imagined, not a demonstrated sensing platform.*
+
 The central design outcome is to derive the architecture from its requirements, explain why every subsystem is necessary, and propose useful independently documented variations. Follow the [design studio](design-studio.md), run the [integrated example](integrated-example.md), and develop a project through the [build ladder](build-ladder.md).
 
 <a id="section-choose-a-route"></a>
@@ -120,6 +124,9 @@ The central design outcome is to derive the architecture from its requirements, 
 ## A note about evidence
 
 The course distinguishes physical laws used with explicit assumptions, engineering approximations, individual research demonstrations, and capabilities awaiting validation. An equation is useful only over its stated domain. A reported detection limit belongs to the particular procedure that produced it. An observed association between a breath pattern and a health condition does not by itself establish a diagnosis.
+
+> **Pause and predict** A robot moves on, but its chemical reading is still responding to the previous location. Would you change its speed, its sampling policy, or its signal model first? The course helps you distinguish transport delay, surface response, and software averaging before making that decision.
+{: .learning-break}
 
 Computational labs use clearly identified synthetic data unless a public dataset is explicitly introduced. They are designed for learning and model criticism. They do not constitute device validation, clinical practice, or instructions for human sampling.
 

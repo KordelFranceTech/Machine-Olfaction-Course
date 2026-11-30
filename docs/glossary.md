@@ -38,6 +38,13 @@ These are teaching definitions. They describe how terms are used in this course;
 | Confounder | A variable linked to both a measured predictor and an outcome, creating an alternative explanation for association. |
 | Counter electrode | Electrode carrying the balancing current in a three-electrode measurement. Distinct from the reference electrode. |
 | Cross-sensitivity | Response to substances or conditions other than the intended target. It can be a liability for a single channel and useful diversity in an array. |
+
+[![Water droplets reveal a boundary between a gas and a solid surface.](assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/water-and-surfaces.png)
+
+*Conceptual artwork · A boundary can be part of the measurement. As you read the next terms, distinguish movement through a phase from accumulation at its surface.*
+
+| Term | Working meaning and common confusion |
+| --- | --- |
 | Dead volume | Sample-containing volume that contributes delay, mixing, or retained material without serving the intended measurement. |
 | Desiccant | A material used to remove moisture. It may also change target recovery or introduce contaminants. |
 | Diffusion | Molecular transport arising from random motion and chemical-potential gradients. Simple Fickian models are approximations of this behavior. |
@@ -61,6 +68,13 @@ These are teaching definitions. They describe how terms are used in this course;
 | Ionic liquid | A salt that is liquid over a relevant temperature range. The room-temperature subset is often abbreviated RTIL. |
 | Limit of detection | A procedure-specific detection threshold defined with a statistical convention. It differs from a single visually noticeable response. |
 | Limit of quantification | A level at which a method meets defined quantitative performance criteria. A universal fixed multiplier is inadequate without context. |
+
+[![Abstract luminous particles moving through a dark field, used as a conceptual molecular illustration.](assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/molecular-motion.png)
+
+*Conceptual artwork · A molecular event, an electrical response, and a reported quantity are different descriptions. Precise vocabulary keeps the connections between them explicit.*
+
+| Term | Working meaning and common confusion |
+| --- | --- |
 | Measurand | The quantity intended to be measured, including the conditions needed to define it. |
 | Non-Faradaic response | Electrical behavior without net interfacial electron-transfer reaction in the idealized description, often involving charging or polarization. |
 | Open-set recognition | Inference that allows a sample to fall outside known classes. A closed-set classifier always choosing a label does not identify every molecule. |

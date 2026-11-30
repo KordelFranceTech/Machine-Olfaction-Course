@@ -66,6 +66,10 @@ An ideal `R_s + (R_ct parallel C)` circuit has `R_s=200 Ω`, `R_ct=20 kΩ`, and 
 
 Air is approximated as Newtonian with density `1.2 kg/m^3` and viscosity `1.8e-5 Pa*s`. A circular tube is 0.2 m long and 2 mm in diameter. Flow is 100 mL/min at the stated conditions. Estimate mean velocity, Reynolds number, tube volume, residence time, and laminar pressure drop. List unmodeled contributions.
 
+[![Artistic colored wisps suggest a chemical sample moving through an unseen air path.](../assets/editorial/invisible-plumes.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/invisible-plumes.png)
+
+*Conceptual artwork · Carry the sample’s history into the next problems. The visible plume is a conceptual cue, not data for the calculations.*
+
 <a id="section-6-conditioning-and-storage"></a>
 
 ## 6. Conditioning and storage
@@ -89,6 +93,9 @@ Four identical channels have individual standard deviation 2 units and equal pai
 ## 9. Diagnostic interpretation
 
 A hypothetical test has sensitivity 0.95 and specificity 0.90. Compute positive predictive value at prevalence 0.01 and 0.20, assuming performance transfers. Identify why this calculation alone cannot justify a health claim or deployment.
+
+> **Pause and predict** Before choosing an evaluation method, finish the sentence: “This model must work on a new ____.” The missing word determines which observations should remain independent in the next problem.
+{: .learning-break}
 
 <a id="section-10-data-leakage"></a>
 

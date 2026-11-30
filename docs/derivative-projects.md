@@ -76,6 +76,9 @@ For each project, first complete the requirements and verification stages in the
 
 **Dependencies and limits:** Modules 01, 13–16 as selected through the curriculum; basic programming and statistics. Synthetic success establishes correct behavior under the generator, not physical sensor performance. **IP clearance:** unassessed; record software and data licenses and review any later product-specific adaptation.
 
+> **Did you know?** A synthetic dataset can be more revealing when it contains a deliberate failure. Because the generator is known, you can test whether a validation method detects drift instead of merely producing a reassuring score.
+{: .learning-break}
+
 <a id="section-2-impedance-teaching-instrument-and-dummy-cell-kit"></a>
 
 ## 2. Impedance teaching instrument and dummy-cell kit
@@ -94,6 +97,10 @@ For each project, first complete the requirements and verification stages in the
 **Acceptance tests:** resistor phase should agree with zero within a declared tolerance; RC corner frequencies should agree with component measurements and their uncertainties; deliberate clipping must be flagged; reversing the frequency sweep should expose drift; calibration and test networks should differ. Set numerical tolerances from the available equipment, then hold them fixed during evaluation.
 
 **Dependencies and limits:** electronics supervision, Modules 02, 04, and 06, and access to an independent meter or oscilloscope. Begin with isolated, current-limited low-voltage equipment. Passing passive-network tests does not establish electrochemical-cell performance. **IP clearance:** unassessed; review the particular hardware, firmware, and software licenses before distributing a modified design.
+
+[![Amber tea spreading through clear water, with visible swirls and an uneven concentration field.](assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/time-and-memory.png)
+
+*Conceptual artwork · Liquid mixing is a visual metaphor for history and transport. The gas-path project below uses its own stated equations and parameters; the artwork supplies no gas-transport timescale.*
 
 <a id="section-3-sample-path-and-storage-simulator"></a>
 
@@ -116,6 +123,9 @@ For each project, first complete the requirements and verification stages in the
 
 **Extension:** use the tool to propose the most informative experiment for distinguishing slow chamber turnover from slow surface release. This turns a simulator into an experimental-planning aid. **IP clearance:** unassessed; review any imported model implementation or later physical assembly separately.
 
+> **Pause and predict** Two simulated paths have the same outlet plateau but different recovery tails. What additional pulse or waiting-time experiment would distinguish chamber turnover from reversible wall storage? Make the prediction before changing several parameters together.
+{: .learning-break}
+
 <a id="section-4-humidity-and-recovery-audit-kit"></a>
 
 ## 4. Humidity and recovery audit kit
@@ -134,6 +144,10 @@ For each project, first complete the requirements and verification stages in the
 **Acceptance tests:** timestamps remain monotonic; missing data and communication failures are flagged; device swapping preserves or reverses the observed difference as predicted; repeatability is reported across multiple transitions; the report identifies whether the comparison sensor is fast enough to resolve the effect. Define recovery as a specified distance from a stable baseline rather than an impression from a plot.
 
 **Dependencies and limits:** Modules 01 and 03; approved teaching-laboratory conditions. Use existing institutional humidity references when quantitative accuracy is required. This project evaluates humidity transport and instrumentation; it does not establish VOC recovery, sterilization, or a clinical sampling process. **IP clearance:** unassessed; purchased-component use and any original fixture design require their own review before product release.
+
+[![Droplets on a cool glass surface reflecting teal and amber light.](assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/water-and-surfaces.png)
+
+*Conceptual artwork · Environmental context is part of the result. Humidity, temperature, placement, and response delay can change what a logger is able to report reliably.*
 
 <a id="section-5-ambient-carbon-dioxide-logger"></a>
 
@@ -154,6 +168,9 @@ For each project, first complete the requirements and verification stages in the
 
 **Dependencies and limits:** basic embedded programming and environmental logging. This is an ambient observational project: no breath collection, deliberate CO₂ accumulation, or exposure challenge is required. CO₂ data alone do not identify every indoor contaminant or determine a person's health. **IP clearance:** unassessed; a legitimate purchased component is a practical integration route, but its purchase does not establish clearance for every surrounding system or use.
 
+> **Notice this** The environmental logger and the classification classroom answer different questions. One reports a specified physical quantity from a documented module; the other tests whether patterns distinguish labels under a declared evaluation. Choose the output meaning before choosing a dashboard.
+{: .learning-break}
+
 <a id="section-6-metal-oxide-classification-classroom"></a>
 
 ## 6. Metal-oxide classification classroom
@@ -172,6 +189,10 @@ For each project, first complete the requirements and verification stages in the
 **Acceptance tests:** a batch cannot appear on both sides of a batch-held-out evaluation; shuffled labels should remove real predictive signal within statistical variation; results are reproducible from a pinned environment; the display identifies unknown or out-of-scope inputs. Do not require a predetermined high score as the success criterion.
 
 **Dependencies and limits:** classification and validation modules; no hazardous gas generation is necessary. Public features may not contain every variable needed to diagnose drift. An optional hardware extension must use approved benign conditions and its own labeled study. **IP clearance:** unassessed; satisfy dataset attribution and inspect code/module terms, then review any proposed commercial application separately.
+
+[![Unmarked laboratory vessels prepared for a controlled comparison on a dark bench.](assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · Calibration connects a response to a quantity under stated conditions. A repeatable reading becomes more informative when checked against an independent standard.*
 
 <a id="section-7-aqueous-conductivity-teaching-system"></a>
 
@@ -192,6 +213,9 @@ For each project, first complete the requirements and verification stages in the
 
 **Dependencies and limits:** Modules 01, 04, and 06; teaching-laboratory supervision. Conductivity is generally nonspecific: different ionic mixtures can produce similar readings. The project is not a potable-water safety test. **IP clearance:** unassessed; document the purchased cell, interface design, firmware, and intended use before external distribution.
 
+> **Did you know?** Different ionic mixtures can produce similar conductivity readings. That makes conductivity useful for teaching calibration and temperature effects while also showing why one electrical quantity may not uniquely identify composition.
+{: .learning-break}
+
 <a id="section-8-materials-evidence-explorer"></a>
 
 ## 8. Materials evidence explorer
@@ -211,6 +235,10 @@ For each project, first complete the requirements and verification stages in the
 
 **Dependencies and limits:** careful reading and data modeling. Twenty curated records can be more useful than thousands of unverified extracted claims. This is an evidence-management tool, not a recommendation that one material is universally superior. **IP clearance:** unassessed; respect database and article licenses, and keep confidential laboratory information out of the public record.
 
+[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-navigation.png)
+
+*Conceptual artwork · Where and when a robot samples can be part of the experiment. The next project compares policies under explicit observation and energy limits; the wisps and glow here are visual metaphors, not simulation outputs.*
+
 <a id="section-9-active-sampling-and-search-simulator"></a>
 
 ## 9. Active-sampling and search simulator
@@ -229,6 +257,9 @@ For each project, first complete the requirements and verification stages in the
 **Acceptance tests:** the agent cannot read hidden source coordinates; all policies receive the same permissible observations; performance is evaluated across many seeds and held-out field settings; a zero-information case behaves sensibly; slower recovery changes observations before it changes the policy's decisions. Report confidence intervals and censored trials that never locate the source.
 
 **Dependencies and limits:** probability, numerical methods, and the transport/dynamics modules. A simulation result is evidence about the modeled world, not field-robot performance. An initial project needs no mobile hardware or chemical release. **IP clearance:** unassessed; check imported algorithms and software licenses, and assess any later physical system and application on its own facts.
+
+> **Pause and predict** Give the search simulator a sensor with slower recovery while keeping the movement policy fixed. Which observations change first, and how could that change the apparent value of moving toward a stronger reading? Report the modeled conditions under which your answer holds.
+{: .learning-break}
 
 <a id="section-turning-a-project-into-a-defensible-capstone"></a>
 

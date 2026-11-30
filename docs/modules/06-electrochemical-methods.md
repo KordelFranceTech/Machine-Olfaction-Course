@@ -70,6 +70,10 @@ At open circuit, the external current is close to zero. Several internal reactio
 
 A slowly changing open-circuit potential may indicate equilibration, reference drift, temperature drift, surface change, or composition change. It is a useful diagnostic but not an automatic analyte concentration scale. Record how long the system was allowed to settle and what stability criterion was used.
 
+[![Unlabeled laboratory glassware in a quiet measurement setting.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · A method is a controlled question posed to a system. Changing the perturbation can expose processes hidden by a single endpoint.*
+
 <a id="section-cyclic-voltammetry-a-controlled-perturbation"></a>
 
 ## Cyclic voltammetry: a controlled perturbation
@@ -110,6 +114,9 @@ A potential step produces several overlapping processes. Instrument settling and
 The ideal Cottrell expression from Module 03 predicts `i ∝ t^-1/2` for a specific planar, semi-infinite diffusion problem. A straight line in `i` versus `t^-1/2` over a selected interval is compatible with that model. It is not proof that the entire trace follows it. The [IUPAC definition](https://goldbook.iupac.org/terms/view/09069/html) makes the necessary conditions explicit.
 
 For gas exposure at constant potential, the inlet concentration may itself have a transient. Distinguish a potential-step experiment from a concentration-step experiment. Their boundary conditions differ even if the resulting current traces look similar. Record synchronized flow and exposure timing when transport is part of the question.
+
+> **Pause and predict** A current transient follows a valve command in one experiment and a potential step in another. Before fitting the same equation to both, identify what changed at the boundary: delivered concentration and electrode potential create different experiments.
+{: .learning-break}
 
 <a id="section-impedance-starts-with-small-signal-linearization"></a>
 
@@ -180,6 +187,9 @@ Z_CPE = 1/[Q (j omega)^alpha]
 
 Equivalent circuits should be selected from plausible physics and experimental resolution. Adding elements almost always improves an unconstrained fit, but can make parameter estimates meaningless. Report why the model is identifiable over the measured range.
 
+> **Notice this** An excellent circuit fit can still leave its physical interpretation ambiguous. Ask which parameters the measured frequency range constrains and which independent observation would distinguish competing explanations.
+{: .learning-break}
+
 <a id="section-linearity-stationarity-and-consistency-tests"></a>
 
 ## Linearity, stationarity, and consistency tests
@@ -202,6 +212,10 @@ Look for parameter correlation, broad confidence intervals, dependence on starti
 
 Weighting also matters. Minimizing unweighted absolute error can let large low-frequency impedances dominate. Relative weighting can overemphasize noisy small values. Choose a weighting model that reflects measurement uncertainty, and state it. Inspect real and imaginary residuals as functions of frequency rather than reporting only one goodness-of-fit number.
 
+[![A notebook, leaf, and inspection lens arranged as an evidence-gathering scene.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+
+*Conceptual artwork · Record the assumptions alongside the fitted curve. A useful measurement plan includes observations that could show the model is inadequate.*
+
 <a id="section-a-disciplined-measurement-sequence"></a>
 
 ## A disciplined measurement sequence
@@ -219,6 +233,9 @@ Include a negative control, matrix-matched blanks, repeat exposures, independent
 **Decision:** choose the measurement modality and operating-point verification strategy for the hypothetical sensor. **Criteria:** signal size, response timescale, selectivity evidence, perturbation stability, acquisition duration, and electronic feasibility. **Evidence:** a predicted response from a simple model, a blank measurement plan, and at least one competing explanation for the signal.
 
 **Artifact:** a measurement specification containing the controlled and observed variables, reference convention, units, frequency or time requirements, validation checks, and pass/fail criteria. Add an identifiability statement explaining what the experiment cannot determine. Integrate it with the material memo in the [design studio](../design-studio.md).
+
+> **Why it matters** A known dummy circuit lets you examine the instrument before adding uncertain chemistry and transport. Each later control should isolate another source of ambiguity, so a failure has an interpretable location in the measurement chain.
+{: .learning-break}
 
 <a id="section-problems-and-worked-answers"></a>
 

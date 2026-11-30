@@ -42,6 +42,10 @@ Choose a useful question, then select a documented educational platform, an auth
 
 The worked example is synthetic. Completing it demonstrates the stated model's behavior, not a physical sensor's performance. The nearby projects are proposals with unassessed clearance status, not guarantees of permission to commercialize a design.
 
+[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+
+*Conceptual artwork · A useful robotics project can begin in simulation: decide where or when to sample under a stated time and energy budget. The glow and wisps are artistic metaphors, not a computed route or a navigation result.*
+
 <a id="section-choose-by-the-resources-you-have"></a>
 
 ## Choose by the resources you have

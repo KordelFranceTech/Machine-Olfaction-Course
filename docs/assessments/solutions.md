@@ -68,6 +68,10 @@ Flow is `100e-6/60=1.6667e-6 m^3/s`. Cross-sectional area is `pi*(0.001)^2=3.141
 
 The low Reynolds number is consistent with laminar flow under the stated assumptions. This calculation omits entry effects, fittings, valves, filters, pulsation, sorption, axial dispersion, and any substantial gas compression. Laminar flow does not imply identical molecular arrival times.
 
+[![Amber tea spreading through clear water, showing an evolving pattern rather than an instantaneous change.](../assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/time-and-memory.png)
+
+*Conceptual artwork · Transport has a history. This liquid scene is a visual metaphor; use the problem’s explicit model to calculate gas handling, delay, and recovery.*
+
 <a id="section-6-conditioning-and-storage"></a>
 
 ## 6. Conditioning and storage
@@ -91,6 +95,9 @@ Variance of the mean is `sigma^2*(rho+(1-rho)/n)=4*(0.5+0.5/4)=2.5`, so standard
 ## 9. Predictive value
 
 At 1% prevalence: `0.95*0.01/[0.95*0.01+0.10*0.99]=0.08756`, or 8.76%. At 20% prevalence: `0.19/(0.19+0.08)=0.7037`, or 70.37%. The calculation assumes transfer of sensitivity and specificity; it does not prove that assumption. Study design, population, reference standard, confounding, confidence intervals, and intended clinical role remain essential.
+
+> **Notice this** Repeated measurements can sharpen an estimate within one condition without testing a new device or a new day. Match the unit of independence to the question before interpreting an apparently large dataset.
+{: .learning-break}
 
 <a id="section-10-leakage"></a>
 

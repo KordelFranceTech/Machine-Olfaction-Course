@@ -68,6 +68,10 @@ The phrase “VOC” also has different scientific and regulatory uses. The [US 
 
 Human odor perception adds biology. A molecule's airborne concentration, its interactions with receptors, and the nervous system's processing all matter. An electrical response to a compound is evidence of transduction, not evidence that the instrument reproduces human perception. An array can be useful for classifying a restricted set of samples even if it cannot assign their complete molecular composition or perceptual odor.
 
+[![An atmospheric still life of familiar aroma sources, including coffee and citrus.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+
+*Conceptual artwork · A familiar aroma begins with a physical mixture. The engineering question is which quantity reaches the measurement location.*
+
 <a id="section-count-molecules-using-amount-fractions"></a>
 
 ## Count molecules using amount fractions
@@ -148,6 +152,9 @@ x_A,dry = 2.00/(1 - 0.040) = 2.083 µmol/mol
 
 If an actual dryer removes 15% of A, the outlet would not retain this ideal dry-basis value. Under the simplified assumption that water removal is complete and other dry constituents are unchanged, the outlet becomes about `0.85 × 2.083 = 1.77 µmol/mol`. A mathematically correct basis conversion and a chemically lossy preparation step can operate simultaneously.
 
+> **Notice this** A dry-basis conversion changes the denominator in a composition statement. A physical dryer can also remove target molecules, so those two operations require separate calculations and separate evidence.
+{: .learning-break}
+
 <a id="section-concentration-is-not-activity"></a>
 
 ## Concentration is not activity
@@ -171,6 +178,10 @@ The [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/) provides chemi
 A boiling point is useful but does not directly give the concentration above a dilute solution. A vapor-pressure equation may describe a pure liquid rather than a compound dissolved in another liquid. A Henry-law constant may use water as the solvent rather than the material in your sensor. A value measured at one temperature should not silently become a universal constant.
 
 For each imported datum, keep a small record containing its quantity definition, numerical value, units, conditions, uncertainty if available, source, and reason it applies. This is the beginning of reproducible sensor engineering.
+
+[![A generic wheeled robot in an industrial corridor, presented as a conceptual inspection scene.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+
+*Conceptual robotics artwork · A robotic inspection result needs a defined quantity, location, and time basis. The scene invites a measurement question; it does not depict validated sensing performance.*
 
 <a id="section-uncertainty-and-significant-figures"></a>
 
@@ -201,6 +212,9 @@ For `c_A = x_A P/(RT)`, suppose independent relative standard uncertainties are 
 | Treating drying as neutral preparation | Measure recovery and blank effects through the complete sampling path. |
 | Using more digits to imply better measurement | Report uncertainty and sensible rounding. |
 | Assuming a property database validates the whole sensor | Validate the device under the actual matrix and environmental conditions. |
+
+> **Why it matters** A robot may use a reported concentration to decide whether to collect another sample or flag a location for review. Extra displayed digits do not establish that the measurement supports that decision; identify the dominant sampling and calibration uncertainties first.
+{: .learning-break}
 
 <a id="section-design-decision-carried-forward"></a>
 

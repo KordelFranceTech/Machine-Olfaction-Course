@@ -54,6 +54,10 @@ Then compare at least two approaches using physical principles. For example, a s
 
 The [design studio](design-studio.md) provides the technical decision process. This page adds the provenance and review record that should travel with it.
 
+[![A notebook, pencil, and magnifying lens arranged for keeping a careful observation record.](assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/evidence-workbench.png)
+
+*Conceptual artwork · An inspectable record makes an engineering contribution easier to understand. Keep the origin of an idea separate from the evidence that its implementation works.*
+
 <a id="section-maintain-an-architecture-and-provenance-worksheet"></a>
 
 ## Maintain an architecture and provenance worksheet
@@ -95,6 +99,9 @@ This prevents a simulated response from becoming a claimed measurement or a comp
 
 Use independently verifiable public references for educational explanations. Keep confidential material compositions, operating settings, unpublished calibration data, internal source code, customer information, and third-party restricted documents out of shared coursework. Do not reconstruct omitted details from private communications. A blank field labeled “not available for this project” is more accurate than an invented value.
 
+> **Why it matters** A missing material property is still useful information when it identifies the next experiment. Label the gap and its consequence instead of filling it with an invented value or an inaccessible confidential detail.
+{: .learning-break}
+
 <a id="section-review-at-a-concrete-design-milestone"></a>
 
 ## Review at a concrete design milestone
@@ -114,6 +121,10 @@ The same technical artifact can pass through different contexts. A private simul
 For a publication package, verify the content actually being released: remove confidential records, preserve required attribution, check asset licenses, and ensure performance statements match the evidence. Repository privacy and website access controls are separate from the content's suitability for distribution.
 
 For a commercial proposal, add manufacturing and supplier information, intended jurisdictions, proposed distribution, and application-specific requirements. Component purchasing and software licensing remain part of the record. Neither a technically distinct architecture nor a favorable laboratory result replaces this review.
+
+[![Plain laboratory glassware presented without labels, brands, or specialized apparatus.](assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · A bounded demonstration can be documented clearly. The example below records public inputs, original work, and the evidence needed to interpret its result.*
 
 <a id="section-a-worked-documentation-example"></a>
 

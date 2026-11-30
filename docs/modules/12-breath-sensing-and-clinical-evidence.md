@@ -69,6 +69,10 @@ A mechanistic model helps explain why simple subtraction of room-air concentrati
 
 The [ERS technical standard](https://doi.org/10.1183/13993003.00965-2016) supplies professional guidance on standardizing collection and analysis. Standardization improves comparability, but even perfectly comparable measurements need clinical evidence before being used for diagnosis.
 
+[![Conceptual ribbons of airborne material moving through a dark environment, making an otherwise invisible transport process visible.](../assets/editorial/invisible-plumes.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/invisible-plumes.png)
+
+*Conceptual artwork · The sample reaching a sensor has passed through a chain of transport and mixing. The visible ribbons are an artistic aid, not a breath measurement or a model of physiology.*
+
 <a id="section-2-three-separate-validation-questions"></a>
 
 ## 2. Three separate validation questions
@@ -99,6 +103,9 @@ NPV = TN / (TN + FN)
 ```
 
 Sensitivity and specificity condition on reference status. Positive and negative predictive values condition on the test result. Even sensitivity and specificity can change across populations because case severity, competing conditions, and measurement circumstances change; they are not universal constants attached to the instrument.
+
+> **Pause and predict** Keep sensitivity and specificity fixed, then imagine moving the same test into a population where the condition is much less common. Before calculating, predict which group will supply most of the positive results.
+{: .learning-break}
 
 <a id="section-4-worked-example-prevalence-changes-the-meaning-of-a-positive"></a>
 
@@ -167,6 +174,10 @@ n_positive ≈ 1.96^2 p(1-p)/d^2
 
 This is a simple approximation, not a complete clinical sample-size calculation. If only 10% of recruits have the condition, obtaining 139 positive participants would require about 1,390 recruits before accounting for exclusions, missing reference outcomes, clustering, or other design requirements. Precision of specificity, subgroup performance, and external validation may require additional participants.
 
+[![Conceptual robot arm handling a closed unlabelled laboratory vial beside plain glass vessels, without a patient or clinical apparatus.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+
+*Conceptual artwork · This imagined sample-handling scene is not a validated diagnostic platform. Automation belongs to the collection and measurement workflow; clinical conclusions still require evidence about the intended population, reference standard, and decision.*
+
 <a id="section-7-recent-evidence-read-the-design-not-only-the-auc"></a>
 
 ## 7. Recent evidence: read the design, not only the AUC
@@ -188,6 +199,9 @@ A model can rank participants well while producing poorly calibrated probabiliti
 AUC summarizes ranking over thresholds. It does not identify the useful operating point, show how many samples fail, or quantify the consequences of a false reassurance. Include the fixed-threshold confusion matrix, uncertainty intervals, failed-test rate, and performance in relevant subgroups. Decision analysis can compare a proposed pathway with existing alternatives using explicit assumptions about benefits and harms.
 
 An uncertainty estimate from a neural network is not automatically a reliable measure of clinical uncertainty. Test whether it identifies actual failure cases and distribution shifts. A system may need to abstain when input quality or population applicability is insufficient.
+
+> **Notice this** Automated sample handling and a high ranking metric answer different questions from clinical utility. For a proposed robotic workflow, still count incorrect results, failed samples, and abstentions at the chosen threshold, then ask which decision the study actually tested.
+{: .learning-break}
 
 <a id="section-9-ethics-privacy-and-scope-of-classroom-work"></a>
 

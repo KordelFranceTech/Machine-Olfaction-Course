@@ -62,6 +62,10 @@ Three separate questions are needed. Is a process thermodynamically favorable? I
 
 For a structured course reference, see [Bard, Faulkner, and White, *Electrochemical Methods*, third edition](https://www.wiley.com/en-us/electrochemical-methods-fundamentals-and-applications-3rd-edition-p-9781119334064). The publisher provides a first-chapter excerpt; the complete textbook is a library or purchase resource.
 
+[![An abstract field of luminous particles suggesting molecular motion.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+
+*Conceptual artwork · Chemical and electrical driving forces share an energy accounting framework. The particles are an artistic metaphor, not a simulated reaction.*
+
 <a id="section-chemical-and-electrochemical-potential"></a>
 
 ## Chemical and electrochemical potential
@@ -139,6 +143,9 @@ A potentiostat adjusts the counter electrode so that the measured working-to-ref
 
 Miniaturized quasi-reference electrodes may be useful but require stability checks. A drifting reference can make a perfectly stable surface appear to have a changing reaction potential. Recording a reference check before and after an experiment can expose this failure mode. Formal definitions of electrode arrangements and electroanalytical quantities are available in [Pingarrón and colleagues' IUPAC recommendations](https://doi.org/10.1515/pac-2018-0109).
 
+> **Pause and predict** If a check standard and a sample shift together on the potential scale, what would you examine first? A reference shift is a plausible shared cause; a new chemical mechanism is not required to explain both observations.
+{: .learning-break}
+
 <a id="section-overpotential-and-kinetic-limitation"></a>
 
 ## Overpotential and kinetic limitation
@@ -181,6 +188,10 @@ When one Butler–Volmer exponential dominates and transport remains unimportant
 
 If reactant supply is depleted, measured current bends toward a limiting value. If ohmic loss grows with current, the apparent slope changes. If the surface changes composition or coverage during the sweep, the fitted slope may combine several processes. Before assigning mechanistic meaning, test the effect of flow, concentration, scan direction, stabilization time, and resistance correction.
 
+[![Generic laboratory glassware arranged under controlled light.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · A stated voltage becomes useful evidence when its reference and current path are known. The scene depicts measurement discipline, not a particular cell.*
+
 <a id="section-ohmic-drop-and-what-the-potentiostat-actually-controls"></a>
 
 ## Ohmic drop and what the potentiostat actually controls
@@ -220,6 +231,9 @@ Changing temperature can affect all three. A larger signal after heating does no
 **Decision:** choose whether the prototype needs controlled working-electrode potential, a total-cell voltage, or a passive potential measurement. **Criteria:** interpretation of the intended response, reference stability, expected current, uncompensated resistance, and instrument compliance. **Evidence:** a balanced generic reaction where relevant, an electrical-work calculation, and an estimated `iR` error budget.
 
 **Artifact:** an annotated electrode schematic showing the reference convention, current path, controlled voltage, and plausible competing reactions. State which parts of the measurement depend on equilibrium and which depend on kinetics. Connect the schematic to the [design studio](../design-studio.md).
+
+> **Why it matters** More driving force does not guarantee more informative current. If transport limits reactant delivery, changing the potential can leave the desired current nearly unchanged while changing background processes.
+{: .learning-break}
 
 <a id="section-problems-and-worked-answers"></a>
 

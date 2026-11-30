@@ -72,6 +72,10 @@ For breath research, gas from different parts of an exhalation is not interchang
 
 An engineering specification should include the sampling location, collection window, flow range, environmental range, acceptable recovery, and maximum timing error. These become requirements against which later design choices can be judged.
 
+[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+
+*Conceptual robotics artwork · A mobile platform turns where and when to sample into engineering questions. The atmospheric light and wisps are metaphors, not a planned trajectory or flow data.*
+
 <a id="section-2-follow-the-mass-through-the-system"></a>
 
 ## 2. Follow the mass through the system
@@ -101,6 +105,9 @@ t_90 = ln(10) tau ≈ 2.303 tau
 This model follows directly from accumulation = input − output. It does not describe a plug-flow tube, whose ideal response is mostly a delay, or a chamber with stagnant regions, whose response may have several time scales. Treat the model as a testable approximation rather than a label bestowed by the enclosure drawing.
 
 If the electrode response is another first-order process, the observed signal is the composition of both systems. Their 90% response times generally cannot simply be added. Convolution, a state-space model, or numerical integration is more reliable. A slowly decaying tail may come from the inlet rather than from irreversible electrode chemistry.
+
+> **Notice this** A slow output can originate upstream of a fast electrode. Characterize delivery independently before interpreting a long rise or recovery as a property of the sensing material.
+{: .learning-break}
 
 <a id="section-3-velocity-and-reynolds-number"></a>
 
@@ -149,6 +156,10 @@ Delta_p = 15.7 Pa
 The low Reynolds number is consistent with laminar flow in this straight-tube approximation. It says nothing by itself about chemical recovery. The calculated pressure drop is small compared with atmospheric pressure, supporting the incompressible approximation for this tube segment. A restrictive filter downstream could dominate the total pressure requirement.
 
 Now halve the diameter while keeping `Q` and `L` fixed. Velocity rises fourfold, Reynolds number doubles, residence time falls fourfold, and the ideal pressure drop rises sixteenfold. There is no single best diameter independent of the rest of the system. Students should express the tradeoff as a requirement comparison, not select the smallest available tubing.
+
+[![Abstract particles suggesting motion across a flowing environment.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+
+*Conceptual artwork · Motion along a tube and motion toward its walls occur together. This artistic scene does not specify a flow field or a tube design.*
 
 <a id="section-5-diffusion-delivery-and-wall-contact"></a>
 
@@ -206,6 +217,9 @@ For a supervised institutional bench study, a design plan should specify an inde
 
 Timing must be measured, not guessed from cable length. Record valve command time, flow stabilization, reference arrival, and sensor acquisition time. If a sampling pump changes flow as a filter loads, the previously estimated residence time changes too. Log enough context to detect that change.
 
+> **Pause and predict** If a longer inlet produces a longer tail while the detector remains unchanged, which part of the model deserves attention? The result motivates an inlet transport or retention study; a detector-only explanation cannot account for the changed path by itself.
+{: .learning-break}
+
 <a id="section-8-failure-modes-and-misconceptions"></a>
 
 ## 8. Failure modes and misconceptions
@@ -225,6 +239,9 @@ A clean-looking CAD model is not evidence of representative sampling. A low Reyn
 ## Design decision carried forward
 
 For the [design studio](../design-studio.md), analyze one independently documented sampling experiment or one synthetic flow model. Compare tube diameter, length, volume, and flow range using pressure drop, residence time, and surface contact. The deliverable is a conceptual diagram, a mass balance, and a simulated transport response with explicit boundary conditions. State what would establish delivered concentration and arrival time independently. This can remain a stand-alone study; do not prescribe a collection interface or combine subsystems without a project-specific justification.
+
+> **Why it matters** A robot can move while a one-second encounter becomes a smaller, broader event inside its sample path. Define whether the task needs peak concentration, arrival time, or integrated exposure before associating that delayed response with a location.
+{: .learning-break}
 
 <a id="section-9-exercises-and-worked-answers"></a>
 

@@ -57,6 +57,9 @@ threshold time = t_a - tau*ln(1-q)
 
 The threshold is a fraction of the same final response for both channels. If their steady-state gains differed and a common absolute threshold were used, another bias would appear.
 
+> **Pause and predict** Gas reaches the upstream location first in every case. Can the slower upstream instrument cross the threshold second? Predict the order before running the model, then explain why precise robot timestamps alone would not remove this response mismatch.
+{: .learning-break}
+
 <a id="section-run-the-known-answer-calculation"></a>
 
 ## Run the known-answer calculation
@@ -145,6 +148,10 @@ The final uncertainty calculation includes distance and lag uncertainty but excl
 5. Add a moving sensor position. Explain why each recorded value represents exposure history rather than only the current position.
 
 A useful advanced extension is to estimate lag with cross-correlation and compare it with threshold timing. Include a shared nuisance signal to test whether correlation follows chemistry or the nuisance. Do not assume that using a more elaborate estimator removes physical ambiguity.
+
+[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+
+*Conceptual artwork · Moving from fixed sensors to a robot adds pose history to the timing question. The glow and wisps are artistic cues, not outputs of this lab or evidence that the pictured rover can locate a chemical source.*
 
 <a id="section-relate-the-exercise-to-active-olfaction"></a>
 
