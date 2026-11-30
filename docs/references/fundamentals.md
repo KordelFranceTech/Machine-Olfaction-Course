@@ -75,7 +75,7 @@ The lessons contain original worked examples with explicitly hypothetical parame
 
 **Use:** understand why scientific and regulatory uses of “VOC” can differ. **Access basis:** official explanatory page. **Limit:** the page does not define the chemical coverage of a particular sensor or a universal human odor endpoint. **Read with:** Module 01.
 
-[![An abstract field of luminous particles and trails suggesting molecular motion.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+[![A clear prism brings teal and amber light into a shared refracted pattern on a dark surface.](../assets/editorial/unique/u038-references-fundamentals.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u038-references-fundamentals.png)
 
 *Conceptual artwork · From quantities to driving forces: the next readings explain how chemical and electrical descriptions meet. The artwork is an invitation to reason, not a computed molecular configuration.*
 
@@ -129,7 +129,7 @@ The lessons contain original worked examples with explicitly hypothetical parame
 
 **Use:** ideal planar diffusion-limited current and its explicit assumptions. **Access basis:** official entry. **Limit:** finite films, convection, early charging, and kinetic limitation can invalidate the model. **Read with:** Modules 03 and 06.
 
-[![A macro view of water droplets at a glass-air boundary.](../assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/water-and-surfaces.png)
+[![A clear glass sphere meets still water, with a visible meniscus and reflected caustic patterns.](../assets/editorial/unique/u080-references-fundamentals.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u080-references-fundamentals.png)
 
 *Conceptual artwork · Interfaces deserve their own evidence. The studies below investigate particular materials and conditions; an image or structural model alone does not establish analytical selectivity.*
 
@@ -164,7 +164,7 @@ The lessons contain original worked examples with explicitly hypothetical parame
 
 **Use:** primary evidence that local interfacial structure can evolve around growing surface features in a studied ionic-liquid system. **Access basis:** full text. **Limit:** an energy-storage model interface does not directly validate a gas sensor. **Read with:** Modules 04–05.
 
-[![Generic unlabelled laboratory glassware under carefully directed light.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+[![A gloved hand uses a magnifying lens to inspect the surface of a mineral crystal.](../assets/editorial/unique/u012-references-fundamentals.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u012-references-fundamentals.png)
 
 *Conceptual artwork · A compelling mechanism needs a discriminating measurement. Read the methods with attention to operating assumptions, controls, and the conditions under which a fit becomes ambiguous.*
 

@@ -178,7 +178,7 @@ A shared connector does not make two modules analytically interchangeable. Manuf
 
 The [BIPM's JCGM publications](https://www.bipm.org/en/committees/jc/jcgm/publications) provide metrological vocabulary and uncertainty frameworks for distinguishing a device identity from a valid measurement result. Traceability concerns the result and its documented calibration chain, not merely the existence of a serial number.
 
-[![A generic bench robot arm moving an unlabeled closed vial in a conventional laboratory scene.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+[![A conceptual robot gripper lowers a closed glass jar into a foam-lined transport case.](../assets/editorial/unique/u060-modules-09-sample-storage-and-modularity.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u060-modules-09-sample-storage-and-modularity.png)
 
 *Conceptual robotics artwork · Robotic handling makes sample identity and history especially visible as engineering requirements. A timestamped transfer does not establish chemical preservation; this scene supplies no container design or storage qualification.*
 

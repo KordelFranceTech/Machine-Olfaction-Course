@@ -72,7 +72,7 @@ For breath research, gas from different parts of an exhalation is not interchang
 
 An engineering specification should include the sampling location, collection window, flow range, environmental range, acceptable recovery, and maximum timing error. These become requirements against which later design choices can be judged.
 
-[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+[![Conceptual robotic catamaran passing beneath a stone footbridge, with reflections on dark water and a fine artistic ribbon in the air.](../assets/editorial/unique/u068-modules-07-sampling-and-fluidics.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u068-modules-07-sampling-and-fluidics.png)
 
 *Conceptual robotics artwork · A mobile platform turns where and when to sample into engineering questions. The atmospheric light and wisps are metaphors, not a planned trajectory or flow data.*
 
@@ -157,7 +157,7 @@ The low Reynolds number is consistent with laminar flow in this straight-tube ap
 
 Now halve the diameter while keeping `Q` and `L` fixed. Velocity rises fourfold, Reynolds number doubles, residence time falls fourfold, and the ideal pressure drop rises sixteenfold. There is no single best diameter independent of the rest of the system. Students should express the tradeoff as a requirement comparison, not select the smallest available tubing.
 
-[![Abstract particles suggesting motion across a flowing environment.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+[![A translucent curved surface recedes into darkness, with amber flecks near its boundary and teal light in depth.](../assets/editorial/unique/u036-modules-07-sampling-and-fluidics.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u036-modules-07-sampling-and-fluidics.png)
 
 *Conceptual artwork · Motion along a tube and motion toward its walls occur together. This artistic scene does not specify a flow field or a tube design.*
 

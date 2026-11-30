@@ -115,7 +115,7 @@ A larger feedback resistance produces a larger voltage for the same current. It 
 
 Leakage is especially important at small currents. Moisture, contamination, insulation, connectors, and board surfaces can provide unintended current paths. Guarding and shielding serve different purposes: a guard reduces leakage-driving voltage across insulation; a shield reduces coupling from external electric fields. Neither substitutes for a clean, characterized measurement assembly.
 
-[![Conceptual laboratory still life with unlabelled glassware and soft teal light, suggesting careful preparation and measurement.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+[![A fine copper-wire spool, ceramic ring, and glass bead evoke conduction and insulation without depicting an instrument.](../assets/editorial/unique/u009-modules-10-electronics-and-embedded-systems.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u009-modules-10-electronics-and-embedded-systems.png)
 
 *Conceptual artwork · An electrical readout is one part of a controlled experiment. Gain, range, leakage, and reference stability determine which small changes can be interpreted.*
 
@@ -188,7 +188,7 @@ Each data record should carry the channel identity, sample counter, acquisition 
 
 For multiple channels, determine whether they are sampled simultaneously or multiplexed. A multiplexed sequence can create apparent timing differences between sensors that are actually acquisition offsets. Switching also creates settling requirements and possible cross-talk. If a model uses transient timing as a feature, these details are part of the scientific measurement.
 
-[![Conceptual wheeled inspection robot in a dim industrial service corridor lined with pipes, with teal and amber lighting.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+[![Conceptual four-wheel inspection robot sharply focused against softly streaked teal and amber lights in a long service tunnel.](../assets/editorial/unique/u052-modules-10-electronics-and-embedded-systems.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u052-modules-10-electronics-and-embedded-systems.png)
 
 *Conceptual artwork · This imagined inspection robot is not a validated sensing platform. Use the scene to ask when a measurement was acquired, when it reached the controller, and which operating conditions could invalidate it.*
 

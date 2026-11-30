@@ -68,7 +68,7 @@ Flow is `100e-6/60=1.6667e-6 m^3/s`. Cross-sectional area is `pi*(0.001)^2=3.141
 
 The low Reynolds number is consistent with laminar flow under the stated assumptions. This calculation omits entry effects, fittings, valves, filters, pulsation, sorption, axial dispersion, and any substantial gas compression. Laminar flow does not imply identical molecular arrival times.
 
-[![Amber tea spreading through clear water, showing an evolving pattern rather than an instantaneous change.](../assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/time-and-memory.png)
+[![An amber tendril curls through clear water in a shallow glass dish.](../assets/editorial/unique/u072-assessments-solutions.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u072-assessments-solutions.png)
 
 *Conceptual artwork · Transport has a history. This liquid scene is a visual metaphor; use the problem’s explicit model to calculate gas handling, delay, and recovery.*
 

@@ -59,7 +59,7 @@ A useful specification has five parts: input measurements, output, sample popula
 
 Separate chemical identity from perceptual description. Molecular-structure models can predict aspects of human odor descriptions, but they operate on molecular information rather than directly measuring an unknown environment. Lee and colleagues' principal odor map study is an important example of structure-to-perception learning, with a defined prospective evaluation. It does not supply a universal decoder for arbitrary sensor voltages or all mixtures. [Lee et al., 2023](https://pubmed.ncbi.nlm.nih.gov/37651511/)
 
-[![Conceptual wheeled robot exploring a pipe-lined industrial corridor with dark surfaces and teal and amber illumination.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+[![Conceptual circular floor robot and taller wheeled cart in adjoining industrial rooms, contrasting cool concrete and warm brick environments.](../assets/editorial/unique/u053-modules-15-machine-learning-and-domain-shift.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u053-modules-15-machine-learning-and-domain-shift.png)
 
 *Conceptual artwork · An imagined inspection route makes generalization concrete: must the model work on another run, another robot, or another site? The artwork shows no validated detector; the required deployment boundary determines the evaluation split.*
 
@@ -140,7 +140,7 @@ A system evaluates 100 cases, accepts 90, and gets 80 of the accepted cases corr
 
 Novelty detection estimates whether a new observation resembles the reference distribution. It is not a chemical identification method: an unfamiliar vector can result from a new gas, a failed sensor, or a changed environment. [scikit-learn, novelty and outlier detection](https://scikit-learn.org/stable/modules/outlier_detection.html)
 
-[![Conceptual tea dispersing into water, with changing layers used as a visual metaphor for history-dependent measurements.](../assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/time-and-memory.png)
+[![Amber liquid lingers in the lower chamber of an hourglass-shaped glass vessel, a conceptual image of history.](../assets/editorial/unique/u075-modules-15-machine-learning-and-domain-shift.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u075-modules-15-machine-learning-and-domain-shift.png)
 
 *Conceptual artwork · The relationship between a sample and its signal can change with time. This artwork suggests that history matters; it does not depict a particular aging mechanism.*
 

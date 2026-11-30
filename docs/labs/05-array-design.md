@@ -90,9 +90,9 @@ The diverse matrix gives estimates close to `[1,2]` after a small disturbance. T
 
 ## Tasks and reasoning
 
-[![Two panels compare separated response directions with nearly parallel directions, showing how similar mixtures become difficult to distinguish.](../assets/figures/f13-array-directions.svg)](../assets/figures/f13-array-directions.svg)
+[![Paired bars show the true two-component mixture and disturbed inverse estimate: the diverse matrix stays near one and two, while the nearly parallel matrix produces estimates 4.62 and minus 2.](../assets/figures/unique/u026-labs-05-array-design.svg)](../assets/figures/unique/u026-labs-05-array-design.svg)
 
-*Original analytical illustration of synthetic sensitivity matrices from Module 13. Arrows describe response directions, not a sensor-board arrangement. Open the image for a larger view.*
+*Original Lab 05 calculation using the exercise’s two invertible matrices, true mixture [1, 2], and response disturbance [+0.02, −0.02]. Bars are deterministic estimates, not uncertainty intervals or measured array performance. Open the image for a larger view.*
 
 **Read the visual:** Why can small response errors cause large inferred concentration errors in the right panel?
 
@@ -106,7 +106,7 @@ The diverse matrix gives estimates close to `[1,2]` after a small disturbance. T
 
 **5. Add a nuisance variable.** Extend `c` to include humidity. Explain why two independent outputs cannot generally identify three unconstrained unknowns. A humidity measurement can supply additional information, but its error and the validity of the response model must be included.
 
-[![Conceptual quadruped robot in a woodland scene with artistic colored wisps suggesting environmental variation.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+[![Conceptual legged robot with an enclosed oval shell in a dew-covered greenhouse bed, surrounded by leaves and condensation.](../assets/editorial/unique/u042-labs-05-array-design.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u042-labs-05-array-design.png)
 
 *Conceptual artwork · An imagined field robot gives the array exercise an application context, not a validated platform. Carry the mathematical lesson into a challenge where shared humidity and background changes can affect several channels at once.*
 

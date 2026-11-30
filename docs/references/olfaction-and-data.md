@@ -56,7 +56,7 @@ Use for optional study of dynamic sampling and time-series features. The documen
 
 Use for array integration as a research direction. Access basis: publisher abstract, metadata, source-data descriptions, and correction notice metadata. The correction is linked for readers; this curriculum does not infer its content from the notice alone. Array size should not be equated with independent information dimensions.
 
-[![A moth antenna seen close up, with fine natural structures visible against a dark background.](../assets/editorial/natural-sensing.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/natural-sensing.png)
+[![Conceptual macro portrait of a bee's head and antennae beside a golden flower, with pollen and fine hairs in teal and amber light.](../assets/editorial/unique/u039-references-olfaction-and-data.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u039-references-olfaction-and-data.png)
 
 *Conceptual artwork · Biology supplies questions about coding and sampling. Learning from a biological principle still leaves the engineered device’s response and validation to be demonstrated.*
 
@@ -95,7 +95,7 @@ Use for information-seeking motion under intermittent cues. Conclusions depend o
 
 Use for the distinction between insect receptor ion-channel mechanisms and mammalian GPCR signaling. Access basis: publisher abstract and metadata. Biological receptor classes should not be treated as interchangeable sensor components.
 
-[![Coffee, citrus, and herbs presented as everyday sources of complex aroma.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+[![A pine cone, fallen leaves, moss, and a mushroom form a richly textured forest-floor scene.](../assets/editorial/unique/u005-references-olfaction-and-data.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u005-references-olfaction-and-data.png)
 
 *Conceptual artwork · The application begins in a chemical world richer than a single benchmark. Use the next studies to ask which specific difficulty each device result addresses.*
 
@@ -150,7 +150,7 @@ Use for local polynomial filtering, derivative settings, spacing, and edge behav
 
 Use to understand forward-backward filtering. Access basis: documentation. Offline zero-phase processing is not a demonstration of causal response latency.
 
-[![A notebook and magnifying lens beside a natural sample, suggesting a traceable research record.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+[![A closed field case, blank tag, unmarked compass, and leaf suggest keeping context with an observation.](../assets/editorial/unique/u020-references-olfaction-and-data.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u020-references-olfaction-and-data.png)
 
 *Conceptual artwork · The evidence travels with the system. Requirements, reference data, version records, and operating context help determine what a reported result means.*
 

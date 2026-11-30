@@ -76,7 +76,7 @@ The following table provides a first design worksheet:
 
 Use the [IUPAC electroanalytical terminology](https://doi.org/10.1515/pac-2018-0109) to keep conductivity, electrode potential, current density, and stability observations distinct when recording these measurements.
 
-[![An abstract arrangement of luminous particles suggesting collective motion.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+[![A dense cluster of translucent pebble-like forms shares intertwined teal and amber reflections.](../assets/editorial/unique/u035-modules-05-ionic-liquids-and-materials.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u035-modules-05-ionic-liquids-and-materials.png)
 
 *Conceptual artwork · Many moving ions do not automatically imply independent charge transport. This conceptual scene is not a molecular simulation or a candidate formulation.*
 
@@ -157,7 +157,7 @@ For a sensing material, establish the blank response under the actual conditions
 
 The [practical cyclic-voltammetry guide by Elgrishi and colleagues](https://doi.org/10.1021/acs.jchemed.7b00361) provides a foundation for careful electrochemical measurements. Module 06 translates those ideas into a set of diagnostic methods. Neither a clean scan nor a stable impedance fit is sufficient by itself to establish long-term material safety or durability.
 
-[![A generic laboratory robot arm handling a closed, unlabeled vial among ordinary glassware.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+[![A conceptual robot arm arranges a metal coupon beside ceramic, polymer, and a closed vial.](../assets/editorial/unique/u059-modules-05-ionic-liquids-and-materials.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u059-modules-05-ionic-liquids-and-materials.png)
 
 *Conceptual robotics artwork · An automated materials comparison still needs blanks, controlled conditions, and independent evidence. The closed-vial scene illustrates laboratory work, not a formulation or a sensing architecture.*
 

@@ -84,7 +84,7 @@ j = j0 * [exp(alpha_a*n*F*eta/(R*T))
 
 The Nernst relation concerns equilibrium activities. The Butler–Volmer form describes a particular electrode-kinetics model; its parameters and transfer-coefficient conventions must be stated. Concentration gradients, uncompensated resistance, adsorption, and multi-step reactions can invalidate a naive fit. At 298.15 K, a decade increase in the activity ratio changes the equilibrium potential by approximately `59.16/n mV`.
 
-[![Luminous particles and motion trails in an abstract molecular-scale scene.](assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/molecular-motion.png)
+[![Fine luminous granules follow folds in a dark surface, creating an imagined population with changing density.](assets/editorial/unique/u033-docs-math-reference.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u033-docs-math-reference.png)
 
 *Conceptual artwork · The equations turn an imagined moving population into quantities with units and boundary conditions. This artwork is conceptual, not a molecular simulation.*
 

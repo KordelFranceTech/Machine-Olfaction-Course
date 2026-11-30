@@ -66,7 +66,7 @@ Award 4 points each for clear scientific question, accurate evidence summary, me
 
 Require students to state whether they read the full article, supplementary methods, or only an abstract. Credit a careful abstract-level reading with appropriately narrow conclusions. Do not reward invented methodological detail.
 
-[![An open notebook, pencil, and magnifying lens suggest a design being examined against evidence.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+[![Blank cards, a presentation folder, a binder clip, and a stone suggest assembling a reviewable evidence dossier.](../assets/editorial/unique/u015-assessments-index.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u015-assessments-index.png)
 
 *Conceptual artwork · A defense connects each decision to its test. The strongest dossier lets another engineer see both the result and the assumptions that could change it.*
 

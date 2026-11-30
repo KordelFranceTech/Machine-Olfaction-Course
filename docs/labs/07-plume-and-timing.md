@@ -149,7 +149,7 @@ The final uncertainty calculation includes distance and lag uncertainty but excl
 
 A useful advanced extension is to estimate lag with cross-correlation and compare it with threshold timing. Include a shared nuisance signal to test whether correlation follows chemistry or the nuisance. Do not assume that using a more elaborate estimator removes physical ambiguity.
 
-[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+[![Conceptual square-bodied rover viewed from above on cracked black basalt, with artistic teal wisps ahead and amber wisps behind.](../assets/editorial/unique/u067-labs-07-plume-and-timing.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u067-labs-07-plume-and-timing.png)
 
 *Conceptual artwork · Moving from fixed sensors to a robot adds pose history to the timing question. The glow and wisps are artistic cues, not outputs of this lab or evidence that the pictured rover can locate a chemical source.*
 

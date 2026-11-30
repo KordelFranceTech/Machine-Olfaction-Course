@@ -2,7 +2,7 @@
 
 Twelve original images were generated on 30 November 2026 using the built-in image-generation tool: eight scenes centered on everyday science and four additional robotics scenes. These are conceptual editorial illustrations, not source photographs, measurements, physical simulations, species-identification references, or technical device designs. No external source image was used. The artwork uses everyday materials, nature, generic glassware, abstract particle motifs, and imagined robots. Learner captions explain each use; the existing lesson references support the scientific concepts.
 
-The PNG assets live in `docs/assets/editorial/`. They are reused across topics with context-specific captions. Use the image-generation tool with the shared brief and a scene below to create a new variant; the output is not deterministic. Preserve existing versions unless replacing one intentionally.
+The PNG assets live in `docs/assets/editorial/`. They were originally reused across topics. The [unique-image revision](unique-images.md) retains each of these originals in one location and supplies separate artwork for the remaining placements. Use the image-generation tool with the shared brief and a scene below to create a new variant; the output is not deterministic. Preserve existing versions unless replacing one intentionally.
 
 ## Shared prompt
 

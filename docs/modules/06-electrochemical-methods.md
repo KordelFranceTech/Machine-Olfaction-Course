@@ -70,7 +70,7 @@ At open circuit, the external current is close to zero. Several internal reactio
 
 A slowly changing open-circuit potential may indicate equilibration, reference drift, temperature drift, surface change, or composition change. It is a useful diagnostic but not an automatic analyte concentration scale. Record how long the system was allowed to settle and what stability criterion was used.
 
-[![Unlabeled laboratory glassware in a quiet measurement setting.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+[![A tuning fork above a shallow bowl of rippling water suggests asking a controlled question through a perturbation.](../assets/editorial/unique/u008-modules-06-electrochemical-methods.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u008-modules-06-electrochemical-methods.png)
 
 *Conceptual artwork · A method is a controlled question posed to a system. Changing the perturbation can expose processes hidden by a single endpoint.*
 
@@ -212,7 +212,7 @@ Look for parameter correlation, broad confidence intervals, dependence on starti
 
 Weighting also matters. Minimizing unweighted absolute error can let large low-frequency impedances dominate. Relative weighting can overemphasize noisy small values. Choose a weighting model that reflects measurement uncertainty, and state it. Inspect real and imaginary residuals as functions of frequency rather than reporting only one goodness-of-fit number.
 
-[![A notebook, leaf, and inspection lens arranged as an evidence-gathering scene.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+[![A blank sketchbook, pencil, and tilted mirror invite the reader to examine an assumption from another viewpoint.](../assets/editorial/unique/u019-modules-06-electrochemical-methods.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u019-modules-06-electrochemical-methods.png)
 
 *Conceptual artwork · Record the assumptions alongside the fitted curve. A useful measurement plan includes observations that could show the model is inadequate.*
 

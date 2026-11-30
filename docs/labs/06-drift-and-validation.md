@@ -44,9 +44,9 @@ The lab constructs two deliberately simple worlds. Their simplicity makes the fa
 
 ## Part A: exposure leakage
 
-[![A row-wise split puts windows from every exposure into both train and test sets; a group split holds complete exposures out.](../assets/figures/f15-exposure-splits.svg)](../assets/figures/f15-exposure-splits.svg)
+[![True class circles and nearest-neighbor crosses agree for test windows from familiar exposures, but disagree on half of the held-out future exposures in the lab’s synthetic nuisance-only dataset.](../assets/figures/unique/u027-labs-06-drift-and-validation.svg)](../assets/figures/unique/u027-labs-06-drift-and-validation.svg)
 
-*Original conceptual split diagram shared with Module 15. Each row is one exposure and each tile a time window; colors indicate split membership, not prediction quality. Open the image for a larger view.*
+*Original Lab 06 Part A results from the exact synthetic code. Circles show true labels and crosses show predictions; repeated windows from an exposure overlap. The scores describe this constructed nuisance-only dataset, not chemical-sensor performance. Open the image for a larger view.*
 
 **Read the visual:** Which split can test performance on a previously unseen exposure?
 
@@ -141,7 +141,7 @@ B: future raw accuracy     = 0.500
 B: future corrected score  = 1.000
 ```
 
-[![Conceptual wheeled inspection robot in a dark industrial service corridor with pipes and warm reflected light.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+[![Conceptual circular floor robot in a warehouse aisle between plain wooden pallets, viewed from above across teal and amber shadows.](../assets/editorial/unique/u049-labs-06-drift-and-validation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u049-labs-06-drift-and-validation.png)
 
 *Conceptual artwork · Imagine evaluating a robot on a genuinely new inspection run. This conceptual platform demonstrates no sensing capability: the lab asks whether the test information is independent, rather than whether a familiar route produces a high score.*
 

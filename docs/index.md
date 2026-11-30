@@ -89,9 +89,9 @@ The branches share a trunk: an end-to-end measurement chain. A sophisticated cla
 
 By the end, you should be able to derive a simple electrochemical response model, design a sampling path around its assumptions, choose an electrical measurement mode, construct an uncertainty budget, evaluate an array's information content, and defend a validation plan. You should also be able to read a new paper and identify which part of that chain it actually demonstrates.
 
-[![A known concentration pulse and the delayed measured state follow different curves, with explicit missing readings during simulated instrument faults.](assets/figures/integrated-response.svg)](assets/figures/integrated-response.svg)
+[![Three snapshots compare current inlet concentration and delayed effective state at 20, 28, and 55 seconds; the disconnected reading at 28 seconds is explicitly unreported even though the model has a state.](assets/figures/unique/u030-docs-index.svg)](assets/figures/unique/u030-docs-index.svg)
 
-*One question you will learn to answer: does the signal represent the sample now, or its recent history? This original synthetic-model plot previews the [integrated worked example](integrated-example.md); the curves are not measured device performance.*
+*One question you will learn to answer: does the signal represent the sample now, or its recent history? These three synthetic snapshots come from the [integrated worked example](integrated-example.md); a modeled state can exist even when no valid reading is available. They are not measured device performance.*
 
 The program includes:
 

@@ -64,7 +64,7 @@ Then add feedback paths. Flow affects transport; the electrical stimulus can alt
 
 Programming is useful but not a prerequisite for the first examples. The core labs use Python's standard library and can be checked with a calculator. Install software according to your institution's practices; the course does not require an online account or a proprietary dataset.
 
-[![A still life of coffee, citrus peel, and herbs illuminated against a dark background.](assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/aroma-origins.png)
+[![Hands peel a tangerine over a dark tabletop, with a curled peel and tiny backlit droplets.](assets/editorial/unique/u001-docs-getting-started.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u001-docs-getting-started.png)
 
 *Conceptual artwork · A familiar aroma is a starting point for curiosity. Engineering begins by deciding which quantity an instrument should report and which other changes could imitate it.*
 

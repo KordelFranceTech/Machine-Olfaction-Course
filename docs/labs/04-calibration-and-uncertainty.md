@@ -50,7 +50,7 @@ The concentration unit is a fictitious arbitrary concentration unit, abbreviated
 | 6 | 13.1 |
 | 7 | 14.9 |
 
-[![A generic robot arm holding a closed vial near laboratory glassware, illustrating automated laboratory work.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+[![A conceptual robot arm moves a closed amber vial beside a circular tray of separate clear vials.](../assets/editorial/unique/u057-labs-04-calibration-and-uncertainty.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u057-labs-04-calibration-and-uncertainty.png)
 
 *Conceptual robotics artwork · Repeated robotic handling would still leave the calibration question: does the same response relationship hold today? The new-day offset in this exercise is synthetic; no robot performance is implied.*
 
@@ -103,9 +103,9 @@ The fit should yield a slope near 2 nA/cu and an unknown estimate near 3 cu. The
 
 ## Worked interpretation
 
-[![A calibration line maps response back to concentration; separate bars compare the standard-uncertainty contributions from response, intercept, and slope.](../assets/figures/f11-calibration-uncertainty.svg)](../assets/figures/f11-calibration-uncertainty.svg)
+[![The actual synthetic lab observations sit near a fitted line; a second panel separates residual scatter from the same residuals shifted by a common 0.5 nanoampere offset on a new day.](../assets/figures/unique/u025-labs-04-calibration-and-uncertainty.svg)](../assets/figures/unique/u025-labs-04-calibration-and-uncertainty.svg)
 
-*Original Module 11 synthetic illustration. These illustrative uncertainty contributions are not fitted confidence intervals from this lab. Open the image for a larger view.*
+*Original Lab 04 figure calculated from the eight invented observations in the exercise. The right panel adds the task’s 0.5 nA offset without changing residual scatter; it illustrates shared bias rather than a confidence interval. Open the image for a larger view.*
 
 **Read the visual:** Which contribution would repeated response measurements reduce, and which would they leave unresolved?
 

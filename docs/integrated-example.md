@@ -55,7 +55,7 @@ c_est = [(V_bias - V_digitized)/R_feedback - b - h*(RH-RH_reference)]/g
 
 The simulator knows the inlet history for evaluation. The inversion function never receives that truth. Its estimate is of the delayed effective state. Dividing by sample-path recovery estimates inlet concentration only after equilibration under this model; it cannot undo a transient simply by multiplication.
 
-[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-navigation.png)
+[![Conceptual rounded wheeled robot beneath a stone arcade, with separate teal and amber light shafts and lingering translucent wisps.](assets/editorial/unique/u066-docs-integrated-example.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u066-docs-integrated-example.png)
 
 *Conceptual artwork · A mobile robot needs to distinguish acquisition time from the history contained in a reading. The code below models two response stages but no robot motion; the glow and wisps are artistic metaphors, not a computed trajectory.*
 

@@ -179,7 +179,7 @@ u(f)/f = 1.98%
 
 This is already a meaningful uncertainty before accounting for reference concentration, mixing completeness, or detector calibration. Flow correlations can change the result; shared calibration errors should not be treated as independent merely because two meters are present.
 
-[![A generic wheeled inspection robot in an industrial passage with pipes and changing light.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+[![Conceptual tracked robot at a threshold between a warm dry room and a wet greenhouse with condensation-covered glass.](../assets/editorial/unique/u051-modules-08-humidity-filtration-and-conditioning.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u051-modules-08-humidity-filtration-and-conditioning.png)
 
 *Conceptual robotics artwork · A robot may encounter changing environments during one mission. Humidity, dilution, and recovery belong in the interpretation before a response is attributed to a target; the scene is not a validated inspection system.*
 

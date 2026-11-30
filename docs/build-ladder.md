@@ -73,7 +73,7 @@ For a small ideal voltage step of 10 mV across the two-terminal network, the ste
 
 Public examples of open electrochemical instrumentation include [DStat, Dryden and Wheeler, 2015](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0140349) and [CheapStat, Rowe and colleagues, 2011](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023783). Use their original documentation and current project licenses when studying a physical implementation. Historical article cost figures are not present-day purchasing estimates.
 
-[![A bench robot arm holds a closed, unlabelled vial beside simple glassware.](assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-lab-assistant.png)
+[![A conceptual linear teaching robot places a plain ceramic block beside two others on a dark bench.](assets/editorial/unique/u056-docs-build-ladder.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u056-docs-build-ladder.png)
 
 *Conceptual artwork · Repetition becomes useful when the input and procedure are controlled. Before connecting sensing results to a robot’s actions, verify the readout and fault handling with known inputs; this imagined scene is not an apparatus specification.*
 
@@ -140,7 +140,7 @@ Introduce extra channels only after specifying their role. Compare the multi-cha
 
 **Stopping rule:** repeated tuning against the test set converts it into development data. Create a new independent evaluation before claiming final performance.
 
-[![A notebook, pencil, leaf, and magnifying lens arranged as a scientific observation workspace.](assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/evidence-workbench.png)
+[![Wooden steps lead toward an empty frame, suggesting a staged build and a question still to be tested.](assets/editorial/unique/u016-docs-build-ladder.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u016-docs-build-ladder.png)
 
 *Conceptual artwork · The next stage begins with an unanswered question and a testable record. More components are useful only when they add evidence for the intended result.*
 

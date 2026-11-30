@@ -71,7 +71,7 @@ epsilon: random measurement error
 
 The function can be nonlinear and history-dependent. A learning algorithm does not remove these dependencies; it approximates some of them over its training domain. A response pattern can change because the analyte changes, because the device changes, or because the same analyte arrives under different conditions.
 
-[![Conceptual coffee, citrus, and herb still life suggesting a chemical scene with multiple simultaneous contributions.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+[![Four dark bowls hold cardamom, lemon zest, rosemary, and cocoa nibs, presenting distinct aroma sources together.](../assets/editorial/unique/u004-modules-13-arrays-and-selectivity.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u004-modules-13-arrays-and-selectivity.png)
 
 *Conceptual artwork · One environment can produce several overlapping responses. The engineering question is whether those responses contain enough distinct information to separate the quantities of interest.*
 
@@ -175,7 +175,7 @@ At `p = 0.10`, the result is 0.028. This attractive improvement depends on indep
 
 Voting also discards confidence and concentration information. A weak, noisy channel counts as much as a stable one in an unweighted vote. A continuous multivariate model may preserve more information, but it needs its own validated uncertainty and rejection behavior. Avoid multiplying channel probabilities unless their conditional dependence has been justified.
 
-[![Conceptual unbranded quadruped robot in woodland, surrounded by artistic teal and amber wisps representing an unseen chemical environment.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+[![Conceptual crablike field robot on a wet mangrove boardwalk, with colored wisps between roots and reflections in dark water.](../assets/editorial/unique/u044-modules-13-arrays-and-selectivity.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u044-modules-13-arrays-and-selectivity.png)
 
 *Conceptual artwork · An imagined field robot places the array question in a changing environment. The wisps are artistic, and no chemical capability is demonstrated: a proposed array must distinguish target changes from shared humidity, background, and instrument effects.*
 

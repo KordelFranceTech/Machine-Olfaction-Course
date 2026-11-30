@@ -31,11 +31,11 @@ The short “Read the visual” prompts embedded in the lessons are discussion q
 
 ## Provenance and evidence
 
-This edition includes 23 original SVG teaching figures and thirteen original AI-generated illustrations: the landing-page hero and twelve editorial scenes, including four robotics scenes. None is copied or adapted from an external image, and none contains externally sourced experimental data. Consequently there are no third-party image credits to attribute. The public scientific sources supporting the underlying concepts remain cited in the corresponding lessons and bibliographies.
+This edition includes 117 distinct images: 32 original SVG teaching figures and 85 original AI-generated illustrations. Each image is embedded once across the course. The common teal-and-amber palette connects different scenes, robots, observations, and teaching models. None is copied or adapted from an external image, and none contains externally sourced experimental data. Consequently there are no third-party image credits to attribute. The public scientific sources supporting the underlying concepts remain cited in the corresponding lessons and bibliographies.
 
 The landing-page hero is an artistic metaphor: its molecular motifs, scale, lighting, and waveform are not a simulated interface or a device design. Captions distinguish conceptual schematics, analytical model outputs, and invented numerical teaching examples. A schematic is not a fabrication or wiring specification. A simulation is not measured performance. Colors show categories or mathematical quantities as labeled; they do not represent microscopic reality unless the text explicitly says so.
 
-The editorial scenes depict familiar aroma sources, imagined plumes, condensation, generic glassware, abstract particles, tea spreading in water, a moth, an observation notebook, and generic robots. They do not show an actual experiment or chemical-sensor implementation. Tea in water offers a qualitative analogy for transport and persistence; it does not supply gas-phase diffusion rates. Colored wisps and spheres make invisible processes imaginable without claiming to reproduce molecular structure or flow. Reused images have different captions because the engineering question changes with the lesson.
+The editorial scenes depict familiar aroma sources, imagined plumes, condensation, generic glassware, abstract particles, tea spreading in water, a moth, an observation notebook, and generic robots. They do not show an actual experiment or chemical-sensor implementation. Tea in water offers a qualitative analogy for transport and persistence; it does not supply gas-phase diffusion rates. Colored wisps and spheres make invisible processes imaginable without claiming to reproduce molecular structure or flow. Each illustration has a distinct composition and a caption tied to its lesson. The common palette provides continuity without repeating an image.
 
 The robotics scenes bring movement and action into the picture: field exploration, laboratory sample handling, infrastructure inspection, and choosing where to sample. Robot shapes are illustrative, with no sensing payload or internal mechanism depicted. Atmospheric lighting is not a computed navigation solution, and an industrial setting does not establish hazard-detection capability. The captions connect each scene to a testable engineering question rather than implying demonstrated autonomy.
 
@@ -69,10 +69,21 @@ The SVG assets carry titles and descriptions, and the Markdown embeds include al
 | [A valid estimate can still lag behind the inlet](../assets/figures/integrated-response.svg) | [Study in context](../integrated-example.md) |
 | [From molecules to a defensible decision](../assets/figures/learning-chain.svg) | [Study in context](../index.md) |
 | [Gas arrival order and threshold-crossing order can differ](../assets/figures/timing-mismatch.svg) | [Study in context](../labs/07-plume-and-timing.md) |
+| [Delivered amount and capture assumptions](../assets/figures/unique/u022-labs-01-units-and-measurement.svg) | [Lab 01](../labs/01-units-and-measurement.md) |
+| [Frequency coverage and parameter sensitivity](../assets/figures/unique/u023-labs-03-impedance-and-identifiability.svg) | [Lab 03](../labs/03-impedance-and-identifiability.md) |
+| [Recovery and hidden sample change](../assets/figures/unique/u024-labs-02-transport-and-storage.svg) | [Lab 02](../labs/02-transport-and-storage.md) |
+| [Calibration residuals and a new-day shift](../assets/figures/unique/u025-labs-04-calibration-and-uncertainty.svg) | [Lab 04](../labs/04-calibration-and-uncertainty.md) |
+| [The same error, different inverse estimates](../assets/figures/unique/u026-labs-05-array-design.svg) | [Lab 05](../labs/05-array-design.md) |
+| [Familiar and unseen exposure outcomes](../assets/figures/unique/u027-labs-06-drift-and-validation.svg) | [Lab 06](../labs/06-drift-and-validation.md) |
+| [Budgets, assumptions, and challenges](../assets/figures/unique/u028-docs-design-studio.svg) | [Design studio](../design-studio.md) |
+| [Capstone stages and evidence fields](../assets/figures/unique/u029-labs-08-capstone-studio.svg) | [Capstone lab](../labs/08-capstone-studio.md) |
+| [Three moments in a delayed measurement](../assets/figures/unique/u030-docs-index.svg) | [Course preview](../index.md) |
 
 ## Editorial scenes
 
-[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+The selection below introduces the visual themes. The lessons contain additional original scenes, each used once; a linked full-size view opens the same image shown in its lesson.
+
+[![Conceptual miniature wheeled cube robot among folded-paper hills and wooden trees, with teal and amber wisps over alternative passages.](../assets/editorial/unique/u071-references-visual-guide.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u071-references-visual-guide.png)
 
 *Conceptual robotics artwork · A moving machine helps frame the question: what should be measured next? The light and wisps are artistic cues, not a planned trajectory or measured plume.*
 

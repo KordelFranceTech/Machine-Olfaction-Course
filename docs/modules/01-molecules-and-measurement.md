@@ -179,9 +179,9 @@ A boiling point is useful but does not directly give the concentration above a d
 
 For each imported datum, keep a small record containing its quantity definition, numerical value, units, conditions, uncertainty if available, source, and reason it applies. This is the beginning of reproducible sensor engineering.
 
-[![A generic wheeled robot in an industrial corridor, presented as a conceptual inspection scene.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+[![Conceptual single-wheel robot in a glass atrium, with luminous teal and amber ribbons suspended above the tiled floor.](../assets/editorial/unique/u050-modules-01-molecules-and-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u050-modules-01-molecules-and-measurement.png)
 
-*Conceptual robotics artwork · A robotic inspection result needs a defined quantity, location, and time basis. The scene invites a measurement question; it does not depict validated sensing performance.*
+*Conceptual robotics artwork · A robotic inspection result needs a defined quantity, location, and time basis. The scene invites a measurement question; it does not depict validated sensing performance. The luminous ribbons are artistic cues, not recorded signals.*
 
 <a id="section-uncertainty-and-significant-figures"></a>
 
