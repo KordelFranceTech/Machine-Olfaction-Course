@@ -53,6 +53,10 @@ Start with a definition or a simple physical model. Read the relevant module and
 
 For electrochemical interfaces, compare a thermodynamic explanation with an actual structural or electrical experiment. For gas sampling, compare an ideal transport equation with a paper measuring material-dependent recovery. For machine learning, inspect dataset provenance before examining model performance. For health-related sensing, separate the analytical measurement from the study's population and reference outcome.
 
+[![An open notebook and magnifying lens beside a leaf, evoking close inspection of evidence.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+
+*Conceptual artwork · Read with a question in mind. Separate an observation from the model used to explain it and from the experiment you would still need to perform.*
+
 <a id="section-four-kinds-of-statement-to-mark-in-your-notebook"></a>
 
 ## Four kinds of statement to mark in your notebook
@@ -84,6 +88,9 @@ For each assigned paper, record:
 10. One decisive follow-up experiment and the result that would change your interpretation.
 
 State your access basis. An abstract can verify a paper's identity and broad result; it cannot support a detailed methods audit. When full text is unavailable, choose a narrower discussion or an accessible alternative. Do not reconstruct unobserved methods from a familiar title.
+
+> **Pause and predict** Two papers report the same detection limit, but one uses a long steady exposure and the other a brief pulse. List the timing and sample conditions you need before deciding whether the numbers support the same engineering task.
+{: .learning-break}
 
 <a id="section-comparing-research-fairly"></a>
 

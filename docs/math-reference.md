@@ -84,6 +84,10 @@ j = j0 * [exp(alpha_a*n*F*eta/(R*T))
 
 The Nernst relation concerns equilibrium activities. The Butler–Volmer form describes a particular electrode-kinetics model; its parameters and transfer-coefficient conventions must be stated. Concentration gradients, uncompensated resistance, adsorption, and multi-step reactions can invalidate a naive fit. At 298.15 K, a decade increase in the activity ratio changes the equilibrium potential by approximately `59.16/n mV`.
 
+[![Luminous particles and motion trails in an abstract molecular-scale scene.](assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/molecular-motion.png)
+
+*Conceptual artwork · The equations turn an imagined moving population into quantities with units and boundary conditions. This artwork is conceptual, not a molecular simulation.*
+
 <a id="section-transport-and-partitioning"></a>
 
 ## Transport and partitioning
@@ -154,6 +158,9 @@ resistor voltage-noise density = sqrt(4*k_B*T*R)
 ```
 
 An ADC's nominal bit depth does not determine actual system resolution. Noise bandwidth, amplifier current noise, reference drift, and effective number of bits matter. Noise density must be integrated over the relevant transfer function to obtain an RMS noise.
+
+> **Notice this** The same symbol can play different roles across disciplines: here j can denote an imaginary unit or current density, and C can denote capacitance rather than concentration. Write the physical meaning and unit alongside the symbol before combining equations.
+{: .learning-break}
 
 <a id="section-calibration-and-uncertainty"></a>
 

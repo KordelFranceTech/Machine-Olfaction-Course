@@ -53,6 +53,10 @@ Record the generator, parameters, random seed when applicable, and whether test 
 
 A simulated classifier can obtain 100% accuracy and still be a poor scientific demonstration if the labels were encoded directly into an input field. The lab report should describe what information was available at decision time.
 
+[![A generic wheeled robot in an industrial service corridor suggests a source of repeated inspection records.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+
+*Conceptual artwork · A robot’s reading needs a record too: acquisition time, device identity, units, quality, and calibration version. This imagined inspection scene motivates traceable data without asserting any sensing performance.*
+
 <a id="section-minimum-data-dictionary"></a>
 
 ## Minimum data dictionary
@@ -105,6 +109,9 @@ For every result, retain:
 - Baseline results, uncertainty intervals, failed cases, and interpretation limits.
 
 The lab examples are self-contained enough to reproduce without downloading data. Optional external-data projects should keep their downloaded data outside the published course unless redistribution rights and sensitivity have been reviewed.
+
+> **Did you know?** If a model must work on a new robot or a later inspection run, randomly splitting neighboring records may test a different question. Preserve the device and acquisition groups, then fit preprocessing only on the permitted development data. A large log does not automatically contain many independent trials.
+{: .learning-break}
 
 <a id="section-data-quality-exercises"></a>
 

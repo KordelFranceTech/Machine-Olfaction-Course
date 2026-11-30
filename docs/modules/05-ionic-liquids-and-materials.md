@@ -76,6 +76,10 @@ The following table provides a first design worksheet:
 
 Use the [IUPAC electroanalytical terminology](https://doi.org/10.1515/pac-2018-0109) to keep conductivity, electrode potential, current density, and stability observations distinct when recording these measurements.
 
+[![An abstract arrangement of luminous particles suggesting collective motion.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+
+*Conceptual artwork · Many moving ions do not automatically imply independent charge transport. This conceptual scene is not a molecular simulation or a candidate formulation.*
+
 <a id="section-conductivity-is-collective-ion-motion"></a>
 
 ## Conductivity is collective ion motion
@@ -128,6 +132,9 @@ Reducing viscosity by half would double this model's diffusion coefficient and h
 
 Temperature often changes several properties at once. An Arrhenius-like fit can be useful over a limited interval, but glass-forming or strongly associated liquids may show non-Arrhenius behavior. Include the fitting range and avoid extrapolating a convenient empirical relation through a phase transition.
 
+> **Why it matters** A material change that improves diffusion can also change partitioning, conductivity, and retention. Treat a promising single-property improvement as a reason to remeasure the coupled properties, rather than as a complete material-selection result.
+{: .learning-break}
+
 <a id="section-water-is-a-component-not-merely-contamination"></a>
 
 ## Water is a component, not merely contamination
@@ -149,6 +156,10 @@ An electrochemical window is inferred from the onset of processes under a specif
 For a sensing material, establish the blank response under the actual conditions first. A useful observation is not merely “no visible peak,” but a bounded background current, reproducible return to baseline, and absence of progressive changes during repeated operation. Slow decomposition can escape a fast scan yet matter over hours.
 
 The [practical cyclic-voltammetry guide by Elgrishi and colleagues](https://doi.org/10.1021/acs.jchemed.7b00361) provides a foundation for careful electrochemical measurements. Module 06 translates those ideas into a set of diagnostic methods. Neither a clean scan nor a stable impedance fit is sufficient by itself to establish long-term material safety or durability.
+
+[![A generic laboratory robot arm handling a closed, unlabeled vial among ordinary glassware.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+
+*Conceptual robotics artwork · An automated materials comparison still needs blanks, controlled conditions, and independent evidence. The closed-vial scene illustrates laboratory work, not a formulation or a sensing architecture.*
 
 <a id="section-interfacial-ordering-strong-science-careful-inference"></a>
 
@@ -198,6 +209,9 @@ Do not hide tradeoffs inside one weighted score before the requirements are clea
 A film must remain where the model assumes it is. Thickness, wetting, continuity, and contact with electrical conductors affect reproducibility. A support or porous scaffold may improve retention but adds diffusion pathways, sorption sites, and manufacturing variation. Mechanical orientation, vibration, thermal cycling, and repeated humid exposure should be part of durability testing.
 
 Low vapor pressure does not mean harmless. Aerosol formation, spills, decomposition, leaching, and incompatible materials remain separate concerns. Material selection should use the supplier's current safety documentation and institutional handling requirements. This curriculum does not require students to synthesize ionic liquids or expose people to candidate formulations.
+
+> **Notice this** The larger response slope is not always the better engineering choice. Compare that slope with blank variability, recovery time, humidity response, and the decision the instrument must support.
+{: .learning-break}
 
 <a id="section-design-decision-carried-forward"></a>
 

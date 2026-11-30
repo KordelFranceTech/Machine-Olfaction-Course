@@ -58,6 +58,10 @@ For a 90-minute meeting:
 
 Shorter meetings can split the calculation and design discussion. Avoid using all available time to introduce more equations; students need to decide when an equation is appropriate.
 
+[![An imagined laboratory robot arm handles a closed vial in a softly lit bench scene.](assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-lab-assistant.png)
+
+*Conceptual artwork · Ask what automation would repeat—and what it would fail to notice. Use the demonstrations below to separate a repeatable procedure from a justified interpretation; the image is an imagined setting, not a validated workflow.*
+
 <a id="section-demonstrations-that-expose-misconceptions"></a>
 
 ## Demonstrations that expose misconceptions
@@ -86,6 +90,9 @@ Use three meetings rather than one broad “latest research” presentation.
 
 Use the [reading maps](references/index.md) to choose accessible sources. If full methods are unavailable, narrow the assignment explicitly. Do not ask students to make a reproducibility judgment from an abstract alone.
 
+> **Pause and predict** Ask each group to choose the observation most likely to overturn its current explanation. A useful discussion ends with a discriminating test, not only agreement about which story sounds plausible.
+{: .learning-break}
+
 <a id="section-a-design-review-midway-through-the-course"></a>
 
 ## A design review midway through the course
@@ -111,6 +118,10 @@ For software-focused students, insist on a physical source model and a clear dat
 The derivative proposal should begin with a useful result and two possible architectures. Students must identify which public principles they use, what they independently created, and what they copied or imported under specific terms. They should present a bounded acceptance test, not a promise of commercial superiority.
 
 The [responsible-innovation guide](responsible-innovation.md) is a documentation workflow. Students are not expected to provide a legal opinion. Their responsibility is to preserve provenance, exclude confidential information, and accurately state the scope of any review.
+
+[![A macro view of a moth and its antenna, bringing natural sensory structures into focus.](assets/editorial/natural-sensing.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/natural-sensing.png)
+
+*Conceptual artwork · An accessible entry point can lead to a rigorous question. Invite students to describe what they notice, then separate biological inspiration from the engineering evidence still required.*
 
 <a id="section-adaptation-and-accessibility"></a>
 

@@ -48,6 +48,10 @@ a = Q/V
 
 This model deliberately omits spatial gradients, saturating adsorption, back-desorption, and nonlinear sensing. It is a useful starting point whose limitations are part of the assignment.
 
+[![Tea color spreading through water, used as an artistic metaphor for transport and time.](../assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/time-and-memory.png)
+
+*Conceptual artwork · A changing trace can reflect several simultaneous processes. The calculation separates approach speed from the amount ultimately delivered.*
+
 <a id="section-calculation"></a>
 
 ## Calculation
@@ -101,6 +105,9 @@ At 10 mL/s, `a=0.5/s`, recovery is `0.5/0.55=0.9091`, and time constant is `1/0.
 The preservation condition is `exp(-k*t)>=0.95`, giving `t<=-ln(0.95)/k=25.65 s`. This is only a result of the invented first-order model. A real storage qualification needs time-resolved recovery measurements across analytes, humidity, temperature, material lots, and blank conditions.
 
 A reversible model could include surface amount `s` with `ds/dt=k_ads*c-k_des*s`, using units and area/volume factors consistently. Release during a clean-gas purge can produce a long tail. Measuring only the loading phase would miss the memory effect.
+
+> **Notice this** A faster approach to a lower plateau can make a lossy path appear quicker. State the concentration used to define 90% response before comparing times between models or experiments.
+{: .learning-break}
 
 <a id="section-engineering-discussion"></a>
 

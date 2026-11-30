@@ -73,6 +73,10 @@ For a small ideal voltage step of 10 mV across the two-terminal network, the ste
 
 Public examples of open electrochemical instrumentation include [DStat, Dryden and Wheeler, 2015](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0140349) and [CheapStat, Rowe and colleagues, 2011](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023783). Use their original documentation and current project licenses when studying a physical implementation. Historical article cost figures are not present-day purchasing estimates.
 
+[![A bench robot arm holds a closed, unlabelled vial beside simple glassware.](assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-lab-assistant.png)
+
+*Conceptual artwork · Repetition becomes useful when the input and procedure are controlled. Before connecting sensing results to a robot’s actions, verify the readout and fault handling with known inputs; this imagined scene is not an apparatus specification.*
+
 <a id="section-stage-3-software-and-fault-handling-around-a-known-input"></a>
 
 ## Stage 3: software and fault handling around a known input
@@ -107,6 +111,9 @@ Selection starts with requirements: physical quantity, range, supply, interface,
 
 **Stopping rule:** absence of a reference or safe controlled challenge limits the project to characterization of reported signals. It does not justify a concentration accuracy claim.
 
+> **Did you know?** A number can lie inside a module’s output range while falling outside its specified accuracy range. Record both limits in your interface contract, then decide which observations your project can interpret quantitatively.
+{: .learning-break}
+
 <a id="section-stage-5-characterize-the-complete-sampling-path"></a>
 
 ## Stage 5: characterize the complete sampling path
@@ -132,6 +139,10 @@ Introduce extra channels only after specifying their role. Compare the multi-cha
 **Acceptance:** improvement survives an independent evaluation with uncertainty intervals and a documented sample domain. The test set must not have guided preprocessing, feature selection, or threshold tuning.
 
 **Stopping rule:** repeated tuning against the test set converts it into development data. Create a new independent evaluation before claiming final performance.
+
+[![A notebook, pencil, leaf, and magnifying lens arranged as a scientific observation workspace.](assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/evidence-workbench.png)
+
+*Conceptual artwork · The next stage begins with an unanswered question and a testable record. More components are useful only when they add evidence for the intended result.*
 
 <a id="section-stage-7-new-materials-research"></a>
 

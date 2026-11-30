@@ -59,6 +59,10 @@ A useful specification has five parts: input measurements, output, sample popula
 
 Separate chemical identity from perceptual description. Molecular-structure models can predict aspects of human odor descriptions, but they operate on molecular information rather than directly measuring an unknown environment. Lee and colleagues' principal odor map study is an important example of structure-to-perception learning, with a defined prospective evaluation. It does not supply a universal decoder for arbitrary sensor voltages or all mixtures. [Lee et al., 2023](https://pubmed.ncbi.nlm.nih.gov/37651511/)
 
+[![Conceptual wheeled robot exploring a pipe-lined industrial corridor with dark surfaces and teal and amber illumination.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+
+*Conceptual artwork · An imagined inspection route makes generalization concrete: must the model work on another run, another robot, or another site? The artwork shows no validated detector; the required deployment boundary determines the evaluation split.*
+
 <a id="section-the-unit-of-independence-controls-the-evaluation"></a>
 
 ## The unit of independence controls the evaluation
@@ -100,6 +104,9 @@ A neural network is reasonable when the dataset and question justify its flexibi
 
 When data are scarce, the roles can be implemented by nested grouped folds, but all reported choices must remain inside the appropriate outer training partition. A final test set becomes development data once its outcomes repeatedly guide model changes. Preserve a genuinely new evaluation after substantial revision.
 
+> **Did you know?** The same final test set stops being independent when its results repeatedly guide model changes. Preserve a new evaluation boundary after substantial revision so that the reported test still asks about unseen data.
+{: .learning-break}
+
 <a id="section-performance-is-a-collection-of-quantities"></a>
 
 ## Performance is a collection of quantities
@@ -133,6 +140,10 @@ A system evaluates 100 cases, accepts 90, and gets 80 of the accepted cases corr
 
 Novelty detection estimates whether a new observation resembles the reference distribution. It is not a chemical identification method: an unfamiliar vector can result from a new gas, a failed sensor, or a changed environment. [scikit-learn, novelty and outlier detection](https://scikit-learn.org/stable/modules/outlier_detection.html)
 
+[![Conceptual tea dispersing into water, with changing layers used as a visual metaphor for history-dependent measurements.](../assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/time-and-memory.png)
+
+*Conceptual artwork · The relationship between a sample and its signal can change with time. This artwork suggests that history matters; it does not depict a particular aging mechanism.*
+
 <a id="section-drift-and-the-moving-measurement-function"></a>
 
 ## Drift and the moving measurement function
@@ -156,6 +167,9 @@ For a temporal benchmark, retain batch metadata, specify training and testing ba
 ## Design decision carried forward
 
 **Choice:** define the device's output contract and the conditions that cause abstention. **Criteria:** independent generalization, required latency, false-alarm cost, missed-event cost, and available calibration labels. **Evidence:** grouped and chronological evaluation, calibration curves, unknown-class challenges, and error analysis by device and environment. **Artifact:** a model card specifying target, inputs, splits, versions, operating envelope, rejection rules, metrics, and update policy. Attach it to the [design studio](../design-studio.md).
+
+> **Pause and predict** A robot enters a new building and an unfamiliar response receives a confident class label. Which independent checks would distinguish a new mixture, changed environmental conditions, and an instrument fault before the robot acts on that label?
+{: .learning-break}
 
 <a id="section-problems-and-worked-answers"></a>
 

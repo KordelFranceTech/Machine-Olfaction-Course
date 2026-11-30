@@ -56,6 +56,10 @@ Use for optional study of dynamic sampling and time-series features. The documen
 
 Use for array integration as a research direction. Access basis: publisher abstract, metadata, source-data descriptions, and correction notice metadata. The correction is linked for readers; this curriculum does not infer its content from the notice alone. Array size should not be equated with independent information dimensions.
 
+[![A moth antenna seen close up, with fine natural structures visible against a dark background.](../assets/editorial/natural-sensing.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/natural-sensing.png)
+
+*Conceptual artwork · Biology supplies questions about coding and sampling. Learning from a biological principle still leaves the engineered device’s response and validation to be demonstrated.*
+
 <a id="section-biological-and-computational-olfaction"></a>
 
 ## Biological and computational olfaction
@@ -76,6 +80,9 @@ Use to connect molecular structure to testable recognition hypotheses. Structure
 
 Use for recent receptor-structure research and the distinction between engineered consensus receptors and native-device behavior. Access basis: primary abstract and publisher metadata, not a complete supplementary-methods audit.
 
+> **Notice this** Predicting perceived odor from molecular structure and inferring a chemical input from a sensor trace are different tasks. Check the input, output, and evaluation population before transferring a result between them.
+{: .learning-break}
+
 **O10. Lee, B. K., Mayhew, E. J., Sanchez-Lengeling, B., et al. (2023). _A principal odor map unifies diverse tasks in olfactory perception_. Science 381, 999–1006.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/37651511/) · [DOI](https://doi.org/10.1126/science.ade4401).
 
 Use to distinguish structure-to-perception prediction from sensor-to-chemical inference. The study's prospective evaluation has a defined task and population; it does not validate all mixtures or arbitrary sensor signals. Access basis: primary abstract and accessible article excerpts.
@@ -87,6 +94,10 @@ Use for information-seeking motion under intermittent cues. Conclusions depend o
 **O27. Sato, K., Pellegrino, M., Nakagawa, T., Nakagawa, T., Vosshall, L. B., and Touhara, K. (2008). _Insect olfactory receptors are heteromeric ligand-gated ion channels_. Nature 452, 1002–1006.** [Primary paper](https://www.nature.com/articles/nature06850).
 
 Use for the distinction between insect receptor ion-channel mechanisms and mammalian GPCR signaling. Access basis: publisher abstract and metadata. Biological receptor classes should not be treated as interchangeable sensor components.
+
+[![Coffee, citrus, and herbs presented as everyday sources of complex aroma.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+
+*Conceptual artwork · The application begins in a chemical world richer than a single benchmark. Use the next studies to ask which specific difficulty each device result addresses.*
 
 <a id="section-selected-20242026-device-research"></a>
 
@@ -107,6 +118,9 @@ Use as a recent example of liquid-interface transduction. Access basis: primary 
 **O15. Wang, W., Wang, Y., Lu, Z., Liu, Y., and Li, T. (2026). _On-chip integrated NDIR CO2 gas sensor_. Microsystems & Nanoengineering 12, 272.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/42493497/) · [DOI](https://doi.org/10.1038/s41378-026-01388-w).
 
 Use for comparing optical integration, gas exchange, and device layout. Access basis: primary abstract, publisher article excerpts, and metadata. Carbon dioxide is not a VOC; this is a complementary instrumentation example.
+
+> **Pause and predict** Choose one device paper above and name the quantity its transducer measures. Which additional calibration or validation would be needed before its output could answer your own project’s question?
+{: .learning-break}
 
 <a id="section-signal-processing-and-machine-learning"></a>
 
@@ -135,6 +149,10 @@ Use for local polynomial filtering, derivative settings, spacing, and edge behav
 **O21. SciPy developers. _filtfilt_.** [Official API documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.filtfilt.html).
 
 Use to understand forward-backward filtering. Access basis: documentation. Offline zero-phase processing is not a demonstration of causal response latency.
+
+[![A notebook and magnifying lens beside a natural sample, suggesting a traceable research record.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+
+*Conceptual artwork · The evidence travels with the system. Requirements, reference data, version records, and operating context help determine what a reported result means.*
 
 <a id="section-system-design-reference-data-and-responsible-operation"></a>
 

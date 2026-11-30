@@ -73,6 +73,10 @@ If background and leakage vanish, `c(t) = c_0 exp(-k_loss t)`. If background is 
 
 Original storage studies demonstrate why broad labels such as “inert bag” are insufficient. [Mochalski et al.](https://doi.org/10.1039/C2AN36193K) compared multiple polymer containers for 41 breath-related compounds and found that sample integrity depended on the material and filling conditions. [Beauchamp et al.](https://doi.org/10.1088/1752-7155/2/4/046001) likewise documented compound-dependent changes during storage. Their findings motivate compound-specific validation, not a universal allowable holding time.
 
+[![Color spreading from tea into clear water as a visual metaphor for change over time.](../assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/time-and-memory.png)
+
+*Conceptual artwork · A stored sample continues to evolve. Tea spreading through water illustrates the idea of history; it does not model gas-storage kinetics.*
+
 <a id="section-2-four-processes-that-must-not-be-confused"></a>
 
 ## 2. Four processes that must not be confused
@@ -134,6 +138,9 @@ For a rigid container, `PV = nRT` connects sample withdrawal to pressure. A chan
 
 A one-way valve adds directionality but not perfect isolation. Important properties include opening pressure, reverse leakage, flow resistance, hysteresis, dead volume, and chemical compatibility. “One-way” is a functional category, not a claim that no molecule can ever travel backward. A valve can mechanically work while contaminating the gas that passes through it.
 
+> **Notice this** Mechanical isolation and chemical preservation are different properties. A component can hold pressure yet allow permeation, retain a target, or release background material, so a seal check cannot replace a recovery test.
+{: .learning-break}
+
 <a id="section-5-worked-example-connector-dead-volume"></a>
 
 ## 5. Worked example: connector dead volume
@@ -171,6 +178,10 @@ A shared connector does not make two modules analytically interchangeable. Manuf
 
 The [BIPM's JCGM publications](https://www.bipm.org/en/committees/jc/jcgm/publications) provide metrological vocabulary and uncertainty frameworks for distinguishing a device identity from a valid measurement result. Traceability concerns the result and its documented calibration chain, not merely the existence of a serial number.
 
+[![A generic bench robot arm moving an unlabeled closed vial in a conventional laboratory scene.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+
+*Conceptual robotics artwork · Robotic handling makes sample identity and history especially visible as engineering requirements. A timestamped transfer does not establish chemical preservation; this scene supplies no container design or storage qualification.*
+
 <a id="section-7-keep-a-usable-history-record"></a>
 
 ## 7. Keep a usable history record
@@ -203,6 +214,9 @@ An efficient validation design varies factors that are plausibly coupled: contai
 The [EPA Method TO-15A resource](https://www.epa.gov/amtic/compendium-methods-determination-toxic-organic-compounds-ambient-air) offers a mature example of linking sampling vessels with cleanliness and analytical performance. Its method-specific requirements should inform the questions asked, not be presented as certification of a different device.
 
 Acceptance criteria should be specified before examining the final validation data. Possible criteria include recovery range, blank contribution, maximum uncertainty, and timing error. An output can be indeterminate because the sample history is incomplete even if the sensor trace looks clean. “No reliable result” is a valid system state.
+
+> **Why it matters** An apparently stable concentration can hide simultaneous loss and contamination. A matched blank and an independent reference answer questions that repeating the same stored sample cannot resolve.
+{: .learning-break}
 
 <a id="section-design-decision-carried-forward"></a>
 

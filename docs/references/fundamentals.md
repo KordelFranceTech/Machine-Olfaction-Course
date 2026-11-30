@@ -54,6 +54,9 @@ The lessons contain original worked examples with explicitly hypothetical parame
 
 **Use:** constructing uncertainty budgets and propagating uncertainty through a measurement model. **Access basis:** official guide and catalogue. **Limit:** simple linear propagation can be inadequate for nonlinear models or strongly non-Gaussian inputs; correlations must be considered. **Read with:** Module 01.
 
+> **Notice this** A precisely known constant does not make every input to an experiment precise. When using the resources below, keep the uncertainty of measured area, temperature, concentration, and geometry in the same calculation.
+{: .learning-break}
+
 ### F04. Fundamental physical constants
 
 **Tiesinga, E.; Mohr, P. J.; Newell, D. B.; Taylor, B. N.** NIST database of the 2022 CODATA recommended fundamental physical constants. [Official NIST portal](https://www.nist.gov/pml/fundamental-physical-constants).
@@ -71,6 +74,10 @@ The lessons contain original worked examples with explicitly hypothetical parame
 **US Environmental Protection Agency.** *Technical Overview of Volatile Organic Compounds*. [Official technical overview](https://www.epa.gov/indoor-air-quality-iaq/technical-overview-volatile-organic-compounds).
 
 **Use:** understand why scientific and regulatory uses of “VOC” can differ. **Access basis:** official explanatory page. **Limit:** the page does not define the chemical coverage of a particular sensor or a universal human odor endpoint. **Read with:** Module 01.
+
+[![An abstract field of luminous particles and trails suggesting molecular motion.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+
+*Conceptual artwork · From quantities to driving forces: the next readings explain how chemical and electrical descriptions meet. The artwork is an invitation to reason, not a computed molecular configuration.*
 
 <a id="section-electrochemical-foundations"></a>
 
@@ -122,6 +129,10 @@ The lessons contain original worked examples with explicitly hypothetical parame
 
 **Use:** ideal planar diffusion-limited current and its explicit assumptions. **Access basis:** official entry. **Limit:** finite films, convection, early charging, and kinetic limitation can invalidate the model. **Read with:** Modules 03 and 06.
 
+[![A macro view of water droplets at a glass-air boundary.](../assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/water-and-surfaces.png)
+
+*Conceptual artwork · Interfaces deserve their own evidence. The studies below investigate particular materials and conditions; an image or structural model alone does not establish analytical selectivity.*
+
 <a id="section-interfaces-and-ionic-liquid-research"></a>
 
 ## Interfaces and ionic-liquid research
@@ -138,6 +149,9 @@ The lessons contain original worked examples with explicitly hypothetical parame
 
 **Use:** a primary example combining molecular modeling and measurements to study water's interfacial role. **Access basis:** publisher full text. **Limit:** observations apply to the investigated systems and do not establish a universal sensing recipe. **Read with:** Module 05.
 
+> **Pause and predict** A paper predicts an interfacial arrangement, while your project needs a repeatable gas response. Identify the missing observation connecting those two statements before carrying a structural result into a device specification.
+{: .learning-break}
+
 ### F16. Ion packing and structure-dependent quantities
 
 **Karu, K.; Nerut, E. R.; Tao, X.; Kislenko, S. A.; Pohako-Esko, K.; Voroshylova, I. V.; Ivaništšev, V. B.** “Ionic liquid–electrode interface: Classification of ions, saturation of layers, and structure-determined potentials.” *Electrochimica Acta* **503** (2024), 144829. [DOI and publisher record](https://doi.org/10.1016/j.electacta.2024.144829); [author-institution record](https://research.lu.lv/en/publications/ionic-liquidelectrode-interface-classification-of-ions-saturation-2/).
@@ -149,6 +163,10 @@ The lessons contain original worked examples with explicitly hypothetical parame
 **Ai, Q.; Bonagiri, L. K. S.; Panse, K. S.; Kim, J.; Zhou, S.; Zhang, Y.** “Nucleation at solid–liquid interfaces is accompanied by the reconfiguration of electrical double layers.” *Proceedings of the National Academy of Sciences* **122** (2025), e2421635122. [DOI](https://doi.org/10.1073/pnas.2421635122); [open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12318177/).
 
 **Use:** primary evidence that local interfacial structure can evolve around growing surface features in a studied ionic-liquid system. **Access basis:** full text. **Limit:** an energy-storage model interface does not directly validate a gas sensor. **Read with:** Modules 04–05.
+
+[![Generic unlabelled laboratory glassware under carefully directed light.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · A compelling mechanism needs a discriminating measurement. Read the methods with attention to operating assumptions, controls, and the conditions under which a fit becomes ambiguous.*
 
 <a id="section-measurement-methods-and-reproducibility"></a>
 

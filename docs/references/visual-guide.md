@@ -11,7 +11,11 @@ title: 'Visual guide: diagrams, models, and interpretation'
 
 # Visual guide: diagrams, models, and interpretation
 
-Use a picture to make a prediction, then return to the lesson to test it. Every core module and laboratory includes at least one visual. Open any linked figure at full size to read its labels or inspect a curve; the surrounding text and descriptive alternative text provide a parallel explanation.
+Use a picture to make a prediction, then return to the lesson to test it. Every course page includes imagery or a short learning break. Technical figures explain models; editorial scenes connect the science to everyday observation. Open any linked figure at full size to read its labels or inspect a curve; the surrounding text and descriptive alternative text provide a parallel explanation.
+
+[![A moth resting on a leaf with two feathery antennae, presented as an artistic invitation to explore natural chemical sensing.](../assets/editorial/natural-sensing.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/natural-sensing.png)
+
+*Conceptual artwork · Nature offers questions to investigate: what arrives at a sensory surface, how does it interact, and what information survives? This AI-generated moth is an illustration, not a species record or a microscopy image.*
 
 ## How to learn from the figures
 
@@ -22,11 +26,18 @@ Use a picture to make a prediction, then return to the lesson to test it. Every 
 
 The short “Read the visual” prompts embedded in the lessons are discussion questions, not extra prerequisites. For plots, reproduce a few values by hand before modifying the model. For diagrams, explain each arrow in words.
 
+> **Notice this** An illustration can make a mechanism memorable without establishing that the mechanism occurred. When you encounter “Did you know?”, “Pause and predict,” or “Why it matters,” use the surrounding lesson to justify the statement or test the prediction. The picture is an invitation to reason; its caption tells you what evidence it represents.
+{: .learning-break}
+
 ## Provenance and evidence
 
-This edition includes 23 original SVG teaching figures and one original AI-generated landing-page illustration. None is copied or adapted from an external image, and none contains externally sourced experimental data. Consequently there are no third-party image credits to attribute. The public scientific sources supporting the underlying concepts remain cited in the corresponding lessons and bibliographies.
+This edition includes 23 original SVG teaching figures and thirteen original AI-generated illustrations: the landing-page hero and twelve editorial scenes, including four robotics scenes. None is copied or adapted from an external image, and none contains externally sourced experimental data. Consequently there are no third-party image credits to attribute. The public scientific sources supporting the underlying concepts remain cited in the corresponding lessons and bibliographies.
 
 The landing-page hero is an artistic metaphor: its molecular motifs, scale, lighting, and waveform are not a simulated interface or a device design. Captions distinguish conceptual schematics, analytical model outputs, and invented numerical teaching examples. A schematic is not a fabrication or wiring specification. A simulation is not measured performance. Colors show categories or mathematical quantities as labeled; they do not represent microscopic reality unless the text explicitly says so.
+
+The editorial scenes depict familiar aroma sources, imagined plumes, condensation, generic glassware, abstract particles, tea spreading in water, a moth, an observation notebook, and generic robots. They do not show an actual experiment or chemical-sensor implementation. Tea in water offers a qualitative analogy for transport and persistence; it does not supply gas-phase diffusion rates. Colored wisps and spheres make invisible processes imaginable without claiming to reproduce molecular structure or flow. Reused images have different captions because the engineering question changes with the lesson.
+
+The robotics scenes bring movement and action into the picture: field exploration, laboratory sample handling, infrastructure inspection, and choosing where to sample. Robot shapes are illustrative, with no sensing payload or internal mechanism depicted. Atmospheric lighting is not a computed navigation solution, and an industrial setting does not establish hazard-detection capability. The captions connect each scene to a testable engineering question rather than implying demonstrated autonomy.
 
 The SVG assets carry titles and descriptions, and the Markdown embeds include alternative text. Figures are static and do not send reader data to an external service. Maintainers can regenerate them from the Markdown source code in the repository's `visual-sources/` directory. Source files remain outside the learner-facing publication directory.
 
@@ -59,11 +70,32 @@ The SVG assets carry titles and descriptions, and the Markdown embeds include al
 | [From molecules to a defensible decision](../assets/figures/learning-chain.svg) | [Study in context](../index.md) |
 | [Gas arrival order and threshold-crossing order can differ](../assets/figures/timing-mismatch.svg) | [Study in context](../labs/07-plume-and-timing.md) |
 
+## Editorial scenes
+
+[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+
+*Conceptual robotics artwork · A moving machine helps frame the question: what should be measured next? The light and wisps are artistic cues, not a planned trajectory or measured plume.*
+
+| Scene | Question to carry into a lesson |
+| --- | --- |
+| [Everyday aroma sources](../assets/editorial/aroma-origins.png) | How does a complex mixture become a defined measurement task? |
+| [An invisible plume, imagined](../assets/editorial/invisible-plumes.png) | How could transport change what arrives and when? |
+| [Water on a surface](../assets/editorial/water-and-surfaces.png) | What changes when water becomes part of an interface? |
+| [Careful measurement](../assets/editorial/careful-measurement.png) | Which blank or control would test your interpretation? |
+| [Molecular motion, imagined](../assets/editorial/molecular-motion.png) | Which physical assumptions make a molecular model useful? |
+| [Time and memory](../assets/editorial/time-and-memory.png) | How much of this signal belongs to an earlier sample? |
+| [Natural sensing](../assets/editorial/natural-sensing.png) | Which biological question can inspire a testable engineering model? |
+| [The evidence workbench](../assets/editorial/evidence-workbench.png) | What must you record so another person can challenge the result? |
+| [A robot in the field](../assets/editorial/robot-field-explorer.png) | How does movement change the relationship between a reading and its location? |
+| [Robotic laboratory work](../assets/editorial/robot-lab-assistant.png) | Which controls make a repeated operation scientifically interpretable? |
+| [Robotic inspection](../assets/editorial/robot-inspection.png) | What evidence would support acting on an environmental observation? |
+| [A robot choosing its next sample](../assets/editorial/robot-navigation.png) | Should the next action seek a stronger signal or reduce uncertainty? |
+
 ## Reading paths
 
 For physical intuition, study the amount-fraction conversion, diffusion profiles, double layer, and parallel current pathways. For measurement judgment, compare the calibration, finite-band impedance, and sample-integrity figures. For machine olfaction, connect array geometry, grouped evaluation, physical/filtering delay, and threshold-timing bias.
 
-Visuals added: **28 November 2026**. The course's literature-review checkpoint remains separate.
+Technical figures added: **28 November 2026**. Editorial imagery and reading breaks added: **30 November 2026**. The course's literature-review checkpoint remains separate.
 
 ---
 

@@ -42,6 +42,10 @@ Develop a useful contribution to machine olfaction that another engineering team
 
 Choose one of two routes. Both require an independent rationale based on public science and a clearly defined scope. See [responsible innovation](../responsible-innovation.md) before choosing an implementation and [derivative project options](../derivative-projects.md) for additional ideas.
 
+[![Conceptual bench robot arm holding a closed unlabelled vial beside plain laboratory glassware, with no visible sensor internals.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+
+*Conceptual artwork · An imagined laboratory robot opens a capstone question: which handling action, timing record, or quality check would improve a defined measurement? The artwork is not a validated platform; choose a documented starting point and test your own contribution.*
+
 <a id="section-route-a-a-documented-teaching-measurement-system"></a>
 
 ## Route A: a documented teaching measurement system
@@ -58,6 +62,9 @@ Start from either a passive resistor-capacitor teaching circuit, an independentl
 Additional sampling, storage, multi-channel, packaging, or serviceability work is optional. Include a subsystem only when the selected project requires it and an independent public source supports the implementation. A focused demonstration with trustworthy interfaces is a complete capstone. A design is not stronger merely because it includes more hardware.
 
 The [integrated worked example](../integrated-example.md) provides an abstract unit-consistent signal chain. The [build ladder](../build-ladder.md) supplies staged checks for a physical educational demonstrator.
+
+> **Why it matters** A focused robotics contribution can be complete without building an entire robot or inventing a sensing material. A timing model or quality-check interface earns its value through clear inputs, a fair comparison, and evidence within its stated scope.
+{: .learning-break}
 
 <a id="section-route-b-an-independent-adjacent-contribution"></a>
 
@@ -115,6 +122,10 @@ Fault detection must use observables the proposed instrument actually has. A sim
 
 Use separate columns for predicted value, measured value, uncertainty, and pass/fail. Never fill a measurement column with a simulated number. If a target cannot yet be tested, specify the required equipment, reference, sample population, and confounders without claiming completion.
 
+[![Conceptual laboratory still life of unlabelled glassware, representing deliberate comparison and careful preparation.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · Integration makes small effects accumulate. Track what each stage changes and which observation could reveal an error in the combined prediction.*
+
 <a id="section-a-small-worked-integration-example"></a>
 
 ## A small worked integration example
@@ -124,6 +135,9 @@ Suppose a synthetic sample contains concentration `c_in`, and three transfer sta
 If uncertainty in recovery is appreciable, dividing by 0.9031 does not restore the original information perfectly. It also amplifies uncertainty. If recovery changes with analyte, humidity, or concentration, one universal correction factor is inadequate. The correct next step is to identify which stage dominates variability and design a discriminating test.
 
 Now suppose the electrical response is within range but the sample's humidity exceeds the calibration envelope. A complete system returns an indeterminate result with the relevant reason. It does not silently extrapolate or report an absence. This is a system-level requirement even if every electronic component functions correctly.
+
+> **Pause and predict** A simulation can reveal a hidden fault because it knows the true state of its own model. Which observable would let the proposed instrument detect the same fault without access to that hidden answer?
+{: .learning-break}
 
 <a id="section-dossier-contents"></a>
 

@@ -66,6 +66,10 @@ Award 4 points each for clear scientific question, accurate evidence summary, me
 
 Require students to state whether they read the full article, supplementary methods, or only an abstract. Credit a careful abstract-level reading with appropriately narrow conclusions. Do not reward invented methodological detail.
 
+[![An open notebook, pencil, and magnifying lens suggest a design being examined against evidence.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+
+*Conceptual artwork · A defense connects each decision to its test. The strongest dossier lets another engineer see both the result and the assumptions that could change it.*
+
 <a id="section-capstone-rubric-100-points"></a>
 
 ## Capstone rubric: 100 points
@@ -95,6 +99,9 @@ For a software-only derivative, apply the same principles to data provenance, mo
 6. What did your best validation result actually generalize across?
 7. Which alternative architecture would you choose if your preferred material failed?
 8. Which parts of the project have independent public provenance, and what review remains before commercialization?
+
+> **Pause and predict** Choose one component from your project and imagine removing it. State which requirement would fail, the observation that would reveal the failure, and an alternative that might restore the function.
+{: .learning-break}
 
 <a id="section-passing-the-design-objective"></a>
 

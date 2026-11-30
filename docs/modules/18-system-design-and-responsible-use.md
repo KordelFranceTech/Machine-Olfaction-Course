@@ -60,6 +60,10 @@ Write requirements so that another team can determine whether they were met. “
 
 NASA's systems-engineering handbook provides an official framework for connecting requirements, design, verification, and validation. Adapt the discipline to the scale of a student project rather than copying aerospace process overhead. [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/)
 
+[![Conceptual wheeled inspection robot in an industrial corridor, shown without exposed internal components or a sensing payload.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+
+*Conceptual artwork · An imagined inspection robot provides a setting for a testable requirement, not evidence of detection performance. Define the observation, the valid operating conditions, and the action a supported result could inform before selecting a sensing system.*
+
 <a id="section-derive-the-architecture-from-the-measurement-requirement"></a>
 
 ## Derive the architecture from the measurement requirement
@@ -90,6 +94,9 @@ Choose materials by the required chemical interactions, transport, stability, an
 Excitation and readout must fit the electrochemical model. A current measurement needs an appropriate front end and dynamic range. Impedance requires stable small-signal acquisition over a justified frequency range. A reference electrode must be treated as a physical component with limitations, not an ideal software constant. Use published, independently justified operating principles; do not substitute unexplained settings for a design rationale.
 
 Arrays should allocate channels to distinct needs: repeated channels for precision and fault checks, diverse responses for discrimination, and environmental or blank references for nuisance monitoring. The choice should be supported by conditioning and covariance analysis from [Module 13](13-arrays-and-selectivity.md).
+
+> **Pause and predict** For a robot that moves, measures, and communicates, which workload dominates the energy or timing budget? The measurement-only example below does not include locomotion; define the system boundary before using it to estimate a complete robot’s runtime.
+{: .learning-break}
 
 <a id="section-allocate-system-budgets"></a>
 
@@ -137,6 +144,10 @@ Thresholds require a defined decision problem. Consider false positives, false n
 
 For learned components, NIST's AI Risk Management Framework offers a voluntary structure for organizing risks and evidence throughout the lifecycle. It supports disciplined assessment; it does not certify a sensor's accuracy or suitability. [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)
 
+[![Conceptual arrangement of unlabelled laboratory glassware, lit to emphasize the care involved in preparing repeatable measurements.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · The complete chain needs evidence. A successful isolated check becomes more useful when the interfaces and failure conditions are also examined.*
+
 <a id="section-verification-follows-interfaces-and-failure-paths"></a>
 
 ## Verification follows interfaces and failure paths
@@ -166,6 +177,9 @@ Chemical signals can reveal information about people, workplaces, or activities,
 NIST's Privacy Framework provides a structured way to consider privacy risks from data processing. For a teaching project, a concise data-flow map and retention policy can make those decisions explicit. [NIST Privacy Framework](https://www.nist.gov/privacy-framework)
 
 Connected devices also need a security plan for identity, configuration, data protection, software updates, and status reporting. NIST IR 8259A describes a core baseline of IoT device cybersecurity capabilities. Select relevant controls based on the actual architecture and threat model. [NIST IR 8259A](https://csrc.nist.gov/pubs/ir/8259/a/final)
+
+> **Did you know?** A correct measurement today does not establish that the same calibration remains valid after service. Component identity, reference checks, and version records help connect each future result to the conditions that support it.
+{: .learning-break}
 
 <a id="section-manufacturing-maintenance-and-sustainability"></a>
 

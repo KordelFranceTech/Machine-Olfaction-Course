@@ -73,6 +73,9 @@ The [Texas Instruments LMP91000 datasheet](https://www.ti.com/lit/ds/symlink/lmp
 
 A design specification starts from expected current and impedance ranges, required bandwidth, acceptable uncertainty, electrode configuration, and allowable excitation. Those requirements determine circuit choices. Starting with a convenient converter and then asserting that its bit depth defines chemical sensitivity reverses the engineering logic.
 
+> **Notice this** The processor sees the signal only after the analog measurement has taken place. Before trusting a smooth trace, ask which physical quantity the control loop held steady and whether the readout remained within range.
+{: .learning-break}
+
 <a id="section-2-a-potentiostat-controls-a-potential-difference"></a>
 
 ## 2. A potentiostat controls a potential difference
@@ -111,6 +114,10 @@ The sign depends on the current convention. State it in the data schema so that 
 A larger feedback resistance produces a larger voltage for the same current. It also reduces the maximum current that fits within the output range and interacts with input capacitance and amplifier bandwidth. A feedback capacitor can help control bandwidth and stability, but its value must be justified by the complete circuit. The [Analog Devices discussion of TIA noise](https://www.analog.com/en/resources/technical-articles/transimpedance-amplifier-noise-considerations.html) explains why amplifier current noise, voltage noise, input capacitance, and feedback resistance all matter.
 
 Leakage is especially important at small currents. Moisture, contamination, insulation, connectors, and board surfaces can provide unintended current paths. Guarding and shielding serve different purposes: a guard reduces leakage-driving voltage across insulation; a shield reduces coupling from external electric fields. Neither substitutes for a clean, characterized measurement assembly.
+
+[![Conceptual laboratory still life with unlabelled glassware and soft teal light, suggesting careful preparation and measurement.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · An electrical readout is one part of a controlled experiment. Gain, range, leakage, and reference stability determine which small changes can be interpreted.*
 
 <a id="section-4-worked-example-adc-resolution-is-one-term"></a>
 
@@ -156,6 +163,9 @@ For comparison, if the previous ADC's quantization error could be modeled as ind
 
 A real budget adds amplifier noise, reference noise, electromagnetic interference, electrode fluctuations, and drift. Independent random terms combine in quadrature. Correlated errors require covariance terms. Averaging can reduce independent noise but does not remove a calibration bias or a slowly drifting reference. A calculation showing a low resistor noise floor cannot establish a low chemical detection limit.
 
+> **Did you know?** A smaller digital increment does not automatically mean a smaller detectable chemical change. In the calculations above, converter resolution, resistor noise, and the complete instrument uncertainty answer different questions.
+{: .learning-break}
+
 <a id="section-6-sampling-anti-aliasing-and-impedance-measurements"></a>
 
 ## 6. Sampling, anti-aliasing, and impedance measurements
@@ -177,6 +187,10 @@ Distinguish the time a measurement was requested, the time it was acquired, and 
 Each data record should carry the channel identity, sample counter, acquisition timestamp, units, gain, excitation state, module identity, and relevant quality flags. Missing samples must remain distinguishable from measured zeros. Calibration coefficients and firmware revisions should be associated with the result they produced.
 
 For multiple channels, determine whether they are sampled simultaneously or multiplexed. A multiplexed sequence can create apparent timing differences between sensors that are actually acquisition offsets. Switching also creates settling requirements and possible cross-talk. If a model uses transient timing as a feature, these details are part of the scientific measurement.
+
+[![Conceptual wheeled inspection robot in a dim industrial service corridor lined with pipes, with teal and amber lighting.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+
+*Conceptual artwork · This imagined inspection robot is not a validated sensing platform. Use the scene to ask when a measurement was acquired, when it reached the controller, and which operating conditions could invalidate it.*
 
 <a id="section-8-operating-conditions-and-alerts"></a>
 
@@ -201,6 +215,9 @@ Alerts should communicate what the evidence supports: a measured threshold excee
 ## 9. Design decision carried forward
 
 In the [design studio](../design-studio.md), choose an instrument architecture from the required electrical range and sampling task. Compare an integrated AFE with a discrete implementation; compare fixed gain with carefully logged gain switching; compare continuous sensing with duty-cycled operation. Your deliverable is a block diagram, a one-page error budget, a channel-timing diagram, and a state table for normal and invalid measurements. Evidence required before progression includes electrical dummy-load checks, range and saturation checks, measured timing, and, where interchangeability is part of the selected public design, verification that replacement selects the correct calibration. These establish an instrument pathway, not analyte selectivity or clinical utility.
+
+> **Pause and predict** A robot keeps moving while a measurement channel becomes constant after a reference fault. What independent quality check would distinguish that failure from a steady sample before the controller treats the reading as valid?
+{: .learning-break}
 
 <a id="section-10-exercises-and-worked-answers"></a>
 

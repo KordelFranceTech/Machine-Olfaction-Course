@@ -64,6 +64,10 @@ Then add feedback paths. Flow affects transport; the electrical stimulus can alt
 
 Programming is useful but not a prerequisite for the first examples. The core labs use Python's standard library and can be checked with a calculator. Install software according to your institution's practices; the course does not require an online account or a proprietary dataset.
 
+[![A still life of coffee, citrus peel, and herbs illuminated against a dark background.](assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/aroma-origins.png)
+
+*Conceptual artwork · A familiar aroma is a starting point for curiosity. Engineering begins by deciding which quantity an instrument should report and which other changes could imitate it.*
+
 <a id="section-diagnostic-questions"></a>
 
 ## Diagnostic questions
@@ -78,6 +82,9 @@ Work these before reading the answers. A missed question identifies a topic to r
 6. A classifier has sensitivity 0.90 and specificity 0.95. For a population with 0.01 prevalence, what fraction of positive results are expected to be true positives, assuming those performance values transfer to that population?
 7. If a gas sample spends 2 s in a tube, does every molecule arrive at exactly 2 s? Identify at least two reasons why not.
 8. Does a good fit of a resistor-capacitor model prove a particular molecular mechanism? Explain.
+
+> **Pause and predict** Before opening the worked reasoning, mark the answer you are most confident about and the assumption you are least confident about. Check both: a correct number can still answer a different physical question.
+{: .learning-break}
 
 <a id="section-worked-diagnostic-answers"></a>
 
@@ -106,6 +113,10 @@ Work these before reading the answers. A missed question identifies a topic to r
 Write its units beside every symbol. Ask what was held fixed during its derivation. Test zero-input and large-input limits. Then estimate a plausible order of magnitude before entering numbers into code. If an equation predicts an infinite current at time zero, that may signal an idealization rather than a physical event your instrument should reproduce.
 
 For a paper, distinguish the quantity calculated by the authors from the quantity measured by their instrument. A fitted diffusion coefficient, a nominal gas concentration, and a measured output current are different evidence types. Copying all three into a spreadsheet does not give them equal status.
+
+[![A generic wheeled inspection robot travels through an industrial service corridor with pipes.](assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-inspection.png)
+
+*Conceptual artwork · A robot’s next action depends on what a reading means. Use the learning routes below to connect sample integrity, electrical limits, and interpretation before proposing a sensing action; this scene demonstrates no detection capability.*
 
 <a id="section-learning-routes-by-background"></a>
 

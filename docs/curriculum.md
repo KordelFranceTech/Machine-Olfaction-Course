@@ -47,6 +47,10 @@ The intended level is senior undergraduate or beginning graduate engineering. Us
 
 Plan for **120–160 hours** for the full course, depending on programming experience and the depth of the capstone. This is a proposed teaching workload, not an accredited credit equivalence. Reading a module, reproducing its calculations, and answering its exercises usually requires 3–5 hours. Labs require another 2–4 hours each. Literature discussion and the capstone use the remaining time. Instructors can replace selected exercises with deeper experiments under institutionally approved arrangements.
 
+[![A generic four-legged robot explores woodland amid artistic teal and amber wisps.](assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-field-explorer.png)
+
+*Conceptual artwork · What would a robot need to interpret a changing chemical environment? This imagined field scene connects the course’s chemistry, transport, electronics, and inference questions; the wisps are artistic cues, not measured concentrations.*
+
 <a id="section-modules-and-their-engineering-questions"></a>
 
 ## Modules and their engineering questions
@@ -89,6 +93,9 @@ Use this index to connect disciplines with demonstrable engineering skills. A st
 | Reason about dynamic sensing | 14, 16 | Causal timing analysis and independently specified simulation |
 | Develop an independent engineering project | 18 and the design studio | Publicly documented architecture, interface contract, and requirements-to-test matrix |
 
+> **Notice this** Each competency ends in something another engineer can inspect: a unit ledger, an uncertainty budget, a validation partition, or a test record. Keep those artifacts together so a later design decision can be traced back to its assumptions.
+{: .learning-break}
+
 <a id="section-sixteen-week-semester"></a>
 
 ## Sixteen-week semester
@@ -123,6 +130,9 @@ The course works well as two discussions and one computation/design session per 
 **Materials-to-system seminar.** Use 02–06 as the core and assign 07–11 as the system audit. Each student brings one independently sourced materials paper and identifies an experiment missing between its result and a reliable instrument.
 
 **Data-science bridge.** Study 01, 03, 06, 07, and 11 before 13–16. Require a physical explanation for each feature and every nuisance variable. Complete labs 02, 04, 05, and 06. A model score must always be accompanied by its partitioning rule and the population to which the score applies.
+
+> **Pause and predict** Imagine you are choosing the sensing action for a mobile robot. Pick one module outside your strongest discipline, name a decision that could go wrong without it, and identify the calculation or experiment that would expose the mistake.
+{: .learning-break}
 
 <a id="section-assessment-philosophy"></a>
 

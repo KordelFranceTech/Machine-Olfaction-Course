@@ -68,6 +68,10 @@ Do not use “electrochemical” as a synonym for every electrical gas sensor. M
 
 Reference mass spectra are useful supporting evidence, but a library match is not automatically definitive identification. Sample separation, ionization method, competing candidates, and authentic standards still matter. NIST maintains a mass spectral reference resource that illustrates how chemical identification depends on curated reference data. [NIST Standard Reference Database 1A](https://www.nist.gov/srd/nist-standard-reference-database-1a)
 
+[![Conceptual laboratory robot arm handling a closed unlabelled vial among glassware in a carefully lit workspace.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+
+*Conceptual artwork · An imagined laboratory robot invites a question about evidence rather than speed alone. Repeating one preparation can characterize repeatability; evaluating independent preparations and devices asks whether the result transfers. No experimental capability is demonstrated by the artwork.*
+
 <a id="section-what-recent-primary-studies-add"></a>
 
 ## What recent primary studies add
@@ -86,6 +90,9 @@ Read each entry with two questions: what was actually measured, and what remains
 Primary reading links: [Wang et al., 2024](https://doi.org/10.1038/s41928-023-01107-7) and [author correction](https://doi.org/10.1038/s41928-024-01246-5); [de March et al., 2024](https://pubmed.ncbi.nlm.nih.gov/39478229/); [Yin et al., 2024](https://pubmed.ncbi.nlm.nih.gov/39333101/); [Lee et al., 2025](https://doi.org/10.1038/s41467-025-64602-9); [Liu et al., 2026](https://pubmed.ncbi.nlm.nih.gov/41611736/); [Wang et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42493497/).
 
 These directions suggest that useful progress often changes the measurement opportunity: more controlled excitation, more informative responses, more stable interfaces, or better integration. None removes the need for representative samples and independent validation.
+
+> **Notice this** Persistence can retain an event or create carryover. For a robot moving between sampling locations, a long recovery tail can mix an earlier encounter into the next record; decide whether the task needs memory or independent sequential measurements.
+{: .learning-break}
 
 <a id="section-an-evidence-ladder-for-engineering-decisions"></a>
 
@@ -125,6 +132,10 @@ The improved low-concentration precision may be useful for slow environmental mo
 
 A hypothetical paper records 10,000 traces from two sensor chips. Another records 500 traces from 50 independently manufactured chips. The first may characterize temporal repeatability in detail; the second may provide stronger evidence about manufacturing variation. Neither sample count alone determines quality. Ask how many independent units support each conclusion and how uncertainty was estimated.
 
+[![Conceptual unlabelled laboratory glassware in a quiet dark scene, suggesting the deliberate preparation of comparison experiments.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+
+*Conceptual artwork · Progress becomes clearer when alternatives can be tested. A discriminating experiment changes one explanation independently of its competitors.*
+
 <a id="section-mechanistic-tests-that-make-a-research-program-stronger"></a>
 
 ## Mechanistic tests that make a research program stronger
@@ -144,6 +155,9 @@ A tractable project starts with a bottleneck you can measure. Examples include a
 For each candidate, complete this sentence: “Under condition X, method Y should improve quantity Z relative to baseline B; experiment E would show that it does not.” The falsifying test is as important as the hoped-for improvement. A project that cannot fail has not yet been specified as research.
 
 See [independent adjacent projects](../derivative-projects.md) for scoped options and [responsible innovation](../responsible-innovation.md) for the boundaries on translating public science into a new design. Technical differences between architectures do not establish legal clearance; document independent design reasoning and seek appropriate review when moving beyond education.
+
+> **Pause and predict** Choose one attractive result and write a test that could overturn your preferred explanation. What must remain controlled so that a disappointing outcome would teach you something specific?
+{: .learning-break}
 
 <a id="section-a-paper-reading-worksheet"></a>
 

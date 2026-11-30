@@ -74,6 +74,10 @@ The scientific modules supply a toolbox: transport models can test a sampling as
 
 The twelve decisions below are a menu for a design dossier. Mark each applicable, optional, or out of scope. A dummy-cell instrument need not add gas handling; a transport simulator need not fabricate electrodes; a literature audit need not become a portable instrument.
 
+[![A wheeled robot in a pipe-lined service corridor suggests an industrial inspection task.](assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-inspection.png)
+
+*Conceptual artwork · Derive the measurement from the decision. For a hypothetical inspection robot, specify what observation would justify pausing, sampling again, or reporting an invalid reading. The artwork supplies a use-case prompt, not evidence of a working sensor.*
+
 <a id="section-twelve-design-questions"></a>
 
 ## Twelve design questions
@@ -104,6 +108,9 @@ Use Module 03 and Lab 01 to estimate delivered amount, equilibrium uptake, and t
 
 Your artifact is a transport budget. State which stage likely controls response and recovery. If no stage is known to dominate, design a perturbation study: vary flow, thickness, or electrode scale independently and compare the predicted scaling. Do not vary several coupled quantities and attribute the result to only one.
 
+> **Pause and predict** Imagine a robot changes its sampling flow while the sensing medium stays unchanged. Which part of the transport budget should change, and which should not? Predict the effect before interpreting a faster response as evidence that the surrounding concentration changed.
+{: .learning-break}
+
 <a id="section-4-choose-the-electrical-experiment"></a>
 
 ### 4. Choose the electrical experiment
@@ -128,6 +135,10 @@ Use Module 09 to evaluate a published storage study or a synthetic loss model wh
 
 Your artifact is an evidence table with conditions, holding times, recovery, blanks, uncertainty, and remaining questions. Explain what extra evidence would be needed before using the result in a different sampling procedure.
 
+[![Condensation beads on a glass surface, with sharply focused droplets and soft reflected light.](assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/water-and-surfaces.png)
+
+*Conceptual artwork · The sample has a history before the electronics see it. Surface contact, water, and waiting time belong in the measurement model when they can change the arriving sample.*
+
 <a id="section-7-design-the-measurement-electronics"></a>
 
 ### 7. Design the measurement electronics
@@ -151,6 +162,9 @@ Your artifact is a channel-role table: primary target information, replication, 
 Use Modules 11, 14, and 15 to define calibration levels, groups, environmental coverage, and independent validation. Fit preprocessing within training groups. Reserve entire devices, days, batches, or sites when those define the intended generalization challenge.
 
 Your artifact is a partition diagram and calibration lifecycle. Include unknown mixtures and invalid samples. Decide how drift is detected and how a replaced module obtains an appropriate calibration. A model update must have a version and an independent acceptance evaluation.
+
+> **Why it matters** An extra channel and an extra independent observation are different things. Give each channel a specific role, then test whether its contribution survives shared environmental disturbances and an independent evaluation.
+{: .learning-break}
 
 <a id="section-10-evaluate-practical-constraints"></a>
 

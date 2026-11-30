@@ -29,6 +29,10 @@ These labs build the habit of predicting a response, calculating it independentl
 | [07. Plume timing](07-plume-and-timing.md) | Is a measured delay caused by transport or sensing? | Timing model with ambiguity analysis | 16 |
 | [08. Capstone studio](08-capstone-studio.md) | Can the complete design be defended? | Requirements, architecture, evidence, tests, and limitations | Complete course |
 
+[![A generic bench robot arm handles a closed unlabelled vial beside plain laboratory glassware.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+
+*Conceptual artwork · Automation still needs checks. Whether a step is performed by a person or a robot, the experiment needs known inputs, recorded conditions, and a reproducible comparison; this is an imagined laboratory scene.*
+
 <a id="section-standard-lab-report"></a>
 
 ## Standard lab report

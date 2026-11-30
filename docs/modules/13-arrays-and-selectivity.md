@@ -71,6 +71,10 @@ epsilon: random measurement error
 
 The function can be nonlinear and history-dependent. A learning algorithm does not remove these dependencies; it approximates some of them over its training domain. A response pattern can change because the analyte changes, because the device changes, or because the same analyte arrives under different conditions.
 
+[![Conceptual coffee, citrus, and herb still life suggesting a chemical scene with multiple simultaneous contributions.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+
+*Conceptual artwork · One environment can produce several overlapping responses. The engineering question is whether those responses contain enough distinct information to separate the quantities of interest.*
+
 <a id="section-a-local-linear-model-and-its-limits"></a>
 
 ## A local linear model and its limits
@@ -107,6 +111,9 @@ c_B = (-0.5*6.5 + 2*3.5)/3.75 = 1 ppm
 The result is an estimate conditional on the response model. A negative estimate in another sample would not imply a negative physical concentration. It could indicate noise, an incorrect baseline, model mismatch, or an unmodeled interferent. Nonnegative least squares imposes a physical constraint but does not prove that the assumed analytes are the correct ones.
 
 Now replace the second row with `[4, 1]`. It becomes exactly twice the first row. The determinant is zero; infinitely many mixtures yield the same measurements. Collecting more repeated samples can reduce noise but cannot recover the missing chemical dimension.
+
+> **Pause and predict** If every new channel is an exact scaled copy of the first, what happens to the set of mixtures consistent with the measurements? More readings can improve precision without supplying a missing chemical dimension.
+{: .learning-break}
 
 <a id="section-conditioning-the-distance-between-possible-explanations"></a>
 
@@ -151,6 +158,9 @@ Four channels with `sigma = 1` response unit and independent noise have a mean s
 
 Shared airflow fluctuations, electrolyte changes, reference-electrode movement, and common electronics can create correlated errors. Estimating correlation from repeated measurements of one stable sample captures only the errors present in that experiment. It may miss correlations that appear across days or during environmental excursions.
 
+> **Did you know?** A robot entering more humid air could see several channels change together. That agreement can reflect a shared environmental effect, so channel diversity and independent nuisance observations matter as much as channel count.
+{: .learning-break}
+
 <a id="section-majority-decisions-require-an-error-model"></a>
 
 ## Majority decisions require an error model
@@ -164,6 +174,10 @@ P(majority error) = 3*p^2*(1-p) + p^3
 At `p = 0.10`, the result is 0.028. This attractive improvement depends on independence and on using comparable decision problems. Suppose a shared interference event occurs with probability 0.05 and makes all channels wrong. Outside that event, each channel has independent error probability 0.10. Majority error becomes `0.05 + 0.95*0.028 = 0.0766`. Repetition cannot vote away the common cause.
 
 Voting also discards confidence and concentration information. A weak, noisy channel counts as much as a stable one in an unweighted vote. A continuous multivariate model may preserve more information, but it needs its own validated uncertainty and rejection behavior. Avoid multiplying channel probabilities unless their conditional dependence has been justified.
+
+[![Conceptual unbranded quadruped robot in woodland, surrounded by artistic teal and amber wisps representing an unseen chemical environment.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+
+*Conceptual artwork · An imagined field robot places the array question in a changing environment. The wisps are artistic, and no chemical capability is demonstrated: a proposed array must distinguish target changes from shared humidity, background, and instrument effects.*
 
 <a id="section-design-the-experiment-before-selecting-the-channels"></a>
 
@@ -190,6 +204,9 @@ Light-activated conductive framework arrays are another route to generating diff
 ## Design decision carried forward
 
 **Choice:** allocate channels among redundancy, diversity, and environmental controls. **Criteria:** response-matrix conditioning, correlated error, calibration effort, and tolerance of failed channels. **Evidence:** synthetic mixture inversion, covariance analysis, and a proposed independent interference challenge. **Artifact:** an array-selection table with each channel's role, expected information, shared failure causes, and replacement/calibration implications. Add it to the [design studio](../design-studio.md).
+
+> **Why it matters** A useful channel earns its place by adding information, precision, or a fault check under the intended conditions. Explain that role before counting the number of elements in the array.
+{: .learning-break}
 
 <a id="section-problems-and-worked-answers"></a>
 
