@@ -53,7 +53,7 @@ This curriculum develops those connections at university engineering level. Its 
 **Read the visual:** where would you place a control that tests whether humidity explains a response?
 
 ```text
-Electrochemical sensing and machine olfaction
+Machine olfaction and molecular sensing
 |
 +-- Molecular foundations
 |   +-- Concentration, chemical identity, and measurement
