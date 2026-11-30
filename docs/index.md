@@ -10,9 +10,9 @@ title: 'Machine Olfaction & Molecular Sensing Course'
 
 <!-- course-navigation:end -->
 
-# Electrochemical sensing and machine olfaction
+# Machine Olfaction & Molecular Sensing
 
-**Learn how molecules become measurements, and how measurements become useful decisions.**
+**Learn how molecules become measurements, and how measurements become useful decisions for robots.**
 
 [![Conceptual artwork of teal and amber molecular motifs approaching a liquid interface, where a luminous ripple becomes an abstract electrical signal.](assets/figures/molecules-to-signal-hero.png)](assets/figures/molecules-to-signal-hero.png)
 
