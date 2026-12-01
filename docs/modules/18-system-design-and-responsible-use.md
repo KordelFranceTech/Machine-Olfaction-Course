@@ -60,7 +60,7 @@ Write requirements so that another team can determine whether they were met. “
 
 NASA's systems-engineering handbook provides an official framework for connecting requirements, design, verification, and validation. Adapt the discipline to the scale of a student project rather than copying aerospace process overhead. [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/)
 
-[![Conceptual wheeled inspection robot in an industrial corridor, shown without exposed internal components or a sensing payload.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+[![Conceptual four-legged inspection robot on a metal maintenance bridge beside large unlabelled cylindrical structures at night.](../assets/editorial/unique/u054-modules-18-system-design-and-responsible-use.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u054-modules-18-system-design-and-responsible-use.png)
 
 *Conceptual artwork · An imagined inspection robot provides a setting for a testable requirement, not evidence of detection performance. Define the observation, the valid operating conditions, and the action a supported result could inform before selecting a sensing system.*
 
@@ -144,7 +144,7 @@ Thresholds require a defined decision problem. Consider false positives, false n
 
 For learned components, NIST's AI Risk Management Framework offers a voluntary structure for organizing risks and evidence throughout the lifecycle. It supports disciplined assessment; it does not certify a sensor's accuracy or suitability. [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)
 
-[![Conceptual arrangement of unlabelled laboratory glassware, lit to emphasize the care involved in preparing repeatable measurements.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+[![A small conceptual rover faces a tabletop bridge of wooden blocks with a visible gap at the far end.](../assets/editorial/unique/u011-modules-18-system-design-and-responsible-use.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u011-modules-18-system-design-and-responsible-use.png)
 
 *Conceptual artwork · The complete chain needs evidence. A successful isolated check becomes more useful when the interfaces and failure conditions are also examined.*
 

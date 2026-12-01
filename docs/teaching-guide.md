@@ -58,7 +58,7 @@ For a 90-minute meeting:
 
 Shorter meetings can split the calculation and design discussion. Avoid using all available time to introduce more equations; students need to decide when an equation is appropriate.
 
-[![An imagined laboratory robot arm handles a closed vial in a softly lit bench scene.](assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-lab-assistant.png)
+[![A conceptual desktop robot sorts a wooden sphere, cube, and triangular prism into separate trays.](assets/editorial/unique/u064-docs-teaching-guide.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u064-docs-teaching-guide.png)
 
 *Conceptual artwork · Ask what automation would repeat—and what it would fail to notice. Use the demonstrations below to separate a repeatable procedure from a justified interpretation; the image is an imagined setting, not a validated workflow.*
 
@@ -119,7 +119,7 @@ The derivative proposal should begin with a useful result and two possible archi
 
 The [responsible-innovation guide](responsible-innovation.md) is a documentation workflow. Students are not expected to provide a legal opinion. Their responsibility is to preserve provenance, exclude confidential information, and accurately state the scope of any review.
 
-[![A macro view of a moth and its antenna, bringing natural sensory structures into focus.](assets/editorial/natural-sensing.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/natural-sensing.png)
+[![Conceptual close-up of a dog's nose approaching a dew-covered fern, inviting observation of natural chemical sensing.](assets/editorial/unique/u040-docs-teaching-guide.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u040-docs-teaching-guide.png)
 
 *Conceptual artwork · An accessible entry point can lead to a rigorous question. Invite students to describe what they notice, then separate biological inspiration from the engineering evidence still required.*
 

@@ -54,7 +54,7 @@ Then compare at least two approaches using physical principles. For example, a s
 
 The [design studio](design-studio.md) provides the technical decision process. This page adds the provenance and review record that should travel with it.
 
-[![A notebook, pencil, and magnifying lens arranged for keeping a careful observation record.](assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/evidence-workbench.png)
+[![Two blank records with different paperweights suggest keeping design provenance separate from performance evidence.](assets/editorial/unique/u021-docs-responsible-innovation.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u021-docs-responsible-innovation.png)
 
 *Conceptual artwork · An inspectable record makes an engineering contribution easier to understand. Keep the origin of an idea separate from the evidence that its implementation works.*
 
@@ -122,7 +122,7 @@ For a publication package, verify the content actually being released: remove co
 
 For a commercial proposal, add manufacturing and supplier information, intended jurisdictions, proposed distribution, and application-specific requirements. Component purchasing and software licensing remain part of the record. Neither a technically distinct architecture nor a favorable laboratory result replaces this review.
 
-[![Plain laboratory glassware presented without labels, brands, or specialized apparatus.](assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/careful-measurement.png)
+[![An unmarked caliper touches a plain ceramic cylinder during a conceptual dimensional check.](assets/editorial/unique/u014-docs-responsible-innovation.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u014-docs-responsible-innovation.png)
 
 *Conceptual artwork · A bounded demonstration can be documented clearly. The example below records public inputs, original work, and the evidence needed to interpret its result.*
 

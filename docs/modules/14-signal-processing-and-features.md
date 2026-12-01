@@ -104,9 +104,9 @@ q = 0.200
 
 The relative response has about 11.7% relative standard uncertainty. Treating the baseline as exact would underestimate uncertainty. If `x` and `b` share errors, add the covariance term `2*(dq/dx)*(dq/db)*Cov(x,b)`; its sign and magnitude matter.
 
-[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+[![Conceptual four-legged robot crossing a glass-roofed walkway, with an amber wisp lingering behind and teal reflections on the floor.](../assets/editorial/unique/u069-modules-14-signal-processing-and-features.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u069-modules-14-signal-processing-and-features.png)
 
-*Conceptual artwork · An imagined rover makes response history a spatial question: which past exposure contributed to the current reading? The surrounding glow and wisps invite questions about sampling choices; they are not a computed trajectory or a demonstrated localization result.*
+*Conceptual artwork · An imagined walking robot makes response history a spatial question: which past exposure contributed to the current reading? The surrounding glow and wisps invite questions about sampling choices; they are not a computed trajectory or a demonstrated localization result.*
 
 <a id="section-first-order-dynamics-useful-model-limited-interpretation"></a>
 
@@ -181,7 +181,7 @@ Choose features before looking at the final test labels. If a feature is selecte
 
 A public chemical-sensor dataset can contain extracted features rather than raw time series. The published UCI concentration extension describes a 128-feature representation formed from 16 channels. A benchmark using those features evaluates decisions after the original extraction process; it cannot independently validate a new raw-signal filter. [UCI, concentration-annotated drift dataset](https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations)
 
-[![Abstract conceptual particles and luminous motion trails against a dark field, representing processes at different time scales.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+[![Sharp water ripples overlap with broad, blurred amber and teal reflections.](../assets/editorial/unique/u037-modules-14-signal-processing-and-features.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u037-modules-14-signal-processing-and-features.png)
 
 *Conceptual artwork · Different processes can overlap in one response. Selecting a feature is a hypothesis about which part of that response carries useful information.*
 

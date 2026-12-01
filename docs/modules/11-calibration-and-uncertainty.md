@@ -70,7 +70,7 @@ The slope `s` is analytical sensitivity in this model. It is not diagnostic sens
 
 The [NIST/SEMATECH calibration-model guidance](https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc365.htm) emphasizes model assessment from calibration data. A high coefficient of determination does not by itself show that residuals are small enough, unbiased, or appropriate for the intended range.
 
-[![Conceptual laboratory robot arm holding a closed unlabelled vial among ordinary glassware on a dark bench.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+[![Two separated conceptual robotic grippers hold closed ampoules at independent bench positions.](../assets/editorial/unique/u061-modules-11-calibration-and-uncertainty.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u061-modules-11-calibration-and-uncertainty.png)
 
 *Conceptual artwork · An imagined laboratory assistant introduces the distinction between repeated handling and independent reference preparation. The artwork demonstrates no assay or sensing capability; calibration still requires known inputs, deliberate variation, and uncertainty.*
 
@@ -178,7 +178,7 @@ Repeated decisions also matter. If independent blank decisions each have false-p
 
 Real continuous signals are often correlated, so this independent calculation is not a field prediction. It does show why per-window error rates and per-hour alarm rates answer different questions. Validate the actual temporal decision logic, including persistence rules and hysteresis.
 
-[![Conceptual still life of coffee, citrus, and herbs, representing ordinary sources within a complex chemical environment.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+[![Tomatoes, basil, soil, and flowering plants share a dim greenhouse environment.](../assets/editorial/unique/u003-modules-11-calibration-and-uncertainty.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u003-modules-11-calibration-and-uncertainty.png)
 
 *Conceptual artwork · Real samples bring backgrounds and mixtures. A pure-target calibration is a starting point for testing interference, rather than evidence about every possible environment.*
 

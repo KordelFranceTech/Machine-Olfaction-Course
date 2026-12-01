@@ -69,7 +69,7 @@ molecules in air
 
 Mammalian odorant receptors are G protein-coupled receptors. Insect receptor families include different architectures; do not describe every biological olfactory receptor as a mammalian-style GPCR. A biohybrid device must identify which biological component it uses and how recognition reaches an electrical output. [Sato et al., 2008](https://www.nature.com/articles/nature06850)
 
-[![Conceptual quadruped robot standing in woodland among imagined colored airborne wisps, with no exposed sensing hardware.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+[![Conceptual two-legged robot with an enclosed oval body paused beside a fern thicket, lit by teal foliage and amber rim light.](../assets/editorial/unique/u045-modules-16-olfaction-and-active-sampling.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u045-modules-16-olfaction-and-active-sampling.png)
 
 *Conceptual artwork · This imagined field robot is not a validated olfactory platform. Biological sensing motivates questions about movement, access, and timing; translating those ideas into a robot still requires an independently tested measurement model.*
 
@@ -133,7 +133,7 @@ y_i(t) = integral from s=0 to infinity of
 
 The response kernel `h_i` represents the combined sampling and sensing process when a linear approximation is reasonable. Motion, spatial averaging, nonlinear chemistry, and saturation may require a richer model. Even this simple expression shows why a delayed reading belongs to a past exposure history, not necessarily the sensor's current location.
 
-[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](../assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-navigation.png)
+[![Conceptual guarded quadrotor hovering in a courtyard with three archways and artistic colored wisps suggesting alternative observations.](../assets/editorial/unique/u070-modules-16-olfaction-and-active-sampling.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u070-modules-16-olfaction-and-active-sampling.png)
 
 *Conceptual artwork · Where to move and when to sample can change the information available. The glow and wisps are visual metaphors, not an optimized path, a concentration field, or a demonstrated source-finding capability.*
 

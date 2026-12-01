@@ -64,7 +64,7 @@ Bulk gas
 
 Each arrow can impose delay or loss. The pathway also works in reverse during recovery. A material that strongly accumulates a compound can improve the amount present near the electrode but can retain it long after the external concentration falls. Sensitivity and recovery time can therefore compete.
 
-[![A generic quadruped robot in woodland with artistic teal and amber wisps suggesting an invisible chemical environment.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+[![Conceptual tracked robot in a coastal stone passage as artistic teal and amber ribbons bend around wet rock toward the sea.](../assets/editorial/unique/u043-modules-03-transport-and-partitioning.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u043-modules-03-transport-and-partitioning.png)
 
 *Conceptual robotics artwork · For a moving robot, the sample reaching the instrument has a transport history. The illuminated wisps are artistic cues, not measured gas trajectories or a demonstrated search capability.*
 
@@ -207,7 +207,7 @@ The liquid concentration is about five times the gas concentration on the same m
 
 At low concentration, this linear relation can be useful. At higher loading, chemical reaction, association, saturation, or nonideal behavior may invalidate it. If the material changes composition as it absorbs water, the partition coefficient itself can change during an experiment.
 
-[![Luminous particles distributed across an abstract dark field.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+[![An illuminated liquid boundary separates sparse amber flecks above from richer teal light below.](../assets/editorial/unique/u034-modules-03-transport-and-partitioning.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u034-modules-03-transport-and-partitioning.png)
 
 *Conceptual artwork · Equilibrium partitioning describes where molecules can accumulate. Transport describes how quickly that distribution is approached; these are different design questions.*
 

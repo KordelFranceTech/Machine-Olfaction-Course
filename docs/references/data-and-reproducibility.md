@@ -53,7 +53,7 @@ Record the generator, parameters, random seed when applicable, and whether test 
 
 A simulated classifier can obtain 100% accuracy and still be a poor scientific demonstration if the labels were encoded directly into an input field. The lab report should describe what information was available at decision time.
 
-[![A generic wheeled robot in an industrial service corridor suggests a source of repeated inspection records.](../assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-inspection.png)
+[![Conceptual inspection cart in an industrial hall beyond a warmly lit desk with a blank notebook and pencil.](../assets/editorial/unique/u055-references-data-and-reproducibility.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u055-references-data-and-reproducibility.png)
 
 *Conceptual artwork · A robot’s reading needs a record too: acquisition time, device identity, units, quality, and calibration version. This imagined inspection scene motivates traceable data without asserting any sensing performance.*
 

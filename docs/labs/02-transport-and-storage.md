@@ -48,7 +48,7 @@ a = Q/V
 
 This model deliberately omits spatial gradients, saturating adsorption, back-desorption, and nonlinear sensing. It is a useful starting point whose limitations are part of the assignment.
 
-[![Tea color spreading through water, used as an artistic metaphor for transport and time.](../assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/time-and-memory.png)
+[![Amber color descends from a tea bag into clearer water inside a plain glass.](../assets/editorial/unique/u074-labs-02-transport-and-storage.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u074-labs-02-transport-and-storage.png)
 
 *Conceptual artwork · A changing trace can reflect several simultaneous processes. The calculation separates approach speed from the amount ultimately delivered.*
 
@@ -83,9 +83,9 @@ For loss rates 0, 0.05, and 0.25 per second, recovery is respectively 1, 0.8333,
 
 ## Tasks
 
-[![A retention curve crosses a 95 percent criterion; a second panel shows how contamination can partly hide loss of the original analyte.](../assets/figures/f09-storage-background.svg)](../assets/figures/f09-storage-background.svg)
+[![Three loading curves reach different plateaus despite faster approach under greater loss; a separate sealed-storage example shows original target declining while a deliberately compensating background keeps the apparent total unchanged.](../assets/figures/unique/u024-labs-02-transport-and-storage.svg)](../assets/figures/unique/u024-labs-02-transport-and-storage.svg)
 
-*Original Module 09 model illustration. Its parameters illustrate the mechanism; use the values in this lab for your numerical answers. Open the image for a larger view.*
+*Original Lab 02 model figure. Loading uses V = 20 mL, Q = 5 mL/s, and the three stated loss rates. Storage uses k = 0.002/s; the compensating background is an invented counterexample, not a prediction that contamination exactly cancels loss. Open the image for a larger view.*
 
 **Read the visual:** Can a stable total response establish that the original sample composition was preserved?
 

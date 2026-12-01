@@ -45,9 +45,9 @@ The invented scenario uses a generic species at 2 ppm by mole, 100 kPa, and 298.
 
 ## Model
 
-[![Amount fraction becomes partial pressure, amount concentration, and molecule count only after pressure, temperature, and volume are specified.](../assets/figures/f01-amount-to-molecules.svg)](../assets/figures/f01-amount-to-molecules.svg)
+[![A 50 mL gas delivery contains 4.034 nanomoles of target in the lab model; hypothetical mean currents decrease from about 12.974 to 0.130 microamperes as conversion falls from 100 to 1 percent.](../assets/figures/unique/u022-labs-01-units-and-measurement.svg)](../assets/figures/unique/u022-labs-01-units-and-measurement.svg)
 
-*This original Module 01 illustration assumes an ideal gas at 298.15 K and 101325 Pa. Its 1 litre example is a unit-conversion reference, not a measured sample. Open the image for a larger view.*
+*Original Lab 01 calculation using 2 ppm, 100 kPa, 298.15 K, and 100 mL/min for 30 s. The current bars assume the stated capture fraction and one electron per captured target; they are supply-based teaching bounds, not measured sensitivity. Open the image for a larger view.*
 
 **Read the visual:** Which arrow changes if the pressure changes while amount fraction stays fixed?
 
@@ -91,7 +91,7 @@ assert 1.2e-5 < charge/duration_s < 1.4e-5
 
 Expected scale: roughly 4 nanomoles delivered, 2.4 quadrillion molecules, and 13 microamperes of mean current under the deliberately extreme complete-conversion assumption. A real measured current may be much smaller, larger because of background reactions, or unrelated to this direct-conversion model. Never treat the upper bound as a sensitivity specification.
 
-[![Familiar coffee and citrus aroma sources in an atmospheric still life.](../assets/editorial/aroma-origins.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/aroma-origins.png)
+[![A roasted coffee bean and coarse grounds rest on a dark spoon, with soft steam in the background.](../assets/editorial/unique/u002-labs-01-units-and-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u002-labs-01-units-and-measurement.png)
 
 *Conceptual artwork · A recognizable source does not tell us how many molecules reach the inlet. Use the mass balance before interpreting the electrical output.*
 

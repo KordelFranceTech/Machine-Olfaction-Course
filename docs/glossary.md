@@ -39,7 +39,7 @@ These are teaching definitions. They describe how terms are used in this course;
 | Counter electrode | Electrode carrying the balancing current in a three-electrode measurement. Distinct from the reference electrode. |
 | Cross-sensitivity | Response to substances or conditions other than the intended target. It can be a liability for a single channel and useful diversity in an array. |
 
-[![Water droplets reveal a boundary between a gas and a solid surface.](assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/water-and-surfaces.png)
+[![A large water bead rests at the edge of a dark leaf, revealing a curved liquid boundary.](assets/editorial/unique/u078-docs-glossary.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u078-docs-glossary.png)
 
 *Conceptual artwork · A boundary can be part of the measurement. As you read the next terms, distinguish movement through a phase from accumulation at its surface.*
 
@@ -69,7 +69,7 @@ These are teaching definitions. They describe how terms are used in this course;
 | Limit of detection | A procedure-specific detection threshold defined with a statistical convention. It differs from a single visually noticeable response. |
 | Limit of quantification | A level at which a method meets defined quantitative performance criteria. A universal fixed multiplier is inadequate without context. |
 
-[![Abstract luminous particles moving through a dark field, used as a conceptual molecular illustration.](assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/molecular-motion.png)
+[![Translucent orbs at different depths catch teal and amber reflections in an abstract conceptual scene.](assets/editorial/unique/u032-docs-glossary.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u032-docs-glossary.png)
 
 *Conceptual artwork · A molecular event, an electrical response, and a reported quantity are different descriptions. Precise vocabulary keeps the connections between them explicit.*
 

@@ -55,7 +55,7 @@ Connect molecular interactions to observables while testing competing explanatio
 
 **Practice:** [Lab 03: impedance](../labs/03-impedance-and-identifiability.md). **Reading:** [Foundations bibliography](../references/fundamentals.md).
 
-[![A four-legged field robot stands in woodland with conceptual chemical wisps in the surrounding air.](../assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-field-explorer.png)
+[![Conceptual small wheeled cart among long vineyard rows at twilight, with artistic colored wisps crossing the leafy aisle.](../assets/editorial/unique/u046-modules-index.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u046-modules-index.png)
 
 *Conceptual artwork · A moving platform adds a practical question: what sample actually reaches the measurement? Follow the next lessons through transport and sample integrity. The visible wisps are artistic, not measured gas trajectories.*
 

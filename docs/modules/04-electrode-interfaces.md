@@ -90,7 +90,7 @@ Delta Q = C Delta E
 
 The external circuit supplies charge even if no sustained analyte redox reaction occurs. Dividing this charge by `F` would give an electron-equivalent amount, but that does not mean the same amount of analyte has reacted. The interpretation of charge requires a reaction and a Faradaic-efficiency model.
 
-[![Light playing across water droplets and a glass surface.](../assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/water-and-surfaces.png)
+[![A thin water meniscus and small droplets follow the edge of polished dark stone.](../assets/editorial/unique/u079-modules-04-electrode-interfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u079-modules-04-electrode-interfaces.png)
 
 *Conceptual artwork · Interfaces deserve their own model. This ordinary wet surface is a visual analogy, not a representation of an electrode double layer.*
 
@@ -194,7 +194,7 @@ The expressions assume a common set of independent sites and equilibrium behavio
 
 For `K_A c_A = 1` and no B, `theta_A = 0.5`. With `K_B c_B = 8`, `theta_A = 0.1`. A single-analyte calibration can therefore overpredict the response in a mixture by a large factor. The appropriate test includes mixtures and realistic background conditions.
 
-[![A leaf, notebook, and lens suggesting several ways to inspect the same subject.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+[![A faceted crystal, a clear glass disk, and a dish holding a metal disk suggest complementary material observations.](../assets/editorial/unique/u018-modules-04-electrode-interfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u018-modules-04-electrode-interfaces.png)
 
 *Conceptual artwork · A current trace, a surface image, and a mixture experiment answer different questions. Combining evidence makes a mechanism more testable.*
 

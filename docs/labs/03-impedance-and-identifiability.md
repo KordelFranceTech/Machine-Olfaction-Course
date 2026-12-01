@@ -46,7 +46,7 @@ Z(f) = R_s + R_ct / (1 + j*2*pi*f*R_ct*C)
 
 The numerical choices `R_s=100 Ω`, `R_ct=10000 Ω`, and `C=1 µF` describe an educational electrical model. They are not a chemical device recipe. The model contains no diffusion element and cannot establish which species is present.
 
-[![A notebook and inspection lens representing a careful examination of evidence.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
+[![A sphere and a cylinder cast similar round shadows, suggesting that an observation may have more than one explanation.](../assets/editorial/unique/u017-labs-03-impedance-and-identifiability.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u017-labs-03-impedance-and-identifiability.png)
 
 *Conceptual artwork · The useful question is what the observation can distinguish. A precise numerical fit cannot recover a parameter the measured range barely senses.*
 
@@ -95,9 +95,9 @@ The peak frequency is approximately 15.9155 Hz. At that frequency the point is `
 
 ## Worked reasoning
 
-[![An ideal impedance semicircle has a peak at 1.59 Hz; a highlighted limited-frequency arc samples only part of the full response.](../assets/figures/f06-nyquist-bandwidth.svg)](../assets/figures/f06-nyquist-bandwidth.svg)
+[![Real and negative imaginary impedance components are plotted against frequency for the lab circuit; a second panel shows that doubling charge-transfer resistance causes little change in the shaded high-frequency band.](../assets/figures/unique/u023-labs-03-impedance-and-identifiability.svg)](../assets/figures/unique/u023-labs-03-impedance-and-identifiability.svg)
 
-*Original analytical circuit response shared with Module 06. Here Rs = 100 ohms, Rct = 10000 ohms, and C = 10 microfarads: the capacitance is ten times the lab's initial 1 microfarad value, so the arc peak occurs at one tenth of the initial peak frequency. Open the image for a larger view.*
+*Original analytical Lab 03 figure using Rs = 100 ohms, Rct = 10000 ohms, and C = 1 microfarad. The lower panel compares two ideal circuits and an illustrative 1 ohm uncertainty; the shaded interval is 1–10 kHz. These are model outputs, not experimental spectra. Open the image for a larger view.*
 
 **Read the visual:** Which features would become difficult to estimate if you retained only the highlighted frequency interval?
 

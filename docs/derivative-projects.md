@@ -98,7 +98,7 @@ For each project, first complete the requirements and verification stages in the
 
 **Dependencies and limits:** electronics supervision, Modules 02, 04, and 06, and access to an independent meter or oscilloscope. Begin with isolated, current-limited low-voltage equipment. Passing passive-network tests does not establish electrochemical-cell performance. **IP clearance:** unassessed; review the particular hardware, firmware, and software licenses before distributing a modified design.
 
-[![Amber tea spreading through clear water, with visible swirls and an uneven concentration field.](assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/time-and-memory.png)
+[![Two amber tea swirls form a marbled pattern inside a dark bowl of water.](assets/editorial/unique/u073-docs-derivative-projects.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u073-docs-derivative-projects.png)
 
 *Conceptual artwork · Liquid mixing is a visual metaphor for history and transport. The gas-path project below uses its own stated equations and parameters; the artwork supplies no gas-transport timescale.*
 
@@ -145,7 +145,7 @@ For each project, first complete the requirements and verification stages in the
 
 **Dependencies and limits:** Modules 01 and 03; approved teaching-laboratory conditions. Use existing institutional humidity references when quantitative accuracy is required. This project evaluates humidity transport and instrumentation; it does not establish VOC recovery, sterilization, or a clinical sampling process. **IP clearance:** unassessed; purchased-component use and any original fixture design require their own review before product release.
 
-[![Droplets on a cool glass surface reflecting teal and amber light.](assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/water-and-surfaces.png)
+[![Condensation on a greenhouse window partly obscures warm lights and a leafy silhouette beyond.](assets/editorial/unique/u076-docs-derivative-projects.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u076-docs-derivative-projects.png)
 
 *Conceptual artwork · Environmental context is part of the result. Humidity, temperature, placement, and response delay can change what a logger is able to report reliably.*
 
@@ -190,7 +190,7 @@ For each project, first complete the requirements and verification stages in the
 
 **Dependencies and limits:** classification and validation modules; no hazardous gas generation is necessary. Public features may not contain every variable needed to diagnose drift. An optional hardware extension must use approved benign conditions and its own labeled study. **IP clearance:** unassessed; satisfy dataset attribution and inspect code/module terms, then review any proposed commercial application separately.
 
-[![Unmarked laboratory vessels prepared for a controlled comparison on a dark bench.](assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/careful-measurement.png)
+[![An unmarked two-pan balance compares a clear glass cup with a polished cylindrical mass.](assets/editorial/unique/u006-docs-derivative-projects.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u006-docs-derivative-projects.png)
 
 *Conceptual artwork · Calibration connects a response to a quantity under stated conditions. A repeatable reading becomes more informative when checked against an independent standard.*
 
@@ -235,7 +235,7 @@ For each project, first complete the requirements and verification stages in the
 
 **Dependencies and limits:** careful reading and data modeling. Twenty curated records can be more useful than thousands of unverified extracted claims. This is an evidence-management tool, not a recommendation that one material is universally superior. **IP clearance:** unassessed; respect database and article licenses, and keep confidential laboratory information out of the public record.
 
-[![A small generic rover on dark textured ground, surrounded by teal wisps and a warm amber glow.](assets/editorial/robot-navigation.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-navigation.png)
+[![Conceptual six-wheel rover at three branching stone paths in a dark garden, with artistic amber and teal wisps over different branches.](assets/editorial/unique/u065-docs-derivative-projects.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u065-docs-derivative-projects.png)
 
 *Conceptual artwork · Where and when a robot samples can be part of the experiment. The next project compares policies under explicit observation and energy limits; the wisps and glow here are visual metaphors, not simulation outputs.*
 

@@ -45,7 +45,7 @@ The worked numerical examples in the lessons are original teaching examples with
 
 **S04 · United States Environmental Protection Agency. *Method TO-15A: Determination of Volatile Organic Compounds (VOCs) in Air Collected in Specially Prepared Canisters and Analyzed by Gas Chromatography–Mass Spectrometry (GC–MS)* (September 2019).** [Official method collection](https://www.epa.gov/amtic/compendium-methods-determination-toxic-organic-compounds-ambient-air); [official text record](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100YDPO.txt). **Use:** a mature example of linking sampling, container quality, calibration, and analytical control. **Limit:** it is a specified canister/GC–MS method, not a certification route for an unrelated electrochemical system. **Access basis:** official method listing and indexed method text. **Course connection:** modules 07–09.
 
-[![Beads of condensation on glass make an otherwise subtle environmental change visible.](../assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/water-and-surfaces.png)
+[![Condensation beads run down a plain glass pitcher toward a small pool on a dark tray.](../assets/editorial/unique/u081-references-systems-and-validation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u081-references-systems-and-validation.png)
 
 *Conceptual artwork · Water is part of the sample story. A conditioning study needs to account for what is removed, what remains, and how target recovery is checked.*
 
@@ -80,7 +80,7 @@ The worked numerical examples in the lessons are original teaching examples with
 
 **S12 · Analog Devices. “Transimpedance Amplifier Noise Considerations” (18 February 2015).** [Read the technical article](https://www.analog.com/en/resources/technical-articles/transimpedance-amplifier-noise-considerations.html). **Use:** relationships among amplifier noise, feedback resistance, capacitance, and bandwidth. **Limit:** examples address particular amplifiers; the course's numerical budget uses independently chosen teaching values. **Access basis:** official article text. **Course connection:** module 10.
 
-[![Unlabelled glass vessels arranged on a dark laboratory bench for comparison.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+[![A polished mass beside an unmarked mechanical scale evokes reference values and measurement uncertainty.](../assets/editorial/unique/u013-references-systems-and-validation.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u013-references-systems-and-validation.png)
 
 *Conceptual artwork · Instrument specifications become useful within a complete measurement model. The next readings connect indications, reference values, checks, and uncertainty.*
 

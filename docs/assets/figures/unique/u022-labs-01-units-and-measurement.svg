@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="432pt" viewBox="0 0 828 432" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Delivered amount and capture assumptions</title>
+<desc id="figure-description">A 50 mL gas delivery contains 4.034 nanomoles of target in the lab model; hypothetical mean currents decrease from about 12.974 to 0.130 microamperes as conversion falls from 100 to 1 percent.</desc>
+ <title>Delivered amount and capture assumptions</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Delivered amount and capture assumptions</dc:title>
+    <dc:description>A 50 mL gas delivery contains 4.034 nanomoles of target in the lab model; hypothetical mean currents decrease from about 12.974 to 0.130 microamperes as conversion falls from 100 to 1 percent.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 828 432 
+L 828 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.714421 128.587059 
+L 393.998156 128.587059 
+Q 398.105276 128.587059 398.105276 123.060203 
+L 398.105276 82.161467 
+Q 398.105276 76.634611 393.998156 76.634611 
+L 22.714421 76.634611 
+Q 18.6073 76.634611 18.6073 82.161467 
+L 18.6073 123.060203 
+Q 18.6073 128.587059 22.714421 128.587059 
+z
+" clip-path="url(#p727feebfca)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 22.714421 222.543615 
+L 393.998156 222.543615 
+Q 398.105276 222.543615 398.105276 217.016759 
+L 398.105276 170.591167 
+Q 398.105276 165.06431 393.998156 165.06431 
+L 22.714421 165.06431 
+Q 18.6073 165.06431 18.6073 170.591167 
+L 18.6073 217.016759 
+Q 18.6073 222.543615 22.714421 222.543615 
+z
+" clip-path="url(#p727feebfca)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 22.714421 330.317311 
+L 393.998156 330.317311 
+Q 398.105276 330.317311 398.105276 324.790455 
+L 398.105276 278.364863 
+Q 398.105276 272.838006 393.998156 272.838006 
+L 22.714421 272.838006 
+Q 18.6073 272.838006 18.6073 278.364863 
+L 18.6073 324.790455 
+Q 18.6073 330.317311 22.714421 330.317311 
+z
+" clip-path="url(#p727feebfca)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 208.356288 129.479371 
+Q 208.356288 146.823515 208.356288 162.155198 
+" clip-path="url(#p727feebfca)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 211.356288 156.155198 
+L 208.356288 162.155198 
+L 205.356288 156.155198 
+z
+" clip-path="url(#p727feebfca)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 208.356288 223.441156 
+Q 208.356288 247.692024 208.356288 269.930432 
+" clip-path="url(#p727feebfca)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 211.356288 263.930432 
+L 208.356288 269.930432 
+L 205.356288 263.930432 
+z
+" clip-path="url(#p727feebfca)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="208.356288" y="106.198023" transform="rotate(-0 208.356288 106.198023)">100 mL/min × 30 s = 50 mL delivered gas</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif" transform="translate(116.720507 190.112572)">2 ppm • 100 kPa • 298.15 K</text>
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif" transform="translate(114.777616 204.669728)">Target delivered: 4.034 nmol</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(107.707226 298.170221)">2.429 × 10¹⁵ molecules delivered</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(67.780038 311.607596)">Captured amount remains a separate question</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 149.594804 152.751398 
+L 267.117772 152.751398 
+L 267.117772 138.14546 
+L 149.594804 138.14546 
+z
+" style="fill: #0c1419"/>
+    </g>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="208.356288" y="148.483742" transform="rotate(-0 208.356288 148.483742)">ideal-gas conversion</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_8">
+     <path d="M 122.230585 247.813325 
+L 294.481991 247.813325 
+L 294.481991 233.207387 
+L 122.230585 233.207387 
+z
+" style="fill: #0c1419"/>
+    </g>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="208.356288" y="243.545668" transform="rotate(-0 208.356288 243.545668)">multiply by Avogadro constant</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_9">
+    <path d="M 482.73968 376.190218 
+L 824.99976 376.190218 
+L 824.99976 44.578845 
+L 482.73968 44.578845 
+z
+" style="fill: #0c1419"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 482.73968 376.190218 
+L 482.73968 44.578845 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m36fdcaa6cf" d="M 0 0 
+L 0 3.5 
+" style="stroke: #aebec7; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="482.73968" y="376.190218" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="482.73968" y="393.068186" transform="rotate(-0 482.73968 393.068186)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 533.072045 376.190218 
+L 533.072045 44.578845 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="533.072045" y="376.190218" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="533.072045" y="393.068186" transform="rotate(-0 533.072045 393.068186)">2.5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 583.404409 376.190218 
+L 583.404409 44.578845 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="583.404409" y="376.190218" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="583.404409" y="393.068186" transform="rotate(-0 583.404409 393.068186)">5.0</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 633.736774 376.190218 
+L 633.736774 44.578845 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="633.736774" y="376.190218" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="633.736774" y="393.068186" transform="rotate(-0 633.736774 393.068186)">7.5</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 684.069139 376.190218 
+L 684.069139 44.578845 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="684.069139" y="376.190218" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="684.069139" y="393.068186" transform="rotate(-0 684.069139 393.068186)">10.0</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 734.401503 376.190218 
+L 734.401503 44.578845 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="734.401503" y="376.190218" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="734.401503" y="393.068186" transform="rotate(-0 734.401503 393.068186)">12.5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 784.733868 376.190218 
+L 784.733868 44.578845 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="784.733868" y="376.190218" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="784.733868" y="393.068186" transform="rotate(-0 784.733868 393.068186)">15.0</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="653.86972" y="409.649749" transform="rotate(-0 653.86972 409.649749)">Hypothetical mean current (µA)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 482.73968 92.163008 
+L 824.99976 92.163008 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <defs>
+       <path id="m549911afc2" d="M 0 0 
+L -3.5 0 
+" style="stroke: #aebec7; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m549911afc2" x="482.73968" y="92.163008" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="475.73968" y="97.101992" transform="rotate(-0 475.73968 97.101992)">100%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 482.73968 210.384531 
+L 824.99976 210.384531 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m549911afc2" x="482.73968" y="210.384531" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="475.73968" y="215.323516" transform="rotate(-0 475.73968 215.323516)">10%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 482.73968 328.606054 
+L 824.99976 328.606054 
+" clip-path="url(#p224b835360)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m549911afc2" x="482.73968" y="328.606054" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="475.73968" y="333.545039" transform="rotate(-0 475.73968 333.545039)">1%</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="431.870305" y="210.384531" transform="rotate(-90 431.870305 210.384531)">Capture and one-electron conversion</text>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 482.73968 124.673927 
+L 743.942805 124.673927 
+L 743.942805 59.652089 
+L 482.73968 59.652089 
+z
+" clip-path="url(#p224b835360)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 482.73968 242.89545 
+L 508.859992 242.89545 
+L 508.859992 177.873612 
+L 482.73968 177.873612 
+z
+" clip-path="url(#p224b835360)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 482.73968 361.116973 
+L 485.351711 361.116973 
+L 485.351711 296.095136 
+L 482.73968 296.095136 
+z
+" clip-path="url(#p224b835360)" style="fill: #8dbdff"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 482.73968 376.190218 
+L 482.73968 44.578845 
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 824.99976 376.190218 
+L 824.99976 44.578845 
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 482.73968 376.190218 
+L 824.99976 376.190218 
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 482.73968 44.578845 
+L 824.99976 44.578845 
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="748.976042" y="95.474258" transform="rotate(-0 748.976042 95.474258)">12.974</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="513.893229" y="213.695781" transform="rotate(-0 513.893229 213.695781)">1.297</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="490.384948" y="331.917304" transform="rotate(-0 490.384948 331.917304)">0.130</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 700 16px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="653.86972" y="38.578845" transform="rotate(-0 653.86972 38.578845)">Supply is not sensitivity</text>
+   </g>
+  </g>
+  <g id="text_22">
+   <text style="fill: #e5edf0; font: 18px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="414" y="16.677427" transform="rotate(-0 414 16.677427)">Delivered molecules do not guarantee collected charge</text>
+  </g>
+  <g id="text_23">
+   <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="414" y="426.712104" transform="rotate(-0 414 426.712104)">Invented ideal-gas exercise; all currents require the stated conversion assumptions.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p727feebfca">
+   <rect x="3.00024" y="44.578845" width="410.712096" height="331.611373"/>
+  </clipPath>
+  <clipPath id="p224b835360">
+   <rect x="482.73968" y="44.578845" width="342.26008" height="331.611373"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -42,7 +42,7 @@ Develop a useful contribution to machine olfaction that another engineering team
 
 Choose one of two routes. Both require an independent rationale based on public science and a clearly defined scope. See [responsible innovation](../responsible-innovation.md) before choosing an implementation and [derivative project options](../derivative-projects.md) for additional ideas.
 
-[![Conceptual bench robot arm holding a closed unlabelled vial beside plain laboratory glassware, with no visible sensor internals.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+[![A conceptual mobile laboratory cart carries closed jars and a solid block toward a workbench.](../assets/editorial/unique/u058-labs-08-capstone-studio.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u058-labs-08-capstone-studio.png)
 
 *Conceptual artwork · An imagined laboratory robot opens a capstone question: which handling action, timing record, or quality check would improve a defined measurement? The artwork is not a validated platform; choose a documented starting point and test your own contribution.*
 
@@ -80,9 +80,9 @@ Technical differences and independent implementation do not establish legal clea
 
 ## Milestones and decision gates
 
-[![A requirements table connects timing, uncertainty, and runtime questions to illustrative budgets and corresponding evidence.](../assets/figures/f18-requirement-evidence.svg)](../assets/figures/f18-requirement-evidence.svg)
+[![Six dossier stages move from defining a need to modeling, prediction, comparison, revision, and defense, while separate blank fields distinguish predicted values, measured values, uncertainty, and decisions.](../assets/figures/unique/u029-labs-08-capstone-studio.svg)](../assets/figures/unique/u029-labs-08-capstone-studio.svg)
 
-*Original Module 18 conceptual planning aid with invented budgets. The values are examples, not required design specifications. Open the image for a larger view.*
+*Original capstone planning map. The question marks are fields students must fill with appropriate evidence; a prediction does not automatically become a measured value. This is a dossier workflow, not a device architecture. Open the image for a larger view.*
 
 **Read the visual:** Which number in your dossier still lacks a measurement that could test it?
 
@@ -122,7 +122,7 @@ Fault detection must use observables the proposed instrument actually has. A sim
 
 Use separate columns for predicted value, measured value, uncertainty, and pass/fail. Never fill a measurement column with a simulated number. If a target cannot yet be tested, specify the required equipment, reference, sample population, and confounders without claiming completion.
 
-[![Conceptual laboratory still life of unlabelled glassware, representing deliberate comparison and careful preparation.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+[![A Newton’s cradle with one end ball raised offers a visual metaphor for effects passing through coupled stages.](../assets/editorial/unique/u007-labs-08-capstone-studio.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u007-labs-08-capstone-studio.png)
 
 *Conceptual artwork · Integration makes small effects accumulate. Track what each stage changes and which observation could reveal an error in the combined prediction.*
 

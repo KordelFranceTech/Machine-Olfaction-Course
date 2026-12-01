@@ -14,9 +14,9 @@ title: 'Machine Olfaction & Molecular Sensing Course'
 
 **Learn how molecules become measurements, and how measurements become useful decisions for robots.**
 
-[![Conceptual artwork of teal and amber molecular motifs approaching a liquid interface, where a luminous ripple becomes an abstract electrical signal.](assets/figures/molecules-to-signal-hero.png)](assets/figures/molecules-to-signal-hero.png)
+[![A ripple across an electrolyte becomes an abstract electrical signal.](assets/figures/molecules-to-signal-hero.png)](assets/figures/molecules-to-signal-hero.png)
 
-*From an invisible chemical world to a measurable signal. Original AI-generated conceptual artwork; molecular motifs, scale, light, and waveform are illustrative, not a simulation or device design.*
+*From an invisible chemical world to a measurable signal.*
 
 <!-- course-toc:start -->
 <details markdown="1">
@@ -48,7 +48,7 @@ This curriculum develops those connections at university engineering level. Its 
 
 [![Five linked questions connect a defined measurand, interfacial interaction, electrical measurement, calibrated interpretation, and an independent challenge.](assets/figures/learning-chain.svg)](assets/figures/learning-chain.svg)
 
-*Original conceptual map. This is a sequence of reasoning questions, not a physical device layout. Open the image for a larger view.*
+*Original conceptual map.*
 
 **Read the visual:** where would you place a control that tests whether humidity explains a response?
 
@@ -89,9 +89,9 @@ The branches share a trunk: an end-to-end measurement chain. A sophisticated cla
 
 By the end, you should be able to derive a simple electrochemical response model, design a sampling path around its assumptions, choose an electrical measurement mode, construct an uncertainty budget, evaluate an array's information content, and defend a validation plan. You should also be able to read a new paper and identify which part of that chain it actually demonstrates.
 
-[![A known concentration pulse and the delayed measured state follow different curves, with explicit missing readings during simulated instrument faults.](assets/figures/integrated-response.svg)](assets/figures/integrated-response.svg)
+[![Three snapshots compare current inlet concentration and delayed effective state at 20, 28, and 55 seconds; the disconnected reading at 28 seconds is explicitly unreported even though the model has a state.](assets/figures/unique/u030-docs-index.svg)](assets/figures/unique/u030-docs-index.svg)
 
-*One question you will learn to answer: does the signal represent the sample now, or its recent history? This original synthetic-model plot previews the [integrated worked example](integrated-example.md); the curves are not measured device performance.*
+*One question you will learn to answer: does the signal represent the sample now, or its recent history? These three synthetic snapshots come from the [integrated worked example](integrated-example.md); a modeled state can exist even when no valid reading is available. They are not measured device performance.*
 
 The program includes:
 
@@ -101,9 +101,9 @@ The program includes:
 - A mathematics reference, glossary, instructor guide, and assessments with solutions.
 - Annotated references and a guide to public data, including explicit limits on transferring results between sensing technologies.
 
-[![A generic four-legged exploration robot on a forest floor, surrounded by artistic teal and amber wisps representing an invisible chemical environment.](assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-field-explorer.png)
+[![An exploration robot can detect the invisible chemical environment.](assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-field-explorer.png)
 
-*Conceptual robotics artwork · What would a robot need to know before following a chemical signal? Transport, response time, uncertainty, and the next sampling action all enter the decision. Original AI-generated scene; the robot and visible wisps are imagined, not a demonstrated sensing platform.*
+*What would a robot need to know before following a chemical signal? Transport, response time, uncertainty, and the next sampling action all enter the decision.*
 
 The central design outcome is to derive the architecture from its requirements, explain why every subsystem is necessary, and propose useful independently documented variations. Follow the [design studio](design-studio.md), run the [integrated example](integrated-example.md), and develop a project through the [build ladder](build-ladder.md).
 

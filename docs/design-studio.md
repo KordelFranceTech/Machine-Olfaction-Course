@@ -74,7 +74,7 @@ The scientific modules supply a toolbox: transport models can test a sampling as
 
 The twelve decisions below are a menu for a design dossier. Mark each applicable, optional, or out of scope. A dummy-cell instrument need not add gas handling; a transport simulator need not fabricate electrodes; a literature audit need not become a portable instrument.
 
-[![A wheeled robot in a pipe-lined service corridor suggests an industrial inspection task.](assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-inspection.png)
+[![Conceptual closed-body inspection crawler with four circular traction feet on a vertical steel wall above a maintenance platform.](assets/editorial/unique/u048-docs-design-studio.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u048-docs-design-studio.png)
 
 *Conceptual artwork · Derive the measurement from the decision. For a hypothetical inspection robot, specify what observation would justify pausing, sampling again, or reporting an invalid reading. The artwork supplies a use-case prompt, not evidence of a working sensor.*
 
@@ -135,7 +135,7 @@ Use Module 09 to evaluate a published storage study or a synthetic loss model wh
 
 Your artifact is an evidence table with conditions, holding times, recovery, blanks, uncertainty, and remaining questions. Explain what extra evidence would be needed before using the result in a different sampling procedure.
 
-[![Condensation beads on a glass surface, with sharply focused droplets and soft reflected light.](assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/water-and-surfaces.png)
+[![A closed, unlabelled glass jar and nearby droplets sit on a cool dark bench.](assets/editorial/unique/u077-docs-design-studio.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u077-docs-design-studio.png)
 
 *Conceptual artwork · The sample has a history before the electronics see it. Surface contact, water, and waiting time belong in the measurement model when they can change the arriving sample.*
 
@@ -194,9 +194,9 @@ Your artifact is the final dossier: problem statement, public scientific basis, 
 
 ## Example requirements-to-test matrix
 
-[![Three example requirements connect a timing budget, uncertainty budget, and runtime calculation to the evidence needed to test each.](assets/figures/f18-requirement-evidence.svg)](assets/figures/f18-requirement-evidence.svg)
+[![Three separate reasoning chains connect timing, uncertainty, and energy calculations to their assumptions and independent challenges; they describe evidence planning rather than device components.](assets/figures/unique/u028-docs-design-studio.svg)](assets/figures/unique/u028-docs-design-studio.svg)
 
-*Original conceptual illustration with synthetic budgets, shared with Module 18. Use it to organize your own requirements and evidence, not as a prescribed set of device specifications.*
+*Original design-studio reasoning map. Each budget has assumptions that require a separate challenge; the rows are optional planning questions, not a combined hardware design or prescribed specification.*
 
 **Read the visual:** name a condition that could invalidate each budget even if its arithmetic is correct.
 

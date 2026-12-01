@@ -47,7 +47,7 @@ The intended level is senior undergraduate or beginning graduate engineering. Us
 
 Plan for **120–160 hours** for the full course, depending on programming experience and the depth of the capstone. This is a proposed teaching workload, not an accredited credit equivalence. Reading a module, reproducing its calculations, and answering its exercises usually requires 3–5 hours. Labs require another 2–4 hours each. Literature discussion and the capstone use the remaining time. Instructors can replace selected exercises with deeper experiments under institutionally approved arrangements.
 
-[![A generic four-legged robot explores woodland amid artistic teal and amber wisps.](assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-field-explorer.png)
+[![Conceptual broad-tired rover on a rippled sand dune at dusk, beneath delicate teal and amber wisps and a distant dark ridge.](assets/editorial/unique/u041-docs-curriculum.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u041-docs-curriculum.png)
 
 *Conceptual artwork · What would a robot need to interpret a changing chemical environment? This imagined field scene connects the course’s chemistry, transport, electronics, and inference questions; the wisps are artistic cues, not measured concentrations.*
 

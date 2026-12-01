@@ -68,7 +68,7 @@ Do not use “electrochemical” as a synonym for every electrical gas sensor. M
 
 Reference mass spectra are useful supporting evidence, but a library match is not automatically definitive identification. Sample separation, ionization method, competing candidates, and authentic standards still matter. NIST maintains a mass spectral reference resource that illustrates how chemical identification depends on curated reference data. [NIST Standard Reference Database 1A](https://www.nist.gov/srd/nist-standard-reference-database-1a)
 
-[![Conceptual laboratory robot arm handling a closed unlabelled vial among glassware in a carefully lit workspace.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+[![Two conceptual laboratory robots handle different solid samples over separate dishes.](../assets/editorial/unique/u063-modules-17-research-frontiers.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u063-modules-17-research-frontiers.png)
 
 *Conceptual artwork · An imagined laboratory robot invites a question about evidence rather than speed alone. Repeating one preparation can characterize repeatability; evaluating independent preparations and devices asks whether the result transfers. No experimental capability is demonstrated by the artwork.*
 
@@ -132,7 +132,7 @@ The improved low-concentration precision may be useful for slow environmental mo
 
 A hypothetical paper records 10,000 traces from two sensor chips. Another records 500 traces from 50 independently manufactured chips. The first may characterize temporal repeatability in detail; the second may provide stronger evidence about manufacturing variation. Neither sample count alone determines quality. Ask how many independent units support each conclusion and how uncertainty was estimated.
 
-[![Conceptual unlabelled laboratory glassware in a quiet dark scene, suggesting the deliberate preparation of comparison experiments.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
+[![A clear glass prism and rough quartz fragment reveal contrasting forms and reflected light.](../assets/editorial/unique/u010-modules-17-research-frontiers.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u010-modules-17-research-frontiers.png)
 
 *Conceptual artwork · Progress becomes clearer when alternatives can be tested. A discriminating experiment changes one explanation independently of its competitors.*
 

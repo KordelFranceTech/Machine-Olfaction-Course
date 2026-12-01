@@ -69,7 +69,7 @@ A mechanistic model helps explain why simple subtraction of room-air concentrati
 
 The [ERS technical standard](https://doi.org/10.1183/13993003.00965-2016) supplies professional guidance on standardizing collection and analysis. Standardization improves comparability, but even perfectly comparable measurements need clinical evidence before being used for diagnosis.
 
-[![Conceptual ribbons of airborne material moving through a dark environment, making an otherwise invisible transport process visible.](../assets/editorial/invisible-plumes.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/invisible-plumes.png)
+[![Conceptual teal and amber ribbons winding through an empty glass conservatory atrium, illustrating invisible transport and mixing.](../assets/editorial/unique/u031-modules-12-breath-sensing-and-clinical-evidence.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u031-modules-12-breath-sensing-and-clinical-evidence.png)
 
 *Conceptual artwork · The sample reaching a sensor has passed through a chain of transport and mixing. The visible ribbons are an artistic aid, not a breath measurement or a model of physiology.*
 
@@ -174,7 +174,7 @@ n_positive ≈ 1.96^2 p(1-p)/d^2
 
 This is a simple approximation, not a complete clinical sample-size calculation. If only 10% of recruits have the condition, obtaining 139 positive participants would require about 1,390 recruits before accounting for exclusions, missing reference outcomes, clustering, or other design requirements. Precision of specificity, subgroup performance, and external validation may require additional participants.
 
-[![Conceptual robot arm handling a closed unlabelled laboratory vial beside plain glass vessels, without a patient or clinical apparatus.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+[![A conceptual overhead robot supports a tray of closed, unlabelled glass containers in a laboratory bay.](../assets/editorial/unique/u062-modules-12-breath-sensing-and-clinical-evidence.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u062-modules-12-breath-sensing-and-clinical-evidence.png)
 
 *Conceptual artwork · This imagined sample-handling scene is not a validated diagnostic platform. Automation belongs to the collection and measurement workflow; clinical conclusions still require evidence about the intended population, reference standard, and decision.*
 
