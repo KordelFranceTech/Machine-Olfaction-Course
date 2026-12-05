@@ -10,6 +10,11 @@ math: true
 
 **You make** a response model in code and a parts list by class. **You prove** that the model predicts the oxygen current of stage B3 within a factor of two, and you know which input to blame if it does not.
 
+> **ODK route**
+>
+> For an ODK recording, begin with [O0 · Your first recording](../odk-track.md#o0), then document the exported fields at [O1](../odk-track.md#o1). The model below belongs to the ionic-liquid reference build; it is not an ODK model or a requirement to purchase fabrication parts. Work its datasets when you want to connect the foundational equations to a numerical prediction.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -121,11 +126,6 @@ The last check closes only at stage B3. A prediction filed after the measurement
 - [`b0-inputs.csv`](../assets/data/build/b0-inputs.csv): the inputs with their ranges. Reproduce 27 µA, then the one-at-a-time ranges.
 - [`b0-monte-carlo.csv`](../assets/data/build/b0-monte-carlo.csv): 2,000 draws. Find the percentiles and the fraction within a factor of two. Regress the logarithm of the current on the logarithm of each input: the slopes should be +1 or −1.
 - [`b0-predictions.csv`](../assets/data/build/b0-predictions.csv): six candidate predictions. Compare each with the plateau in [`b3-oxygen-steps.csv`](../assets/data/build/b3-oxygen-steps.csv), decide which pass, and name the wrong input in each that fails.
-
-> **With the ODK**
->
-> Do this stage as written: the model describes any sensor limited by diffusion. Then shorten the parts list to a kit, a 10 L box with a lid, a small fan and a 0.5–10 µL pipette. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

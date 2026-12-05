@@ -26,15 +26,33 @@ A lab asks one question about the device and answers it with a calculation you c
 
 Do a lab when you reach its stage on the [build track](../build-ladder.md). Lab 08 comes last: it defends the whole [design dossier](../design-studio.md).
 
-## Three routes
+## ODK integration
 
-| Route | What the notebook runs on |
+The [ODK start](../odk.md), [integration track](../odk-track.md) and [data guide](../odk-data.md) add a ready-made instrument to the same scientific questions. Each lab includes an ODK application and a hand-in. Choose the applications relevant to your route with your instructor; they are not an additional requirement to complete every bench activity as well.
+
+| Existing lab | ODK integration |
 | --- | --- |
-| Bench build | Your own log from the stage. The lab's **In the build** box says which file to load |
-| ODK | A recording from a ready-made kit. The lab's **With the ODK** box says what to record. See the [ODK route](../odk.md) |
-| Data only | The synthetic data, as shipped |
+| 01 · Units and measurement | [O1](../odk-track.md#o1): export fields, units and timing |
+| 02 · Transport and storage | [O3](../odk-track.md#o3): response and recovery, with causes kept distinct |
+| 03 · Impedance and identifiability | Keep the synthetic exercise; apply its limits-of-inference lesson to [O2](../odk-track.md#o2) |
+| 04 · Calibration and uncertainty | [O2–O3](../odk-track.md#o2): baseline and repeatability; concentration calibration needs independent standards |
+| 05–06 · Arrays, drift and validation | [O4](../odk-track.md#o4): channel information and held-out sessions |
+| 07 and 09 · Timing and search | [O6](../odk-track.md#o6): measured clocks and delays, simulation or robot trials |
+| 08 · Capstone | [O7](../odk-track.md#o7): an ODK application in the same dossier |
+| 10–11 · Alignment and fusion | [O6–O7](../odk-track.md#o6): representations, multimodal comparison and OVLM evaluation |
 
-A few labs stay on synthetic data on every route, because they concern what is sealed inside a finished sensor or are simulations. Their boxes say so. No lab needs hardware, a test vapour or a person.
+Keep the synthetic notebook baseline and the ODK analysis distinguishable. Map exported fields explicitly and retain their units; an ODK compound output is not a film current or conductance. Some applications need a separate analysis rather than substituting columns into a notebook. The impedance and internal-material exercises remain synthetic unless a suitable independent bench experiment supports them.
+
+## Two practical paths, with dataset access
+
+| Path | Practical evidence |
+| --- | --- |
+| **A · Scentience ODK (recommended)** | A ready-made kit's recordings, with the lab's ODK application and [O0–O7](../odk-track.md) checkpoints |
+| **B · Independent reference build** | Your own log from the B stage. The build box connects the instrument to the same scientific question |
+
+The shipped synthetic notebooks, public data and replay provide an access mode for either path. Keep their provenance explicit. Path B constructs a separate teaching instrument, not a Scentience device.
+
+All eleven baseline notebooks run without hardware, a test vapour or a person. Their ODK applications state which additional measurements would be needed; a kit does not expose every quantity in the reference-build model.
 
 ## Run a notebook
 
@@ -58,7 +76,8 @@ Each task ends with a *Hand in* line. For each lab, give:
 
 - **The items asked for.** A number with its unit and uncertainty, a table or a plot. Label each one as synthetic, bench or kit data.
 - **The notebook as you ran it.** Keep the seeds, so that a marker gets your numbers. If a task changes a seed, say which.
-- **One decision for each task.** Say what the result changes in the build, in a sentence.
+- **One decision for each task.** Say what the result changes in the build or your ODK application, in a sentence.
 - **One check by hand.** Work one number without the code and show that the two agree.
+- **For a comparison:** use the [benchmark card](../benchmark-card.md) to record the independent trial unit, split, reference, baseline, metric and failure policy. Retain [citations and provenance](../references/citing-the-course.md) for methods, data and software.
 
 Each page ends with **What good work shows**, folded shut. Open it after you have your own answer. If your numbers differ, find out why before you copy the page's. Marking follows the [assessment rubrics](../assessments/index.md).

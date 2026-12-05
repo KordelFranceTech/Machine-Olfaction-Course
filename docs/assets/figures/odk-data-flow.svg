@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="360pt" viewBox="0 0 756 360" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
-<title id="figure-title">How a kit recording reaches the course analyses</title>
-<desc id="figure-description">Block diagram. A ready-made kit sends gas, temperature, humidity and pressure readings over Bluetooth to a Python client, which exports a CSV file with a device identifier, a timestamp and one column per channel. The reference build writes its own log at stage B6, and every stage also has a synthetic dataset. All three feed the same stage analyses and lab notebooks.</desc>
- <title>How a kit recording reaches the course analyses</title>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="396pt" viewBox="0 0 828 396" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">From a local ODK recording to reproducible evidence</title>
+<desc id="figure-description">A left-to-right local workflow: ODK compound, temperature and humidity outputs; a local app or SDK that observes and records; an untouched export with session notes; quality checks of units, timing and gaps; and analysis with held-out evaluation. An optional branch sends chosen recorded inputs to cloud inference with deliberate opt-in transfer and service access. Cloud inference is separate from the core local workflow. Model outputs remain separate from observations, with the inference mode recorded.</desc>
+ <title>From a local ODK recording to reproducible evidence</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:title>How a kit recording reaches the course analyses</dc:title>
-    <dc:description>Block diagram. A ready-made kit sends gas, temperature, humidity and pressure readings over Bluetooth to a Python client, which exports a CSV file with a device identifier, a timestamp and one column per channel. The reference build writes its own log at stage B6, and every stage also has a synthetic dataset. All three feed the same stage analyses and lab notebooks.</dc:description>
+    <dc:title>From a local ODK recording to reproducible evidence</dc:title>
+    <dc:description>A left-to-right local workflow: ODK compound, temperature and humidity outputs; a local app or SDK that observes and records; an untouched export with session notes; quality checks of units, timing and gaps; and analysis with held-out evaluation. An optional branch sends chosen recorded inputs to cloud inference with deliberate opt-in transfer and service access. Cloud inference is separate from the core local workflow. Model outputs remain separate from observations, with the inference mode recorded.</dc:description>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -25,215 +25,184 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 360 
-L 756 360 
-L 756 0 
-L 0 0 
+   <path d="M 0 396
+L 828 396
+L 828 0
+L 0 0
 z
 " style="fill: #0c1419"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 19.666896 134.147951 
-L 158.952521 134.147951 
-Q 164.904898 134.147951 164.904898 128.173371 
-L 164.904898 69.025036 
-Q 164.904898 63.050456 158.952521 63.050456 
-L 19.666896 63.050456 
-Q 13.714519 63.050456 13.714519 69.025036 
-L 13.714519 128.173371 
-Q 13.714519 134.147951 19.666896 134.147951 
+    <path d="M 18.004993 177.381761
+L 144.566824 177.381761
+Q 151.09063 177.381761 151.09063 171.095522
+L 151.09063 96.289278
+Q 151.09063 90.003039 144.566824 90.003039
+L 18.004993 90.003039
+Q 11.481187 90.003039 11.481187 96.289278
+L 11.481187 171.095522
+Q 11.481187 177.381761 18.004993 177.381761
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #a6e36e; stroke-width: 1.7; stroke-linejoin: miter"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 230.976285 134.147951 
-L 352.404778 134.147951 
-Q 358.357155 134.147951 358.357155 128.173371 
-L 358.357155 69.025036 
-Q 358.357155 63.050456 352.404778 63.050456 
-L 230.976285 63.050456 
-Q 225.023907 63.050456 225.023907 69.025036 
-L 225.023907 128.173371 
-Q 225.023907 134.147951 230.976285 134.147951 
+    <path d="M 154.396094 133.6924
+Q 164.463574 133.6924 172.854004 133.6924
+" clip-path="url(#pbdfb961df3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 166.854004 130.6924
+L 172.854004 133.6924
+L 166.854004 136.6924
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #a6e36e; stroke-width: 1.7; stroke-linejoin: miter"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="patch_4">
-    <path d="M 424.428542 134.147951 
-L 563.714167 134.147951 
-Q 569.666544 134.147951 569.666544 128.173371 
-L 569.666544 69.025036 
-Q 569.666544 63.050456 563.714167 63.050456 
-L 424.428542 63.050456 
-Q 418.476165 63.050456 418.476165 69.025036 
-L 418.476165 128.173371 
-Q 418.476165 134.147951 424.428542 134.147951 
+    <path d="M 184.362039 177.381761
+L 310.92387 177.381761
+Q 317.447675 177.381761 317.447675 171.095522
+L 317.447675 96.289278
+Q 317.447675 90.003039 310.92387 90.003039
+L 184.362039 90.003039
+Q 177.838233 90.003039 177.838233 96.289278
+L 177.838233 171.095522
+Q 177.838233 177.381761 184.362039 177.381761
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.7; stroke-linejoin: miter"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 168.688967 98.599204 
-Q 194.96309 98.599204 219.224751 98.599204 
-" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #a6e36e; stroke-width: 1.8; stroke-linecap: round"/>
-    <path d="M 213.224751 95.599204 
-L 219.224751 98.599204 
-L 213.224751 101.599204 
+    <path d="M 320.753139 133.6924
+Q 330.82062 133.6924 339.21105 133.6924
+" clip-path="url(#pbdfb961df3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 333.21105 130.6924
+L 339.21105 133.6924
+L 333.21105 136.6924
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #a6e36e; stroke: #a6e36e; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
-    <path d="M 362.141224 98.599204 
-Q 388.415347 98.599204 412.677008 98.599204 
-" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
-    <path d="M 406.677008 95.599204 
-L 412.677008 98.599204 
-L 406.677008 101.599204 
+    <path d="M 350.719085 177.381761
+L 477.280915 177.381761
+Q 483.804721 177.381761 483.804721 171.095522
+L 483.804721 96.289278
+Q 483.804721 90.003039 477.280915 90.003039
+L 350.719085 90.003039
+Q 344.195279 90.003039 344.195279 96.289278
+L 344.195279 171.095522
+Q 344.195279 177.381761 350.719085 177.381761
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
-    <path d="M 19.666896 226.75393 
-L 158.952521 226.75393 
-Q 164.904898 226.75393 164.904898 220.779351 
-L 164.904898 161.631016 
-Q 164.904898 155.656436 158.952521 155.656436 
-L 19.666896 155.656436 
-Q 13.714519 155.656436 13.714519 161.631016 
-L 13.714519 220.779351 
-Q 13.714519 226.75393 19.666896 226.75393 
+    <path d="M 487.110185 133.6924
+Q 497.177666 133.6924 505.568096 133.6924
+" clip-path="url(#pbdfb961df3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 499.568096 130.6924
+L 505.568096 133.6924
+L 499.568096 136.6924
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="patch_8">
-    <path d="M 230.976285 226.75393 
-L 352.404778 226.75393 
-Q 358.357155 226.75393 358.357155 220.779351 
-L 358.357155 161.631016 
-Q 358.357155 155.656436 352.404778 155.656436 
-L 230.976285 155.656436 
-Q 225.023907 155.656436 225.023907 161.631016 
-L 225.023907 220.779351 
-Q 225.023907 226.75393 230.976285 226.75393 
+    <path d="M 517.07613 177.381761
+L 643.637961 177.381761
+Q 650.161767 177.381761 650.161767 171.095522
+L 650.161767 96.289278
+Q 650.161767 90.003039 643.637961 90.003039
+L 517.07613 90.003039
+Q 510.552325 90.003039 510.552325 96.289278
+L 510.552325 171.095522
+Q 510.552325 177.381761 517.07613 177.381761
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
-    <path d="M 168.688967 191.205183 
-Q 194.96309 191.205183 219.224751 191.205183 
-" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
-    <path d="M 213.224751 188.205183 
-L 219.224751 191.205183 
-L 213.224751 194.205183 
+    <path d="M 653.467231 133.6924
+Q 663.534712 133.6924 671.925141 133.6924
+" clip-path="url(#pbdfb961df3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 665.925141 130.6924
+L 671.925141 133.6924
+L 665.925141 136.6924
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="patch_10">
-    <path d="M 230.976285 319.35991 
-L 352.404778 319.35991 
-Q 358.357155 319.35991 358.357155 313.385331 
-L 358.357155 254.236995 
-Q 358.357155 248.262416 352.404778 248.262416 
-L 230.976285 248.262416 
-Q 225.023907 248.262416 225.023907 254.236995 
-L 225.023907 313.385331 
-Q 225.023907 319.35991 230.976285 319.35991 
+    <path d="M 683.433176 177.381761
+L 809.995007 177.381761
+Q 816.518813 177.381761 816.518813 171.095522
+L 816.518813 96.289278
+Q 816.518813 90.003039 809.995007 90.003039
+L 683.433176 90.003039
+Q 676.90937 90.003039 676.90937 96.289278
+L 676.90937 171.095522
+Q 676.90937 177.381761 683.433176 177.381761
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
-    <path d="M 611.928422 226.75393 
-L 736.333104 226.75393 
-Q 742.285481 226.75393 742.285481 220.779351 
-L 742.285481 161.631016 
-Q 742.285481 155.656436 736.333104 155.656436 
-L 611.928422 155.656436 
-Q 605.976045 155.656436 605.976045 161.631016 
-L 605.976045 220.779351 
-Q 605.976045 226.75393 611.928422 226.75393 
+    <path d="M 414 181.894183
+Q 414 221.072063 414 258.237483
+" clip-path="url(#pbdfb961df3)" style="fill: none; stroke: #ffbe78; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 417 252.237483
+L 414 258.237483
+L 411 252.237483
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.8; stroke-linecap: round"/>
    </g>
    <g id="patch_12">
-    <path d="M 573.139987 119.086497 
-Q 599.724448 135.93931 624.609205 151.714621 
-" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
-    <path d="M 621.147912 145.968366 
-L 624.609205 151.714621 
-L 617.935425 151.035902 
+    <path d="M 259.385805 343.967096
+L 568.614195 343.967096
+Q 575.138001 343.967096 575.138001 337.680857
+L 575.138001 272.303971
+Q 575.138001 266.017732 568.614195 266.017732
+L 259.385805 266.017732
+Q 252.861999 266.017732 252.861999 272.303971
+L 252.861999 337.680857
+Q 252.861999 343.967096 259.385805 343.967096
 z
-" clip-path="url(#p3f9e91461e)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
-   </g>
-   <g id="patch_13">
-    <path d="M 362.142586 191.205183 
-Q 482.167406 191.205183 600.179765 191.205183 
-" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
-    <path d="M 594.179765 188.205183 
-L 600.179765 191.205183 
-L 594.179765 194.205183 
-z
-" clip-path="url(#p3f9e91461e)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
-   </g>
-   <g id="patch_14">
-    <path d="M 362.100624 283.407234 
-Q 494.070394 256.178932 624.069216 229.357279 
-" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
-    <path d="M 617.586786 227.631561 
-L 624.069216 229.357279 
-L 618.799184 233.507792 
-z
-" clip-path="url(#p3f9e91461e)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#pbdfb961df3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(82.350177 83.859993)">Kit</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(53.178224 95.617696)">gas channels,</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(28.12342 107.375399)">temperature, humidity,</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(66.638732 119.133102)">pressure</text>
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="12.785949" y="64.397589" transform="rotate(-0 12.785949 64.397589)">LOCAL RECORDING AND ANALYSIS</text>
    </g>
    <g id="text_2">
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(257.40475 95.617696)">Python client</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(252.077641 107.375399)">stream and log</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(69.667823 124.832041)">ODK</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(31.821065 136.589744)">compound outputs</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(17.368799 148.347447)">temperature + humidity</text>
    </g>
    <g id="text_3">
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(464.24069 89.738844)">session.csv</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(449.610417 101.496547)">UID, TIMESTAMP,</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(435.978464 113.25425)">one column a channel</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(202.957251 130.710892)">Local app or SDK</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(196.65315 142.468595)">observe and record</text>
    </g>
    <g id="text_4">
-    <text style="fill: #a6e36e; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="194.964403" y="86.650045" transform="rotate(-0 194.964403 86.650045)">Bluetooth</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(366.779531 130.710892)">Untouched export</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(372.267422 142.468595)">+ session notes</text>
    </g>
    <g id="text_5">
-    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="388.41666" y="86.650045" transform="rotate(-0 388.41666 86.650045)">export</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(541.822866 130.710892)">Quality checks</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(528.072788 142.468595)">units · timing · gaps</text>
    </g>
    <g id="text_6">
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(48.295724 182.344824)">Reference build</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(42.466584 194.102527)">film, potentiostat,</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(46.601779 205.86023)">base electronics</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(725.084091 130.710892)">Analysis</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(689.424287 142.468595)">+ held-out evaluation</text>
    </g>
    <g id="text_7">
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(263.174828 188.223675)">Its own log</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(268.506039 199.981379)">stage B6</text>
+    <text style="fill: #ffbe78; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="425.74285" y="223.02553" transform="rotate(-0 425.74285 223.02553)">Optional · choose inputs to send</text>
    </g>
    <g id="text_8">
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(245.386352 280.829655)">Synthetic dataset</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(251.727367 292.587358)">for every stage</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(368.827461 301.726953)">Cloud inference</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(283.741836 314.604437)">Opt-in data transfer · service access required</text>
    </g>
    <g id="text_9">
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(634.262755 182.344824)">Stage analyses</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(654.576153 194.102527)">and lab</text>
-    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(646.77006 205.86023)">notebooks</text>
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="414" y="382.067378" transform="rotate(-0 414 382.067378)">Keep model outputs separate from observations; record the inference mode.</text>
    </g>
    <g id="text_10">
-    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="349.004892" transform="rotate(-0 378 349.004892)">Three sources, one analysis: readings against time, with the conditions logged beside them.</text>
-   </g>
-   <g id="text_11">
-    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="14.397896" transform="rotate(-0 378 14.397896)">From a kit recording to the course analyses</text>
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="414" y="14.397896" transform="rotate(-0 414 14.397896)">Keep a local evidence trail from the first recording</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p3f9e91461e">
-   <rect x="3.00024" y="28.397896" width="749.99952" height="328.601864"/>
+  <clipPath id="pbdfb961df3">
+   <rect x="3.00024" y="28.397896" width="821.99952" height="364.601864"/>
   </clipPath>
  </defs>
 </svg>

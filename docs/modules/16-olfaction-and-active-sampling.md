@@ -3,11 +3,21 @@ layout: course
 title: "Plumes and fast sensing"
 section: modules
 kicker: "Module 16 · Part 5: olfaction for robots"
-meta: "Entry-level graduate · about 4 hours · needs Modules 03 and 14"
+meta: "Graduate · about 4 hours · needs Modules 03 and 14"
 math: true
 ---
 
 **After this module you can** describe what a turbulent plume delivers to one point in time, compute how much of it a sensor of given response time keeps, detect bouts in a slow record, and say what the reference build can and cannot learn from a plume.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Start with the recorded or simulated plume analysis in [Lab 07](../labs/07-plume-and-timing.md). At [O6](../odk-track.md#o6), use an approved supervised plume setup only after measuring the ODK’s observed response and record timing. Compare bouts and contact fraction at stated locations. Separate the sampling interval from chemical response time, and report features the complete measurement system is too slow to resolve.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B9](../build/b9-two-units-on-a-mobile-base.md) puts two units on a robot. It matches their lags on a common step, compares arrival times with the inlets in line with the wind, uses bouts rather than levels as the contact signal, and sets the robot's speed from the film's response time. The diffusion coefficient behind every number here comes from the thickness series of [stage B2](../build/b2-electrode-and-film.md). [Lab 07](../labs/07-plume-and-timing.md) rehearses the timing analysis.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -60,6 +70,10 @@ A sensor does not report the concentration $$c(t)$$ at its inlet. To a linear ap
 $$ y(t) = \int_0^\infty h(s)\,c(t-s)\,ds + b(t) + n(t) $$
 
 where $$h$$ is the impulse response of the sampling path and sensing element together, $$b$$ a drifting baseline and $$n$$ noise. In frequency, the plume's spectrum $$S_c(f)$$ is multiplied by $$\lvert H(f)\rvert^2$$. A fluctuation survives only where the product stands above the noise.
+
+[![Five short input pulses fall between coarse samples; a slow sensor merges their responses.](../assets/figures/m16-plume-sampling-response.svg)](../assets/figures/m16-plume-sampling-response.svg)
+
+*Synthetic pulses show why event duration, sample interval and chemical response time must be considered separately. [Plotted data](../assets/data/learning/m16-plume-sampling-response.csv).*
 
 For the film of the reference build, $$H$$ follows from diffusion ([Module 03](03-transport-and-partitioning.md)). With vapour at the top face of a film of thickness $$L$$ that does not consume it, the concentration at the electrode plane has
 
@@ -121,15 +135,6 @@ The film responds in seconds. Whiffs last tens of milliseconds. The build is a s
 | Comparing arrival times at two units, with lags matched and many bouts pooled | Timing one whiff between two nearby inlets |
 | Surge-and-cast at a speed chosen from $$d = v\tau$$ | Fast driving |
 
-> **In the build**
->
-> [Stage B9](../build/b9-two-units-on-a-mobile-base.md) puts two units on a robot. It matches their lags on a common step, compares arrival times with the inlets in line with the wind, uses bouts rather than levels as the contact signal, and sets the robot's speed from the film's response time. The diffusion coefficient behind every number here comes from the thickness series of [stage B2](../build/b2-electrode-and-film.md). [Lab 07](../labs/07-plume-and-timing.md) rehearses the timing analysis.
-{: .build-box}
-
-> **With the ODK**
->
-> Set a kit one, two and three metres downwind of an open dish of ethanol, with a desk fan behind the dish. Log five minutes at each distance. Compare the fraction of time above threshold and the number of bouts with this module's picture, and note what the kit's sampling rate cannot resolve. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

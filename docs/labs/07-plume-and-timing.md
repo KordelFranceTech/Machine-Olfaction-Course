@@ -9,6 +9,11 @@ math: true
 
 **Question.** Two units sit 0.40 m apart along a 0.40 m/s wind. Can their records recover the one second between them, what does a difference between the units do to that second, and can a count of bouts tell how far away the source is?
 
+> **ODK application · O6 · clocks and response delay**
+>
+> Begin with one ODK recording and the timing audit from [O1](../odk-track.md#o1). Distinguish the observed sample interval from the chemical response time. For an optional two-kit trial, verify device identities, clock offsets and drift, and characterise each unit's response to a common change before estimating transit time. Two timestamp fields alone do not establish synchronisation. **Hand in:** the timing budget, gaps and repeated lag estimates, or the synthetic analysis if no suitable supervised plume experiment is available. See [O6](../odk-track.md#o6).
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -90,11 +95,6 @@ The film's count follows the level: 0.1, 2.7 and 7.6 per minute at 2 m for the t
 >
 > [Stage B9](../build/b9-two-units-on-a-mobile-base.md) starts with the common step. It accepts a pair whose half-rise times agree within 0.2 s and matches the lags of any other. Its tandem test asks for a lag within 25 % of boom length over wind speed, from windows holding at least three bouts per unit. A bout there is a sign of contact, not a range finder.
 {: .build-box}
-
-> **With the ODK**
->
-> Log a kit one to three metres downwind of a dish of ethanol and a desk fan, under stage B9's safety rules, and run Task 5 on it. Two kits on one connection, split by `UID`, give Tasks 2 to 4: a gas channel from each replaces `unit_a` and `unit_b`. Measure each kit's response time first. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

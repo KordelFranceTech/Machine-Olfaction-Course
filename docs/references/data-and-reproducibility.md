@@ -57,13 +57,16 @@ A simulator's output is synthetic data. Label it so.
 | Dravnieks (1985), [Atlas of odor character profiles](https://doi.org/10.1520/DS61-EB), ASTM Data Series DS 61 | Descriptor profiles from an earlier panel | Not open | [Lab 10](../labs/10-aligning-with-human-ratings.md) |
 | Ozguroglu, Liang, Liu et al. (2025), [New York Smells: a large multimodal dataset for olfaction](https://doi.org/10.48550/arXiv.2511.20544), arXiv preprint | 7,000 smell–image pairs from 3,500 objects, indoors and outdoors | See the project site | [Lab 11](../labs/11-fusing-vision-gas-and-wind.md) |
 
-## Kit documentation
+## ODK documentation and practice data
 
-**Vendor documentation, not peer-reviewed.** Three pages for the [ODK route](../odk.md). They are the vendor's own account of the Olfactory Development Kit (ODK-1). Measure the kit's behaviour yourself before you rely on it.
+[Start with the ODK](../odk.md) collects the mobile and desktop apps, Python, Rust, C++, Web and Isaac Sim / Isaac Lab entry points supplied by Scentience. It also distinguishes local recording, edge inference and optional cloud inference. Record the interface and firmware versions used in each experiment.
 
-- [Product page](https://scentience.ai/product): what the kit is, and the research agreement it is supplied under.
-- [API documentation](https://scentience.github.io/docs-api/): the keys in each record, and how to sample, stream, log and export.
-- [Python client](https://pypi.org/project/scentience/): the package you install. Note its version with every recording.
+- [Scentience API documentation](https://scentience.ai/api-docs) and [documentation site](https://scentience.github.io/docs-api/): interface and access requirements.
+- [Python package](https://pypi.org/project/scentience/): documented sampling, streaming and export; check the installed version's field contract.
+- [Scentience Isaac Sim / Isaac Lab](https://github.com/Scentience/scentience-isaacsim): simulation and robotic integration; simulation results remain synthetic evidence.
+- [Your first ODK dataset](../odk-data.md): a local inspection workflow with a labelled synthetic practice export. It is not a captured ODK session or a native export-format specification.
+
+Product documentation describes available capabilities. Your own independent tests establish performance for the conditions you report. The generic electrochemical datasets in this course describe the reference build, not ODK internal materials or calibration.
 
 ## Reproducibility checklist
 

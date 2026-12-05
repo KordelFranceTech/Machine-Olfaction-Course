@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="439.2pt" viewBox="0 0 864 439.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Active sensing connects observations, beliefs and actions</title>
+<desc id="figure-description">A closed loop links gas, pose and time observations to an uncertain belief, an action chosen under an explicit goal, and movement that determines the next sample. The second panel distinguishes moving toward a likely source from moving to resolve uncertainty. Policies should be compared using matched starting conditions, budgets and an independent success criterion. This is an original conceptual robotics diagram, not a device architecture.</desc>
+ <title>Active sensing connects observations, beliefs and actions</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Active sensing connects observations, beliefs and actions</dc:title>
+    <dc:description>A closed loop links gas, pose and time observations to an uncertain belief, an action chosen under an explicit goal, and movement that determines the next sample. The second panel distinguishes moving toward a likely source from moving to resolve uncertainty. Policies should be compared using matched starting conditions, budgets and an independent success criterion. This is an original conceptual robotics diagram, not a device architecture.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 439.2 
+L 864 439.2 
+L 864 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.595227 179.284586 
+L 201.055129 179.284586 
+Q 208.205125 179.284586 208.205125 172.487888 
+L 208.205125 108.598929 
+Q 208.205125 101.802232 201.055129 101.802232 
+L 26.595227 101.802232 
+Q 19.445231 101.802232 19.445231 108.598929 
+L 19.445231 172.487888 
+Q 19.445231 179.284586 26.595227 179.284586 
+z
+" clip-path="url(#p44571b7146)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 280.420085 179.284586 
+L 454.879987 179.284586 
+Q 462.029983 179.284586 462.029983 172.487888 
+L 462.029983 108.598929 
+Q 462.029983 101.802232 454.879987 101.802232 
+L 280.420085 101.802232 
+Q 273.270089 101.802232 273.270089 108.598929 
+L 273.270089 172.487888 
+Q 273.270089 179.284586 280.420085 179.284586 
+z
+" clip-path="url(#p44571b7146)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 280.420085 345.80368 
+L 454.879987 345.80368 
+Q 462.029983 345.80368 462.029983 339.006982 
+L 462.029983 275.118024 
+Q 462.029983 268.321326 454.879987 268.321326 
+L 280.420085 268.321326 
+Q 273.270089 268.321326 273.270089 275.118024 
+L 273.270089 339.006982 
+Q 273.270089 345.80368 280.420085 345.80368 
+z
+" clip-path="url(#p44571b7146)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 26.595227 345.80368 
+L 201.055129 345.80368 
+Q 208.205125 345.80368 208.205125 339.006982 
+L 208.205125 275.118024 
+Q 208.205125 268.321326 201.055129 268.321326 
+L 26.595227 268.321326 
+Q 19.445231 268.321326 19.445231 275.118024 
+L 19.445231 339.006982 
+Q 19.445231 345.80368 26.595227 345.80368 
+z
+" clip-path="url(#p44571b7146)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 212.349496 140.543409 
+Q 240.738208 140.543409 267.11446 140.543409 
+" clip-path="url(#p44571b7146)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 261.11446 137.543409 
+L 267.11446 140.543409 
+L 261.11446 143.543409 
+z
+" clip-path="url(#p44571b7146)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 367.650036 183.322593 
+Q 367.650036 223.803688 367.650036 262.272321 
+" clip-path="url(#p44571b7146)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 370.650036 256.272321 
+L 367.650036 262.272321 
+L 364.650036 256.272321 
+z
+" clip-path="url(#p44571b7146)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 269.125718 307.062503 
+Q 240.737006 307.062503 214.360754 307.062503 
+" clip-path="url(#p44571b7146)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 220.360754 310.062503 
+L 214.360754 307.062503 
+L 220.360754 304.062503 
+z
+" clip-path="url(#p44571b7146)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 113.825178 264.283319 
+Q 113.825178 223.802224 113.825178 185.333591 
+" clip-path="url(#p44571b7146)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 110.825178 191.333591 
+L 113.825178 185.333591 
+L 116.825178 191.333591 
+z
+" clip-path="url(#p44571b7146)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 548.544935 196.27633 
+L 823.104781 196.27633 
+Q 830.254777 196.27633 830.254777 189.479632 
+L 830.254777 108.598929 
+Q 830.254777 101.802232 823.104781 101.802232 
+L 548.544935 101.802232 
+Q 541.394939 101.802232 541.394939 108.598929 
+L 541.394939 189.479632 
+Q 541.394939 196.27633 548.544935 196.27633 
+z
+" clip-path="url(#p44571b7146)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 548.544935 339.006982 
+L 823.104781 339.006982 
+Q 830.254777 339.006982 830.254777 332.210285 
+L 830.254777 251.329582 
+Q 830.254777 244.532884 823.104781 244.532884 
+L 548.544935 244.532884 
+Q 541.394939 244.532884 541.394939 251.329582 
+L 541.394939 332.210285 
+Q 541.394939 339.006982 548.544935 339.006982 
+z
+" clip-path="url(#p44571b7146)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 503.49996 409.012969 
+L 503.49996 79.373129 
+" clip-path="url(#p44571b7146)" style="fill: none; stroke: #33454e; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="231.800112" y="55.584687" transform="rotate(-0 231.800112 55.584687)">A. CLOSE THE LOOP</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(88.765803 137.135971)">Observe</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(63.919241 150.573346)">gas · pose · time</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(327.374099 137.135971)">Update belief</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(316.829098 150.573346)">keep uncertainty</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(325.122224 303.655066)">Choose action</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(308.848161 317.092441)">under a stated goal</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(60.817053 303.655066)">Move and sample</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(61.462053 317.092441)">account for delay</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(128.711206 383.10198)">Log the action as well as the reading.</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(101.980346 395.419574)">The policy influences where data are collected.</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="685.824858" y="55.584687" transform="rotate(-0 685.824858 55.584687)">B. TWO REASONS TO MOVE</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(665.316108 138.913156)">Exploit</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(600.987671 152.350531)">Move toward the most likely</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(591.104546 165.787906)">source under the current belief.</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(663.311733 281.643808)">Explore</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(593.283296 295.081183)">Choose a new sample that can</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(577.139546 308.518558)">distinguish competing explanations.</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(578.330796 383.10198)">Compare policies with the same starts,</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(577.430171 395.419574)">budgets and independent success rule.</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="432" y="14.397896" transform="rotate(-0 432 14.397896)">A sensing action changes the evidence available next</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p44571b7146">
+   <rect x="3.00024" y="28.397896" width="857.99952" height="407.801864"/>
+  </clipPath>
+ </defs>
+</svg>

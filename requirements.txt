@@ -1,0 +1,7 @@
+# Direct dependencies used to validate the v2.0.0 computational exercises.
+# Tested on Python 3.9.0. A notebook UI is optional and installed separately.
+numpy==1.24.1
+scipy==1.10.0
+pandas==2.2.2
+matplotlib==3.9.4
+nbformat==5.5.0

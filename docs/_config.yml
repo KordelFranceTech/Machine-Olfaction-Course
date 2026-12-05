@@ -1,5 +1,5 @@
 title: "Foundations of Machine Olfaction"
-description: "Build a chemical sensor from first principles, then teach a robot to use it. An entry-level graduate course in machine olfaction."
+description: "Build a chemical sensor from first principles, then teach a robot to use it. A graduate course in machine olfaction."
 lang: en
 theme: minima
 markdown: kramdown
@@ -25,6 +25,10 @@ navigation:
     url: /build-ladder.html
   - title: ODK route
     url: /odk.html
+  - title: ODK experiments
+    url: /odk-track.html
+  - title: ODK data
+    url: /odk-data.html
   - title: Prerequisites
     url: /getting-started.html
   - title: Modules

@@ -16,7 +16,11 @@ The reference build is a teaching instrument for benign vapours. Your institutio
 
 ## If you use a kit
 
-The same limits hold on the [ODK route](odk.md). The Scentience Olfactory Development Kit is sold for research use only, under a research agreement: read it before you record anything. A kit is not a medical device here, is never used on people, and is not safety equipment. In a closed box, keep ethanol at or below 2,000 ppm and keep sparks, heaters and brushed motors out.
+The same limits hold on the [ODK route](odk.md). Begin with ordinary ambient observations and follow the supplied operating guidance. The ODK represents gases in the environment; it is not a laboratory analytical instrument, a medical device or safety equipment for this course. Its compound list is not an instruction to generate those gases.
+
+Use a supervised, approved protocol for any deliberately introduced vapour. A nominal concentration calculated from a liquid dose and a container volume is not a measured concentration or a safety guarantee. The [ODK track](odk-track.md) provides data-only alternatives when suitable facilities or independent reference measurements are unavailable.
+
+Local recording and the app's edge model are sufficient to begin. Keep raw exports local unless you deliberately share them; a cloud-model request sends its selected inputs to a remote service. Record the inference mode and avoid including personal information in shared recordings or images.
 
 ## Chemicals and gases
 

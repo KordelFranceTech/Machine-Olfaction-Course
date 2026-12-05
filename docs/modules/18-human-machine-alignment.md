@@ -3,11 +3,21 @@ layout: course
 title: "Human–machine alignment in scent"
 section: modules
 kicker: "Module 18 · Part 5: olfaction for robots"
-meta: "Entry-level graduate · about 5 hours · needs Modules 13 and 15"
+meta: "Graduate · about 5 hours · needs Modules 13 and 15"
 math: true
 ---
 
 **After this module you can** say how human odour perception is measured and how far a panel can be trusted, compare a sensor array's response space with a perceptual space by representational similarity analysis, and state what the score does and does not show.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Use [Lab 10’s synthetic or public ratings](../labs/10-aligning-with-human-ratings.md) to learn representational similarity. An ODK comparison needs repeat recordings and perceptual ratings for the same stimuli under compatible conditions; the kit’s compound labels are not human odour descriptors. At [O7](../odk-track.md#o7), keep any OVLM interpretation as a separate model output and evaluate it against a declared task and reference, rather than assuming it implements the molecular-structure models discussed below.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B8](../build/b8-four-element-array.md) already produces what this analysis needs: four numbers per run, scaled to unit length, and a redundant pair that flags bad runs. Alignment adds no hardware and no acceptance test. [Lab 10](../labs/10-aligning-with-human-ratings.md) carries out the six-stimulus test on synthetic data. On the robot of [stage B9](../build/b9-two-units-on-a-mobile-base.md), report a distinction in human terms only where the array has been shown to share it.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -21,7 +31,7 @@ math: true
 
 Colour has a coordinate system. Light has a physical measure, wavelength, and its link to perceived colour is understood well enough to design two different spectra that look identical ([Ravia et al. 2020](https://doi.org/10.1038/s41586-020-2891-7)). Three numbers specify a colour.
 
-Smell has no such system. The stimulus is a molecule or a mixture, with no single physical axis, and the nose reads it with about 400 receptor types ([Mainland et al. 2014](https://doi.org/10.1038/nn.3598)). When [Keller & Vosshall (2016)](https://doi.org/10.1186/s12868-016-0287-2) published ratings of 480 molecules, no method could predict how a given molecule would smell.
+Smell has no such system. The stimulus is a molecule or a mixture, with no single physical axis, and the nose reads it with about 400 receptor types ([Mainland et al. 2014](https://doi.org/10.1038/nn.3598)). The ratings of 480 molecules published by [Keller & Vosshall (2016)](https://doi.org/10.1186/s12868-016-0287-2) provide a shared empirical target for predicting perception from chemistry.
 
 So a machine cannot report a smell in coordinates that everyone accepts. It can be asked a weaker question that has an answer: do stimuli that people judge alike also look alike to the machine?
 
@@ -34,16 +44,18 @@ So a machine cannot report a smell in coordinates that everyone accepts. It can 
 | Descriptor profile | Scores a stimulus against a fixed list of words | One vector per stimulus | The atlas of [Dravnieks (1985)](https://doi.org/10.1520/DS61-EB); 55 subjects, 480 molecules, 20 descriptors ([Keller & Vosshall 2016](https://doi.org/10.1186/s12868-016-0287-2)) |
 | Pairwise similarity | Rates how alike two stimuli smell | One dissimilarity per pair | 139 subjects, 64 mixtures ([Snitz et al. 2013](https://doi.org/10.1371/journal.pcbi.1003184)); 199 subjects, 49,788 pairs ([Ravia et al. 2020](https://doi.org/10.1038/s41586-020-2891-7)) |
 
-People differ, for two reasons.
+People differ in vocabulary, receptor function and sensory state.
 
 - **Words.** Familiarity strongly affected how well Keller and Vosshall's subjects could describe a smell.
 - **Receptors.** Two people differ in function at more than 30 % of their odorant-receptor alleles ([Mainland et al. 2014](https://doi.org/10.1038/nn.3598)). Across 332 sequenced people, variation in a single receptor was often tied to a change in how strong or how pleasant an odorant seemed ([Trimmer et al. 2019](https://doi.org/10.1073/pnas.1804106115)).
+
+Valentina Parma and colleagues' [SCENTinel 1.0 study (2021)](https://doi.org/10.1093/chemse/bjab012) measures detection, intensity and identification separately. Preserve that distinction in a human-labelled dataset: identifying a stimulus and judging its strength are different targets. SCENTinel is a human smell test, unrelated to the Scentience ODK.
 
 The target is therefore a panel mean, and a panel mean is noisy. Model each rater's score as a shared signal plus that rater's own noise, scaled to unit variance, and let two raters correlate at $$\rho$$. The signal then has variance $$\rho$$, the mean of $$n$$ raters has variance $$\rho + (1-\rho)/n$$, and the two correlate at
 
 $$ r_n = \sqrt{\frac{n\rho}{1+(n-1)\rho}} $$
 
-No model, however good, can score above $$r_n$$ against that panel.
+Under this independent-noise model, $$r_n$$ is the population correlation ceiling for a predictor of the shared signal. Finite-sample estimates can exceed it; correlated errors or an unrepresentative panel change the assumptions.
 
 **Worked example.** With $$\rho = 0.3$$, ten raters give $$r_{10} = \sqrt{3/3.7} = 0.90$$ and 55 give 0.98. Two separate panels of ten agree with each other at only $$r_{10}^2 = 0.81$$.
 
@@ -63,7 +75,9 @@ Most work on digitising smell maps molecular structure to perception, with no se
 | [Ravia et al. 2020](https://doi.org/10.1038/s41586-020-2891-7) | 21 physicochemical features | Similarity, as an angle | Pairs within 0.05 rad were very hard to tell apart, even pairs built with no component in common |
 | [Tom et al. 2025](https://doi.org/10.1088/2632-2153/adfffc) | Molecular graphs of a mixture's components | Distance between mixtures | Extends Lee's map from molecules to mixtures |
 
-Lee and colleagues scored the model as a panellist is scored, against the panel mean. Snitz and Ravia predicted similarity, which needs no vocabulary. Copy both habits.
+Brian K. Lee, Joel Mainland and their coauthors scored the principal odor map as a panellist is scored, against the panel mean. Snitz and Ravia predicted similarity, which needs no vocabulary. Copy both habits.
+
+**From molecules to sensor representations.** [France & Daescu (2025)](https://arxiv.org/abs/2506.00455) propose a diffusion-graph dataset and representation approach in a preprint. Compare its inputs and labels with the principal odor map: generated molecules or aligned examples need independent experimental validation before supporting a sensing claim.
 
 ## Noses judged against noses
 
@@ -106,15 +120,6 @@ A high $$\rho_{SH}$$ says one thing: on these stimuli, at these concentrations, 
 
 A score without its ceiling and its baseline is not a result.
 
-> **In the build**
->
-> [Stage B8](../build/b8-four-element-array.md) already produces what this analysis needs: four numbers per run, scaled to unit length, and a redundant pair that flags bad runs. Alignment adds no hardware and no acceptance test. [Lab 10](../labs/10-aligning-with-human-ratings.md) carries out the six-stimulus test on synthetic data. On the robot of [stage B9](../build/b9-two-units-on-a-mobile-base.md), report a distinction in human terms only where the array has been shown to share it.
-{: .build-box}
-
-> **With the ODK**
->
-> Record a kit's channels for the six stimuli of this module's test and build its dissimilarity matrix: no array to assemble. The kit's Python client also reaches pretrained models that predict odour descriptors from a molecule's structure. Judge them as you would any model here: against a panel, with a noise ceiling. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >
@@ -160,4 +165,5 @@ A score without its ceiling and its baseline is not a result.
 > - Keller et al. (2017), [Predicting human olfactory perception from chemical features of odor molecules](https://doi.org/10.1126/science.aal2014), *Science* 355, 820–826.
 > - Ravia et al. (2020), [A measure of smell enables the creation of olfactory metamers](https://doi.org/10.1038/s41586-020-2891-7), *Nature* 588, 118–123.
 > - Lee et al. (2023), [A principal odor map unifies diverse tasks in olfactory perception](https://doi.org/10.1126/science.ade4401), *Science* 381, 999–1006.
+> - Parma, Hannum, O’Leary, Pellegrino, Rawson, Reed & Dalton (2021), [SCENTinel 1.0: Development of a Rapid Test to Screen for Smell Loss](https://doi.org/10.1093/chemse/bjab012), *Chemical Senses* 46, bjab012.
 {: .key-papers}

@@ -3,11 +3,21 @@ layout: course
 title: "Electrode interfaces"
 section: modules
 kicker: "Module 04 · Part 2: the sensing element"
-meta: "Entry-level graduate · about 4 hours · needs Modules 02 and 03"
+meta: "Graduate · about 4 hours · needs Modules 02 and 03"
 math: true
 ---
 
 **After this module you can** separate charging current from reaction current, say how the double layer in an ionic liquid differs from the textbook one, turn that picture into a hypothesis with a test, and predict and measure the cell constant of an interdigitated electrode.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Record an ODK baseline at [O2](../odk-track.md#o2), then report each selected channel’s scatter and drift over a stated interval. Those are observable properties of the complete measurement system. Use [stage B2’s datasets](../build/b2-electrode-and-film.md#without-a-bench) to study electrode interfaces separately: this module does not describe or require access to the ODK’s internal electrodes.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> The sensing element is a purchased gold interdigitated chip, read on two terminals. [Stage B2](../build/b2-electrode-and-film.md) measures its cell constant with potassium chloride and checks the film against $$K_\mathrm{cell}/\kappa$$. [Stage B3](../build/b3-choose-the-potential.md) finds the operating potential on a three-electrode gold chip with a silver quasi-reference, then transfers it with a temporary silver wire.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -65,6 +75,21 @@ There is evidence. On platinum in [EMIM][NTf₂], capacitance fitted from impeda
 
 A surviving gap is not proof: slow water uptake or a slow reaction would draw the same loop. Integrate the current over several loops, since a rearrangement returns its charge and a reaction does not, then repeat with a wetted film. Until you have run the test, hold the operating potential for a fixed time before each reading.
 
+## Four claims that need different tests
+
+A sensor response connects an interface to a decision, but the intermediate steps need their own evidence. Keep four propositions separate when selecting a material or changing its operating potential.
+
+| Proposition | Observable test | Essential comparison | What a positive result does not establish |
+| --- | --- | --- | --- |
+| The interface rearranges with potential | Repeat the capacitance loop above with several dwell times | Reverse scan direction; control water content and temperature | A particular molecular binding geometry |
+| The film takes up one vapour more strongly than another | Measure uptake or independently referenced partitioning for each vapour | Equal, verified gas concentrations and a film-free control | That the preferred vapour undergoes an electrode reaction |
+| The target produces charge transfer | Record blanks and target voltammograms, then current transients | An interferent, the uncoated electrode and a potential outside the response region | Unique identification in an unknown mixture |
+| The recorded pattern distinguishes the intended cases | Fit on training experiments and score held-out mixtures and days | A simple baseline and a humidity-only model | Transfer to untested compounds, concentrations or environments |
+
+The first row follows the interfacial studies above. The next two connect the transport and redox models of [Modules 03](03-transport-and-partitioning.md) and [06](06-electrochemical-methods.md) to measurements. The last is the validation problem of [Module 15](15-machine-learning-and-domain-shift.md).
+
+For the build, write the strongest proposition your apparatus can actually test. A potentiostat can establish a reproducible electrical response; that response alone does not measure molecular geometry or an uptake coefficient. If an independent chemical reference or structural measurement is unavailable, report the electrical result and keep the mechanism as a hypothesis. This distinction lets an unsuccessful mechanism test remain a useful engineering result.
+
 ## Two terminals or three
 
 [Module 02](02-thermodynamics-and-redox.md) set out who controls which potential. The build uses both layouts.
@@ -98,15 +123,6 @@ with $$K(k)$$ the complete elliptic integral of the first kind.
 
 **Worked example.** A datasheet lists 50 fingers, each 4.3 mm long, with equal lines and gaps: $$K_\mathrm{cell} = 2/(49 \times 0.0043) = 9.5$$ m⁻¹. Stage B2 measures it instead. Filled with 0.01 mol/L potassium chloride ($$\kappa = 0.1413$$ S/m) the chip reads 57.7 Ω, so $$K_\mathrm{cell} = 57.7 \times 0.1413 = 8.16$$ m⁻¹, 14 % below the formula. Olthuis and colleagues also measured constants 10–20 % below prediction. Trust the measurement: under [EMIM][NTf₂] ($$\kappa = 0.91$$ S/m) it predicts $$8.16/0.91 = 9.0$$ Ω.
 
-> **In the build**
->
-> The sensing element is a purchased gold interdigitated chip, read on two terminals. [Stage B2](../build/b2-electrode-and-film.md) measures its cell constant with potassium chloride and checks the film against $$K_\mathrm{cell}/\kappa$$. [Stage B3](../build/b3-choose-the-potential.md) finds the operating potential on a three-electrode gold chip with a silver quasi-reference, then transfers it with a temporary silver wire.
-{: .build-box}
-
-> **With the ODK**
->
-> A kit's electrodes are sealed, so on the [ODK route](../odk.md) this module is reading and [stage B2](../build/b2-electrode-and-film.md) is done on its dataset. Then log a kit for ten minutes in clean, still air. The drift and noise in that record are limits that every later stage inherits.
-{: .odk-box}
 
 > **Variants**
 >

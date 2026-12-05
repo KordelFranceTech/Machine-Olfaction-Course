@@ -2,7 +2,7 @@
 layout: course
 title: "Teaching guide"
 kicker: "For instructors · Running the build, marking it, and doing without a lab"
-meta: "Read with the course plan, which holds the two schedules"
+meta: "Two practical paths · shared outcomes · hardware or dataset access"
 ---
 
 **After this page you can** staff and stock the build for a class, mark it against evidence, anticipate where each part goes wrong, and run the course with kits or with no hardware at all.
@@ -15,7 +15,15 @@ meta: "Read with the course plan, which holds the two schedules"
 
 </details>
 
+## Choose the practical path
+
+Teach the same twenty modules and eleven labs to both groups. **Path A · Scentience ODK is recommended** for an AI or robotics cohort: students can spend their practical time on measurement, inference and integration. **Path B · Independent reference build** serves students who also want to fabricate and characterise electrochemical hardware. Path B never asks students to build a Scentience device.
+
+Agree the practical checkpoints before teaching begins. Dataset, replay and simulation work is an access mode for either path, not a third curriculum. Assess the [shared learning outcomes](curriculum.md#what-you-will-be-able-to-do) using each group's actual evidence. Keep the calculations in common; do not assign two complete hardware workloads.
+
 ## The build in a teaching lab
+
+**Path B · Independent reference build.**
 
 **Groups of three.** One potentiostat serves one group. One student handles the cell, one keeps the build log, one runs the analysis. Rotate at every stage.
 
@@ -43,21 +51,50 @@ meta: "Read with the course plan, which holds the two schedules"
 
 Do not let a group start a stage until the one before it passes. A fault left at B2 becomes a mystery at B8.
 
+## The ODK in a teaching lab
+
+**Path A · Scentience ODK, recommended.**
+
+**Groups of two or three.** One student records, one maintains the session notes and one reviews the analysis. Rotate roles. Start with the mobile app; a cloud API key is not a prerequisite for local recording or the app's edge model.
+
+Before the first session, check that each group can power its ODK, install the app, connect and export a short recording. Confirm the fields and units on the installed version rather than handing out a fixed schema. Prepare a local folder for each group's unmodified exports and a shared metadata template from the [ODK data guide](odk-data.md). Record only the environment and objects the class has permission to record.
+
+| ODK stage | Teaching activity | Evidence to collect |
+| --- | --- | --- |
+| [O0](odk-track.md#o0) | First app recording | A short local recording, device identity and app/firmware versions when available |
+| [O1](odk-track.md#o1) | Export and timing audit | Field map, units, timestamps, missingness and observed sample interval |
+| [O2](odk-track.md#o2) | Baseline and environmental context | Repeated baseline windows, temperature and humidity alongside selected outputs |
+| [O3](odk-track.md#o3) | Repeated response and recovery | Trial notes, within- and between-session variation; chemical standards only in a supervised extension |
+| [O4](odk-track.md#o4) | Hold out whole sessions | Fixed split, training-only processing and a simple baseline |
+| [O5](odk-track.md#o5) | Optional SDK integration | Package version, local recording and a tested disconnect or missing-data path |
+| [O6](odk-track.md#o6) | Robot simulation or physical integration | Clock and delay budget, repeated trial outcomes, simulation clearly labelled |
+| [O7](odk-track.md#o7) | OVLM comparison and capstone | Inputs and outputs, baseline, held-out evaluation, dossier and failure cases |
+
+Use these integrations where they serve the [course plan](curriculum.md). Select the relevant activities for each group; do not require all ODK activities in addition to the complete bench route. Begin the dossier before collecting the validation sessions. A cohort can complete its practical work using ordinary ambient recordings and computation; none of the eleven compound labels is a request to generate that gas. Any deliberately introduced vapour belongs to a supervised, approved protocol. A group without reference standards reports response and repeatability, not an independently established concentration calibration or detection limit.
+
+For model work, keep the app's edge OVLM and an optional keyed cloud request distinct in the session record. The normal recording workflow stores data locally; a cloud request transmits its selected inputs. Students can complete the model comparison with the edge model, or document why a model interface was unavailable and evaluate the supplied simulation instead.
+
 ## Mixing routes
 
-A ready-made kit, the Scentience Olfactory Development Kit, can stand in for the sensor from stage B5 on ([ODK route](odk.md)), and every stage ships a synthetic dataset.
+The Scentience Olfactory Development Kit adds a ready-made instrument for applying the same lessons ([ODK route](odk.md)). Every build stage also ships a synthetic dataset.
 
 - **One bench.** One group builds B1 to B4 and demonstrates each acceptance test. The others work those stages on synthetic data.
-- **Two shared kits.** Groups book them for B5 to B8, then use them as a pair for B9 and the Part 5 labs. Each group first measures the kit's own response time and detection limit: the course's worked numbers belong to the reference build.
-- **Marking.** The same tests apply on every route. Each result is labelled bench, kit or synthetic.
+- **Shared kits.** Groups book independent sessions for the ODK integrations, retaining device identity and measured timing. A second kit permits a device-transfer or two-unit timing study when available; timestamp fields alone do not synchronise devices.
+- **Marking.** Use the same standard of evidence with route-specific tests. Select the bench or ODK evidence for the practical component before work starts; do not add a second full workload. Label each result bench, ODK or synthetic.
 
 The [course plan](curriculum.md#mixing-routes) lists the combinations.
+
+## From a demonstration to a benchmark
+
+Have each group write a [benchmark card](benchmark-card.md) before its validation recordings. It names the task, independent reference, trial or session unit, train/validation/test split, baseline, score and failure policy. Collect the evidence as the course progresses: units in Part 1, assumptions in Part 2, timing and uncertainty in Part 3, held-out comparisons in Part 4, and robot or multimodal evaluation in Part 5.
+
+In the capstone, swap cards between groups. Ask the second group to reproduce one result from the archived data and instructions, then identify the strongest remaining confounder. Keep simulated and physical results separate and cite the academic methods and data actually used; see [citation and provenance](references/citing-the-course.md).
 
 ## Assessing
 
 | Evidence | Weight | Marked on |
 | --- | --- | --- |
-| Acceptance tests, from the build log | 30 % | Each check against the stage's pass value; failures diagnosed, not hidden |
+| Acceptance tests, from the build log or agreed ODK integrations | 30 % | The selected stage's checks or [ODK rubric](assessments/index.md#odk-evidence); failures diagnosed, not hidden |
 | Labs 01 to 07 and 09 to 11 | 25 % | The items each lab asks to be handed in |
 | [Problem set](assessments/problem-set.md) | 20 % | Method, units and the stated assumption |
 | [Design dossier](design-studio.md) and its defence in Lab 08 | 25 % | The [dossier rubric](assessments/index.md#dossier) |
@@ -83,7 +120,7 @@ The [course plan](curriculum.md#mixing-routes) lists the combinations.
 
 ## Without a lab
 
-Use the [ten-week plan](curriculum.md#ten-weeks-on-data).
+Use the [ten-week plan](curriculum.md#ten-weeks-on-data), retaining the chosen path and labelling each result as replay, public data or simulation.
 
 - **Each stage** is done from its "Without a bench" section. Several synthetic files hold a case that fails its acceptance test; finding it is the exercise.
 - **Each lab** is a notebook that runs offline. The [labs index](labs/index.md) explains how.

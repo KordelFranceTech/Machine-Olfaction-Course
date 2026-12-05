@@ -6,7 +6,7 @@ kicker: "Annotated reading lists"
 meta: "A reading route for each part of the course, and four lists behind them"
 ---
 
-Every module cites its sources where it uses them and ends with a box of key papers. The library is the route across the modules: what to read first, what to read it for, and where the course uses it.
+Read the explanation first; follow the nearby author–year links when you want the evidence. Every module ends with key papers, and the fuller entries here are optional reading. The library is the route across the modules: what to read first, what to read it for, and where the course uses it.
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -29,7 +29,7 @@ Each entry gives authors, year, title, venue and a persistent link, then one lin
 
 ## Five routes
 
-One route for each part of the course. The reading is the same on all three ways through it: the [bench build](../build-ladder.md), the [ODK route](../odk.md) and data only.
+One reading route for each part of the course. Use these scientific foundations alongside the [reference build](../build-ladder.md), the integrated [ODK experiment track](../odk-track.md) or data-only study. For apps and development interfaces, start with [ODK documentation](../odk.md#choose-an-interface).
 
 **Part 1 · Foundations (Modules 01–03)**
 
@@ -69,3 +69,9 @@ Keep the [reference data](fundamentals.md#reference-data-and-vocabulary) open wh
 5. [Monroy et al. 2018](https://doi.org/10.3390/s18124174): a camera narrows the search.
 
 The [machine-olfaction list](olfaction-and-data.md) then gives a route for each theme: fast sensing, navigation, alignment and fusion.
+
+For research reuse, see [citation and provenance](citing-the-course.md) and the [benchmark card](../benchmark-card.md).
+
+## Research threads to explore
+
+For a connected route through sensing, calibration, navigation and multimodal learning, see [Kordel Kade France and collaborators](olfaction-and-data.md#kordel-kade-france-and-collaborators-from-sensing-to-embodied-systems). Human perception and representation connect [Brian K. Lee and Joel Mainland](olfaction-and-data.md#brian-k-lee-joel-d-mainland-wiltschko-and-colleagues) with [Valentina Parma's measurement work](olfaction-and-data.md#valentina-parma-joel-mainland-and-human-measurement). These supplement the established electrochemistry, plume physics, fast sensing and robotics routes above.

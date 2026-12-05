@@ -3,11 +3,21 @@ layout: course
 title: "System design and evidence"
 section: modules
 kicker: "Module 20 · Part 5: olfaction for robots"
-meta: "Entry-level graduate · about 4 hours · needs Modules 10, 11 and 15"
+meta: "Graduate · about 4 hours · needs Modules 10, 11 and 15"
 math: true
 ---
 
-**After this module you can** write a requirement that a test can fail, split an error, time or power limit across the signal chain, tie each share to a build stage, and say how far a result, yours or a published one, has climbed the evidence ladder.
+**After this module you can** write a requirement that a test can fail, split an error, time or power limit across the signal chain, tie each share to a practical test, and say how far a result, yours or a published one, has climbed the evidence ladder.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Build the application dossier from the [ODK track](../odk-track.md): usable exports, measured baseline and timing, repeat sessions, held-out evaluation and a bounded robotics or OVLM demonstration. Set requirements before collecting the evaluation data. Separate kit output, your processing and model interpretation, and state which conditions remain untested. The reference-build budgets below teach the same method with explicit hardware examples; their numerical targets are not ODK specifications.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> Before B0, write your requirement table and budgets in the [design dossier](../design-studio.md). After B7, replace each share with its measured value and recompute. The [integrated example](../integrated-example.md) carries one reading through the whole chain. A pass at [B9](../build/b9-two-units-on-a-mobile-base.md) is rung 4 at best; report it as that.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -20,6 +30,19 @@ math: true
 ## Requirements a test can fail
 
 Start from the decision the reading supports. Then write each requirement as a sentence that a measurement can prove false. A requirement names a quantity, a limit, the conditions and the test.
+
+For an ODK application, start with the following testable deliverables. Choose numerical thresholds for your intended task before the evaluation; these are course evidence requirements, not manufacturer specifications.
+
+| Application requirement | Evidence | ODK stage |
+| --- | --- | --- |
+| A recording can be interpreted and reproduced | Original export, units, timestamp meaning, session notes and software versions | [O1](../odk-track.md#o1) |
+| Environmental changes are visible | Compound channels plotted beside temperature and relative humidity, with baseline scatter and drift | [O2](../odk-track.md#o2) |
+| A response repeats under stated conditions | Separate repeats, observed response and recovery, reference conditions and limitations | [O3](../odk-track.md#o3) |
+| A model works on a new session | Whole-session split, preprocessing fitted only on training data, declared score and baseline | [O4](../odk-track.md#o4) |
+| An integration tolerates incomplete data | Documented SDK version, missing-data handling, timing audit and recorded connection events | [O5](../odk-track.md#o5) |
+| A robot or OVLM workflow supports its claimed decision | Timing budget, held-out trials, failed cases and comparison with a simpler baseline | [O6](../odk-track.md#o6), [O7](../odk-track.md#o7) |
+
+The reference build makes the same method concrete with hardware requirements:
 
 | Wish | Requirement | Tested at |
 | --- | --- | --- |
@@ -65,7 +88,7 @@ The sum assumes independence. If one temperature reading feeds both the recovery
 
 ## Verification against acceptance tests
 
-*Verification* asks whether the instrument meets its requirements. *Validation* asks whether those requirements fit the use. The ten stages are the verification plan. Each checks a share of a budget, and each must be able to fail.
+*Verification* asks whether the instrument meets its requirements. *Validation* asks whether those requirements fit the use. The ODK stages above form one verification plan. For the reference build, the ten B stages form another. Each checks a share of a budget, and each must be able to fail.
 
 | Stage | Verifies | Must be able to show |
 | --- | --- | --- |
@@ -93,6 +116,8 @@ The rung a claim stands on, not the size of the effect, sets how far it reaches.
 - **"Consistent with" is not "shows".** A current change consistent with the analyte may also be consistent with humidity, temperature or a drifting reference. Rung 3 separates them: blanks, a humidity-only control, and chemical neighbours of the target.
 - **Rung 5 belongs to someone else.** [Dennler et al. (2024)](https://doi.org/10.1038/s42256-024-00952-1) replicated parts of a neuromorphic odour-learning study ([Imam & Cleland 2020](https://doi.org/10.1038/s42256-020-0159-4)) and reported that a simple hash table matched its accuracy on the same task; the original authors [replied](https://doi.org/10.1038/s42256-024-00951-2). A replication is possible only when data and methods are published.
 
+**Make the comparison reusable.** [France, Peddi, Dennler & Daescu (2025)](https://arxiv.org/abs/2506.00398) argue for shared olfactory tasks and evaluation standards in a position preprint. [Parma, Mainland and colleagues (2026)](https://doi.org/10.1016/j.tifs.2026.105545) make the complementary case for FAIR chemosensory data in a commentary. Apply those recommendations with the [benchmark card](../benchmark-card.md): record provenance, independent test units, references, conditions and failures so another group can repeat the comparison.
+
 ## Compare definitions before numbers
 
 Two papers reporting the same quantity have often measured different things.
@@ -116,15 +141,6 @@ The limit is 0.12 % at 1 s, 0.034 % near 18 s and 0.11 % at 100 s, not the 0.012
 
 **What was held out.** [Dennler et al. (2022)](https://doi.org/10.1016/j.snb.2022.131668) found that in a widely used wind-tunnel dataset the gases were recorded in batches clustered in time, so the sensor baseline before exposure was often enough to predict the gas. They conclude that earlier studies on it very likely overestimate accuracy. Hold out the unit you claim to generalise over: the day in B8, then the device.
 
-> **In the build**
->
-> Before B0, write your requirement table and budgets in the [design dossier](../design-studio.md). After B7, replace each share with its measured value and recompute. The [integrated example](../integrated-example.md) carries one reading through the whole chain. A pass at [B9](../build/b9-two-units-on-a-mobile-base.md) is rung 4 at best; report it as that.
-{: .build-box}
-
-> **With the ODK**
->
-> The method does not change with a kit. Write requirements a test can fail, put the kit's measured delay, noise and drift into the budgets, and place each claim on the evidence ladder. A purchased sensor moves no claim up a rung. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >
@@ -166,4 +182,5 @@ The limit is 0.12 % at 1 s, 0.034 % near 18 s and 0.11 % at 100 s, not the 0.012
 > - Dennler, Rastogi, Fonollosa, van Schaik & Schmuker (2022), [Drift in a popular metal oxide sensor dataset reveals limitations for gas classification benchmarks](https://doi.org/10.1016/j.snb.2022.131668), *Sens. Actuators B* 361, 131668.
 > - Dennler, van Schaik & Schmuker (2024), [Limitations in odour recognition and generalization in a neuromorphic olfactory circuit](https://doi.org/10.1038/s42256-024-00952-1), *Nat. Mach. Intell.* 6, 1451–1453.
 > - Gumaste et al. (2020), [A comparison between mouse, in silico, and robot odor plume navigation reveals advantages of mouse odor tracking](https://doi.org/10.1523/ENEURO.0212-19.2019), *eNeuro* 7, ENEURO.0212-19.2019.
+> - France, Peddi, Dennler & Daescu (2025), [Position: Olfaction Standardization is Essential for the Advancement of Embodied Artificial Intelligence](https://arxiv.org/abs/2506.00398), position preprint.
 {: .key-papers}

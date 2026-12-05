@@ -4,6 +4,11 @@
 # Entries whose page does not exist are skipped, so the chain never points at a missing page.
 # `short` is the label in the jump strip; entries without one are left out of the strip.
 
+odk:
+  - { url: /odk.html, title: "The ODK route", short: "Start" }
+  - { url: /odk-track.html, title: "ODK experiment track", short: "Experiments" }
+  - { url: /odk-data.html, title: "Your first ODK dataset", short: "Data" }
+
 build:
   - { url: /the-device.html, title: "What you will build" }
   - { url: /odk.html, title: "The ODK route", short: "ODK" }
@@ -63,6 +68,7 @@ projects:
   - { url: /projects/, title: "Projects" }
   - { url: /derivative-projects.html, title: "Design variants" }
   - { url: /design-studio.html, title: "Design dossier" }
+  - { url: /benchmark-card.html, title: "Benchmark card" }
   - { url: /integrated-example.html, title: "Integrated example" }
   - { url: /responsible-innovation.html, title: "Scope and safe use" }
 
@@ -72,3 +78,4 @@ library:
   - { url: /references/systems-and-validation.html, title: "Instrument, calibration and evidence" }
   - { url: /references/olfaction-and-data.html, title: "Machine olfaction and robotics" }
   - { url: /references/data-and-reproducibility.html, title: "Datasets and reproducibility" }
+  - { url: /references/citing-the-course.html, title: "Citation and provenance" }

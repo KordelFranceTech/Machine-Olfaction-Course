@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="453.6pt" viewBox="0 0 864 453.6" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Evaluate multimodal predictions against independent evidence</title>
+<desc id="figure-description">Observations from gas and vision enter a frozen model, which produces a prediction and uncertainty. A separate independent reference enters the held-out evaluator, not the prediction path. A comparison panel lists gas-only, vision-only, gas-plus-vision and shuffled-pairing control models under the same sessions and metric. No performance numbers are asserted, and model output is not treated as ground truth.</desc>
+ <title>Evaluate multimodal predictions against independent evidence</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Evaluate multimodal predictions against independent evidence</dc:title>
+    <dc:description>Observations from gas and vision enter a frozen model, which produces a prediction and uncertainty. A separate independent reference enters the held-out evaluator, not the prediction path. A comparison panel lists gas-only, vision-only, gas-plus-vision and shuffled-pairing control models under the same sessions and metric. No performance numbers are asserted, and model output is not treated as ground truth.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 453.6 
+L 864 453.6 
+L 864 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.445231 177.173791 
+L 165.305149 177.173791 
+Q 172.455145 177.173791 172.455145 170.472174 
+L 172.455145 107.476975 
+Q 172.455145 100.775359 165.305149 100.775359 
+L 19.445231 100.775359 
+Q 12.295235 100.775359 12.295235 107.476975 
+L 12.295235 170.472174 
+Q 12.295235 177.173791 19.445231 177.173791 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 219.645119 177.173791 
+L 344.055049 177.173791 
+Q 351.205045 177.173791 351.205045 170.472174 
+L 351.205045 107.476975 
+Q 351.205045 100.775359 344.055049 100.775359 
+L 219.645119 100.775359 
+Q 212.495123 100.775359 212.495123 107.476975 
+L 212.495123 170.472174 
+Q 212.495123 177.173791 219.645119 177.173791 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 398.395019 177.173791 
+L 529.954945 177.173791 
+Q 537.104941 177.173791 537.104941 170.472174 
+L 537.104941 107.476975 
+Q 537.104941 100.775359 529.954945 100.775359 
+L 398.395019 100.775359 
+Q 391.245023 100.775359 391.245023 107.476975 
+L 391.245023 170.472174 
+Q 391.245023 177.173791 398.395019 177.173791 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 176.603225 138.974575 
+Q 192.477697 138.974575 206.339708 138.974575 
+" clip-path="url(#pa6b64dddda)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 200.339708 135.974575 
+L 206.339708 138.974575 
+L 200.339708 141.974575 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 355.353125 138.974575 
+Q 371.227597 138.974575 385.089608 138.974575 
+" clip-path="url(#pa6b64dddda)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 379.089608 135.974575 
+L 385.089608 138.974575 
+L 379.089608 141.974575 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 19.445231 364.819064 
+L 208.205125 364.819064 
+Q 215.355121 364.819064 215.355121 358.117447 
+L 215.355121 278.368206 
+Q 215.355121 271.666589 208.205125 271.666589 
+L 19.445231 271.666589 
+Q 12.295235 271.666589 12.295235 278.368206 
+L 12.295235 358.117447 
+Q 12.295235 364.819064 19.445231 364.819064 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 326.895059 364.819064 
+L 529.954945 364.819064 
+Q 537.104941 364.819064 537.104941 358.117447 
+L 537.104941 278.368206 
+Q 537.104941 271.666589 529.954945 271.666589 
+L 326.895059 271.666589 
+Q 319.745063 271.666589 319.745063 278.368206 
+L 319.745063 358.117447 
+Q 319.745063 364.819064 326.895059 364.819064 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 219.501019 318.242827 
+Q 267.549134 318.242827 313.584787 318.242827 
+" clip-path="url(#pa6b64dddda)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 307.584787 315.242827 
+L 313.584787 318.242827 
+L 307.584787 321.242827 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 464.174982 181.185987 
+Q 464.174982 224.420735 464.174982 265.643022 
+" clip-path="url(#pa6b64dddda)" style="fill: none; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 467.174982 259.643022 
+L 464.174982 265.643022 
+L 461.174982 259.643022 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 605.744903 153.718132 
+L 830.254777 153.718132 
+Q 837.404773 153.718132 837.404773 147.016515 
+L 837.404773 104.126167 
+Q 837.404773 97.42455 830.254777 97.42455 
+L 605.744903 97.42455 
+Q 598.594907 97.42455 598.594907 104.126167 
+L 598.594907 147.016515 
+Q 598.594907 153.718132 605.744903 153.718132 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 605.744903 230.786726 
+L 830.254777 230.786726 
+Q 837.404773 230.786726 837.404773 224.085109 
+L 837.404773 181.194761 
+Q 837.404773 174.493144 830.254777 174.493144 
+L 605.744903 174.493144 
+Q 598.594907 174.493144 598.594907 181.194761 
+L 598.594907 224.085109 
+Q 598.594907 230.786726 605.744903 230.786726 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 605.744903 307.85532 
+L 830.254777 307.85532 
+Q 837.404773 307.85532 837.404773 301.153703 
+L 837.404773 258.263355 
+Q 837.404773 251.561739 830.254777 251.561739 
+L 605.744903 251.561739 
+Q 598.594907 251.561739 598.594907 258.263355 
+L 598.594907 301.153703 
+Q 598.594907 307.85532 605.744903 307.85532 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 605.744903 384.923915 
+L 830.254777 384.923915 
+Q 837.404773 384.923915 837.404773 378.222298 
+L 837.404773 335.33195 
+Q 837.404773 328.630333 830.254777 328.630333 
+L 605.744903 328.630333 
+Q 598.594907 328.630333 598.594907 335.33195 
+L 598.594907 378.222298 
+Q 598.594907 384.923915 605.744903 384.923915 
+z
+" clip-path="url(#pa6b64dddda)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 571.424922 430.494909 
+L 571.424922 85.36164 
+" clip-path="url(#pa6b64dddda)" style="fill: none; stroke: #33454e; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="274.700088" y="55.204364" transform="rotate(-0 274.700088 55.204364)">A. THE MODEL CANNOT DEFINE ITS OWN TRUTH</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(56.017612 129.692294)">Observations</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(58.515815 142.009887)">gas + vision</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(37.816049 154.327481)">aligned timestamps</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(244.951959 135.85109)">Frozen model</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(253.432272 148.168684)">under test</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(436.854591 135.85109)">Prediction</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(426.225841 148.168684)">+ uncertainty</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(50.95674 308.960545)">Independent reference</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(47.814865 321.278139)">known source / external</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(36.283772 333.595733)">measurement / adjudication</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(374.113361 308.960545)">Held-out evaluation</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(378.276174 321.278139)">error · uncertainty</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(371.491408 333.595733)">failures + exclusions</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="274.700088" y="417.091676" transform="rotate(-0 274.700088 417.091676)">Reference labels are withheld from prediction and scoring is specified in advance.</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="717.99984" y="55.204364" transform="rotate(-0 717.99984 55.204364)">B. TEST WHAT FUSION ADDS</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="717.99984" y="128.744622" transform="rotate(-0 717.99984 128.744622)">Gas only</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="717.99984" y="205.813217" transform="rotate(-0 717.99984 205.813217)">Vision only</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="717.99984" y="282.881811" transform="rotate(-0 717.99984 282.881811)">Gas + vision</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="717.99984" y="359.950405" transform="rotate(-0 717.99984 359.950405)">Control: shuffled pairing</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(631.018824 412.035589)">Same held-out sessions + metric</text>
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(615.071129 423.793292)">Report costs and failed predictions too.</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="432" y="14.397896" transform="rotate(-0 432 14.397896)">Keep observation, prediction and reference evidence separate</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa6b64dddda">
+   <rect x="3.00024" y="28.397896" width="857.99952" height="422.201864"/>
+  </clipPath>
+ </defs>
+</svg>

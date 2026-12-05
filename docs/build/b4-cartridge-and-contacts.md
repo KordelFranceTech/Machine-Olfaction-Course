@@ -10,6 +10,11 @@ math: true
 
 **You make** a removable cartridge that seats on spring-loaded pins under a flow lid with one straight channel. **You prove** that twenty insertions change neither the contact resistance nor the insulation, and that the gasket does not leak.
 
+> **ODK route**
+>
+> The ODK needs no cartridge construction. At [O2](../odk-track.md#o2), record a stationary baseline, handle and reposition the kit as planned for use, and record again. Log airflow and environmental changes so a handling effect is not mistaken for a chemical response. This check does not test the reference build’s contact resistance or seal.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -42,6 +47,22 @@ math: true
 6. **Film check.** Seat the film cartridge from stage B2 and repeat its impedance fit.
 7. **Label.** Give the cartridge an identifier and log its cell constant, chip lot, liquid lot and dates.
 
+## Make replacement repeatable
+
+Write a small interface drawing for the purchased chip and readout module you actually use. The two-terminal cartridge below carries only its electrode connections; a three-electrode development fixture needs its separately identified working, reference and counter connections. Copy actual pin numbers and voltage limits from the selected components' datasheets. A connector's shape does not define its electrical assignment.
+
+| Record | What another group needs |
+| --- | --- |
+| Mechanical drawing | Datum, insertion direction, lid stop, gasket compression and contact travel |
+| Electrical table | Each contact's number, electrode role, mating connection and allowed test conditions |
+| Fluidic drawing | Inlet, outlet, cell volume, seal and the flow direction |
+| Cartridge record | Identifier, material and chip lots, cell constant, allowed temperature and calibration version |
+| Replacement procedure | Stop acquisition, disable excitation and heater, allow cooling, replace, verify identity and rerun the checks |
+
+Practise the procedure with the shorting and blank cartridges before using a film. The base must distinguish a missing cartridge from a zero response. At B6, test both a known identifier and an unrecognised one: the latter stays invalid until its record is supplied and checked. A manual identifier entered by the operator is sufficient for this build; store how it was entered.
+
+After the twentieth insertion, compare the film response with its pre-insertion reference under matched conditions. Contact and seal tests can pass while a film is contaminated or displaced. Keep the physical checks and the response comparison as separate results; restore or replace a failed cartridge before proceeding.
+
 ## Acceptance test
 
 | Check | Pass |
@@ -50,6 +71,8 @@ math: true
 | Insulation | Above 1 GΩ between adjacent pins at every insertion: below 1 nA at 1 V |
 | Gas seal | Gauge pressure falls by less than 5 % between 5 s and 65 s, at insertions 1 and 20 |
 | Film | After twenty insertions, film resistance still within 15 % of 9.0 Ω |
+| Replacement record | Drawings and contact assignments match the assembled parts; every insertion is tied to a cartridge identifier |
+| Response after handling | Reference response stays within the repeatability bound declared from pre-insertion runs, or the cartridge is rejected |
 
 [![Loop resistance and insulation resistance over twenty insertions for new pins, worn pins and a smeared carrier.](../assets/figures/b4-contact-resistance.svg)](../assets/figures/b4-contact-resistance.svg)
 
@@ -92,11 +115,6 @@ The 60 mL ballast sets the sensitivity. Without it the trapped volume is a few m
 
 - [`b4-contact-resistance.csv`](../assets/data/build/b4-contact-resistance.csv): twenty insertions of three contact sets. For each, find the largest change from the first reading and the insulation resistance $$1.00\ \mathrm{V}/i$$. Decide which pass, and at which insertion each failure first appears.
 - [`b4-leak-down.csv`](../assets/data/build/b4-leak-down.csv): five records. Compute the loss between 5 s and 65 s, fit $$\tau$$, and for the gasket that fails find what share of the sampled gas would be room air.
-
-> **With the ODK**
->
-> Nothing to build. Do a handling test in its place: record ten minutes, pick the kit up, move it and set it down as you will in use, then record again. A baseline that shifts with handling will later look like a vapour. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

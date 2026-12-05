@@ -1,0 +1,33 @@
+---
+layout: course
+title: "Citing and reproducing the course"
+section: library
+kicker: "Credit the method, the data and the exact course revision"
+meta: "A short citation and provenance guide"
+---
+
+Cite the course when you reuse an explanation, exercise, original teaching figure or benchmark design. Cite the underlying research as well when you use its scientific method or result. A course citation does not replace the primary source.
+
+## Cite the version you used
+
+The prepared **v2.0.0** edition credits **Kordel Kade France**, affiliated with **Scentience**. It has not been published as an archived release, and no DOI or publication date is assigned. For this local edition, use:
+
+> France, K. K. (2026). *Foundations of Machine Olfaction* (Version 2.0.0) [Unpublished course materials]. Scentience.
+
+Add the specific module, lab or figure title and the package checksum when citing material from this prepared edition. The package's manifest identifies the exact files. Its base Git commit alone does not describe uncommitted changes included in the snapshot.
+
+The root `CITATION.cff` contains machine-readable author, affiliation, version and preferred course-citation metadata. The [course website](https://kordelfrancetech.github.io/Machine-Olfaction-Course/) is the reading copy; the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course) records revisions. Neither link by itself identifies this unpublished snapshot. Once an archived edition is published, cite its actual release date and version DOI, and update the citation metadata accordingly.
+
+For a paper, put the short citation in the text and the full record in its bibliography. Include the specific module or figure rather than citing only the home page. Preserve attribution and the applicable text, figure, data or code licence listed in the repository.
+
+## Keep the lesson readable
+
+Read the scientific explanation first. The nearby author–year links support its claims; each module's **Key papers** and the [annotated library](index.md) provide depth when needed. Start with the source most relevant to your experiment. Reviews orient you; original studies establish what was actually tested. Preprints and conference abstracts are labelled separately from journal articles and full conference papers.
+
+A published result establishes evidence under its reported conditions. It does not automatically establish the same performance for the reference build, the ODK, another population or a new environment. App and SDK documentation establish supported interfaces; they are not independent performance studies.
+
+## Make your result reusable
+
+Attach the [benchmark card](../benchmark-card.md), the split manifest, code revision, environment, original data identifiers and reproduction command. Cite public datasets by their own identifiers and versions. Label generated data and simulations. Retain negative results and failed trials, and state what cannot be shared.
+
+A reusable course contribution is a small, reproducible result: one clear question, a suitable reference, a simple baseline and enough evidence for another group to challenge the conclusion.

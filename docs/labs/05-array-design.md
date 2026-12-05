@@ -9,6 +9,11 @@ math: true
 
 **Question.** Four elements must separate ethanol, acetone and humidity. Which elements carry that ability, how different must the diverse pair be, and what does the redundant pair add?
 
+> **ODK application · O4 · information across ODK outputs**
+>
+> Build one feature vector per repeat from the channels actually exported by your ODK, retaining their units and the temperature and humidity context. Fit any scaling on training sessions only, then inspect correlations and singular values. Label trials by the condition you arranged; an ambient recording is not a labelled gas mixture. **Hand in:** your feature map, singular values and a held-out comparison with a temperature-and-humidity-only baseline. Multiple named compound outputs do not establish independent physical sensing elements. The concentration-unmixing tasks below remain synthetic unless independent reference concentrations are available. See [O4](../odk-track.md#o4).
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -84,11 +89,6 @@ Either of the last two is defensible. The third copy is not.
 >
 > [Stage B8](../build/b8-four-element-array.md) measures $$S$$ on day 1 and requires its third singular value to exceed $$2\sigma_y$$. This lab shows what protects that margin: the read window of E4, and a noise figure that includes what the twins share. Log cell temperature and humidity with every run, because the pair cannot see a shared error.
 {: .build-box}
-
-> **With the ODK**
->
-> A kit's gas channels are a ready-made array. Record steps of ethanol and of humidity, reduce each step to one number per channel, and use those columns in place of `y_e1_pct` to `y_e4_pct`, with your own `day`, `vapour` and `level`. Then run Tasks 1, 2 and 4 on your own matrix. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

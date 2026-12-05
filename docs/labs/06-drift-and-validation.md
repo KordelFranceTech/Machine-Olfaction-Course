@@ -9,6 +9,11 @@ math: true
 
 **Question.** A classifier scores 99 % on six days of array data. What will it score on a day it has not seen, what does a daily reference step restore, and what should it say to a vapour it was never taught?
 
+> **ODK application · O4 · a session the model has not seen**
+>
+> Record the same permitted conditions on at least three days, retaining baseline periods, temperature, humidity and session labels. Use your own named features rather than relabelling them as the notebook's four film-conductance columns. Fit baseline correction, scaling and model choices on the training days, then test the held-out day. **Hand in:** random-split and leave-one-day-out scores, a temperature-and-humidity-only baseline and a record of rejected or missing samples. Treat performance as discrimination of these recorded conditions, not identification of arbitrary gases. See [O4](../odk-track.md#o4).
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -80,11 +85,6 @@ The 92 % belongs to one invented pattern and one seed. Seeds 1 to 8 give 69 to 9
 >
 > [Stage B8](../build/b8-four-element-array.md) passes only on a day the model has not seen, and reports the random and leave-one-day-out scores side by side. Its two reference steps are the transfer standard tested here. If a day still falls below 80 %, run one standard of each vapour at the start of the day, and add an "unknown" answer at the $$D^2$$ limit.
 {: .build-box}
-
-> **With the ODK**
->
-> Record the same exposures on three days: ethanol and humidity steps, with a reference step to open and close each day. Reduce each step to one number per gas channel. Those columns stand in for `y_e1_pct` to `y_e4_pct`; `day`, `role`, `vapour` and `level` come from your notes. Then score leave-one-day-out. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

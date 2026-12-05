@@ -5,14 +5,14 @@ layout: default
   Course page layout. Navigation, breadcrumb, title, contents list and
   previous/next links are generated from front matter:
 
-    section:     modules | build | labs | projects | library   (optional)
+    section:     odk | modules | build | labs | projects | library   (optional)
     kicker:      short line above the title, e.g. "Module 05 · Part 2"
     meta:        short line under the title, e.g. effort and prerequisites
     Previous/next links and the jump strip come from _data/order.yml, so the
     reading order lives in one place. prev_url/prev_title and next_url/next_title
     in front matter are used only for a page that no track lists.
 {%- endcomment -%}
-{%- assign sections = "modules|Modules|/modules/,build|Build track|/build-ladder.html,labs|Labs|/labs/,projects|Projects|/projects/,library|Library|/references/" | split: "," -%}
+{%- assign sections = "odk|ODK experiments|/odk-track.html,modules|Modules|/modules/,build|Build track|/build-ladder.html,labs|Labs|/labs/,projects|Projects|/projects/,library|Library|/references/" | split: "," -%}
 
 {%- comment -%} Find this page's track and its neighbours among pages that exist. {%- endcomment -%}
 {%- assign live_urls = site.pages | map: "url" -%}

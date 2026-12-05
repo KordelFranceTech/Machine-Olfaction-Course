@@ -3,11 +3,21 @@ layout: course
 title: "Thermodynamics and redox"
 section: modules
 kicker: "Module 02 · Part 1: foundations"
-meta: "Entry-level graduate · about 4 hours · needs Module 01"
+meta: "Graduate · about 4 hours · needs Module 01"
 math: true
 ---
 
 **After this module you can** read an electrode potential as an energy for electrons, apply the Nernst equation with its reference stated, tell a kinetic limit from a transport limit, and explain how stage B3 chooses an operating potential.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Use the synthetic voltammograms of [stage B3](../build/b3-choose-the-potential.md) to learn what an operating potential means in an electrochemical sensor. These are a public teaching example, not the ODK’s internal settings. For the kit, ask the observable question: how does a reported channel change with environmental conditions? Keep temperature and humidity with the baseline at [O2](../odk-track.md#o2).
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B3](../build/b3-choose-the-potential.md) records voltammograms in nitrogen, dry air and humid air on a three-electrode chip, finds $$E_{1/2}$$ for oxygen, and sets the operating potential at least 150 mV beyond it and at least 150 mV short of the water current. It then transfers that potential to the two-terminal chip. [Stage B1](../build/b1-potentiostat-check.md) first proves the potentiostat on a resistor–capacitor network.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -118,15 +128,6 @@ Three consequences decide how stage B3 is run.
 2. **Sit on the plateau.** There the current reports concentration and nothing else. At 150 mV beyond $$E_{1/2}$$ a fast wave has reached 99.7 % of its plateau and a slow one about 95 %. A 10 mV drift of the reference changes the current by 9.7 % of the plateau at the half-wave, and by 0.1 % at 150 mV beyond it.
 3. **Do not go further than you must.** Every liquid has a window of potentials in which it is itself inert. Water narrows that window ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)), and beyond its edge the liquid or the water in it supplies the current.
 
-> **In the build**
->
-> [Stage B3](../build/b3-choose-the-potential.md) records voltammograms in nitrogen, dry air and humid air on a three-electrode chip, finds $$E_{1/2}$$ for oxygen, and sets the operating potential at least 150 mV beyond it and at least 150 mV short of the water current. It then transfers that potential to the two-terminal chip. [Stage B1](../build/b1-potentiostat-check.md) first proves the potentiostat on a resistor–capacitor network.
-{: .build-box}
-
-> **With the ODK**
->
-> A kit sets its own operating point, so there is no potential to choose. Work [stage B3](../build/b3-choose-the-potential.md) on its synthetic voltammograms. The question carries over to any finished sensor: what else responds at its operating point? Start with humid air. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

@@ -3,9 +3,11 @@ layout: course
 title: "Build track"
 section: build
 kicker: "Ten stages from a model to two sensors on a robot"
-meta: "Bench route, ODK route with a ready-made kit, or data-only route with a synthetic dataset for every stage"
+meta: "Path B · Independent reference build · synthetic data support every stage"
 math: true
 ---
+
+**Path B** teaches the independent reference instrument. For the recommended **Path A**, follow the [Scentience ODK experiments](odk-track.md) alongside the same modules.
 
 Each stage adds one part to the [reference build](the-device.md) and ends with an acceptance test. Do not start a stage until the one before it passes: a fault found at B2 costs an afternoon, and the same fault found at B8 costs a month.
 
@@ -28,7 +30,7 @@ Every stage page has the same seven parts.
 | Acceptance test | Numbers the result must meet before you move on |
 | When it fails | Symptoms, likely causes, fixes |
 | Without a bench | A synthetic dataset and the same analysis |
-| With the ODK | What to do at this stage with a ready-made kit |
+| ODK route | A related kit experiment or synthetic exercise; use the kit's own evidence checkpoints |
 | Safety | Hazards specific to the stage |
 
 Keep a build log. For each session record the date, electrode and liquid lot numbers, room temperature and humidity, and every acceptance number. Module 11 turns that log into an uncertainty budget.
@@ -100,7 +102,9 @@ Mount two calibrated units on a slow ground robot in a fan-driven plume of a ben
 
 ## ODK route
 
-A Scentience Olfactory Development Kit is a finished instrument with several chemical sensors. With one, stages B1 to B4 need no bench: work them on their synthetic data. From B5 on, record with the kit and apply the same acceptance tests. The [ODK route](odk.md) gives the recording code, a way to make known ethanol levels in a closed box, and a table of what to do at each stage.
+The [ODK route](odk.md) connects the same scientific questions to a ready-made instrument. Its [eight experiment stages](odk-track.md) begin with app recording, then cover data quality, environmental effects, repeatability, held-out validation, programming, robotics and OVLM evaluation. The [course plan](curriculum.md#odk-alongside-the-course) maps them alongside B0–B9 and the modules.
+
+Use the B0–B4 teaching datasets to study the underlying electrochemistry without fabricating a sensor. ODK experiments extend the later sampling, validation and robotics themes with their own checkpoints. Keep the kit's documented units: an ODK output is not automatically a current, an independent electrode or a calibrated reference concentration, and the build's numerical limits are not ODK specifications.
 
 ## Data-only route
 

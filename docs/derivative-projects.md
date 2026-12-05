@@ -3,10 +3,10 @@ layout: course
 title: "Design variants"
 section: projects
 kicker: "Projects · After the reference build works"
-meta: "Eight ways to change the build, each with a first test"
+meta: "A design-space map and eleven examples, each with a first test"
 ---
 
-Change one thing at a time, and only after the stage it touches has passed. Every variant here keeps the envelope of the [reference build](the-device.md): one purchased chip on a removable cartridge, a straight-through flow cell, continuous pumped flow, battery power and benign vapours. Record each attempt in a [design dossier](design-studio.md).
+Change one thing at a time, and only after the stage it touches has passed. The variants below extend the [reference build](the-device.md) using purchased electrodes or sensor modules, planar cartridges, a straight-through flow cell per unit, continuous pumped flow and benign test atmospheres. Record each attempt in a [design dossier](design-studio.md). These are independent teaching instruments; the material, electronic and mechanical variants are not instructions for modifying or reproducing the ODK.
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -18,10 +18,30 @@ Change one thing at a time, and only after the stage it touches has passed. Ever
 
 [![Grid of the eight variants against the part of the build each one changes, with the stage to repeat first.](assets/figures/proj-variant-map.svg)](assets/figures/proj-variant-map.svg)
 
+*The figure maps Variants 1–8. Variants 9–11 below extend sample collection, packaging and distributed measurement.*
+
 > **With the ODK**
 >
-> Variants 1 to 5 and 7 change the film, the readout or the heater, and need the bench build. Variant 8 needs only a sensor on a robot: a kit will do. A kit also makes a second, independent instrument beside the reference build: give both the same steps and compare what each reports. See the [ODK route](odk.md).
+> Variants 1 to 5 and 7 change the reference build's film, readout or heater; they are not ODK modifications. Adapt Variant 8 through external placement and robot motion within the kit's documented operating conditions, measuring the effect. A comparison with another instrument needs its own alignment, units and reference measurements; neither device is ground truth by default. See [O6](odk-track.md#o6).
 {: .odk-box}
+
+## A map of the design space
+
+A list of examples cannot exhaust every useful derivative. Use these axes to propose another one, then state which physical assumption it changes and which observation could reject it. Combining two improvements can also combine their errors; verify each change separately before testing the combination.
+
+| Axis | Alternatives to compare | First evidence needed |
+| --- | --- | --- |
+| Chemistry | Cation, anion, neat liquid, gel or porous composite | Phase state, conductivity, stability and independently referenced response |
+| Geometry | Purchased electrode spacing, film area, thickness and support | Cell constant, dose reproducibility and response time |
+| Readout | Current, impedance, capacitance or a sequence of operating potentials | Blanks, noise bandwidth and identifiable parameters |
+| Sampling | Direct flow, conditioned flow or a separately stored sample | Delay, analyte recovery, background and holding time |
+| Conditioning | Filter material, drying, dilution or a warmed external path | What is removed, what is delayed and whether condensation occurs |
+| Array | Redundant elements, diverse materials or another sensing principle | Shared error, rank and performance on held-out conditions |
+| Recovery | Passive purge or permitted temperature-controlled regeneration | Baseline **and** reference response after cooling |
+| Packaging and placement | Bench, portable, fixed mount or robot | Air access, temperature, vibration and spatial/temporal sampling |
+| Computation | Threshold, statistical classifier, distributed map or active search | A simpler baseline, independent ground truth and a held-out trial |
+
+The numbered examples supply starting points, not promised performance. The [modules](modules/index.md) provide the models; each proposed variant needs its own measurements.
 
 ## 1 · Other anions and cations
 
@@ -86,6 +106,30 @@ Change one thing at a time, and only after the stage it touches has passed. Ever
 **Why.** In a plume the information is in the timing of whiffs, and the sampler shapes that timing ([Crimaldi et al. 2022](https://doi.org/10.1007/s10827-021-00798-1); [Module 16](modules/16-olfaction-and-active-sampling.md)). Electronic noses are now built for speed ([Dennler et al. 2024](https://doi.org/10.1126/sciadv.adp1764)), and a 27 g drone has mapped an ethanol source in three dimensions ([Burgués et al. 2019](https://doi.org/10.3390/s19030478)).
 
 **First test.** On the bench, measure response time at two flow rates (stage B5): the gas-path share should fall and the film share should not. Then at stage B9, compare a fixed inlet with one swept across the wind, over repeated trials from the same starts ([Module 17](modules/17-navigation-by-scent.md)).
+
+## 9 · Capture now, measure later
+
+**Changes.** Add the detachable, purchased sampler from [Module 09](modules/09-sample-storage-and-modularity.md#from-capture-to-replay). The instrument stays at the bench while labelled test samples are collected elsewhere.
+
+**Why.** Separating collection from analysis makes location easier to vary, but introduces a storage experiment. [Mochalski et al. (2013)](https://doi.org/10.1039/C2AN36193K) tested how bag material, humidity and fill fraction affect sample stability. Those variables must travel with the sample record.
+
+**First test.** Complete the [B5 stored-sample check](build/b5-sampling-path.md#stored-sample-check) with a short holding time, a matched blank and fresh references. Vary one storage condition and repeat. Reject a holding time that fails the application's predeclared recovery or background requirement; do not transfer a result from one vapour to another.
+
+## 10 · Portable and fixed enclosures
+
+**Changes.** Place the independent build in an ordinary purchased enclosure with a defined inlet and outlet, or mount the same unit at a known fixed position. Retain access for cartridge exchange and strain relief for electrical and fluidic connections.
+
+**Why.** Packaging is another part of the sampling path and thermal budget. The residence-time model in [Module 07](modules/07-sampling-and-fluidics.md) and the power model in [Module 10](modules/10-electronics-and-embedded-systems.md) predict effects that can be checked without changing the sensing chemistry.
+
+**First test.** Repeat a blank and reference step before and after enclosure installation. Log internal and inlet temperature, actual flow and the delay of the complete chain. Repeat at each orientation intended for use and after ordinary handling. Then redo B4 contacts/seal and B6 power/fault checks. A convenient enclosure passes only if it preserves the experiment's requirements.
+
+## 11 · A network of known sampling positions
+
+**Changes.** Use two or more complete independent units at surveyed positions, or replay recordings with known positions into a shared map. Keep each unit's identity, calibration, clock and response-time estimate.
+
+**Why.** A network observes several places at once, while a moving instrument samples them at different times. Distributed mapping methods address this aggregation problem ([Zhu et al. 2019](https://doi.org/10.3390/s19071524)). A gas map and chemical identification are separate inference tasks ([Hernandez Bennetts et al. 2014](https://doi.org/10.3390/s140917331)).
+
+**First test.** Compare one unit with the combined network on the same held-out source locations and time budget. Include a no-source run, a missing node and a deliberately shifted clock. Measure map error or localisation error against independently known test conditions, with uncertainty for unsampled regions. The strongest channel or shortest delay alone is not a unique position estimate. Use the [Module 17](modules/17-navigation-by-scent.md#map-instead-of-seek) baseline before a more complex model.
 
 ## After any change
 

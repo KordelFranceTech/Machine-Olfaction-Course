@@ -9,6 +9,10 @@
 #
 # The notebook goes with Module 17 (navigation by scent) and build stage B9. Cells run top to bottom in
 # under a minute. Lines marked `# TASK` are yours to change.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 import warnings
@@ -469,3 +473,13 @@ for v in (0.05, 0.3):
 
 # TASK 4: choose a speed and a hit rule for the reference build and defend the choice in three sentences,
 # using your numbers from tasks 2 and 3. State one thing this simulator leaves out that could change it.
+
+# %% [markdown]
+# ## ODK application · O6 · from simulation to a robot
+#
+# After the simulation, integrate one ODK on a slow mobile base using a documented interface. Audit
+# time alignment with pose, measure end-to-end response under a supervised test, and choose speed from
+# the resulting delay budget. Keep commanded pose, measured pose and chemical measurements distinct.
+# **Hand in:** repeated trial outcomes and a Wilson interval, with simulation and physical trials
+# labelled separately. The [ODK track](../../odk-track.md#o6) links the Isaac Sim/Isaac Lab route;
+# success in a simulator does not establish physical plume navigation.

@@ -1,0 +1,10 @@
+# SYNTHETIC teaching data; not measurements of the ODK or any device.
+# Invented schedule: source events every 1 s, variable transmission latency and display refresh. Record counter 3 is absent downstream. No clock offset or chemical response is modelled.
+# Blank cells are absent observations, not zeros.
+counter,source_time_s,receive_time_s,display_time_s,reported_value_arbitrary_units
+0,0,0.12,0.5,0.2
+1,1,1.28,1.5,0.25
+2,2,2.15,2.5,0.55
+3,3,,,
+4,4,4.45,4.5,0.6
+5,5,5.18,5.5,0.3

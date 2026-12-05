@@ -3,11 +3,21 @@ layout: course
 title: "Calibration and uncertainty"
 section: modules
 kicker: "Module 11 · Part 3: the instrument"
-meta: "Entry-level graduate · about 4 hours · needs Modules 06 and 10"
+meta: "Graduate · about 4 hours · needs Modules 06 and 10"
 math: true
 ---
 
 **After this module you can** prepare standards whose values you can defend, fit and invert a calibration with its uncertainty, compute a critical value and a detection limit from blanks, and explain why a t-test between two concentrations gives neither.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> At [O3](../odk-track.md#o3), report repeatability and recovery in the exported channel’s documented units. A concentration calibration or detection limit needs independently established concentrations at the sensor, blanks, repeated low levels and a held-out day. Liquid injected into a box gives a nominal preparation estimate, not a verified gas concentration. If suitable reference equipment is unavailable, use [Lab 04’s synthetic data](../labs/04-calibration-and-uncertainty.md) for calibration and keep your ODK result as a repeatability study.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B7](../build/b7-calibration.md) calibrates oxygen by amperometry and ethanol by impedance: twenty blanks, fifteen calibration readings and twenty low-level replicates on day 1, then fresh standards on day 2. Every reading is paired with its own zero. The synthetic data give detection limits near 0.12 % oxygen and 210 ppm ethanol.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -100,6 +110,8 @@ The smallest difference the test calls significant is about $$t\,\sigma_0\sqrt{2
 
 If decisions in use will rest on the mean of $$m$$ readings, say so and use $$\sigma_0/\sqrt{m}$$ throughout. That is legitimate, and it is not what the shortcut does.
 
+**Calibration on a moving platform.** [France, Daescu, Paul & Prasad (2025)](https://arxiv.org/abs/2506.04539) study olfactory/inertial calibration and drift compensation with a robot-arm setup. Separate chemical calibration, coordinate registration and timing: evidence for one does not establish the other two. Use the paper to audit the assumptions behind a moving-sensor experiment.
+
 ## An uncertainty budget
 
 List every input. Give each a standard uncertainty, convert it to concentration, combine in quadrature, and multiply by $$k = 2$$ for the expanded uncertainty $$U$$ ([JCGM 100:2008](https://doi.org/10.59161/JCGM100-2008E)). For one oxygen reading near 10 % in the stage B7 data:
@@ -118,15 +130,6 @@ Averaging shrinks only the first row. The largest term was invisible on day 1 an
 
 Drift over weeks and months is well documented in gas-sensor arrays ([Vergara et al. 2012](https://doi.org/10.1016/j.snb.2012.01.074); [Dennler et al. 2022](https://doi.org/10.1016/j.snb.2022.131668)). A blank tests the offset. Only a standard away from zero tests the slope.
 
-> **In the build**
->
-> [Stage B7](../build/b7-calibration.md) calibrates oxygen by amperometry and ethanol by impedance: twenty blanks, fifteen calibration readings and twenty low-level replicates on day 1, then fresh standards on day 2. Every reading is paired with its own zero. The synthetic data give detection limits near 0.12 % oxygen and 210 ppm ethanol.
-{: .build-box}
-
-> **With the ODK**
->
-> Run the whole module on one kit channel: twenty blanks, a five-level calibration, a detection limit and a second day. Levels come from microlitres of ethanol in a closed box ([ODK route](../odk.md)). The result is your kit's detection limit under your conditions, with an uncertainty you can defend.
-{: .odk-box}
 
 > **Variants**
 >
@@ -171,4 +174,5 @@ Drift over weeks and months is well documented in gas-sensor arrays ([Vergara et
 > - Burgués, Jiménez-Soto & Marco (2018), [Estimation of the limit of detection in semiconductor gas sensors through linearized calibration models](https://doi.org/10.1016/j.aca.2018.01.062), *Anal. Chim. Acta* 1013, 13–25.
 > - JCGM (2008), [Evaluation of measurement data: guide to the expression of uncertainty in measurement](https://doi.org/10.59161/JCGM100-2008E), JCGM 100:2008.
 > - Dennler et al. (2022), [Drift in a popular metal oxide sensor dataset reveals limitations for gas classification benchmarks](https://doi.org/10.1016/j.snb.2022.131668), *Sens. Actuators B* 361, 131668.
+> - France, Daescu, Paul & Prasad (2025), [Olfactory Inertial Odometry: Sensor Calibration and Drift Compensation](https://arxiv.org/abs/2506.04539), IEEE INERTIAL 2025; author manuscript on arXiv.
 {: .key-papers}

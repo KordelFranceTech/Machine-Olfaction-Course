@@ -10,6 +10,11 @@ math: true
 
 **You make** three blank voltammograms and one oxygen calibration. **You prove** that the operating potential sits on a diffusion-limited plateau, inside the liquid's stable window, with the contribution of water measured.
 
+> **ODK route**
+>
+> The ODK route uses the supplied instrument without setting an electrode potential. Study `b3-voltammetry.csv` as a generic electrochemistry example, then collect the environmental baseline at [O2](../odk-track.md#o2). Keep baseline and repeat-session records; do not interpret the build’s operating potential or oxygen calibration as an ODK setting.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -95,11 +100,6 @@ In humid air the wave grows and its return peak disappears, because water consum
 
 - [`b3-voltammetry.csv`](../assets/data/build/b3-voltammetry.csv): the three blanks. Find both half-wave potentials and apply the two rules.
 - [`b3-oxygen-steps.csv`](../assets/data/build/b3-oxygen-steps.csv): the oxygen steps. Fit the calibration, then compute the detection limit after removing drift from the blank.
-
-> **With the ODK**
->
-> Nothing to choose: a finished instrument has set its own operating conditions. Work `b3-voltammetry.csv` to see how such a choice is made. The blanks carry over: record the kit in dry air and in humid air before any vapour, and keep both records. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

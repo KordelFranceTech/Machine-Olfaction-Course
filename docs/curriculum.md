@@ -2,10 +2,10 @@
 layout: course
 title: "Course plan"
 kicker: "For students and instructors · What goes with what, and when"
-meta: "Five parts · twenty modules · ten build stages · eleven labs · three routes"
+meta: "Five parts · twenty modules · eleven labs · two practical paths"
 ---
 
-**After this page you can** see which modules, stages and labs belong together, and fit them into fourteen weeks at a bench or ten weeks on data.
+**After this page you can** choose a practical path, connect each module to a testable skill, and plan fourteen weeks with hardware or ten weeks using datasets and simulation.
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -15,29 +15,48 @@ meta: "Five parts · twenty modules · ten build stages · eleven labs · three 
 
 </details>
 
+## What you will be able to do
+
+By the end of the course, you can:
+
+1. Define a chemical measurand, convert its units and distinguish a sensor response from a chemical or semantic interpretation.
+2. Derive a transport or electrochemical model, state its assumptions and design a measurement that could contradict it.
+3. Record an auditable experiment: units, clocks, environmental context, repeats, missing data and provenance.
+4. Estimate response, repeatability and uncertainty, and state which concentration or selectivity claims still need an independent reference.
+5. Fit a causal signal-processing and learning pipeline, test it on held-out sessions and compare it with simple baselines.
+6. Use chemical measurements in a robot or multimodal task, accounting for delay, pose, other sensors and failure cases.
+7. Defend a bounded conclusion with a reproducible [benchmark card](benchmark-card.md), a design dossier and relevant academic sources.
+
 ## Five parts
 
-| Part | Modules | Build stages | Labs | You finish able to |
+| Part | Modules and labs | Shared outcome | Path A · ODK checkpoint | Path B · self-build checkpoint |
 | --- | --- | --- | --- | --- |
-| 1 · Foundations | [01](modules/01-molecules-and-measurement.md)–[03](modules/03-transport-and-partitioning.md) | [B0](build/b0-model-and-parts.md), [B1](build/b1-potentiostat-check.md) | [01](labs/01-units-and-measurement.md) | Predict the oxygen current before buying anything |
-| 2 · The sensing element | [04](modules/04-electrode-interfaces.md)–[06](modules/06-electrochemical-methods.md) | [B2](build/b2-electrode-and-film.md), [B3](build/b3-choose-the-potential.md) | [03](labs/03-impedance-and-identifiability.md) | Make a film of known thickness and choose its operating potential |
-| 3 · The instrument | [07](modules/07-sampling-and-fluidics.md)–[11](modules/11-calibration-and-uncertainty.md) | [B4](build/b4-cartridge-and-contacts.md)–[B7](build/b7-calibration.md) | [02](labs/02-transport-and-storage.md), [04](labs/04-calibration-and-uncertainty.md) | Deliver a sample unchanged and report a detection limit that holds on a second day |
-| 4 · Signals to meaning | [12](modules/12-breath-sensing-and-clinical-evidence.md)–[15](modules/15-machine-learning-and-domain-shift.md) | [B8](build/b8-four-element-array.md) | [05](labs/05-array-design.md), [06](labs/06-drift-and-validation.md) | Separate two vapours from humidity on a day the model has not seen |
-| 5 · Olfaction for robots | [16](modules/16-olfaction-and-active-sampling.md)–[20](modules/20-system-design-and-evidence.md) | [B9](build/b9-two-units-on-a-mobile-base.md) | [07](labs/07-plume-and-timing.md)–[11](labs/11-fusing-vision-gas-and-wind.md) | Find a source by scent, compare the array with human ratings, fuse gas with wind and vision, and defend the evidence |
+| 1 · Foundations | Modules [01–03](modules/index.md); Lab [01](labs/01-units-and-measurement.md) | Define quantities and predict how transport affects a measurement | [O0–O1](odk-track.md#o0): inspect a local recording and its units | [B0–B1](build-ladder.md#b0): predict a response and check the readout |
+| 2 · The sensing element | Modules [04–06](modules/index.md); Lab [03](labs/03-impedance-and-identifiability.md) | Explain current and impedance, fit a model and identify what its data cannot establish | [O2–O3](odk-track.md#o2): measure repeatability; use synthetic electrochemical data for internal-mechanism exercises | [B2–B3](build-ladder.md#b2): test film geometry and choose an operating potential |
+| 3 · The instrument | Modules [07–11](modules/index.md); Labs [02](labs/02-transport-and-storage.md), [04](labs/04-calibration-and-uncertainty.md) | Separate sample delivery, instrument response and logging; quantify uncertainty | [O1–O3](odk-track.md#o1), [O5](odk-track.md#o5): audit timing and context, repeat trials, implement a documented interface | [B4–B7](build-ladder.md#b4): verify contacts, sampling, logging and reference-based calibration |
+| 4 · Signals to meaning | Modules [12–15](modules/index.md); Labs [05](labs/05-array-design.md), [06](labs/06-drift-and-validation.md) | Assess identifiability and distinguish a held-out result from a confounded score | [O4](odk-track.md#o4): compare channel and environmental baselines across sessions | [B8](build-ladder.md#b8): test a four-element array on an unseen day |
+| 5 · Olfaction for robots | Modules [16–20](modules/index.md); Labs [07–11](labs/index.md) | Compare search, representation and fusion methods, then defend the evidence | [O6–O7](odk-track.md#o6): robot or OVLM comparison with measured or explicitly simulated inputs | [B9](build-ladder.md#b9): evaluate two units on a mobile base and defend the dossier |
 
 Read a module before the stage that uses it. Stage B1 is the one exception: it comes before Modules 06 and 10 in reading order, so read two sections ahead, [Three measurements](modules/06-electrochemical-methods.md#three-measurements) and [Two amplifiers around a cell](modules/10-electronics-and-embedded-systems.md#two-amplifiers-around-a-cell).
 
-## Three routes
+## Two practical paths
 
-| Route | Needs | Stages done in hardware |
+Both paths follow the same twenty modules and eleven labs. **Path A is encouraged** for students who want to concentrate on experimental data, AI and robotics using a ready-made instrument. Path B develops the underlying electrochemical hardware skills.
+
+| Path | You need | Practical work |
 | --- | --- | --- |
-| Bench build | A potentiostat, the [parts by class](the-device.md#parts-by-class), test gases, a ventilated room | B1 to B9 |
-| [ODK](odk.md) | A ready-made kit (the Scentience Olfactory Development Kit), a computer with Bluetooth, a developer key, a closed box, a pipette | B5 to B9, on the kit's own channels |
-| Data only | A laptop with Python 3, numpy, scipy, pandas and matplotlib | None |
+| **A · Scentience ODK (recommended)** | A ready-made kit and the mobile app; a laptop for analysis | [O0–O7](odk-track.md): recording, experiments, validation, programming, robotics and model evaluation |
+| **B · Independent reference build** | A potentiostat, the [parts by class](the-device.md#parts-by-class), suitable laboratory facilities and supervision | [B0–B9](build-ladder.md): model, fabricate, characterise and integrate the teaching instrument |
 
-Whatever a route does not do in hardware it does on the stage's synthetic dataset, under the same acceptance test. Every route reads all twenty modules and does all eleven labs.
+Path B builds an independent educational instrument. It is not a Scentience device, and its recipes and design values do not describe ODK internals. Path A uses the ODK through its documented interfaces; its concentration claims need their own supporting measurements.
+
+**Working without hardware is an access mode for either path.** Use labelled synthetic data, suitable public recordings, replay and simulation to practise the same analysis. State which physical experiments remain unperformed. A replay can verify software behaviour without establishing the performance of a real sensor.
+
+Choose one path's practical checkpoints with the instructor; selected comparisons are welcome, but completing both full hardware paths is not required. Use the build's synthetic datasets for electrochemical exercises that your chosen path does not implement physically. The standard of evidence is shared; the measured quantities and tests differ.
 
 ## Fourteen weeks at the bench
+
+**Path B · Independent reference build.**
 
 One three-hour bench session a week, except where the table says otherwise. The stage pages set the session counts.
 
@@ -62,9 +81,30 @@ One three-hour bench session a week, except where the table says otherwise. The 
 - **Lab 08 is the capstone.** It runs for three to five weeks and ends with a defence of the [design dossier](design-studio.md). It needs Module 20, so that module is read early.
 - **Workload.** The modules total about 83 hours of reading, the labs about 30 before the capstone, the bench about 60. Plan on 12 hours a week, more in weeks 10 and 11.
 
+## ODK alongside the course
+
+**Path A · Scentience ODK, recommended.**
+
+Keep the five-part progression and the fourteen-week reading/lab schedule above. Substitute the following kit activities for the bench sessions, or choose selected activities to complement a build. O0–O7 are practical checkpoints, not eight extra modules or an additional required hardware course.
+
+| Weeks | ODK activity | Connection to the existing course |
+| --- | --- | --- |
+| 1 | [O0](odk-track.md#o0): first app recording and local export | Module 01 and Lab 01: define the quantity and its units |
+| 2 | [O1](odk-track.md#o1): inspect fields, timing and missingness | Use the [ODK notebook](odk-data.md); keep B0–B1 model/dummy-cell work synthetic |
+| 3–4 | [O2](odk-track.md#o2): repeated baselines, temperature and humidity | Modules 04–08 explain response mechanisms; B2–B3 and Lab 03 remain electrochemical teaching datasets |
+| 5–7 | [O3](odk-track.md#o3): repeated response and recovery | Sampling and uncertainty in Modules 07–11, Labs 02 and 04; concentration calibration requires an independent reference |
+| 8 | [O5](odk-track.md#o5): an SDK logger or local replay application | Module 10's timing, logging and fault handling; review Module 12's evidence limits |
+| 9–11 | [O4](odk-track.md#o4): features and a held-out day | Modules 13–15, Labs 05–06; begin the dossier and reserve the test sessions early |
+| 12–13 | [O6](odk-track.md#o6): simulation and, where available, robot trials | Modules 16–19, Labs 07 and 09–11; measure timing before fusing streams |
+| 11–14 | [O7](odk-track.md#o7): OVLM comparison and dossier | Module 20 and Lab 08; compare with a baseline, report limitations and defend one supported claim |
+
+App recording and the first data analysis need no cloud-model key. Choose one programming interface for O5; when SDK access or a kit is unavailable, use replay and mark live acquisition untested. Robot hardware and cloud inference are extensions: simulation and the app's edge model support the course without them. Use the synthetic model exercises if no model interface is available.
+
+Plan repeat sessions across days rather than treating thousands of neighbouring samples as independent evidence. Ordinary ambient observations are sufficient for the early stages. Any controlled exposure needs a suitable supervised protocol; no stage requires generating the compounds listed in the onboarding email.
+
 ## Ten weeks on data
 
-For a seminar with no bench. Each stage is done from its **Without a bench** section.
+For a seminar using the data-only access mode. Work reference-build stages from their **Without a bench** sections, and use the [ODK recording example](odk-data.md) and replay for the corresponding Path A methods.
 
 | Week | Read | Stage datasets | Lab |
 | --- | --- | --- | --- |
@@ -87,9 +127,9 @@ A class rarely has one bench per group. The routes combine.
 
 | The class has | Plan |
 | --- | --- |
-| One bench and several kits | One group builds B1 to B4 and shows each acceptance test to the class. Every group does B5 to B8 on a kit, and B9 on a pair |
-| Two kits and no bench | The ten-week plan. The kits go round for B5 to B8 recordings, then work as a pair for B9 and Labs 07 and 09 |
-| A bench for every group, two kits | The fourteen-week plan. Groups that fall behind at B8 take B9 on the kits |
+| One bench and several kits | One group builds B1 to B4 and shows each acceptance test to the class. Groups use O0–O7 for kit experiments, with independently checked timing for any two-kit robot trial |
+| Two kits and no bench | The reading plan with shared ODK sessions; use O0–O4 recordings, then O6 alongside Labs 07 and 09 |
+| A bench for every group, two kits | The fourteen-week plan. Groups can compare the build with the ODK or use O6 for robotics, measuring the kit's delay independently |
 | Laptops only | The ten-week plan as written |
 
-Mark every result with its route: bench, kit or synthetic. The [teaching guide](teaching-guide.md) covers group size, preparation and marking. The [assessments](assessments/index.md) are the same on every route.
+Mark every result by its source: Path A ODK measurement, Path B reference-build measurement, public recording or synthetic data. The [teaching guide](teaching-guide.md) covers group size, preparation and marking. The [assessments](assessments/index.md) share grading weights, with tests matched to the selected path.

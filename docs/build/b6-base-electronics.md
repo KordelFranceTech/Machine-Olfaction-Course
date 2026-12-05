@@ -9,6 +9,11 @@ meta: "Two sessions and one eight-hour run · needs stages B1 and B5 and Module 
 
 **You make** the base: a microcontroller with radio, a data log, a heater driver and a battery around the potentiostat. **You prove** that it runs eight hours unattended without missing a sample, with timestamps you can trust and a flag on every fault.
 
+> **ODK route**
+>
+> Use [O1](../odk-track.md#o1) and [O5](../odk-track.md#o5) to audit an app export and a documented SDK recording. Choose a recording duration relevant to your application, list gaps and missing fields, and record power source and versions. Inspect battery and fault data only where available. This does not require modifying kit electronics, and the reference build’s eight-hour battery target is not an ODK specification.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -39,6 +44,28 @@ meta: "Two sessions and one eight-hour run · needs stages B1 and B5 and Module 
 7. **Run eight hours** on battery with the oxygen element of B3 in dried room air, two ten-minute heater pulses scheduled, and nobody present. A computer records the radio copy with its own arrival times.
 8. **Audit the log from the data, not from the flags.** Check counter steps, clock steps, values against the range and supply against its limit. Only then compare with the flags.
 
+## Test the decision and recovery workflow
+
+Implement the acquisition states in [Module 10](../modules/10-electronics-and-embedded-systems.md#acquisition-and-decisions-are-separate-state-machines): check, flush/settle, measure, recover, cool/recheck. Add the acquisition state, its exit reason and the separate decision state to each record. Keep the original raw value and quality flags. A visible event indicator may report the decision, but the data record remains the evidence.
+
+Before any exposure, write the on/off thresholds, dwell times, timeout rules and invalid-data policy. Use the dummy cell or a replay stream to check the decision transitions:
+
+| Input case | Expected behaviour |
+| --- | --- |
+| Valid readings remain below the on-threshold | READY; no event |
+| A brief crossing shorter than the dwell | No event; the dwell restarts when the condition fails |
+| A sustained crossing | EVENT after the declared dwell, with its time recorded |
+| Values fluctuate between on- and off-thresholds | The current valid decision persists |
+| Values stay below the off-threshold for its dwell | Return from EVENT to READY |
+| A gap, clipped value, contact fault or warm interval | INVALID immediately; break any pending dwell and retain prior event history |
+| Restart or cartridge replacement | Return to identity and self-test checks before measuring |
+
+For a decreasing response, reverse the threshold comparisons. Use the unit's acquisition time for the dwell and compare the emitted transitions against the expected sequence. A long radio pause must not be mistaken for sustained chemical evidence. After the replay passes, report false-event rate, missed-event count and invalid time on independent test recordings. Threshold tuning after viewing those recordings requires a new held-out test.
+
+The heater also needs a **restoration test**, beyond reaching its temperature safely. Record a blank and a repeatable reference response, run the recovery procedure, cool to the original measurement conditions, then repeat both measurements. Do at least three cycles and include an otherwise matched no-heat recovery. Set the allowed baseline and reference-response changes from repeat runs before comparing the procedures. A restored baseline with a changed reference response fails: sensitivity may have changed. A failure requires investigation and, if the cartridge is retained, a new calibration. The firmware must keep the result invalid while cooling or while these checks fail.
+
+At B6 the reference can test repeatability without supporting an absolute concentration claim; B7 supplies the calibrated comparison. Keep any recovery schedule a measured teaching parameter for the chosen film, within the existing 50 °C cut-out and film-type restriction.
+
 ## Acceptance test
 
 | Check | Pass |
@@ -50,6 +77,9 @@ meta: "Two sessions and one eight-hour run · needs stages B1 and B5 and Module 
 | Accuracy | Dummy-cell current within 2 % of the B1 value and noise within twice the B1 floor, with pump, radio and heater running |
 | Heater | Film never above 50 °C; cut-out and film-type lock verified |
 | Battery | Supply at least 0.2 V above the brown-out limit throughout |
+| Decision logic | Every replay case above yields the declared transition sequence, including invalid-data priority and timestamp-based dwell |
+| Recovery | Blank and reference response meet predeclared repeatability bounds after cooling on all three cycles; no-heat comparison retained |
+| Identity and provenance | Restart and replacement force the check state; each result retains cartridge, calibration, acquisition state and decision state |
 
 [![Eight-hour synthetic log: current against a 30 microampere range limit, supply voltage against a 3.30 volt limit, and the flags raised, with three faults marked A, B and C.](../assets/figures/b6-log-overview.svg)](../assets/figures/b6-log-overview.svg)
 
@@ -92,11 +122,6 @@ Two files hold the radio copy of an eight-hour run: one record in every hundred,
 - [`b6-log-run2.csv`](../assets/data/build/b6-log-run2.csv): after the fixes. Run the same audit, and estimate the clock error in parts per million from arrival time against the unit's clock.
 
 The column `flag_bits` is a bit field. Test one flag with, for example, `flag_bits & 4`.
-
-> **With the ODK**
->
-> The kit is the base: it stamps, powers and transmits its own readings. Run the acceptance test on it. Stream for eight hours, then audit the log: gaps between timestamps, the battery keys, records with a channel missing. `b6-log-run1.csv` shows what faults look like. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Safety**
 >

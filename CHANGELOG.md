@@ -1,5 +1,27 @@
 # Changelog
 
+## v2.0.0 — prepared, unpublished (5 December 2026)
+
+Prepared the current second edition as a versioned local release package. Added author/affiliation citation metadata, pinned direct computational dependencies, a file manifest and checksums. No DOI, publication date, Git release tag or public release has been assigned. The curriculum changes included in this edition are listed below.
+
+## Graduate curriculum and research integration (5 December 2026)
+
+- Made the recommended Scentience ODK path and independent reference-build path explicit in every module, preserving the five parts, twenty modules and eleven labs.
+- Clarified undergraduate prerequisites and shared experimental outcomes; added a reusable benchmark card and course-citation guide.
+- Extended the reference build with sample storage/replay, cartridge replacement checks, acquisition and decision states, recovery validation and three design variants.
+- Added ten original explanatory diagrams and plots, with four downloadable synthetic datasets, while retaining existing artwork.
+- Expanded claim-linked scientific citations and optional library readings; separated peer-reviewed results, conference material, preprints and product documentation.
+
+## ODK integration (5 December 2026)
+
+The existing five-part scientific progression, twenty modules, B0–B9 build, eleven labs and robotics direction are retained. ODK activities now accompany them throughout the course.
+
+- Expanded the ODK guide with app onboarding, eleven compound outputs, temperature and humidity, local export, development interfaces and edge/cloud model use.
+- Added O0–O7 experiment checkpoints and a schedule alongside the established course; retained separate evidence requirements for kit, bench and synthetic work.
+- Added an offline export-inspection notebook, explicit field mapping and labelled synthetic practice data.
+- Updated ODK notes in modules, labs and notebooks; preserved the scientific calculations and existing artwork, updating only the two ODK workflow diagrams.
+- Corrected assumptions about pressure availability, missing values, calibration, clock synchrony and model predictions. Generic reference-build methods remain distinct from Scentience internals.
+
 ## Second edition (December 2026)
 
 The course is now titled **Foundations of Machine Olfaction** and is organised around one instrument, the reference build.

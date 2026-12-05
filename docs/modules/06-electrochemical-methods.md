@@ -3,11 +3,21 @@ layout: course
 title: "Electrochemical methods"
 section: modules
 kicker: "Module 06 · Part 2: the sensing element"
-meta: "Entry-level graduate · about 5 hours · needs Modules 02 to 05"
+meta: "Graduate · about 5 hours · needs Modules 02 to 05"
 math: true
 ---
 
 **After this module you can** read a current transient, a voltammogram and an impedance spectrum from the reference build, say what each cannot tell you, and choose an operating potential from a sequence of blanks.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Use the ODK’s exported values at [O1](../odk-track.md#o1) and repeat a controlled measurement at [O3](../odk-track.md#o3). State exactly which values the interface exposes and how much they vary between repeats. Work [Lab 03](../labs/03-impedance-and-identifiability.md) on its teaching data to understand current, voltammetry and impedance; do not relabel reported gas channels as raw electrochemical measurements.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B1](../build/b1-potentiostat-check.md) proves the potentiostat on a dummy cell of known resistors and a capacitor, by chronoamperometry and impedance. [Stage B2](../build/b2-electrode-and-film.md) fits $$R_s$$ and a constant-phase element to the film. [Stage B3](../build/b3-choose-the-potential.md) runs the three blanks, applies the two 150 mV rules and calibrates on oxygen. [Lab 03](../labs/03-impedance-and-identifiability.md) lets you break a fit by narrowing the band.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -29,6 +39,10 @@ Each method controls one electrical quantity and records another ([IUPAC termino
 
 The build sweeps once a session to find its potential, then holds that potential and reads a current. Impedance checks the film and senses vapours that do not react.
 
+[![A comparison of the controlled variable, observation and unresolved questions for cyclic voltammetry, amperometry and impedance.](../assets/figures/m06-measurement-choice.svg)](../assets/figures/m06-measurement-choice.svg)
+
+*The controlled variable determines the observation; each method leaves different questions unresolved.*
+
 ## Chronoamperometry: step and hold
 
 Step the potential onto the plateau and record the current. At first the electrode cannot tell the film from an endless liquid, and the current follows the [Cottrell](https://goldbook.iupac.org/terms/view/09069/html) decay:
@@ -46,6 +60,8 @@ and from then on the gas holds the supply up. The current levels at the thin-fil
 - **A step in potential is not a step in gas.** In use the potential is fixed and the gas changes. The current then reaches 90 % in $$0.30\,L^2/D$$, which is 0.30 s here. A slower response is the gas cell flushing, not the film.
 
 The plateau is the sum of everything that reacts at that potential. Chronoamperometry cannot say which species supplied it. Blanks do that.
+
+**Early inference.** [France (2025)](https://arxiv.org/abs/2506.04540) studies prediction from the early portion of a chronoamperometric transient. The inference window, chemical response time and recovery time are different quantities. Test prediction error on held-out exposures before shortening the observation window.
 
 ## Cyclic voltammetry: sweep and return
 
@@ -130,17 +146,8 @@ Three checks come before any fit. Halve the amplitude: $$Z$$ must not change. Re
 | [Wan et al. 2018](https://doi.org/10.1016/j.snb.2017.08.109) | Planar platinum electrodes sputtered on porous PTFE | One miniature chip measured several gases, with an electrochemical method selected for the task |
 | [Wang et al. 2016](https://doi.org/10.1021/acs.analchem.5b04677) | Capacitance against potential in place of current | The change peaks at a potential particular to the gas; interferents gave under 1.8 % of the signal |
 
-The first three hold a potential and read a current; the fourth reads the interface itself. Reviews by [Silvester (2011)](https://doi.org/10.1039/C1AN15699C), [Rehman & Zeng (2012)](https://doi.org/10.1021/ar200330v) and [Silvester (2019)](https://doi.org/10.1016/j.coelec.2019.03.001) cover the field. The last names what is still missing: long-term operation in real air, at varying temperature and humidity.
+The first three hold a potential and read a current; the fourth reads the interface itself. [Banga et al. (2020)](https://doi.org/10.3390/s20041124), from Shalini Prasad’s group, add a useful comparison: square-wave voltammetry tests electrochemical activity under a different excitation. A peak, a current transient and an impedance change answer different questions. Reviews by [Silvester (2011)](https://doi.org/10.1039/C1AN15699C), [Rehman & Zeng (2012)](https://doi.org/10.1021/ar200330v) and [Silvester (2019)](https://doi.org/10.1016/j.coelec.2019.03.001) cover the field. The last names what is still missing: long-term operation in real air, at varying temperature and humidity.
 
-> **In the build**
->
-> [Stage B1](../build/b1-potentiostat-check.md) proves the potentiostat on a dummy cell of known resistors and a capacitor, by chronoamperometry and impedance. [Stage B2](../build/b2-electrode-and-film.md) fits $$R_s$$ and a constant-phase element to the film. [Stage B3](../build/b3-choose-the-potential.md) runs the three blanks, applies the two 150 mV rules and calibrates on oxygen. [Lab 03](../labs/03-impedance-and-identifiability.md) lets you break a fit by narrowing the band.
-{: .build-box}
-
-> **With the ODK**
->
-> A kit runs its own measurement and reports the result. Work [Lab 03](../labs/03-impedance-and-identifiability.md) and the datasets of stages B1 to B3 to see what happens before a number leaves an instrument. On a kit, the nearest check is a repeat: ten identical exposures, and the scatter between them. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >
@@ -187,4 +194,5 @@ The first three hold a potential and read a current; the fourth reads the interf
 > - Wang, Lin, Baker, Stetter & Zeng (2011), [Ionic liquids as electrolytes for the development of a robust amperometric oxygen sensor](https://doi.org/10.1021/ac201235w), *Anal. Chem.* 83, 7066–7073.
 > - Wan, Yin, Lin, Zeng & Mason (2018), [Miniaturized planar room temperature ionic liquid electrochemical gas sensor for rapid multiple gas pollutants monitoring](https://doi.org/10.1016/j.snb.2017.08.109), *Sens. Actuators B* 255, 638–646.
 > - Wang et al. (2016), [Highly sensitive capacitive gas sensing at ionic liquid–electrode interfaces](https://doi.org/10.1021/acs.analchem.5b04677), *Anal. Chem.* 88, 1959–1964.
+> - France, K. K. (2025), [Chronoamperometry with Room-Temperature Ionic Liquids: Sub-Second Inference Techniques](https://arxiv.org/abs/2506.04540), IEEE BioSensors 2025 contribution; author manuscript on arXiv.
 {: .key-papers}

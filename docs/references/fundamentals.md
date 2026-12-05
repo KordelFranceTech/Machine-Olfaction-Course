@@ -59,3 +59,8 @@ Look things up here; do not read them through.
 
 - Lazanas & Prodromidis (2023), [Electrochemical impedance spectroscopy: a tutorial](https://doi.org/10.1021/acsmeasuresciau.2c00070), *ACS Meas. Sci. Au* 3, 162–193. Impedance from phasors to circuits. Use the [correction](https://doi.org/10.1021/acsmeasuresciau.5c00007). *Used in [06](../modules/06-electrochemical-methods.md), [Lab 03](../labs/03-impedance-and-identifiability.md).*
 - Boukamp (1995), [A linear Kronig–Kramers transform test for immittance data validation](https://doi.org/10.1149/1.2044210), *J. Electrochem. Soc.* 142, 1885–1894. A consistency test to run before fitting any circuit. *Used in [06](../modules/06-electrochemical-methods.md), [Lab 03](../labs/03-impedance-and-identifiability.md).*
+
+## Comparative materials and biological sensing
+
+- Banga, Ivneet; Paul, Anirban; Muthukumar, Sriram; & Prasad, Shalini (2020), [Characterization of Room-Temperature Ionic Liquids to Study the Electrochemical Activity of Nitro Compounds](https://doi.org/10.3390/s20041124), *Sensors* 20(4), 1124. A peer-reviewed comparison of liquid-dependent electrochemical behaviour; read the controls and excitation method, without extending its analyte-specific conclusions. *Used in [05](../modules/05-ionic-liquids-and-materials.md), [06](../modules/06-electrochemical-methods.md).*
+- Deng, Hongchao & Nakamoto, Takamichi (2023), [Biosensors for Odor Detection: A Review](https://doi.org/10.3390/bios13121000), *Biosensors* 13(12), 1000. A peer-reviewed review of organ, cell and molecular recognition approaches; stability and reproducibility differ by preparation. *Used in [01](../modules/01-molecules-and-measurement.md).*
