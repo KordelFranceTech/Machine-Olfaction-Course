@@ -4,6 +4,7 @@ title: "Glossary"
 kicker: "Study tools · One line per term"
 meta: "Each entry links the module or page that develops it"
 math: true
+description: "Terms as the course uses them. For formal wording see the IUPAC Gold Book and the International Vocabulary of Metrology."
 ---
 
 Terms as the course uses them. For formal wording see the [IUPAC Gold Book](https://goldbook.iupac.org/) and the [International Vocabulary of Metrology](https://jcgm.bipm.org/vim/en/).

@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 11 · Part 3: the instrument"
 meta: "Graduate · about 4 hours · needs Modules 06 and 10"
 math: true
+description: "Learn to prepare standards whose values you can defend, fit and invert a calibration with its uncertainty, compute a critical value and a detection limit from blanks, and explain why a…"
 ---
 
 **After this module you can** prepare standards whose values you can defend, fit and invert a calibration with its uncertainty, compute a critical value and a detection limit from blanks, and explain why a t-test between two concentrations gives neither.
@@ -111,6 +112,11 @@ The smallest difference the test calls significant is about $$t\,\sigma_0\sqrt{2
 If decisions in use will rest on the mean of $$m$$ readings, say so and use $$\sigma_0/\sqrt{m}$$ throughout. That is legitimate, and it is not what the shortcut does.
 
 **Calibration on a moving platform.** [France, Daescu, Paul & Prasad (2025)](https://arxiv.org/abs/2506.04539) study olfactory/inertial calibration and drift compensation with a robot-arm setup. Separate chemical calibration, coordinate registration and timing: evidence for one does not establish the other two. Use the paper to audit the assumptions behind a moving-sensor experiment.
+
+> **Case study · Fixed sensor networks**
+>
+> Nodes at surveyed positions must warn of a release and show where it is heading. One unit that has drifted since calibration spoils both answers, so the nodes have to check each other. [Read the case](../applications.md#industrial-networks): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
 
 ## An uncertainty budget
 

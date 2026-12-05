@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 09 · goes with stage B9"
 meta: "About 3 hours · needs Modules 16 and 17"
 math: true
+description: "Lab 9: compare three odour-source search rules in the same plume: which reach the source, at what cost in distance, and how fast the robot may drive."
 ---
 
 **Question.** Three rules search the same plume with the same sensor. Which of them reach the source, at what cost in distance, and how fast may the robot drive before the sensor's response time undoes the search?
 
-> **ODK application · O6 · from simulation to a robot**
+> **Path A · ODK application · O6 · from simulation to a robot**
 >
 > After the simulation, integrate one ODK on a slow mobile base using a documented interface. Audit time alignment with pose, measure end-to-end response under a supervised test, and choose speed from the resulting delay budget. Keep commanded pose, measured pose and chemical measurements distinct. **Hand in:** repeated trial outcomes and a Wilson interval, with simulation and physical trials labelled separately. The [ODK track](../odk-track.md#o6) links the Isaac Sim/Isaac Lab route; success in a simulator does not establish physical plume navigation.
 {: .odk-box}
+
+[![Left: the paths of three search rules in one trial, from a start 7.5 m downwind of the source. Right: the share of sixty trials in which each rule reaches the source, with 95 % Wilson intervals.](../assets/figures/lab09-three-searchers.svg)](../assets/figures/lab09-three-searchers.svg)
+
+*Synthetic data. With a fast sensor, surge–cast and the infotaxis-style searcher arrive in all sixty trials; compare-and-turn arrives in two.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -67,6 +72,10 @@ The straight line is 7.5 m. The infotaxis-style path is shorter in every seed, b
 **Task 3.** Of 60 trials, 35 arrive and 25 end upwind of the source. None lost the plume and none failed to find it. The picture shows why: the reading is still above threshold when the robot passes the source, about 0.4 m to one side, so it never casts. A lagged reading that has climbed to $$y$$ needs a time $$\tau\log_{10}(y/\text{threshold})$$ to fall back, which is $$1.7\,\tau$$ for a peak 50 times the threshold. The blind distance is nearer $$1.7\,v\tau$$ than $$v\tau$$, and it moves with the threshold.
 
 The onset rule arrives in all 60 trials, and in every trial of the sweep. Its median path is 6 to 43 % longer than that of the level rule's successful runs. A rise happens only while the inlet is entering a filament, so an onset marks where the plume is. A level marks where it was.
+
+[![Left: the share of surge–cast trials that reach the source against the smear, speed times response time, for three speeds. Right: one failed trial, as a path with its hits marked and as the reading against position.](../assets/figures/lab09-smear.svg)](../assets/figures/lab09-smear.svg)
+
+*Synthetic data. Success depends on the product of speed and response time, and falls once it passes about 0.5 m. In the failure shown, the reading is still 16 times the threshold as the robot passes the source, so it never casts.*
 
 **Task 4.** At $$\tau = 2.5$$ s the level rule arrives in 40 of 40 trials at 0.05 m/s ($$d = 0.13$$ m) and in 38 of 40 at 0.3 m/s ($$d = 0.75$$ m, the top of the fall in Task 2). The onset rule arrives in 40 of 40 at both speeds. At 0.3 m/s its path is 13.6 m against 9.0 m, and the trial takes 45 s against 179 s. A defensible choice is the onset rule at 0.05 m/s for the acceptance test, with the speed raised only after the control trials pass. The simulator leaves out baseline drift, a wind that shifts, obstacles, and the dead time of the inlet and film.
 

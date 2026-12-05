@@ -4,9 +4,14 @@ title: "Design dossier"
 section: projects
 kicker: "Projects · One page per project"
 meta: "A fill-in template for a reference-build project or ODK application"
+description: "A one-page design dossier for a machine-olfaction project: question, measurand, requirements, design values and acceptance tests, written before you measure."
 ---
 
 Copy this page, delete the examples in italics, and fill in your own. State **Path A · Scentience ODK (recommended)** or **Path B · Independent reference build**, and whether each result is a physical measurement, public recording, replay or simulation. Write sections 1 to 5 before you build or measure anything, and date them. [Module 20](modules/20-system-design-and-evidence.md) explains each part.
+
+[![The seven sections of the dossier in a row: question, measurand, requirements, design values and their sources, and acceptance tests are written and dated before the first build or measurement; evidence collected and open risks are filled in afterwards. A benchmark card is attached before evaluating, and the finished dossier goes to the capstone lab.](assets/figures/dossier-sequence.svg)](assets/figures/dossier-sequence.svg)
+
+*Sections 1 to 5 are fixed and dated before any data exist. Sections 6 and 7 record what the tests then showed, failures included.*
 
 ## 1 · Question
 

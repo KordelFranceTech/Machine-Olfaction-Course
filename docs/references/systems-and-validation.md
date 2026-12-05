@@ -4,6 +4,7 @@ title: "Library: instrument, calibration and evidence"
 section: library
 kicker: "Library · Parts 3 and 4"
 meta: "Reading for Modules 07–12 and 20, and stages B4–B7"
+description: "Reading for the instrument around the sensing element, and for the evidence a reading needs. Tags are explained on the Library page."
 ---
 
 Reading for the instrument around the sensing element, and for the evidence a reading needs. Tags are explained on the [Library page](index.md#four-lists).

@@ -3,6 +3,7 @@ layout: course
 title: "Search"
 kicker: "Find a term on any page"
 meta: "Searches titles and page text in your browser; nothing is sent anywhere"
+description: "Search every page of Foundations of Machine Olfaction by title or text. The search runs in your browser and sends nothing anywhere."
 ---
 
 <div class="site-search">

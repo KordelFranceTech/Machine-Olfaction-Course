@@ -3,14 +3,15 @@ layout: course
 title: "B0 · Model and parts"
 short_title: "B0"
 section: build
-kicker: "Build track · Stage B0"
+kicker: "Path B · Build track · Stage B0"
 meta: "One afternoon at a desk · needs Modules 01 to 03"
 math: true
+description: "You make a response model in code and a parts list by class. You prove that the model predicts the oxygen current of stage B3 within a factor of two, and you know which input to blame if it…"
 ---
 
 **You make** a response model in code and a parts list by class. **You prove** that the model predicts the oxygen current of stage B3 within a factor of two, and you know which input to blame if it does not.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > For an ODK recording, begin with [O0 · Your first recording](../odk-track.md#o0), then document the exported fields at [O1](../odk-track.md#o1). The model below belongs to the ionic-liquid reference build; it is not an ODK model or a requirement to purchase fabrication parts. Work its datasets when you want to connect the foundational equations to a numerical prediction.
 {: .odk-box}

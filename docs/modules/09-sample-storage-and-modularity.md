@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 09 · Part 3: the instrument"
 meta: "Graduate · about 4 hours · needs Modules 05, 07 and 08"
 math: true
+description: "Learn to set a holding time for a stored gas sample, budget the contact resistance and leakage of a removable sensor cartridge, and say when a liquid film will stay where you put it."
 ---
 
 **After this module you can** set a holding time for a stored gas sample, budget the contact resistance and leakage of a removable sensor cartridge, and say when a liquid film will stay where you put it.
@@ -63,6 +64,26 @@ For a two-port sampler, label the inlet and outlet and record the direction of e
 Keep a blank bag with the same history. Measure a fresh reference immediately before and after the stored sample, at matched flow and environmental conditions. A declining sample response with an unchanged reference suggests a sample-path effect; a changing reference requires the instrument to be investigated too. Neither comparison identifies the lost compound without a suitable analytical measurement.
 
 [Stage B5](../build/b5-sampling-path.md#stored-sample-check) turns this into a fill, seal, reconnect and replay acceptance test with prepared test gas. In this course, simulated breath comes from the gas-handling setup; no person supplies a sample. Use separate, equally filled bags for different holding times when withdrawing from one bag would materially change its fill fraction.
+
+## Anatomy of a sampler
+
+Buy the sampler. Know what each feature is for, so you can specify it and test it.
+
+[![Side view of a two-port sampling bag: two welded polymer sheets, an inlet and an outlet each with a one-way valve and a cap, a flow-direction arrow and a coded label. Below, the bag delivered by a downstream pump and by a press plate.](../assets/figures/m09-sampler-anatomy.svg)](../assets/figures/m09-sampler-anatomy.svg)
+
+| Feature | Why it is there | What to check |
+| --- | --- | --- |
+| Compliant body: two polymer sheets welded at the edge | It collapses as gas leaves, so pressure stays near ambient and nothing flows in behind the sample | Material on the datasheet; background from a stored blank |
+| Inlet with a one-way valve | Fills without flowing back | Opening pressure against the filling method |
+| Outlet with a one-way valve | Delivers only when connected to the instrument | Reverse leak at storage pressure |
+| Cap or stopper on each port | A check valve is not a storage seal | Recovery over the declared holding time |
+| Connector matched to the instrument inlet | One way to connect, with no adaptor volume | Leak-down when connected |
+| Flow-direction mark | Stops a sample being pushed in through the outlet | Present and legible |
+| Label with a machine-readable code | Sample identity and fill time reach the record without retyping | The code scans into the log before measurement |
+
+A *single-port* bag fills and empties through one valve. It has fewer leak paths, but it cannot be flushed through, so residue from the last sample is harder to clear.
+
+**Two ways to deliver.** A pump downstream draws the sample at a metered flow while the bag collapses. Or a plate presses the bag: a force $$F$$ on a contact area $$A$$ raises the pressure by $$F/A$$, and the flow is that pressure over the path's resistance. The [Module 07](07-sampling-and-fluidics.md) path needs about 200 Pa for 100 mL/min. A 5 N press on 50 cm² gives 1 kPa, so 500 mL/min: five times the calibrated flow, and falling as the bag flattens and the contact area grows. A pressed sample therefore needs a restrictor that dominates the path's resistance, and a logged flow. The build draws with the pump.
 
 ## The cartridge as an interface
 

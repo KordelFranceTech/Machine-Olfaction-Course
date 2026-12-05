@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 08 · Part 3: the instrument"
 meta: "Graduate · about 4 hours · needs Modules 05 and 07"
 math: true
+description: "Learn to turn a humidity reading into water content and dew point, predict where a humid sample will condense, place a filter and a dryer, and design the test that shows what a dryer…"
 ---
 
 **After this module you can** turn a humidity reading into water content and dew point, predict where a humid sample will condense, place a filter and a dryer, and design the test that shows what a dryer removes besides water.
@@ -89,6 +90,11 @@ There are three ways to keep a humid sample above its dew point:
 | Warm the path | Nothing condenses if every surface is above 32.1 °C | Heat; a warm film behaves differently |
 | Dilute with dry gas | 1:1 lowers the dew point to 20.4 °C; 1:2 to 14.0 °C | Signal falls by the same factor; two flows to measure |
 | Dry before it cools | Dew point far below room temperature | The subject of the next two sections |
+
+> **Case study · Indoor air**
+>
+> Carbon dioxide above the outdoor level shows how much room air has already been breathed, and humidity moves every low-cost sensor that tries to watch it. [Read the case](../applications.md#indoor-air): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
 
 ## Filtering particles
 

@@ -2,9 +2,10 @@
 layout: course
 title: "ODK experiment track"
 section: odk
-kicker: "From your first recording to an olfactory application"
+kicker: "Path A · From your first recording to an olfactory application"
 meta: "Eight stages · local data · repeatable experiments · robotics and multimodal evaluation"
 math: true
+description: "Eight ODK experiment stages, O0 to O7, from a first app recording to a trustworthy dataset, a model that survives a new session, an application, a robot and a defended evaluation."
 ---
 
 **Path A · Scentience ODK (recommended).** These activities accompany the existing modules and labs, connecting their scientific questions to a working Scentience ODK. You can use them as your hardware route or select individual activities alongside the reference build. Each stage produces an artefact another student can inspect. Begin with [the app setup](odk.md); the [course plan](curriculum.md) places the stages alongside the scientific modules.
@@ -87,12 +88,12 @@ A liquid dose divided by a box volume gives a **nominal** concentration under as
 
 **Checkpoint:** a second student can reproduce the analysis without a live kit. Live mode must distinguish stale data from a new observation. If credentials or hardware are unavailable, complete the replay mode and label live acquisition untested. Cloud inference is not required.
 
-**Read:** [Module 10](modules/10-electronics-and-embedded-systems.md) and [Module 20](modules/20-system-design-and-evidence.md). Python, Rust, C++ and Web are alternative implementation routes; you need only one.
+**Read:** [Module 10](modules/10-electronics-and-embedded-systems.md) and [Module 20](modules/20-system-design-and-evidence.md). Python, Rust, C++ and Web are alternative implementation routes; you need only one. The [API map](odk.md#find-the-right-api) says which interface fits which job.
 
 ## O6 · Put olfaction on a robot
 {: #o6}
 
-**Do:** first compare search policies in [Lab 09](labs/09-search-strategies.md) or the [Scentience Isaac Sim / Isaac Lab integration](https://github.com/Scentience/scentience-isaacsim). Keep simulated ground truth separate from observations available to the policy. Then, if a robot and approved test setup are available, mount the ODK securely with clear airflow and collect stationary trials before moving trials. Log pose, gas, wind if available, and event times separately.
+**Do:** first compare search policies in [Lab 09](labs/09-search-strategies.md) or the [Scentience Isaac Sim / Isaac Lab integration](https://github.com/Scentience/scentience-isaacsim). Keep simulated ground truth separate from observations available to the policy. The documented [plume and navigation environments](https://scentience.github.io/docs-api/envs-overview) and the [UAV Sockets API](https://scentience.github.io/docs-api/sockets-uav-api) are the matching entry points for training and for a vehicle. Then, if a robot and approved test setup are available, mount the ODK securely with clear airflow and collect stationary trials before moving trials. Log pose, gas, wind if available, and event times separately.
 
 Choose speed using measured delay and the spatial smear $$d = v\tau$$. With two kits, identify each stream and measure clock offsets and response mismatch; sharing a receiver does not prove synchrony. Predefine success, time budget, start locations and failure conditions. Compare a simple search baseline across repeated trials.
 
@@ -105,7 +106,7 @@ Choose speed using measured delay and the spatial smear $$d = v\tau$$. With two 
 ## O7 · Evaluate OVLM and defend the result
 {: #o7}
 
-**Do:** choose a scene interpretation or source-localisation task. Begin with the app's edge OVLM; cloud inference is optional and requires its own access and deliberate data transfer. Record model/version, available input modes, sensor channels, image timing, predictions and latency. Where the interface permits it, compare gas-only, vision-only and combined predictions on the same held-out scenes. Otherwise compare the available model output with a fixed simple baseline and explain the missing ablation.
+**Do:** choose a scene interpretation or source-localisation task. Begin with the app's edge OVLM; cloud inference is optional and requires its own access and deliberate data transfer. [Add a model](odk.md#add-a-model) shows the local embedding model and the hosted grounding call, which returns scored image regions for a smell. Record model/version, available input modes, sensor channels, image timing, predictions and latency. Where the interface permits it, compare gas-only, vision-only and combined predictions on the same held-out scenes. Otherwise compare the available model output with a fixed simple baseline and explain the missing ablation.
 
 Define ground truth independently: for example, an instructor's source-location annotation in a controlled scene. Count incorrect and ambiguous results as well as successes. If model access is unavailable, use [Lab 11](labs/11-fusing-vision-gas-and-wind.md) and submit an evaluation plan without claiming measured OVLM performance.
 

@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 10 · goes with stage B8"
 meta: "About 3 hours · needs Modules 13 and 18"
 math: true
+description: "Lab 10: test whether a sensor array orders the differences between six stimuli as a human panel does, using representational similarity analysis."
 ---
 
 **Question.** An array and a panel describe the same six stimuli in spaces that share no axes. Does the array order the differences between them as the panel does, and how much of the answer is noise, baseline and luck?
 
-> **ODK application · O7 · what an olfactory representation means**
+> **Path A · ODK application · O7 · what an olfactory representation means**
 >
 > Use the synthetic exercise to learn how to compare representations and account for noise. An ODK extension needs repeated recordings of permitted stimuli and a compatible public ratings dataset with the same stimulus identities and conditions; unmatched labels cannot establish perceptual agreement. **Hand in:** the stimulus match, baselines and noise ceiling, or a clear statement that the comparison remains synthetic. The app's OVLM can be evaluated in [O7](../odk-track.md#o7), but its descriptions are predictions rather than human ratings or chemical ground truth. This lab does not ask students to expose a human panel.
 {: .odk-box}
+
+[![Left: dissimilarity in the array against dissimilarity in the panel for the fifteen pairs of six stimuli. Right: histogram of the score under all 720 relabellings of the stimuli, with the true labelling at the upper edge.](../assets/figures/lab10-relabelling-test.svg)](../assets/figures/lab10-relabelling-test.svg)
+
+*Synthetic data; the panel is invented. The two spaces order the fifteen pairs alike, with a rank correlation of 0.67, and only the true labelling of 720 scores that high.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -67,6 +72,10 @@ The notebook starts from the seed behind Module 18's figure, so its first score 
 E4 carries most of the agreement and E3 some. The twins measure one thing twice and carry none. The array does not beat a list of what was in each bottle. Composition can never reach a p-value below 6/720, because the six relabellings that permute the three vapours leave its matrix unchanged. A correlation table, which treats the 15 pairs as independent, gives 0.002 for it: four times too small.
 
 **Task 4.** The odd–even split gives $$R_H = 0.93$$, $$R_S = 0.99$$ and a ceiling of 0.96. Averaged over 1000 random splits, as in Module 18, $$R_H = 0.85$$, $$R_S = 0.95$$ and the ceiling is 0.90. Single splits of the raters run from 0.39 to 0.99, and only 16 % reach 0.93: the odd–even split was a favourable one. The invented truth sides with the average. The panel matrix correlates at 0.94 with its noise-free version, against $$\sqrt{0.85} = 0.92$$ from the splits. The array side varies less, because six runs split into halves in only ten ways and their noise is small. Average over splits; never report one.
+
+[![Left: five scores against the panel with exact p-values: the four-element array, composition alone, the array without E3, without E4, and the redundant pair alone. Right: histogram of panel reliability from 1000 random splits of the raters, with the mean and the odd–even split marked.](../assets/figures/lab10-baselines-and-splits.svg)](../assets/figures/lab10-baselines-and-splits.svg)
+
+*Synthetic data; the panel is invented. The array (0.67) does not beat a list of what was in each bottle (0.70), and one flattering split puts the panel's reliability at 0.93 when the average is 0.85.*
 
 **Task 5.**
 

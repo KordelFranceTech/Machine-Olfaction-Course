@@ -4,6 +4,7 @@ title: "Benchmark card"
 section: projects
 kicker: "One experiment, one comparison, a reproducible claim"
 meta: "Use with either practical path · complete the plan before opening the test results"
+description: "A benchmark card for machine olfaction: one experiment, one comparison and a plan dated before evaluation, so another group can repeat the claim."
 ---
 
 A benchmark card lets another group understand and repeat your comparison. Attach it to the [design dossier](design-studio.md); it supports the existing [capstone](labs/08-capstone-studio.md), rather than adding another project. Date the plan before evaluation and retain later amendments.
@@ -59,6 +60,10 @@ Leave the result cells blank until you run the comparison:
 | Majority baseline | To compute | To count | To measure | Synthetic |
 | Environment only | To compute | To count | To measure | Synthetic |
 | Environment + sensor features | To compute | To count | To measure | Synthetic |
+
+[![Left: balanced accuracy on two sealed test days for a majority baseline, an environment-only classifier and a classifier with environment and sensor features, with intervals from resampling trials and the count of rejected trials. Right: for the last method, counts of trials called A, called B or rejected on each test day.](assets/figures/benchmark-example.svg)](assets/figures/benchmark-example.svg)
+
+*Synthetic data from an invented generator ([`benchmark-example-trials.csv`](assets/data/learning/benchmark-example-trials.csv)); no instrument was measured and no performance is asserted. A result in the form the card asks for: one score per test day, an interval over independent trials, rejected trials counted. Environment alone scores 81 % on day 5 and about chance on day 6, which a pooled score would hide.*
 
 For a physical version, replace the generator with independently documented trial conditions and actual device/session records. If the task is chemical quantification, it additionally needs reference concentrations; relabelling recorded settings does not provide them.
 

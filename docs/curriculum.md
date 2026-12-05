@@ -3,6 +3,7 @@ layout: course
 title: "Course plan"
 kicker: "For students and instructors · What goes with what, and when"
 meta: "Five parts · twenty modules · eleven labs · two practical paths"
+description: "Syllabus for Foundations of Machine Olfaction: two practical paths, twenty modules each tied to a testable skill, and a fourteen-week or ten-week plan."
 ---
 
 **After this page you can** choose a practical path, connect each module to a testable skill, and plan fourteen weeks with hardware or ten weeks using datasets and simulation.
@@ -38,6 +39,10 @@ By the end of the course, you can:
 | 5 · Olfaction for robots | Modules [16–20](modules/index.md); Labs [07–11](labs/index.md) | Compare search, representation and fusion methods, then defend the evidence | [O6–O7](odk-track.md#o6): robot or OVLM comparison with measured or explicitly simulated inputs | [B9](build-ladder.md#b9): evaluate two units on a mobile base and defend the dossier |
 
 Read a module before the stage that uses it. Stage B1 is the one exception: it comes before Modules 06 and 10 in reading order, so read two sections ahead, [Three measurements](modules/06-electrochemical-methods.md#three-measurements) and [Two amplifiers around a cell](modules/10-electronics-and-embedded-systems.md#two-amplifiers-around-a-cell).
+
+[![A fourteen-week timeline of the course: the five parts, the modules read and the labs done each week in the middle, the ODK checkpoints O0 to O7 of Path A above, and the build stages B0 to B9 of Path B below.](assets/figures/course-map.svg)](assets/figures/course-map.svg)
+
+*Both paths share the reading and the labs week by week; only the practical row differs. Part 5 and the capstone take the last four weeks on either path.*
 
 ## Two practical paths
 

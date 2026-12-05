@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 01 · Part 1: foundations"
 meta: "Graduate · about 3 hours · undergraduate STEM foundations"
 math: true
+description: "Learn to state exactly what a gas sensor is asked to measure, convert between amount fraction, partial pressure and concentration, and place any sensing technology, including the reference…"
 ---
 
 **After this module you can** state exactly what a gas sensor is asked to measure, convert between amount fraction, partial pressure and concentration, and place any sensing technology, including the reference build, on a map of what it responds to, how fast, and at what cost in power.
@@ -102,6 +103,8 @@ Six families cover almost every gas sensor you will meet ([Röck et al. 2008](ht
 | Biological | Electrical or optical response from receptors, cells or tissue | Odorants that interact with the biological preparation | Stability and reproducibility depend on the preparation ([Deng & Nakamoto 2023](https://doi.org/10.3390/bios13121000)) |
 
 Do not call every electrical gas sensor electrochemical. The resistance of a hot oxide and a current across an electrode–electrolyte interface obey different physics.
+
+**Alignment.** Every row of this table reports a physical quantity. None reports a smell. People describe odours in words, and the map between a sensor's numbers and those words is a model that has to be tested: [Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule).
 
 [![Response time and sensing-element power of six sensor families and the reference build.](../assets/figures/m01-technology-ranges.svg)](../assets/figures/m01-technology-ranges.svg)
 

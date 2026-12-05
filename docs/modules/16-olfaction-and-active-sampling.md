@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 16 · Part 5: olfaction for robots"
 meta: "Graduate · about 4 hours · needs Modules 03 and 14"
 math: true
+description: "Learn to describe what a turbulent plume delivers to one point in time, compute how much of it a sensor of given response time keeps, detect bouts in a slow record, and say what the…"
 ---
 
 **After this module you can** describe what a turbulent plume delivers to one point in time, compute how much of it a sensor of given response time keeps, detect bouts in a slow record, and say what the reference build can and cannot learn from a plume.

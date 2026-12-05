@@ -4,12 +4,14 @@ title: "Projects"
 section: projects
 kicker: "After the modules and the build"
 meta: "Build the reference instrument, change one thing, document it, defend it"
+description: "A project starts from a working instrument on either path, changes one thing, and ends with evidence that the change did what you claimed. Seven pages take you through it."
 ---
 
-A project starts from the [reference build](../the-device.md), changes one thing, and ends with evidence that the change did what you claimed. Six pages take you through it.
+A project starts from a working instrument, a characterised [ODK](../odk.md) on Path A or the [reference build](../the-device.md) on Path B. It changes one thing, and ends with evidence that the change did what you claimed. Seven pages take you through it.
 
 | Step | Page | You leave with |
 | --- | --- | --- |
+| 0 | [Applications](../applications.md) | A problem worth solving: ten case studies, each with a requirement and a first experiment |
 | 1 | [Scope and safe use](../responsible-innovation.md) | The limits every project keeps: benign vapours, no tests on people, safe handling |
 | 2 | [Build track](../build-ladder.md) or [ODK route](../odk.md) | A working instrument, a ready-made kit you have characterised, or the synthetic datasets, with the acceptance tests passed |
 | 3 | [Integrated example](../integrated-example.md) | One reading carried from gas concentration to a reported number with uncertainty |

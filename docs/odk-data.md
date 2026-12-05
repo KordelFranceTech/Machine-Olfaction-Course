@@ -2,8 +2,9 @@
 layout: course
 title: "Inspect an ODK recording"
 section: odk
-kicker: "ODK practical · From an export to evidence you can inspect"
+kicker: "Path A · ODK practical · From an export to evidence you can inspect"
 meta: "About 60–90 minutes · local analysis · a synthetic example or your own recording"
+description: "Learn to read a Scentience ODK export: identify its fields and units, check the recording's timing, and compare one gas channel with temperature and humidity."
 ---
 
 **After this exercise you can** identify the fields and units in an export, check the recording's timing, and compare one reported gas channel with temperature and humidity. This is the first analysis in [O1](odk-track.md#o1) and the preparation for the baseline work in [O2](odk-track.md#o2).
@@ -43,7 +44,15 @@ For a file with several devices or restarted clocks, annotate device and session
 3. **Read all three traces together.** A reported gas channel changing with humidity is a reason to investigate the conditions. The channel label alone does not establish which molecule caused the change.
 4. **Mark a baseline.** Keep a separate event log with the stationary baseline's start and end, conditions and handling events. Whole-session scatter includes every environmental change in that session; it is not automatically a sensor noise floor. Analyse the marked window separately and repeat it on another day.
 
+[![Small plots of the synthetic example recording: one reported channel, temperature and relative humidity against time for three device and session groups, with an empty cell, a value that is not a number and a repeated time marked.](assets/figures/odk-data-timeseries.svg)](assets/figures/odk-data-timeseries.svg)
+
+*Synthetic data: the shipped example file, not kit performance. Two channel values are missing while temperature and humidity are present, and each group carries its own timing flags. Nothing is joined across a gap or filled in.*
+
 Do not fill missing readings with zero. Some software versions may suppress certain fields in individual records; establish that contract from the exact version before interpreting an omitted field. A missing record is a different problem. Keep any later transformation in a derived file so the original export remains available.
+
+[![Left: intervals between successive rows for each device and session group, against the expected 1 second; one is zero, one is negative and three are 2 seconds. Right: a map of fifteen rows by four fields showing one empty and one invalid channel value.](assets/figures/odk-data-checks.svg)](assets/figures/odk-data-checks.svg)
+
+*Synthetic data: the shipped example file, not kit performance. The timing check works in the order the rows arrived, so a repeated time and a backward step stay visible. The two unusable cells stay missing.*
 
 The expected recording interval and a chemical response time answer different questions. Timing between exported rows says when observations arrived; measuring rise and recovery requires the repeat-response protocol in [O3](odk-track.md#o3).
 

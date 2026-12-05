@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 05 · goes with stage B8"
 meta: "About 3 hours · needs Modules 13 and 14"
 math: true
+description: "Lab 5: design a four-element sensor array that separates ethanol, acetone and humidity, and measure what the diverse and the redundant elements each add."
 ---
 
 **Question.** Four elements must separate ethanol, acetone and humidity. Which elements carry that ability, how different must the diverse pair be, and what does the redundant pair add?
 
-> **ODK application · O4 · information across ODK outputs**
+> **Path A · ODK application · O4 · information across ODK outputs**
 >
 > Build one feature vector per repeat from the channels actually exported by your ODK, retaining their units and the temperature and humidity context. Fit any scaling on training sessions only, then inspect correlations and singular values. Label trials by the condition you arranged; an ambient recording is not a labelled gas mixture. **Hand in:** your feature map, singular values and a held-out comparison with a temperature-and-humidity-only baseline. Multiple named compound outputs do not establish independent physical sensing elements. The concentration-unmixing tasks below remain synthetic unless independent reference concentrations are available. See [O4](../odk-track.md#o4).
 {: .odk-box}
+
+[![Two thousand estimates of ethanol and acetone from noisy readings of one mixture, forming a thin diagonal streak inside a 95 % ellipse around the true composition.](../assets/figures/lab05-error-cloud.svg)](../assets/figures/lab05-error-cloud.svg)
+
+*Synthetic data. The array knows the sum of the two vapours to ±166 ppm but each alone only to ±321 and ±171 ppm. The errors correlate at −0.96: it trades one vapour for the other.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -58,6 +63,10 @@ The array is the same in every row. Quote a condition number only with its units
 **Task 2.** Ethanol ±320 ppm, acetone ±170 ppm, humidity ±0.24 % RH. The ethanol and acetone errors correlate at −0.96, so the cloud of estimates is a thin diagonal streak. The worst-known blend is 0.89 unit of ethanol against 0.46 unit of acetone, known to 0.36 unit. Their sum is known to 166 ppm, better than either alone: the array sees "organic vapour" well and tells the two apart poorly.
 
 **Task 3.** The error is lowest, 309 ppm, at a read time of 38 s; the build's 30 s gives 320 ppm. It stays under 500 ppm from 18 to 80 s. At 10 s almost nothing has reached E4's electrode and the error is 1,470 ppm. At 120 s it is 790 ppm, and by 300 s E4 has become a third copy of E1 and the rank is, in effect, 2. Sliding E4 halfway to E1 doubles the ethanol error, to 690 ppm. E3 can slide 85 % of the way before the acetone error doubles. Timing is the weaker of the two kinds of diversity, as Module 13 says.
+
+[![Left: the response of the thick element E4 as a fraction of its plateau against read time, for humidity, acetone and ethanol. Right: the standard deviation of the ethanol estimate against read time, with the window in which it stays under 500 ppm.](../assets/figures/lab05-read-time.svg)](../assets/figures/lab05-read-time.svg)
+
+*Calculated from design values, not measured. E4 is useful only while the three vapours have filled it to different degrees. The ethanol error stays under 500 ppm from 18 to 80 s and rises steeply on either side.*
 
 **Task 4.**
 

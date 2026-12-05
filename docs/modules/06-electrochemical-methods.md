@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 06 · Part 2: the sensing element"
 meta: "Graduate · about 5 hours · needs Modules 02 to 05"
 math: true
+description: "Learn to read a current transient, a voltammogram and an impedance spectrum from the reference build, say what each cannot tell you, and choose an operating potential from a sequence of…"
 ---
 
 **After this module you can** read a current transient, a voltammogram and an impedance spectrum from the reference build, say what each cannot tell you, and choose an operating potential from a sequence of blanks.

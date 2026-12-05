@@ -3,14 +3,15 @@ layout: course
 title: "B3 · Choose the potential"
 short_title: "B3"
 section: build
-kicker: "Build track · Stage B3"
+kicker: "Path B · Build track · Stage B3"
 meta: "One lab session · needs stage B2 and Module 06"
 math: true
+description: "You make three blank voltammograms and one oxygen calibration. You prove that the operating potential sits on a diffusion-limited plateau, inside the liquid's stable window, with the…"
 ---
 
 **You make** three blank voltammograms and one oxygen calibration. **You prove** that the operating potential sits on a diffusion-limited plateau, inside the liquid's stable window, with the contribution of water measured.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > The ODK route uses the supplied instrument without setting an electrode potential. Study `b3-voltammetry.csv` as a generic electrochemistry example, then collect the environmental baseline at [O2](../odk-track.md#o2). Keep baseline and repeat-session records; do not interpret the build’s operating potential or oxygen calibration as an ODK setting.
 {: .odk-box}

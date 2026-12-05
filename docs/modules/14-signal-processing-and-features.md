@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 14 · Part 4: signals to meaning"
 meta: "Graduate · about 4 hours · needs Modules 05, 10 and 11"
 math: true
+description: "Learn to remove a drifting baseline, choose a causal filter and state the delay it adds, deconvolve a slow film response and say what that costs, and compute features that never use a…"
 ---
 
 **After this module you can** remove a drifting baseline, choose a causal filter and state the delay it adds, deconvolve a slow film response and say what that costs, and compute features that never use a sample from the future.

@@ -3,14 +3,15 @@ layout: course
 title: "B4 · Cartridge and contacts"
 short_title: "B4"
 section: build
-kicker: "Build track · Stage B4"
+kicker: "Path B · Build track · Stage B4"
 meta: "One lab session · needs stages B1 and B2 and Module 09"
 math: true
+description: "You make a removable cartridge that seats on spring-loaded pins under a flow lid with one straight channel."
 ---
 
 **You make** a removable cartridge that seats on spring-loaded pins under a flow lid with one straight channel. **You prove** that twenty insertions change neither the contact resistance nor the insulation, and that the gasket does not leak.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > The ODK needs no cartridge construction. At [O2](../odk-track.md#o2), record a stationary baseline, handle and reposition the kit as planned for use, and record again. Log airflow and environmental changes so a handling effect is not mistaken for a chemical response. This check does not test the reference build’s contact resistance or seal.
 {: .odk-box}

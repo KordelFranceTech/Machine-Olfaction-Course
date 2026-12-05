@@ -3,14 +3,15 @@ layout: course
 title: "B2 · Electrode and film"
 short_title: "B2"
 section: build
-kicker: "Build track · Stage B2"
+kicker: "Path B · Build track · Stage B2"
 meta: "One lab session, plus an overnight stability check · needs stage B1 and Module 05"
 math: true
+description: "You make a gold interdigitated electrode carrying an ionic-liquid film of known thickness. You prove that its resistance and its response time match what Module 05 predicts."
 ---
 
 **You make** a gold interdigitated electrode carrying an ionic-liquid film of known thickness. **You prove** that its resistance and its response time match what [Module 05](../modules/05-ionic-liquids-and-materials.md) predicts.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > The ODK needs no film fabrication. Work this stage on its datasets to understand the thickness experiment. At [O3](../odk-track.md#o3), measure the kit’s observed response and recovery with a documented sample change. The 27 µm film and its predicted time below describe only the reference build, not the kit.
 {: .odk-box}

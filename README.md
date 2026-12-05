@@ -4,19 +4,21 @@
 
 Read the course: https://kordelfrancetech.github.io/Machine-Olfaction-Course/
 
-A graduate course for students of mathematics, computer science, engineering and the physical sciences. It follows one instrument, an ionic-liquid electrochemical vapour sensor, from the molecule to a calibrated reading, and then onto a mobile robot.
+A graduate course by Kordel Kade France (Scentience) for students of mathematics, computer science, engineering and the physical sciences. It follows chemical sensing from the molecule to a calibrated reading and then onto a mobile robot, and ends with machines that find a smell, describe it in terms people share, and combine it with sight. **Path A**, recommended, uses the Scentience ODK, its app and its APIs. **Path B** builds an independent ionic-liquid electrochemical vapour sensor from purchased parts.
 
 ## What is in it
 
 | Part | Where | What it is |
 | --- | --- | --- |
-| The reference build | [docs/the-device.md](docs/the-device.md) | The instrument, its design values and where each comes from |
-| Build track | [docs/build-ladder.md](docs/build-ladder.md), [docs/build/](docs/build/) | Ten stages, each with an acceptance test and a synthetic dataset |
-| ODK integration | [docs/odk.md](docs/odk.md), [docs/odk-track.md](docs/odk-track.md) | App setup, capabilities and eight practical stages alongside the scientific modules |
+| Path A · ODK | [docs/odk.md](docs/odk.md), [docs/odk-track.md](docs/odk-track.md) | App setup, an API map, first models and eight practical stages (O0–O7) alongside the scientific modules |
 | ODK data exercise | [docs/odk-data.md](docs/odk-data.md) | A standalone notebook for inspecting exports, with labelled synthetic practice data |
+| Path B · The reference build | [docs/the-device.md](docs/the-device.md) | The independent instrument, its design values and where each comes from |
+| Build track | [docs/build-ladder.md](docs/build-ladder.md), [docs/build/](docs/build/) | Ten stages (B0–B9), each with an acceptance test and a synthetic dataset |
+| Applications | [docs/applications.md](docs/applications.md) | Case studies that map an engineering problem to modules, labs and both paths |
 | Modules | [docs/modules/](docs/modules/index.md) | Twenty modules in five parts: foundations, the sensing element, the instrument, signals to meaning, olfaction for robots |
 | Labs | [docs/labs/](docs/labs/index.md), [docs/assets/notebooks/](docs/assets/notebooks/) | Eleven computational labs as notebooks |
 | Projects | [docs/projects/](docs/projects/index.md) | Design variants, a design dossier template, safe use |
+| Milestones | [docs/milestones.md](docs/milestones.md) | Progress tracking and shareable milestone pages |
 | Library | [docs/references/](docs/references/index.md) | Annotated reading routes and public datasets |
 
 Every module offers two practical paths. **Path A · Scentience ODK (recommended)** uses the ready-to-use kit for app recording, environmental measurements, repeatability, SDK integration, robotics and OVLM evaluation. **Path B · Independent reference build** develops an instrument through B0–B9. Both retain the same scientific progression; the [course plan](docs/curriculum.md#odk-alongside-the-course) schedules one practical workload. Public data, replay and labelled synthetic datasets support laptop-only study. Undergraduate mathematics, chemistry, physics and computer science are assumed.

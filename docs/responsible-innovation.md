@@ -4,6 +4,7 @@ title: "Scope and safe use"
 section: projects
 kicker: "Projects · Read before you order anything"
 meta: "Five minutes · applies to every stage and every variant"
+description: "The reference build is a teaching instrument for benign vapours. Your institution's safety rules and each supplier's safety data sheet come before anything on this page."
 ---
 
 The reference build is a teaching instrument for benign vapours. Your institution's safety rules and each supplier's safety data sheet come before anything on this page.

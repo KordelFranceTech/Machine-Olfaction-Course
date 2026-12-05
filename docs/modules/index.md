@@ -4,9 +4,12 @@ title: "Modules"
 section: modules
 kicker: "Five parts, each ending in a build stage"
 meta: "Read a module, then do its stage on the bench, with a ready-made kit, or on the synthetic dataset"
+description: "Each module opens with two practical paths: Path A · Scentience ODK (recommended) uses a ready-to-use instrument for the experiment; Path B · Independent reference build develops the…"
 ---
 
 Each module opens with two practical paths: **Path A · Scentience ODK (recommended)** uses a ready-to-use instrument for the experiment; **Path B · Independent reference build** develops the teaching instrument through [B0–B9](../build-ladder.md). Begin with the [ODK setup](../odk.md) or [what you will build](../the-device.md), then follow the same scientific progression below. The [course plan](../curriculum.md) schedules one practical workload. Public data, replay and labelled synthetic datasets support either path when hardware is unavailable.
+
+Ten modules carry a **case study** box that points to a worked application: leak localisation, emergency response, fixed networks, indoor air, food, breath, trace detection, the environment, scene understanding and scent for people. All ten are on the [applications page](../applications.md).
 
 ## ODK integration across the five parts
 

@@ -65,6 +65,7 @@ labs:
   - { url: /labs/11-fusing-vision-gas-and-wind.html, title: "Lab 11 · Fusing vision, gas and wind", short: "11" }
 
 projects:
+  - { url: /applications.html, title: "Applications" }
   - { url: /projects/, title: "Projects" }
   - { url: /derivative-projects.html, title: "Design variants" }
   - { url: /design-studio.html, title: "Design dossier" }

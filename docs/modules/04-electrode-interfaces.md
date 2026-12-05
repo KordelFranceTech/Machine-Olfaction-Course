@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 04 · Part 2: the sensing element"
 meta: "Graduate · about 4 hours · needs Modules 02 and 03"
 math: true
+description: "Learn to separate charging current from reaction current, say how the double layer in an ionic liquid differs from the textbook one, turn that picture into a hypothesis with a test, and…"
 ---
 
 **After this module you can** separate charging current from reaction current, say how the double layer in an ionic liquid differs from the textbook one, turn that picture into a hypothesis with a test, and predict and measure the cell constant of an interdigitated electrode.
@@ -74,6 +75,31 @@ There is evidence. On platinum in [EMIM][NTf₂], capacitance fitted from impeda
 | They differ, and the gap survives the longer dwell | A slow process exists. The hypothesis survives, for now |
 
 A surviving gap is not proof: slow water uptake or a slow reaction would draw the same loop. Integrate the current over several loops, since a rearrangement returns its charge and a reaction does not, then repeat with a wetted film. Until you have run the test, hold the operating potential for a fixed time before each reading.
+
+## Where a dissolved vapour sits
+
+An ionic liquid is not close-packed. At any instant some of its volume is empty: the *free volume*. Dissolving a molecule means opening a cavity large enough to hold it, then collecting the energy of its interactions with the ions that line the cavity. A common estimate is the fractional free volume
+
+$$ \mathrm{FFV} = \frac{V_m - 1.3\,V_w}{V_m} $$
+
+with $$V_m$$ the molar volume, from the measured density, and $$V_w$$ the van der Waals volume of the ion pair.
+
+| Idea | What it predicts | Evidence |
+| --- | --- | --- |
+| Room | More free volume, more of a weakly interacting gas dissolves | Solubility and selectivity across imidazolium liquids are organised by free volume ([Shannon et al. 2012](https://doi.org/10.1021/ie202916e)) |
+| Lining | Charged and alkyl parts of the ions segregate on the nanometre scale, so what lines a cavity depends on where it opens | Scattering and simulation ([Hayes, Warr & Atkin 2015](https://doi.org/10.1021/cr500411q)) |
+| Potential | At a charged electrode the ions are layered, so cavities there differ from the bulk and change with potential | The capacitance change caused by a gas peaks at a potential that differs from gas to gas ([Wang et al. 2016](https://doi.org/10.1021/acs.analchem.5b04677)) |
+
+[![Left: ions in the bulk liquid with gaps between them and one dissolved molecule in a gap. Right: ordered ion layers at a charged gold surface, a molecule captured in a gap between layers, and its path to the gold. Below: the four-step working model.](../assets/figures/m04-free-volume.svg)](../assets/figures/m04-free-volume.svg)
+
+Put together, these give a working model of an ionic-liquid vapour sensor:
+
+1. The applied potential orders the ion layers at the gold.
+2. The ordered layers offer cavities whose size and lining favour some molecules over others.
+3. A captured molecule reaches the gold by diffusion.
+4. There it transfers charge, or only displaces ions. Either changes the current or the capacitance against the baseline.
+
+The model is useful because it can fail. It predicts that selectivity shifts with potential even for a vapour that never reacts, and that the shift tracks molecular size and polarity. Each numbered step is a separate claim, and the next section gives each its own test.
 
 ## Four claims that need different tests
 

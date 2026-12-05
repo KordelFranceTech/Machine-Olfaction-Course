@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="547.2pt" viewBox="0 0 756 547.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The ten build stages in order, each with its acceptance test</title>
+<desc id="figure-description">A ladder of ten stages from B0 at the top to B9 at the bottom, joined by arrows: a stage starts only when the one before it has passed. B0: A response model and a parts list; test: Predicted oxygen current within a factor of two of the B3 result. B1: A working potentiostat; test: Known resistor and capacitor recovered within 2 %; noise floor recorded. B2: An electrode with a film of known thickness; test: Film resistance within 15 % of prediction; response time scales as thickness squared. B3: An operating potential and an oxygen calibration; test: Three blanks; potential on a plateau and clear of water; linear calibration. B4: A removable cartridge and flow cell; test: Twenty insertions: contact resistance steady, no leak. B5: A sampling path; test: Recovery of each vapour through filter and dryer measured, with and without bypass. B6: Base electronics and firmware; test: Eight-hour unattended log, timestamps and fault flags intact. B7: A calibrated instrument; test: Detection limit from blanks, confirmed on a different day. B8: A four-element array; test: Two vapours separated from humidity on a day the model has not seen. B9: Two units on a mobile base; test: Source reached in a fan-driven plume in repeated trials. Two dashed links mark results that reach across stages: the oxygen current measured at B3 checks the prediction made at B0, and the noise floor recorded at B1 bounds the detection limit estimated at B7.</desc>
+ <title>The ten build stages in order, each with its acceptance test</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The ten build stages in order, each with its acceptance test</dc:title>
+    <dc:description>A ladder of ten stages from B0 at the top to B9 at the bottom, joined by arrows: a stage starts only when the one before it has passed. B0: A response model and a parts list; test: Predicted oxygen current within a factor of two of the B3 result. B1: A working potentiostat; test: Known resistor and capacitor recovered within 2 %; noise floor recorded. B2: An electrode with a film of known thickness; test: Film resistance within 15 % of prediction; response time scales as thickness squared. B3: An operating potential and an oxygen calibration; test: Three blanks; potential on a plateau and clear of water; linear calibration. B4: A removable cartridge and flow cell; test: Twenty insertions: contact resistance steady, no leak. B5: A sampling path; test: Recovery of each vapour through filter and dryer measured, with and without bypass. B6: Base electronics and firmware; test: Eight-hour unattended log, timestamps and fault flags intact. B7: A calibrated instrument; test: Detection limit from blanks, confirmed on a different day. B8: A four-element array; test: Two vapours separated from humidity on a day the model has not seen. B9: Two units on a mobile base; test: Source reached in a fan-driven plume in repeated trials. Two dashed links mark results that reach across stages: the oxygen current measured at B3 checks the prediction made at B0, and the noise floor recorded at B1 bounds the detection limit estimated at B7.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 547.2 
+L 756 547.2 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 145.500149 80.314457 
+L 194.875117 80.314457 
+Q 201.125113 80.314457 201.125113 75.766562 
+L 201.125113 53.027086 
+Q 201.125113 48.479191 194.875117 48.479191 
+L 145.500149 48.479191 
+Q 139.250153 48.479191 139.250153 53.027086 
+L 139.250153 75.766562 
+Q 139.250153 80.314457 145.500149 80.314457 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 170.187633 83.221068 
+Q 170.187633 88.952915 170.187633 93.00771 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 87.00771 
+L 170.187633 93.00771 
+L 167.187633 87.00771 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 145.500149 129.431725 
+L 194.875117 129.431725 
+Q 201.125113 129.431725 201.125113 124.883829 
+L 201.125113 102.144354 
+Q 201.125113 97.596459 194.875117 97.596459 
+L 145.500149 97.596459 
+Q 139.250153 97.596459 139.250153 102.144354 
+L 139.250153 124.883829 
+Q 139.250153 129.431725 145.500149 129.431725 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 170.187633 132.338336 
+Q 170.187633 138.070182 170.187633 142.124977 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 136.124977 
+L 170.187633 142.124977 
+L 167.187633 136.124977 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 145.500149 178.548992 
+L 194.875117 178.548992 
+Q 201.125113 178.548992 201.125113 174.001097 
+L 201.125113 151.261621 
+Q 201.125113 146.713726 194.875117 146.713726 
+L 145.500149 146.713726 
+Q 139.250153 146.713726 139.250153 151.261621 
+L 139.250153 174.001097 
+Q 139.250153 178.548992 145.500149 178.548992 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 170.187633 181.455603 
+Q 170.187633 187.187449 170.187633 191.242244 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 185.242244 
+L 170.187633 191.242244 
+L 167.187633 185.242244 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 145.500149 227.666259 
+L 194.875117 227.666259 
+Q 201.125113 227.666259 201.125113 223.118364 
+L 201.125113 200.378888 
+Q 201.125113 195.830993 194.875117 195.830993 
+L 145.500149 195.830993 
+Q 139.250153 195.830993 139.250153 200.378888 
+L 139.250153 223.118364 
+Q 139.250153 227.666259 145.500149 227.666259 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 170.187633 230.572871 
+Q 170.187633 236.304717 170.187633 240.359512 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 234.359512 
+L 170.187633 240.359512 
+L 167.187633 234.359512 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 145.500149 276.783527 
+L 194.875117 276.783527 
+Q 201.125113 276.783527 201.125113 272.235631 
+L 201.125113 249.496156 
+Q 201.125113 244.948261 194.875117 244.948261 
+L 145.500149 244.948261 
+Q 139.250153 244.948261 139.250153 249.496156 
+L 139.250153 272.235631 
+Q 139.250153 276.783527 145.500149 276.783527 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 170.187633 279.690138 
+Q 170.187633 285.421984 170.187633 289.476779 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 283.476779 
+L 170.187633 289.476779 
+L 167.187633 283.476779 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 145.500149 325.900794 
+L 194.875117 325.900794 
+Q 201.125113 325.900794 201.125113 321.352899 
+L 201.125113 298.613423 
+Q 201.125113 294.065528 194.875117 294.065528 
+L 145.500149 294.065528 
+Q 139.250153 294.065528 139.250153 298.613423 
+L 139.250153 321.352899 
+Q 139.250153 325.900794 145.500149 325.900794 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 170.187633 328.807405 
+Q 170.187633 334.539251 170.187633 338.594047 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 332.594047 
+L 170.187633 338.594047 
+L 167.187633 332.594047 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 145.500149 375.018061 
+L 194.875117 375.018061 
+Q 201.125113 375.018061 201.125113 370.470166 
+L 201.125113 347.730691 
+Q 201.125113 343.182795 194.875117 343.182795 
+L 145.500149 343.182795 
+Q 139.250153 343.182795 139.250153 347.730691 
+L 139.250153 370.470166 
+Q 139.250153 375.018061 145.500149 375.018061 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 170.187633 377.924673 
+Q 170.187633 383.656519 170.187633 387.711314 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 381.711314 
+L 170.187633 387.711314 
+L 167.187633 381.711314 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 145.500149 424.135329 
+L 194.875117 424.135329 
+Q 201.125113 424.135329 201.125113 419.587434 
+L 201.125113 396.847958 
+Q 201.125113 392.300063 194.875117 392.300063 
+L 145.500149 392.300063 
+Q 139.250153 392.300063 139.250153 396.847958 
+L 139.250153 419.587434 
+Q 139.250153 424.135329 145.500149 424.135329 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 170.187633 427.04194 
+Q 170.187633 432.773786 170.187633 436.828581 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 430.828581 
+L 170.187633 436.828581 
+L 167.187633 430.828581 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 145.500149 473.252596 
+L 194.875117 473.252596 
+Q 201.125113 473.252596 201.125113 468.704701 
+L 201.125113 445.965225 
+Q 201.125113 441.41733 194.875117 441.41733 
+L 145.500149 441.41733 
+Q 139.250153 441.41733 139.250153 445.965225 
+L 139.250153 468.704701 
+Q 139.250153 473.252596 145.500149 473.252596 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 170.187633 476.159207 
+Q 170.187633 481.891053 170.187633 485.945849 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 173.187633 479.945849 
+L 170.187633 485.945849 
+L 167.187633 479.945849 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 145.500149 522.369863 
+L 194.875117 522.369863 
+Q 201.125113 522.369863 201.125113 517.821968 
+L 201.125113 495.082493 
+Q 201.125113 490.534598 194.875117 490.534598 
+L 145.500149 490.534598 
+Q 139.250153 490.534598 139.250153 495.082493 
+L 139.250153 517.821968 
+Q 139.250153 522.369863 145.500149 522.369863 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 134.219943 210.208465 
+Q 74.891481 138.071351 133.156906 67.229475 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke-dasharray: 7.5,4.5; stroke-dashoffset: 0; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 127.8457 69.594023 
+L 133.156906 67.229475 
+L 131.861822 72.897169 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #56d9c9; stroke-dasharray: 7.5,4.5; stroke-dashoffset: 0; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 134.476825 115.229628 
+Q 48.11342 260.864181 133.619394 405.056239 
+" clip-path="url(#pf5559beaf3)" style="fill: none; stroke-dasharray: 7.5,4.5; stroke-dashoffset: 0; stroke: #8dbdff; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 133.203428 399.257362 
+L 133.619394 405.056239 
+L 128.730713 401.909685 
+z
+" clip-path="url(#pf5559beaf3)" style="fill: #8dbdff; stroke-dasharray: 7.5,4.5; stroke-dashoffset: 0; stroke: #8dbdff; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="140.500152" y="22.135373" transform="rotate(-0 140.500152 22.135373)">Stage</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="22.182248" transform="rotate(-0 224.875098 22.182248)">You make, and the test it must pass before the next stage starts</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="67.846043" transform="rotate(-0 170.187633 67.846043)">B0</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="58.474315" transform="rotate(-0 224.875098 58.474315)">A response model and a parts list</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="77.299537" transform="rotate(-0 224.875098 77.299537)">Predicted oxygen current within a factor of two of the B3 result</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="116.96331" transform="rotate(-0 170.187633 116.96331)">B1</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="107.546661" transform="rotate(-0 224.875098 107.546661)">A working potentiostat</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="126.416805" transform="rotate(-0 224.875098 126.416805)">Known resistor and capacitor recovered within 2 %; noise floor recorded</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="166.080578" transform="rotate(-0 170.187633 166.080578)">B2</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="156.70885" transform="rotate(-0 224.875098 156.70885)">An electrode with a film of known thickness</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="175.534072" transform="rotate(-0 224.875098 175.534072)">Film resistance within 15 % of prediction; response time scales as thickness squared</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="215.197845" transform="rotate(-0 170.187633 215.197845)">B3</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="205.781195" transform="rotate(-0 224.875098 205.781195)">An operating potential and an oxygen calibration</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="224.651339" transform="rotate(-0 224.875098 224.651339)">Three blanks; potential on a plateau and clear of water; linear calibration</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="264.315112" transform="rotate(-0 170.187633 264.315112)">B4</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="254.898463" transform="rotate(-0 224.875098 254.898463)">A removable cartridge and flow cell</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="273.768607" transform="rotate(-0 224.875098 273.768607)">Twenty insertions: contact resistance steady, no leak</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="313.43238" transform="rotate(-0 170.187633 313.43238)">B5</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="304.01573" transform="rotate(-0 224.875098 304.01573)">A sampling path</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="322.885874" transform="rotate(-0 224.875098 322.885874)">Recovery of each vapour through filter and dryer measured, with and without bypass</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="362.549647" transform="rotate(-0 170.187633 362.549647)">B6</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="353.177919" transform="rotate(-0 224.875098 353.177919)">Base electronics and firmware</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="372.003141" transform="rotate(-0 224.875098 372.003141)">Eight-hour unattended log, timestamps and fault flags intact</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="411.666914" transform="rotate(-0 170.187633 411.666914)">B7</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="402.295187" transform="rotate(-0 224.875098 402.295187)">A calibrated instrument</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="421.120409" transform="rotate(-0 224.875098 421.120409)">Detection limit from blanks, confirmed on a different day</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="460.784182" transform="rotate(-0 170.187633 460.784182)">B8</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="451.367532" transform="rotate(-0 224.875098 451.367532)">A four-element array</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="470.237676" transform="rotate(-0 224.875098 470.237676)">Two vapours separated from humidity on a day the model has not seen</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="170.187633" y="509.901449" transform="rotate(-0 170.187633 509.901449)">B9</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="500.529721" transform="rotate(-0 224.875098 500.529721)">Two units on a mobile base</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="224.875098" y="519.354943" transform="rotate(-0 224.875098 519.354943)">Source reached in a fan-driven plume in repeated trials</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #56d9c9; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(36.219574 84.938184)">the B3 result</text>
+    <text style="fill: #56d9c9; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(41.063832 95.21518)">checks the</text>
+    <text style="fill: #56d9c9; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(35.130043 105.492176)">B0 prediction</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #8dbdff; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(18.271149 307.194442)">the B1 noise</text>
+    <text style="fill: #8dbdff; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(18.300836 317.471438)">floor bounds</text>
+    <text style="fill: #8dbdff; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(16.262047 327.748435)">the detection</text>
+    <text style="fill: #8dbdff; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(23.479078 338.025431)">limit at B7</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf5559beaf3">
+   <rect x="3.00024" y="3.00024" width="749.99952" height="541.19952"/>
+  </clipPath>
+ </defs>
+</svg>

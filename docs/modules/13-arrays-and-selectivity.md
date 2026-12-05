@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 13 · Part 4: signals to meaning"
 meta: "Graduate · about 4 hours · needs Modules 05 and 11"
 math: true
+description: "Learn to write the response matrix of a sensor array, tell from its rank and condition number which mixtures it can identify, and say what a redundant element adds and what it cannot."
 ---
 
 **After this module you can** write the response matrix of a sensor array, tell from its rank and condition number which mixtures it can identify, and say what a redundant element adds and what it cannot.
@@ -92,6 +93,13 @@ The build's matrix has singular values 14.9, 1.32 and 0.17, so $$\kappa = 90$$. 
 **Anything outside the linear range.** Check with known mixtures; stage B8 supplies eight.
 
 **That a stranger is present.** Least squares forces an unknown vapour onto the three known columns. Four elements and three unknowns leave one spare dimension, but here it is E1 − E2, which no vapour moves. The array can catch a faulty element; it cannot catch a fourth vapour. A negative estimate is the only hint. A three-class classifier has the same blind spot unless you add the "unknown" rule of [Module 15](15-machine-learning-and-domain-shift.md).
+
+**What it smells like.** The response matrix lives in sensor space. "Fruity" lives in a perceptual space measured on people. A map from one to the other is a separate model with its own test ([Module 18](18-human-machine-alignment.md#representational-similarity-analysis)).
+
+> **Case study · Food quality**
+>
+> Ripening and spoilage each release a handful of headspace markers into humid air. Whether an array can tell them apart is the rank question of this module, asked of fruit and fish. [Read the case](../applications.md#food): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
 
 ## Redundancy and shared error
 

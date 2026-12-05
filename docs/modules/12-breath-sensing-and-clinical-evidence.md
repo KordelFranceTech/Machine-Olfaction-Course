@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 12 · Part 4: signals to meaning"
 meta: "Graduate · about 4 hours · needs Modules 08 and 11"
 math: true
+description: "Learn to say why exhaled breath is a hard sample, work out the resolution a breath sensor needs from published cut points, and find three common flaws in a study that claims a sensor…"
 ---
 
 **After this module you can** say why exhaled breath is a hard sample, work out the resolution a breath sensor needs from published cut points, and find three common flaws in a study that claims a sensor detects a condition.
@@ -40,6 +41,35 @@ A breath test looks for a few parts per billion (ppb, molecules per 10⁹ molecu
 | The person | Food and exercise; the room air just inhaled ([Unterkofler et al. 2015](https://doi.org/10.1088/1752-7155/9/3/036002)) | Moves the reading with no change in health |
 
 None of this averages away: each effect is systematic and differs between people, rooms and days. So collection is standardised ([Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016)); exhaled nitric oxide, for instance, is read at a fixed exhalation flow of 50 mL/s ([Olin et al. 2007](https://doi.org/10.1378/chest.06-2928)).
+
+## What travels with a breath reading
+
+A breath record is more than the chemical channel. Each item below costs a few dollars of hardware and removes a named source of variance.
+
+| Recorded with the reading | Read by | Why |
+| --- | --- | --- |
+| Exhalation flow and volume | Pressure sensor in the inlet ([Module 07](07-sampling-and-fluidics.md#a-breath-inlet-is-a-sampling-system)) | Exhaled nitric oxide falls as flow rises; the first 150 mL is dead-space air |
+| Room air | A blank taken just before | Inhaled compounds are exhaled again |
+| Body temperature | Non-contact infrared thermometer | Context for the person's state |
+| Oxygen saturation and pulse | Finger pulse oximeter | The same |
+| Time since food, drink, smoking and exercise | Asked and logged | Each shifts breath composition for minutes to hours |
+| Inlet and sampler identity | Scanned code | Lot effects and reuse |
+
+These are covariates. They explain variance in the chemical reading; none of them turns it into a diagnosis.
+
+[![Left: three synthetic exhalation flow records against an accepted band of 50 mL/s plus or minus 10 percent: one valid, one too short, one too weak. Right: exhaled volume for each, with airway dead space marked.](../assets/figures/m12-breath-validity.svg)](../assets/figures/m12-breath-validity.svg)
+
+*Synthetic data. A rule written in advance, here six seconds inside the band, accepts one exhalation and flags two. The flagged records are kept, not averaged in.*
+
+**What might be in the breath.** Hundreds of volatile compounds have been catalogued in exhaled air ([Amann et al. 2014](https://doi.org/10.1088/1752-7155/8/3/034001)). Three families recur in sensor proposals:
+
+| Family | Examples | Proposed origin |
+| --- | --- | --- |
+| Nitrogen oxides | Nitric oxide | Airway inflammation ([Dweik et al. 2011](https://doi.org/10.1164/rccm.9120-11ST)) |
+| Small alkanes | Ethane, pentane | Oxidation of membrane lipids ([Kneepkens et al. 1994](https://doi.org/10.1016/0891-5849(94)90110-4)) |
+| Ketones, aldehydes and alcohols | Acetone, short aldehydes | Metabolism; reported to shift in a feasibility study of respiratory infection ([Ruszkiewicz et al. 2020](https://doi.org/10.1016/j.eclinm.2020.100609)) |
+
+A proposed origin is a hypothesis about biology. Whether a sensor reading tracks it is the measurement question of the next section, and whether that helps a patient is the evidence question after it.
 
 ## How fine a sensor: exhaled nitric oxide
 
@@ -77,6 +107,11 @@ As a current, that is very little. In stage B3, 21 % oxygen gives 27 µA, and 25
 [Banga, France, Paul & Prasad (2024)](https://doi.org/10.1021/acsmeasuresciau.4c00020) study a restricted light/non-smoker cohort; [Paul, France et al. (2025)](https://doi.org/10.1016/j.sbsr.2025.100815) study thoracic malignancy screening with a GC–MS comparison. For each, identify the intended population, independent reference and validation split. These are distinct published studies, not validation of the current ODK. Full records are in the [library](../references/systems-and-validation.md#breath-and-clinical-evidence).
 
 </details>
+
+> **Case study · Breath analysis**
+>
+> One marker at tens of parts per billion, in warm, wet, carbon-dioxide-rich gas, from a person who ate lunch. The case separates measuring the gas from showing that it tracks a condition. [Read the case](../applications.md#breath): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
 
 ## What a study must show
 

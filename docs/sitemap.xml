@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /sitemap.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- comment -%}
+  Every HTML page of the course, written without a plugin. Redirect stubs and pages marked
+  `sitemap: false` are left out. No <lastmod>: the pages carry no dates to report.
+{%- endcomment %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign listed = site.html_pages | sort: "url" -%}
+{%- for p in listed -%}
+  {%- if p.layout == 'redirect' or p.sitemap == false -%}{%- continue -%}{%- endif -%}
+  {%- if p.url contains '/404' -%}{%- continue -%}{%- endif %}
+  <url><loc>{{ p.url | replace: 'index.html', '' | absolute_url | xml_escape }}</loc></url>
+{%- endfor %}
+</urlset>

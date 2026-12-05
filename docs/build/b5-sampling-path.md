@@ -3,14 +3,15 @@ layout: course
 title: "B5 · Sampling path"
 short_title: "B5"
 section: build
-kicker: "Build track · Stage B5"
+kicker: "Path B · Build track · Stage B5"
 meta: "Two lab sessions · needs stage B4 and Modules 07 and 08"
 math: true
+description: "You make the gas path: inlet, particle filter, dryer with bypass, flow cell, flow meter and pump."
 ---
 
 **You make** the gas path: inlet, particle filter, dryer with bypass, flow cell, flow meter and pump. **You prove**, with a number for each of four benign vapours, what the filter and the dryer keep, and that nothing condenses on the way.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > At [O3](../odk-track.md#o3), compare the ODK’s observed response with and without an external path component, using a supervised controlled sample change and unchanged settings. Preserve the temperature and humidity readings. State whether the test measures timing, repeatability or independently referenced analyte recovery; a change in channel amplitude alone does not establish a recovery fraction.
 {: .odk-box}
@@ -63,6 +64,31 @@ This extension validates a detachable sample as part of the path. Use the purcha
 Compare baseline-corrected signals first. Call their ratio a concentration recovery only within an independently established calibration and under matched conditions. If the fresh references disagree beyond their repeatability, the storage result is unresolved until instrument drift is addressed. Bag materials, water and fill fraction can all affect sample stability ([Mochalski et al. 2013](https://doi.org/10.1039/C2AN36193K)); no single holding time applies to every gas.
 
 **Sampler checkpoint:** the closures and flow-direction checks pass within component ratings; the sample history is complete; the matched blank and reused-bag blank meet a limit set before the test; and the fresh references agree within their declared repeatability. Report recovery with uncertainty over the intended holding time. If storage preservation fails the application's stated requirement, shorten the hold or change the sampler and repeat. [Module 09](../modules/09-sample-storage-and-modularity.md#from-capture-to-replay) shows the workflow.
+
+## Breath-inlet extension
+
+This optional extension puts the side-stream inlet of [Module 07](../modules/07-sampling-and-fluidics.md#a-breath-inlet-is-a-sampling-system) in front of the path and tests it with a machine, never a person.
+
+| Added part | Specification that matters |
+| --- | --- |
+| Mouthpiece tube with one-way valve | Purchased single-use spirometry part, 20–25 mm bore |
+| In-line filter | Purchased bacterial–viral filter for spirometry, with a stated resistance |
+| Tee with side-stream port | Port on the tube axis; 2 mm PTFE line to the stage B5 path, as short as it can be |
+| Differential pressure sensor | 0–2.5 kPa, across the in-line filter |
+| Breath simulator | The simulated-breath source feeding a 3 L calibration syringe or a second pump, able to deliver 20–100 mL/s for 6 s |
+
+1. **Characterise the resistance.** Drive 20, 50 and 100 mL/s through the tube and record the pressure across the filter. Fit pressure against flow; this is the curve the firmware will use to turn pressure into flow.
+2. **Show the side stream is independent.** With the pump at 100 mL/min, record the cell flow while the main flow steps through 0, 20, 50 and 100 mL/s.
+3. **Time the chain.** Switch the simulator from dry air to the CO₂ blend at the mouthpiece and record the delay to the film. Compare with line volume over flow.
+4. **Test the validity rule.** Write the rule first: for example, pressure within 10 % of the 50 mL/s value for at least 6 s. Deliver five valid exhalations, two short ones and two weak ones. The log must flag every short or weak one and no valid one.
+5. **Check for water.** Run simulated breath at 34 °C through ten exhalations a minute for ten minutes. Inspect the tee and the side-stream line, and read the humidity at the stage B5 filter.
+6. **Read the label.** Scan the inlet's code into the record before each run. A reused code must raise a flag.
+
+[![Three synthetic exhalation flow records against the accepted band, and the exhaled volume of each.](../assets/figures/m12-breath-validity.svg)](../assets/figures/m12-breath-validity.svg)
+
+*Synthetic data. What step 4 should look like: one valid exhalation, one too short, one too weak.*
+
+**Inlet checkpoint:** cell flow stays within 5 % of 100 mL/min at every main flow; the delay is within 0.5 s of prediction; every invalid exhalation is flagged and no valid one is; and no liquid is visible downstream of the trap. The inlet is still never connected to a person.
 
 ## Acceptance test
 

@@ -4,6 +4,7 @@ title: "Library: machine olfaction and robotics"
 section: library
 kicker: "Library · Parts 4 and 5"
 meta: "Reading for Modules 13–19 and stages B8–B9, by theme and by research group"
+description: "Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within each theme the entries are grouped by the people whose work the course leans on."
 ---
 
 Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within each theme the entries are grouped by the people whose work the course leans on. Tags are explained on the [Library page](index.md#four-lists).

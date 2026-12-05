@@ -3,14 +3,15 @@ layout: course
 title: "B1 · Potentiostat on a dummy cell"
 short_title: "B1"
 section: build
-kicker: "Build track · Stage B1"
+kicker: "Path B · Build track · Stage B1"
 meta: "One lab session · needs stage B0 and Modules 06 and 10"
 math: true
+description: "You make a potentiostat you can trust, with its current ranges checked and its noise floor on record."
 ---
 
 **You make** a potentiostat you can trust, with its current ranges checked and its noise floor on record. **You prove** that it recovers a known resistor and capacitor within 2 %, by a potential step and by impedance, before any chemistry is involved.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > Use this stage’s synthetic resistor and capacitor data to understand a generic readout. For the ODK, record baseline scatter and drift at [O2](../odk-track.md#o2), with units and averaging time stated. That measures the complete reported channel in your environment; it does not expose or isolate the kit’s internal electronics noise.
 {: .odk-box}

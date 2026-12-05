@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 07 · goes with stage B9"
 meta: "About 3 hours · needs Modules 14 and 16"
 math: true
+description: "Lab 7: recover the transit time between two sensing units in a wind, see what a mismatch between the units does to it, and test whether bout counts give distance."
 ---
 
 **Question.** Two units sit 0.40 m apart along a 0.40 m/s wind. Can their records recover the one second between them, what does a difference between the units do to that second, and can a count of bouts tell how far away the source is?
 
-> **ODK application · O6 · clocks and response delay**
+> **Path A · ODK application · O6 · clocks and response delay**
 >
 > Begin with one ODK recording and the timing audit from [O1](../odk-track.md#o1). Distinguish the observed sample interval from the chemical response time. For an optional two-kit trial, verify device identities, clock offsets and drift, and characterise each unit's response to a common change before estimating transit time. Two timestamp fields alone do not establish synchronisation. **Hand in:** the timing budget, gaps and repeated lag estimates, or the synthetic analysis if no suitable supervised plume experiment is available. See [O6](../odk-track.md#o6).
 {: .odk-box}
+
+[![Top left: concentration at two inlets 0.40 m apart over 20 seconds of a plume. Bottom left: the readings of three units over the same interval. Right: the cross-correlation between units A and B from raw readings and from rising rates, peaking near the true lag of 1 second.](../assets/figures/lab07-two-units.svg)](../assets/figures/lab07-two-units.svg)
+
+*Synthetic data. The film turns sharp whiffs into slow swells, yet the second between the two units survives: the rising rates put the correlation peak at 1.04 s.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -57,7 +62,7 @@ A and B pass. C is 1.64 s behind A. Fitted to the first 3 s alone, unit C return
 
 **Task 2.** Raw readings give 1.05 s and rising rates 1.04 s, with a peak 1.1 s wide against 1.9 s. Four records give 1.02 to 1.04 s, a wind of 0.38 to 0.39 m/s. The small excess is real: unit B's tube and slightly thicker film add about 0.04 s. All 48 pieces of 20 s fall within 25 % of the truth, with a scatter of 0.03 to 0.08 s.
 
-**Task 3.** With C downwind the lag is 1.90 s and the wind reads 0.21 m/s. With C upwind it is 0.11 s, a wind of almost 4 m/s. With equal tubes the lag stays within 25 % only from about 0.7 to 1.3 µL; each 10 % of film volume moves it by about 8 %.
+**Task 3.** With C downwind the lag is 1.90 s and the wind reads 0.21 m/s. With C upwind it is 0.11 s, a wind of 3.6 m/s. With equal tubes the lag stays within 25 % only from about 0.7 to 1.3 µL; each 10 % of film volume moves it by about 8 %.
 
 | Number subtracted | Value | Lag that remains |
 | --- | --- | --- |
@@ -77,6 +82,10 @@ A unit has no single delay. The correlation peak follows the onsets, so the bias
 | 3, at 3 m and 0.5 m off the axis | 0.97 s | 1.88 s | 0.90 s |
 
 On the practice plume, matching returns 1.00 to 1.02 s for any smoothing from 0.3 to 1.5 s. An error of 10 % in C's $$L^2/D$$ leaves 0.07 s and 20 % leaves 0.15 s. Matching costs bandwidth: both records now carry both films, and the correlation peak widens from 1.3 s to 1.9 s. At station 3, 15 of 24 fixed windows land within 25 % of 1.0 s and the rest scatter from −1.7 s to 4.0 s. The four windows grown to three bouts, 40 to 70 s long, all do.
+
+[![Left: the lag at the correlation peak against the film volume on the downwind unit, with the band within 25 % of the true 1.0 s. Right: lags at three parked stations for units built alike, for a mismatched pair as logged, and for the mismatched pair after lag matching.](../assets/figures/lab07-lag-recovery.svg)](../assets/figures/lab07-lag-recovery.svg)
+
+*Synthetic data. A thicker film downwind reads as a slower wind: 1.5 µL against 1.0 µL turns 0.40 m/s into 0.29 m/s. Filtering each record with the other unit's response brings the lag back to 0.9–1.0 s.*
 
 **Task 5.**
 

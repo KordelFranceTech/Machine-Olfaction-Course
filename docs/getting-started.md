@@ -4,6 +4,7 @@ title: "Prerequisite check"
 kicker: "Start here · Ten questions and a route"
 meta: "About 30 minutes · undergraduate STEM foundations · graduate study of machine olfaction"
 math: true
+description: "Start Foundations of Machine Olfaction: ten diagnostic questions that show which gaps to close before Module 01 and which practical path suits you."
 ---
 
 You can make your [first ODK recording](odk.md) before completing this diagnostic.
@@ -21,6 +22,10 @@ You can make your [first ODK recording](odk.md) before completing this diagnosti
 ## What is assumed
 
 The course assumes undergraduate linear algebra, calculus, probability, basic chemistry, physics and computer science, including programming. These ten questions check that shared foundation; the links are refreshers. Graduate work begins with coupled transport and transduction, identifiable measurements, uncertainty, generalisation and active sensing. If several answers are unfamiliar, complete the relevant refreshers before the associated module.
+
+[![Six undergraduate foundations, each with the diagnostic questions that check it, joined by arrows to the modules that use them: chemistry to Modules 01 and 02, calculus to 03, 07 and 14, circuits to 06 and 10, linear algebra to 13, probability to 12, 13 and 19, and programming to the labs.](assets/figures/prereq-map.svg)](assets/figures/prereq-map.svg)
+
+*Close a gap before the first module that uses it. Chemistry and calculus are needed in Part 1, circuits in Part 2, and probability and linear algebra by Part 4.*
 
 Work each question on paper before you open its answer.
 

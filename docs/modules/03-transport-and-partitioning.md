@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 03 · Part 1: foundations"
 meta: "Graduate · about 4 hours · needs Modules 01 and 02"
 math: true
+description: "Learn to follow a molecule from the gas stream to the electrode, estimate how long each step takes, turn a Henry's law constant into a partition coefficient, and derive the steady current…"
 ---
 
 **After this module you can** follow a molecule from the gas stream to the electrode, estimate how long each step takes, turn a Henry's law constant into a partition coefficient, and derive the steady current of a thin film.

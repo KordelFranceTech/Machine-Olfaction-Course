@@ -3,6 +3,7 @@ layout: course
 title: "Teaching guide"
 kicker: "For instructors · Running the build, marking it, and doing without a lab"
 meta: "Two practical paths · shared outcomes · hardware or dataset access"
+description: "Teach Foundations of Machine Olfaction: staff and stock the build for a class, mark against evidence, anticipate failures, and run it with kits or no hardware."
 ---
 
 **After this page you can** staff and stock the build for a class, mark it against evidence, anticipate where each part goes wrong, and run the course with kits or with no hardware at all.
@@ -103,6 +104,10 @@ In the capstone, swap cards between groups. Ask the second group to reproduce on
 - **Fix limits first.** The dossier's requirements are dated before any data are taken ([Module 20](modules/20-system-design-and-evidence.md)).
 - **Ask for one hand calculation** beside each coded result.
 - **Synthetic is not measured.** A report that presents synthetic data as a measurement is returned.
+
+[![Top: a benchmark card written before the validation recordings, the evidence a group collects in each of the five parts, and the capstone in which cards are swapped and one result is reproduced. Bottom: the split of marks: 30 % acceptance tests, 25 % labs, 20 % problem set, 25 % design dossier and defence.](assets/figures/teaching-evidence-and-marks.svg)](assets/figures/teaching-evidence-and-marks.svg)
+
+*Evidence accumulates part by part and is tested when another group reproduces a result. No single component carries more than 30 % of the marks.*
 
 ## Sticking points by part
 

@@ -4,6 +4,7 @@ title: "Mathematics reference"
 kicker: "Study tools · Every equation the course relies on"
 meta: "Grouped by part · each with its symbols, its assumptions and the module that derives it"
 math: true
+description: "Look an equation up here; learn it in the module named beside it. Numbers in the notes belong to the reference build."
 ---
 
 Look an equation up here; learn it in the module named beside it. Numbers in the notes belong to the [reference build](the-device.md). Results used in one place only, such as contact resistance and film creep, stay in [Module 09](modules/09-sample-storage-and-modularity.md).

@@ -5,6 +5,7 @@ section: projects
 kicker: "Projects · One reading, end to end"
 meta: "About 1 hour · Python standard library only · goes with stages B0 and B3"
 math: true
+description: "You follow one synthetic reading through the reference build: gas with 10 % oxygen goes in, and '10.0 ± 0.3 % oxygen' comes out. Every input is a design value from stage B3."
 ---
 
 **You follow** one synthetic reading through the reference build: gas with 10 % oxygen goes in, and "10.0 ± 0.3 % oxygen" comes out. Every input is a design value from [stage B3](build/b3-choose-the-potential.md). Nothing here is a measurement or an ODK performance specification. For an ODK integration, the [data guide](odk-data.md) follows an unchanged export into an auditable analysis.
@@ -155,7 +156,7 @@ The limit of 0.26 % is for one 0.2 s sample, as in stage B3. [Module 20](modules
 2. Multiply the unknown's current by 1.5, the humid-air factor in the synthetic B3 data, and leave the calibration alone. What does the report say, and which extra measurement would catch it?
 3. Replace oxygen with ethanol read by impedance. Which rows of the table survive?
 
-> **With the ODK**
+> **Path A · With the Scentience ODK**
 >
 > The transferable chain is export → field and unit audit → baseline → repeated trials → held-out decision → qualified report. Use the [ODK data guide](odk-data.md) and your actual output units. Do not substitute kit outputs into the code's oxygen-percent or microamp columns. A separate concentration calibration requires independently known standards and an appropriate uncertainty model; nominal liquid additions to a box do not supply that evidence. Without standards, report observed response and repeatability, leaving concentration accuracy and detection limits unestablished.
 {: .odk-box}

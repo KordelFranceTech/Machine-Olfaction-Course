@@ -4,6 +4,7 @@ title: "Solutions"
 kicker: "Assessments · Worked answers to the problem set"
 meta: "Every number here was recomputed in code · method and units count as much as the result"
 math: true
+description: "Answers to the problem set. Where a question is open, the answer lists what a good one contains."
 ---
 
 Answers to the [problem set](problem-set.md). Where a question is open, the answer lists what a good one contains.

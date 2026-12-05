@@ -1,12 +1,13 @@
 ---
 layout: course
 title: "What you will build"
-kicker: "Start here · The reference build"
+kicker: "Path B · The independent reference build"
 meta: "One instrument, ten stages. Every module explains one decision in it."
 math: true
+description: "Path B is organised around one instrument, the reference build: a hand-held electrochemical vapour sensor that you assemble and test in ten stages, with a synthetic dataset for each."
 ---
 
-The course is organised around one instrument, the **reference build**: a hand-held electrochemical vapour sensor that you assemble and test in ten stages. No bench? Every stage ships a synthetic dataset, so you can do the same analysis without hardware. Prefer ready-to-use hardware? The [ODK route](odk.md) integrates app recording, data analysis and robotic applications with the same scientific progression.
+Path B is organised around one instrument, the **reference build**: a hand-held electrochemical vapour sensor that you assemble and test in ten stages. No bench? Every stage ships a synthetic dataset, so you can do the same analysis without hardware. Most students should start with [Path A, the Scentience ODK](odk.md), which runs the same scientific progression on ready-to-use hardware with an app and APIs. Build this instrument when you want to understand, and measure, every layer yourself.
 
 The reference build below teaches generic electrochemical methods. Its materials, geometry, operating settings and numerical targets do not describe the ODK's internal design. Use the [ODK experiment checkpoints](odk-track.md) to evaluate your kit recordings.
 
@@ -49,9 +50,11 @@ Each value below is derived in the module listed and tested in the stage listed.
 | Readout | Chronoamperometry and impedance, picoamps to microamps | Commercial module, or an open design: [DStat](https://doi.org/10.1371/journal.pone.0140349), [CheapStat](https://doi.org/10.1371/journal.pone.0023783), [KickStat](https://doi.org/10.3390/s20082407), [ABE-Stat](https://doi.org/10.1149/2.0061909jes) | [10](modules/10-electronics-and-embedded-systems.md) · [B1](build/b1-potentiostat-check.md) |
 | Sensor module | Removable cartridge on spring contacts; a rim retains the film | Contact resistance, leakage and capillary retention, worked from first principles | [09](modules/09-sample-storage-and-modularity.md) · [B4](build/b4-cartridge-and-contacts.md) |
 | Gas path | Inlet, particle filter (about 1 µm), dryer with bypass, straight-through flow cell | [Horváth 2017](https://doi.org/10.1183/13993003.00965-2016); recovery measured, not assumed | [07](modules/07-sampling-and-fluidics.md), [08](modules/08-humidity-filtration-and-conditioning.md) · [B5](build/b5-sampling-path.md) |
+| Breath inlet (optional) | Purchased single-use mouthpiece, one-way valve and in-line filter; side-stream port; pressure sensor for breath validity | [ATS/ERS 2005](https://doi.org/10.1164/rccm.200406-710ST); tested with a breath simulator only | [07](modules/07-sampling-and-fluidics.md#a-breath-inlet-is-a-sampling-system) · [B5](build/b5-sampling-path.md#breath-inlet-extension) |
 | Stored sample | Purchased low-pressure sampling bag with identified ports, closures and a complete sample history | Material, humidity and fill fraction affect storage; test a matched blank and fresh references | [09](modules/09-sample-storage-and-modularity.md#from-capture-to-replay) · [B5](build/b5-sampling-path.md#stored-sample-check) |
 | Test atmospheres | Dry gas, humid air, and simulated breath: 4–6 % CO₂, 42–91 % relative humidity, 31–35 °C | [Mansour 2020](https://doi.org/10.1016/j.snb.2019.127371) for humidity and temperature; clinical capnography for CO₂ | [08](modules/08-humidity-filtration-and-conditioning.md), [12](modules/12-breath-sensing-and-clinical-evidence.md) · [B5](build/b5-sampling-path.md) |
 | Base | Microcontroller, radio, data log, low-power heater to speed film recovery | Datasheets | [10](modules/10-electronics-and-embedded-systems.md) · [B6](build/b6-base-electronics.md) |
+| Systems around the base | Store-and-forward log, encrypted records, operator signals, self-check on a dummy cell, a measured power budget | Each block is tested by breaking it | [10](modules/10-electronics-and-embedded-systems.md#the-rest-of-the-base-unit) · [B6](build/b6-base-electronics.md#systems-checks) |
 | Decision output | Separate acquisition, validity and event states; thresholds fixed before evaluation | Timestamped replay, held-out event counts and recovery checks | [10](modules/10-electronics-and-embedded-systems.md#acquisition-and-decisions-are-separate-state-machines) · [B6](build/b6-base-electronics.md#test-the-decision-and-recovery-workflow) |
 | Calibration | Blanks and low-level replicates; detection limit from the blank distribution | [Burgués 2018](https://doi.org/10.1016/j.aca.2018.01.062) | [11](modules/11-calibration-and-uncertainty.md) · [B7](build/b7-calibration.md) |
 | Array | Four elements: one redundant pair, one diverse pair | Rank and shared-error analysis | [13](modules/13-arrays-and-selectivity.md) · [B8](build/b8-four-element-array.md) |

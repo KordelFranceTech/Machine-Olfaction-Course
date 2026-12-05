@@ -3,6 +3,7 @@ layout: course
 title: "Assessments"
 kicker: "Assessments · What is marked, and how"
 meta: "Four kinds of evidence · one standard on every route"
+description: "After this page you can see what is marked, how much each piece counts, and what earns the marks on the bench, with a kit or on data alone."
 ---
 
 **After this page you can** see what is marked, how much each piece counts, and what earns the marks on the bench, with a kit or on data alone.

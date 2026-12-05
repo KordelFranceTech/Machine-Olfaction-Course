@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 19 · Part 5: olfaction for robots"
 meta: "Graduate · about 5 hours · needs Modules 16 and 17"
 math: true
+description: "Learn to say what wind, vision and position each add to a gas reading, write a Bayesian update of a source-location belief that uses all of them, work one step by hand, and design a test…"
 ---
 
 **After this module you can** say what wind, vision and position each add to a gas reading, write a Bayesian update of a source-location belief that uses all of them, work one step by hand, and design a test that shows whether fusion helped.
@@ -110,6 +111,13 @@ One hit moved B from 0.30 to 0.77. A miss at the same place would have lowered i
 [France’s COLIP-2 (2026)](https://arxiv.org/abs/2607.17559) is a preprint/model card proposing a shared representation of molecular structure, sensor readings, images and language. It provides a research example for asking whether olfactory input improves scene interpretation. A coherent description is still a model prediction; chemical identity needs independent evidence.
 
 For Path A, [O7](../odk-track.md#o7) evaluates the documented Scentience OVLM interface. Record the deployed model and inference mode; the paper does not establish which version your app runs. Hold out complete sessions, compare each input alone and together, and include misleading or missing visual context. Measure the benefit of the gas input rather than assuming it.
+
+The hosted grounding call in [Add a model](../odk.md#add-a-model) returns scored image regions for a molecule or a sensor window. That makes it a test bed for this module: treat its heat map as one more likelihood on the grid above, with a false-positive rate you measure on scenes where the source is absent.
+
+> **Case study · Scene understanding for robots**
+>
+> A service robot sees a kitchen but not that the milk has turned. Smell can name the event, and vision can say which object is responsible. [Read the case](../applications.md#embodied-ai): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
 
 ## Testing fusion honestly
 

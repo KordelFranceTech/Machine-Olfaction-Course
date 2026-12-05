@@ -5,3 +5,5 @@ scipy==1.10.0
 pandas==2.2.2
 matplotlib==3.9.4
 nbformat==5.5.0
+# Used only by tools/figures/badges.py to read docs/_data/milestones.yml.
+PyYAML==6.0

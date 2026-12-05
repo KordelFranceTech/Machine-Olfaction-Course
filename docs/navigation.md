@@ -3,9 +3,10 @@ layout: course
 title: "Site map"
 kicker: "Every page, by subject"
 meta: "Use your browser's Find command, or the search page"
+description: "For a guided sequence, start with Path A, the Scentience ODK, or with what you will build on Path B. To search every page by keyword, use search."
 ---
 
-For a guided sequence, start with [what you will build](the-device.md). To search every page by keyword, use [search](search.md).
+For a guided sequence, start with [Path A, the Scentience ODK](odk.md), or with [what you will build](the-device.md) on Path B. To search every page by keyword, use [search](search.md).
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -18,6 +19,9 @@ For a guided sequence, start with [what you will build](the-device.md). To searc
 ## Start
 
 - [Course home](index.md)
+- [Applications](applications.md): case studies that map an engineering problem to modules, labs and both paths
+- [Milestones](milestones.md): track progress and share each part you finish
+- [About the course](about.md): author, audience, citation and licence
 - [What you will build](the-device.md): the reference build, its design values and parts
 - [Prerequisite check](getting-started.md)
 - [Course plan](curriculum.md): two practical paths with a data-only access mode
@@ -26,12 +30,12 @@ For a guided sequence, start with [what you will build](the-device.md). To searc
 
 ## Practical paths
 
-**Path B · Independent reference build:** [ten stages](build-ladder.md), each with an acceptance test and a synthetic dataset.
-
-**Path A · Scentience ODK (recommended):** [integrate the kit](odk.md), adding the ready-made Scentience Olfactory Development Kit with the same scientific progression.
+**Path A · Scentience ODK (recommended):** [start with the kit](odk.md), its app, API map and first models, with the same scientific progression.
 
 - [ODK experiment track](odk-track.md): O0–O7, from the first recording to robotics and OVLM evaluation
 - [Your first ODK dataset](odk-data.md): local notebook, field mapping and a synthetic practice export
+
+**Path B · Independent reference build:** [ten stages](build-ladder.md), each with an acceptance test and a synthetic dataset.
 
 - [B0 · Model and parts](build/b0-model-and-parts.md): response model, sensitivity, parts list
 - [B1 · Potentiostat on a dummy cell](build/b1-potentiostat-check.md): known resistor and capacitor, noise floor

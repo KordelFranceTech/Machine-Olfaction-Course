@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 17 · Part 5: olfaction for robots"
 meta: "Graduate · about 5 hours · needs Modules 03, 14 and 16"
 math: true
+description: "Learn to split an odour-search problem into its sub-tasks, choose a strategy that the plume and the sensor allow, build a gas distribution map from point readings, and judge a published…"
 ---
 
 **After this module you can** split an odour-search problem into its sub-tasks, choose a strategy that the plume and the sensor allow, build a gas distribution map from point readings, and judge a published localisation result.
@@ -52,6 +53,8 @@ Odour-source localisation is three problems in sequence ([Kowadlo & Russell 2008
 | Find the plume | Never makes contact | Search pattern runs along the wind instead of across it |
 | Track it | Loses contact and wanders | Sensor too slow for the robot's speed |
 | Declare the source | Circles, or stops early | No stopping rule |
+
+**Alignment.** A person states the goal in words: find what smells of burning. The robot senses channels. Turning the first into a detection rule for the second is an alignment step, validated before the search is ([Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule)). A grounding model that returns image regions for a named smell ([Add a model](../odk.md#add-a-model)) gives a prior for where to look. It is not a detection.
 
 ## Strategies for tracking
 
@@ -116,6 +119,11 @@ Kordel Kade France and collaborators connect three questions that a deployed sea
 Use these as research proposals to evaluate against the established search baselines above. A source declaration needs its own evidence, even when the path looks plausible.
 
 </details>
+
+> **Case study · Gas-leak localisation**
+>
+> A robot or drone must find a leak, or map the gas, before anyone walks in. The plume is intermittent, rotors stir the air, and a slow sensor smears the map by $$d = v\tau$$. [Read the case](../applications.md#leak-localisation): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
 
 ## The platform changes the problem
 

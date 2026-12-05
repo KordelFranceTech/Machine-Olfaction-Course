@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="849.6pt" height="331.2pt" viewBox="0 0 849.6 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Four steps from an ODK to an application</title>
+<desc id="figure-description">Four steps. Record, at stages O0 to O2: use the app or SDK to capture a baseline and one supervised change. Model, at O3 to O4: a threshold or classifier scored on a session it has not seen. Program, at O5: the Bluetooth or Sockets API with a logger, a stream handler and a stale-data check. Deploy and defend, at O6 to O7: a robot or fixed node, models for meaning, and a baseline comparison. Each step ends in evidence you keep: the export, the held-out score, the replayable log and the comparison.</desc>
+ <title>Four steps from an ODK to an application</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Four steps from an ODK to an application</dc:title>
+    <dc:description>Four steps. Record, at stages O0 to O2: use the app or SDK to capture a baseline and one supervised change. Model, at O3 to O4: a threshold or classifier scored on a session it has not seen. Program, at O5: the Bluetooth or Sockets API with a logger, a stream handler and a stale-data check. Deploy and defend, at O6 to O7: a robot or fixed node, models for meaning, and a baseline comparison. Each step ends in evidence you keep: the export, the held-out score, the replayable log and the comparison.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2
+L 849.6 331.2
+L 849.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.903916 254.402378
+L 198.974898 254.402378
+Q 205.464125 254.402378 205.464125 248.636958
+L 205.464125 90.664437
+Q 205.464125 84.899017 198.974898 84.899017
+L 30.903916 84.899017
+Q 24.414689 84.899017 24.414689 90.664437
+L 24.414689 248.636958
+Q 24.414689 254.402378 30.903916 254.402378
+z
+" clip-path="url(#pe503d55b77)" style="fill: #0c1419; stroke: #a6e36e; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 209.410259 169.650697
+Q 220.390312 169.650697 229.357903 169.650697
+" clip-path="url(#pe503d55b77)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 223.357903 166.650697
+L 229.357903 169.650697
+L 223.357903 172.650697
+z
+" clip-path="url(#pe503d55b77)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 238.559183 254.402378
+L 406.630164 254.402378
+Q 413.119391 254.402378 413.119391 248.636958
+L 413.119391 90.664437
+Q 413.119391 84.899017 406.630164 84.899017
+L 238.559183 84.899017
+Q 232.069956 84.899017 232.069956 90.664437
+L 232.069956 248.636958
+Q 232.069956 254.402378 238.559183 254.402378
+z
+" clip-path="url(#pe503d55b77)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 417.065526 169.650697
+Q 428.045578 169.650697 437.01317 169.650697
+" clip-path="url(#pe503d55b77)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 431.01317 166.650697
+L 437.01317 169.650697
+L 431.01317 172.650697
+z
+" clip-path="url(#pe503d55b77)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 446.214449 254.402378
+L 614.285431 254.402378
+Q 620.774658 254.402378 620.774658 248.636958
+L 620.774658 90.664437
+Q 620.774658 84.899017 614.285431 84.899017
+L 446.214449 84.899017
+Q 439.725222 84.899017 439.725222 90.664437
+L 439.725222 248.636958
+Q 439.725222 254.402378 446.214449 254.402378
+z
+" clip-path="url(#pe503d55b77)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 624.720792 169.650697
+Q 635.700845 169.650697 644.668436 169.650697
+" clip-path="url(#pe503d55b77)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 638.668436 166.650697
+L 644.668436 169.650697
+L 638.668436 172.650697
+z
+" clip-path="url(#pe503d55b77)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 653.869716 254.402378
+L 821.940697 254.402378
+Q 828.429924 254.402378 828.429924 248.636958
+L 828.429924 90.664437
+Q 828.429924 84.899017 821.940697 84.899017
+L 653.869716 84.899017
+Q 647.380489 84.899017 647.380489 90.664437
+L 647.380489 248.636958
+Q 647.380489 254.402378 653.869716 254.402378
+z
+" clip-path="url(#pe503d55b77)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #a6e36e; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="114.939407" y="113.302179" transform="rotate(-0 114.939407 113.302179)">1 · RECORD</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="114.939407" y="141.991313" transform="rotate(-0 114.939407 141.991313)">O0–O2</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(86.007266 191.978263)">App or SDK</text>
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(71.249938 204.175072)">baseline and one</text>
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(66.719704 216.371882)">supervised change</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #56d9c9; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="322.594674" y="113.302179" transform="rotate(-0 322.594674 113.302179)">2 · MODEL</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="322.594674" y="141.991313" transform="rotate(-0 322.594674 141.991313)">O3–O4</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(266.481127 191.978263)">Threshold or classifier</text>
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(272.43697 204.175072)">scored on a session</text>
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(284.784549 216.371882)">it has not seen</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #c1a5ff; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="530.24994" y="113.302179" transform="rotate(-0 530.24994 113.302179)">3 · PROGRAM</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="530.24994" y="141.991313" transform="rotate(-0 530.24994 141.991313)">O5</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(467.618753 191.978263)">Bluetooth or Sockets API</text>
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(470.171143 204.175072)">logger, stream handler,</text>
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(488.033096 216.371882)">stale-data check</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ffbe78; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="737.905206" y="113.302179" transform="rotate(-0 737.905206 113.302179)">4 · DEPLOY AND DEFEND</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="737.905206" y="141.991313" transform="rotate(-0 737.905206 141.991313)">O6–O7</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(687.857472 191.978263)">Robot or fixed node</text>
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(686.763363 204.175072)">models for meaning</text>
+    <text style="fill: #e5edf0; font: 10.2px 'DejaVu Sans', Arial, sans-serif" transform="translate(685.144113 216.371882)">baseline comparison</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 10.8px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="424.8" y="296.587362" transform="rotate(-0 424.8 296.587362)">Each step ends in evidence you keep: the export, the held-out score, the replayable log, the comparison.</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="424.8" y="14.397896" transform="rotate(-0 424.8 14.397896)">From a kit to an application in four steps</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe503d55b77">
+   <rect x="3.00024" y="28.397896" width="843.59952" height="299.801864"/>
+  </clipPath>
+ </defs>
+</svg>

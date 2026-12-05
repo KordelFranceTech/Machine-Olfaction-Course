@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="403.2pt" viewBox="0 0 792 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Lab 08: five requirements checked against the reference build and three variants</title>
+<desc id="figure-description">Model output of the budget calculator, not a measurement. A grid of five requirements against four designs, each cell giving the computed value and its margin. The reference build passes all five. Through the dryer, the response time of 7.3 seconds fails the 6 second limit. The 6 micrometre gel film is faster and more sensitive but its current in air is 121 percent of the input range and fails. The warm film passes every check. A last row counts the inputs each verdict still takes on trust: 1, 1, 2, 4.</desc>
+ <title>Lab 08: five requirements checked against the reference build and three variants</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Lab 08: five requirements checked against the reference build and three variants</dc:title>
+    <dc:description>Model output of the budget calculator, not a measurement. A grid of five requirements against four designs, each cell giving the computed value and its margin. The reference build passes all five. Through the dryer, the response time of 7.3 seconds fails the 6 second limit. The 6 micrometre gel film is faster and more sensitive but its current in air is 121 percent of the input range and fails. The warm film passes every check. A last row counts the inputs each verdict still takes on trust: 1, 1, 2, 4.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 792 403.2 
+L 792 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 268.119126 125.575321 
+L 389.761909 125.575321 
+L 389.761909 83.948038 
+L 268.119126 83.948038 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 397.247618 125.575321 
+L 518.890401 125.575321 
+L 518.890401 83.948038 
+L 397.247618 83.948038 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #ff8f8f; opacity: 0.9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 526.376111 125.575321 
+L 648.018894 125.575321 
+L 648.018894 83.948038 
+L 526.376111 83.948038 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 655.504603 125.575321 
+L 777.147386 125.575321 
+L 777.147386 83.948038 
+L 655.504603 83.948038 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 268.119126 175.296798 
+L 389.761909 175.296798 
+L 389.761909 133.669515 
+L 268.119126 133.669515 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 397.247618 175.296798 
+L 518.890401 175.296798 
+L 518.890401 133.669515 
+L 397.247618 133.669515 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 526.376111 175.296798 
+L 648.018894 175.296798 
+L 648.018894 133.669515 
+L 526.376111 133.669515 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 655.504603 175.296798 
+L 777.147386 175.296798 
+L 777.147386 133.669515 
+L 655.504603 133.669515 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 268.119126 225.018276 
+L 389.761909 225.018276 
+L 389.761909 183.390992 
+L 268.119126 183.390992 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 397.247618 225.018276 
+L 518.890401 225.018276 
+L 518.890401 183.390992 
+L 397.247618 183.390992 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 526.376111 225.018276 
+L 648.018894 225.018276 
+L 648.018894 183.390992 
+L 526.376111 183.390992 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 655.504603 225.018276 
+L 777.147386 225.018276 
+L 777.147386 183.390992 
+L 655.504603 183.390992 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 268.119126 274.739753 
+L 389.761909 274.739753 
+L 389.761909 233.11247 
+L 268.119126 233.11247 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 397.247618 274.739753 
+L 518.890401 274.739753 
+L 518.890401 233.11247 
+L 397.247618 233.11247 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 526.376111 274.739753 
+L 648.018894 274.739753 
+L 648.018894 233.11247 
+L 526.376111 233.11247 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 655.504603 274.739753 
+L 777.147386 274.739753 
+L 777.147386 233.11247 
+L 655.504603 233.11247 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 268.119126 324.461231 
+L 389.761909 324.461231 
+L 389.761909 282.833947 
+L 268.119126 282.833947 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 397.247618 324.461231 
+L 518.890401 324.461231 
+L 518.890401 282.833947 
+L 397.247618 282.833947 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 526.376111 324.461231 
+L 648.018894 324.461231 
+L 648.018894 282.833947 
+L 526.376111 282.833947 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #ff8f8f; opacity: 0.9"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 655.504603 324.461231 
+L 777.147386 324.461231 
+L 777.147386 282.833947 
+L 655.504603 282.833947 
+z
+" clip-path="url(#p5bfca82887)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 6.119286 331.399111 
+L 777.147386 331.399111 
+" clip-path="url(#p5bfca82887)" style="fill: none; stroke: #33454e; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="328.940517" y="53.450261" transform="rotate(-0 328.940517 53.450261)">reference build</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(433.266588 47.414484)">through</text>
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(429.202603 59.400101)">the dryer</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(561.746252 47.451437)">gel film,</text>
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(571.678049 59.437054)">6 µm</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(683.191073 47.500421)">warm film,</text>
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(699.971229 59.400101)">50 °C</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="6.119286" y="107.796992" transform="rotate(-0 6.119286 107.796992)">R1</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="37.309743" y="107.659023" transform="rotate(-0 37.309743 107.659023)">Response time ≤ 6 s</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(316.187939 101.780172)">4.3 s</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(295.418447 113.537875)">margin 28 %</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #0c1419; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(443.8169 101.780172)">7.3 s</text>
+    <text style="fill: #0c1419; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(441.944127 113.537875)">FAILS</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(574.444924 101.780172)">1.9 s</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(553.675432 113.537875)">margin 68 %</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(703.573417 101.780172)">2.9 s</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(682.803925 113.537875)">margin 52 %</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aebec7; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="6.119286" y="157.518469" transform="rotate(-0 6.119286 157.518469)">R2</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="37.309743" y="157.380501" transform="rotate(-0 37.309743 157.380501)">Combined error ≤ 10 %</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(313.934541 151.501649)">9.0 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(295.418447 163.259352)">margin 10 %</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(443.063033 151.501649)">9.0 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(424.546939 163.259352)">margin 10 %</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(572.191526 151.501649)">9.0 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(553.675432 163.259352)">margin 10 %</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(701.320018 151.501649)">9.0 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(682.803925 163.259352)">margin 10 %</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #aebec7; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="6.119286" y="207.239947" transform="rotate(-0 6.119286 207.239947)">R3</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="37.309743" y="207.101978" transform="rotate(-0 37.309743 207.101978)">Detection limit at 1 s ≤ 0.5 % oxygen</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(310.594228 201.223126)">0.12 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(295.418447 212.980829)">margin 77 %</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(439.722721 201.223126)">0.12 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(424.546939 212.980829)">margin 77 %</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(565.510901 201.223126)">0.026 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(553.675432 212.980829)">margin 95 %</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(694.639393 201.223126)">0.050 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(682.803925 212.980829)">margin 90 %</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #aebec7; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="6.119286" y="256.961424" transform="rotate(-0 6.119286 256.961424)">R4</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="37.309743" y="256.823455" transform="rotate(-0 37.309743 256.823455)">Running time ≥ 8 h</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(312.255361 250.944604)">14.8 h</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(295.418447 262.702307)">margin 85 %</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(441.383853 250.944604)">14.8 h</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(424.546939 262.702307)">margin 85 %</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(570.512346 250.944604)">14.8 h</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(553.675432 262.702307)">margin 85 %</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(699.640839 250.944604)">11.8 h</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(682.803925 262.702307)">margin 48 %</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #aebec7; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="6.119286" y="306.682901" transform="rotate(-0 6.119286 306.682901)">R5</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="37.309743" y="306.544933" transform="rotate(-0 37.309743 306.544933)">Current in air ≤ 95 % of the input range</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(315.603056 300.666081)">27 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(295.418447 312.423784)">margin 72 %</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(444.731549 300.666081)">27 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(424.546939 312.423784)">margin 72 %</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #0c1419; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(569.150627 300.666081)">121 %</text>
+    <text style="fill: #0c1419; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(571.072619 312.423784)">FAILS</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(702.988534 300.666081)">62 %</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(682.803925 312.423784)">margin 35 %</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="37.309743" y="362.047977" transform="rotate(-0 37.309743 362.047977)">Inputs still "to confirm by measurement"</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #ffbe78; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="328.940517" y="363.289696" transform="rotate(-0 328.940517 363.289696)">1</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #ffbe78; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="458.06901" y="363.289696" transform="rotate(-0 458.06901 363.289696)">1</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #ffbe78; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="587.197502" y="363.289696" transform="rotate(-0 587.197502 363.289696)">2</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #ffbe78; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="716.325995" y="363.289696" transform="rotate(-0 716.325995 363.289696)">4</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="14.397896" transform="rotate(-0 396 14.397896)">Requirements against designs: verdict and margin</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5bfca82887">
+   <rect x="3.00024" y="24.397896" width="785.99952" height="375.801864"/>
+  </clipPath>
+ </defs>
+</svg>

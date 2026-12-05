@@ -12,7 +12,7 @@ layout: default
     reading order lives in one place. prev_url/prev_title and next_url/next_title
     in front matter are used only for a page that no track lists.
 {%- endcomment -%}
-{%- assign sections = "odk|ODK experiments|/odk-track.html,modules|Modules|/modules/,build|Build track|/build-ladder.html,labs|Labs|/labs/,projects|Projects|/projects/,library|Library|/references/" | split: "," -%}
+{%- assign sections = "odk|ODK experiments|/odk-track.html,modules|Modules|/modules/,build|Build track|/build-ladder.html,labs|Labs|/labs/,projects|Projects|/projects/,library|Library|/references/,milestones|Milestones|/milestones.html" | split: "," -%}
 
 {%- comment -%} Find this page's track and its neighbours among pages that exist. {%- endcomment -%}
 {%- assign live_urls = site.pages | map: "url" -%}
@@ -93,6 +93,8 @@ layout: default
 </header>
 
 {{ content }}
+
+{% include progress-toggle.html %}
 
 {%- if prev_url or next_url %}
 <nav class="pager" aria-label="Previous and next pages">

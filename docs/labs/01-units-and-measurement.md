@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 01 · goes with stage B0"
 meta: "About 2 hours · needs Modules 01 to 03"
 math: true
+description: "Lab 1: count the oxygen molecules that reach a sensing film each second, predict the current they give, and find which input limits how far the prediction can be trusted."
 ---
 
 **Question.** Air is 21 % oxygen. How many oxygen molecules reach the film each second, what current should they give, and which input decides how far that prediction can be trusted?
 
-> **ODK application · O1 · units and exported fields**
+> **Path A · ODK application · O1 · units and exported fields**
 >
 > Inspect one app export using the [ODK data guide](../odk-data.md). List the compound labels and their documented units beside temperature and relative humidity. Redo Task 1 only for a channel whose amount-fraction unit is confirmed; use an independently measured pressure, or label 101.325 kPa as an assumption. Pressure is not required to be present in an ODK record. **Hand in:** the field map, a unit conversion and the effect of the assumed pressure. Continue at [O1](../odk-track.md#o1).
 {: .odk-box}
+
+[![Four rates of oxygen in moles per second on a logarithmic axis: striking the film surface, delivered by a flow of 100 mL/min, able to cross 1 mm of still gas, and consumed at the electrode.](../assets/figures/lab01-supply-and-demand.svg)](../assets/figures/lab01-supply-and-demand.svg)
+
+*Calculated from design values, not measured. Supply exceeds demand by four to eight orders of magnitude, so the film sets the current and the sample leaves almost untouched.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -74,6 +79,10 @@ Supply exceeds demand by four to eight orders of magnitude. The film sets the cu
 **Task 4.** 27 µm; $$K = 0.095$$; 0.82 mol/m³; 27 µA; 1.28 µA per percent; 1.0 s. With the thickness in micrometres the model returns 27 pA, a million times too small, and gives no warning. An assertion that the thickness lies between 1 µm and 1 mm catches it.
 
 **Task 5.** Solubility carries 72 % of the variance and the diffusion coefficient 25 %. Area, volume, well area and pressure share the remaining 3 %. The 90 % interval is 14 to 53 µA, a factor of two either way, and the Monte Carlo agrees. Measuring the solubility to 20 % narrows the interval to 18 to 40 µA. Measuring the volume to 2 % changes nothing you can see. The prediction deserves two significant figures at most.
+
+[![The 90 % interval of the predicted oxygen current in three cases: as filed, with the solubility measured to within 20 %, and with the film volume measured to within 2 %.](../assets/figures/lab01-what-to-measure.svg)](../assets/figures/lab01-what-to-measure.svg)
+
+*Calculated from design values, not measured. Measuring the solubility narrows the prediction from 14–53 µA to 18–40 µA. Measuring the volume changes nothing you can see.*
 
 </details>
 

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="849.6pt" height="460.8pt" viewBox="0 0 849.6 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Blocks of a base unit around the measuring circuit</title>
+<desc id="figure-description">Nine blocks inside a shielded, vented enclosure. The front end with cartridge and heater feeds a microcontroller that keeps the timer, records, flags and the acquisition and decision state machines, which feeds a radio: Bluetooth, Wi-Fi, cellular or mesh. Around the microcontroller: an operator interface with light, sound, vibration, display and app; auxiliary sensors for temperature, humidity, pressure, motion and particles; position and time; power from a cell, USB, a vehicle or solar; storage and security with flash first, encryption and signed firmware; and self-check with tamper evidence using a dummy cell, supply and clock checks, a lid switch and a signed log.</desc>
+ <title>Blocks of a base unit around the measuring circuit</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Blocks of a base unit around the measuring circuit</dc:title>
+    <dc:description>Nine blocks inside a shielded, vented enclosure. The front end with cartridge and heater feeds a microcontroller that keeps the timer, records, flags and the acquisition and decision state machines, which feeds a radio: Bluetooth, Wi-Fi, cellular or mesh. Around the microcontroller: an operator interface with light, sound, vibration, display and app; auxiliary sensors for temperature, humidity, pressure, motion and particles; position and time; power from a cell, USB, a vehicle or solar; storage and security with flash first, encryption and signed firmware; and self-check with tamper evidence using a dummy cell, supply and clock checks, a lid switch and a signed log.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8
+L 849.6 460.8
+L 849.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.14853 438.118841
+L 815.45147 438.118841
+Q 831.674538 438.118841 831.674538 423.209054
+L 831.674538 86.844261
+Q 831.674538 71.934474 815.45147 71.934474
+L 34.14853 71.934474
+Q 17.925462 71.934474 17.925462 86.844261
+L 17.925462 423.209054
+Q 17.925462 438.118841 34.14853 438.118841
+L 34.14853 438.118841
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #33454e; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 50.371598 175.706591
+L 267.111782 175.706591
+Q 273.601009 175.706591 273.601009 169.742676
+L 273.601009 104.736005
+Q 273.601009 98.772091 267.111782 98.772091
+L 50.371598 98.772091
+Q 43.882371 98.772091 43.882371 104.736005
+L 43.882371 169.742676
+Q 43.882371 175.706591 50.371598 175.706591
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 316.429908 175.706591
+L 533.170092 175.706591
+Q 539.659319 175.706591 539.659319 169.742676
+L 539.659319 104.736005
+Q 539.659319 98.772091 533.170092 98.772091
+L 316.429908 98.772091
+Q 309.940681 98.772091 309.940681 104.736005
+L 309.940681 169.742676
+Q 309.940681 175.706591 316.429908 175.706591
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 582.488218 175.706591
+L 799.228402 175.706591
+Q 805.717629 175.706591 805.717629 169.742676
+L 805.717629 104.736005
+Q 805.717629 98.772091 799.228402 98.772091
+L 582.488218 98.772091
+Q 575.998991 98.772091 575.998991 104.736005
+L 575.998991 169.742676
+Q 575.998991 175.706591 582.488218 175.706591
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 50.371598 283.057057
+L 267.111782 283.057057
+Q 273.601009 283.057057 273.601009 277.093142
+L 273.601009 212.086471
+Q 273.601009 206.122557 267.111782 206.122557
+L 50.371598 206.122557
+Q 43.882371 206.122557 43.882371 212.086471
+L 43.882371 277.093142
+Q 43.882371 283.057057 50.371598 283.057057
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 316.429908 283.057057
+L 533.170092 283.057057
+Q 539.659319 283.057057 539.659319 277.093142
+L 539.659319 212.086471
+Q 539.659319 206.122557 533.170092 206.122557
+L 316.429908 206.122557
+Q 309.940681 206.122557 309.940681 212.086471
+L 309.940681 277.093142
+Q 309.940681 283.057057 316.429908 283.057057
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 2.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 582.488218 283.057057
+L 799.228402 283.057057
+Q 805.717629 283.057057 805.717629 277.093142
+L 805.717629 212.086471
+Q 805.717629 206.122557 799.228402 206.122557
+L 582.488218 206.122557
+Q 575.998991 206.122557 575.998991 212.086471
+L 575.998991 277.093142
+Q 575.998991 283.057057 582.488218 283.057057
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 50.371598 414.263182
+L 267.111782 414.263182
+Q 273.601009 414.263182 273.601009 408.299267
+L 273.601009 343.292596
+Q 273.601009 337.328682 267.111782 337.328682
+L 50.371598 337.328682
+Q 43.882371 337.328682 43.882371 343.292596
+L 43.882371 408.299267
+Q 43.882371 414.263182 50.371598 414.263182
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 316.429908 414.263182
+L 533.170092 414.263182
+Q 539.659319 414.263182 539.659319 408.299267
+L 539.659319 343.292596
+Q 539.659319 337.328682 533.170092 337.328682
+L 316.429908 337.328682
+Q 309.940681 337.328682 309.940681 343.292596
+L 309.940681 408.299267
+Q 309.940681 414.263182 316.429908 414.263182
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 582.488218 414.263182
+L 799.228402 414.263182
+Q 805.717629 414.263182 805.717629 408.299267
+L 805.717629 343.292596
+Q 805.717629 337.328682 799.228402 337.328682
+L 582.488218 337.328682
+Q 575.998991 337.328682 575.998991 343.292596
+L 575.998991 408.299267
+Q 575.998991 414.263182 582.488218 414.263182
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #0c1419; stroke: #ff8f8f; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 276.247555 244.589807
+Q 291.771312 244.589807 305.282607 244.589807
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 299.282607 241.589807
+L 305.282607 244.589807
+L 299.282607 247.589807
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 542.305866 244.589807
+Q 557.829622 244.589807 571.340918 244.589807
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 565.340918 241.589807
+L 571.340918 244.589807
+L 565.340918 247.589807
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 424.8 178.304228
+Q 424.8 190.916638 424.8 201.740193
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke: #8dbdff; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 427.8 195.740193
+L 424.8 201.740193
+L 421.8 195.740193
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 424.8 285.652328
+Q 424.8 310.193095 424.8 332.945007
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 427.8 326.945007
+L 424.8 332.945007
+L 421.8 326.945007
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 249.726566 177.430589
+Q 290.148119 190.914434 332.054487 204.893585
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke: #ffbe78; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 254.468927 182.175061
+L 249.726566 177.430589
+L 256.36756 176.483383
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 601.358248 176.935284
+Q 559.451881 190.914434 519.030327 204.39828
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke: #8dbdff; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 525.671321 205.345485
+L 519.030327 204.39828
+L 523.772688 199.653808
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 248.054609 335.697214
+Q 290.146846 310.193895 330.900386 285.50168
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke: #ffbe78; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 324.214227 286.045069
+L 330.900386 285.50168
+L 327.323401 291.176641
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 601.545391 335.697214
+Q 559.453154 310.193895 518.699614 285.50168
+" clip-path="url(#p657e1e7a3d)" style="fill: none; stroke: #ff8f8f; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 522.276599 291.176641
+L 518.699614 285.50168
+L 525.385773 286.045069
+z
+" clip-path="url(#p657e1e7a3d)" style="fill: #ff8f8f; stroke: #ff8f8f; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="35.446375" y="92.127171" transform="rotate(-0 35.446375 92.127171)">Shielded, vented enclosure</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(112.93408 128.885288)">Operator interface</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(101.310862 139.971122)">light · sound · vibration</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(127.126659 151.056957)">display · app</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(382.667766 128.885288)">Auxiliary sensors</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(367.11007 139.971122)">temperature · humidity</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(355.405641 151.056957)">pressure · motion · particles</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(647.946451 128.885288)">Position and time</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(621.766365 139.971122)">satellite fix · surveyed point</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(646.992029 151.056957)">robot pose · clock</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(90.323409 241.778671)">Front end, cartridge, heater</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(100.962815 252.864505)">current and impedance</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(387.868359 236.235754)">Microcontroller</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(371.881406 247.321588)">timer · records · flags</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(348.399844 258.407422)">acquisition and decision states</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(676.950357 236.235754)">Radio</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(650.301568 247.321588)">Bluetooth · Wi-Fi</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(654.457248 258.407422)">cellular · mesh</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(143.778768 367.441879)">Power</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(96.222416 378.527713)">cell · USB · vehicle · solar</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(94.804705 389.613547)">average and peak budget</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(373.208625 367.441879)">Storage and security</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(371.828039 378.527713)">flash first · encrypted</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(384.866648 389.613547)">signed firmware</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(611.051162 367.441879)">Self-check and tamper evidence</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(623.456326 378.527713)">dummy cell · supply · clock</text>
+    <text style="fill: #e5edf0; font: 9.9px 'DejaVu Sans', Arial, sans-serif" transform="translate(637.330248 389.613547)">lid switch · signed log</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="424.8" y="14.397896" transform="rotate(-0 424.8 14.397896)">The base unit around the measuring circuit</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p657e1e7a3d">
+   <rect x="3.00024" y="28.397896" width="843.59952" height="429.401864"/>
+  </clipPath>
+ </defs>
+</svg>

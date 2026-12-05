@@ -4,6 +4,7 @@ title: "Library"
 section: library
 kicker: "Annotated reading lists"
 meta: "A reading route for each part of the course, and four lists behind them"
+description: "Read the explanation first; follow the nearby author–year links when you want the evidence. Every module ends with key papers, and the fuller entries here are optional reading."
 ---
 
 Read the explanation first; follow the nearby author–year links when you want the evidence. Every module ends with key papers, and the fuller entries here are optional reading. The library is the route across the modules: what to read first, what to read it for, and where the course uses it.

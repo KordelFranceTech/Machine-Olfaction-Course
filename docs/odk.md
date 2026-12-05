@@ -4,6 +4,7 @@ title: "Start with the Scentience ODK"
 section: odk
 kicker: "Path A · Recommended · Your first recording"
 meta: "A ready-to-use kit, a mobile app and a local data file"
+description: "Start Path A with the Scentience Olfactory Development Kit (ODK): app setup, a first recording, an API map, first models and the route from a kit to a working olfactory application."
 ---
 
 The **Scentience Olfactory Development Kit (ODK)** adds a ready-to-use instrument to this course's progression from molecules to measurements to robots. Use it to observe the chemical environment, record repeatable experiments and develop applications for olfactory robotics. You can begin with the mobile app and add programming when your experiment needs it.
@@ -69,9 +70,28 @@ Start with the app. Choose a development interface when you need reproducible ac
 | Web | [NPM: scentience](https://www.npmjs.com/package/scentience) | Browser and web applications |
 | NVIDIA Isaac Sim / Isaac Lab | [Scentience integration](https://github.com/Scentience/scentience-isaacsim) | Simulated olfaction and robotics experiments |
 
-Use the [Scentience API documentation](https://scentience.ai/api-docs) and its [documentation site](https://scentience.github.io/docs-api/) for the installed version's examples, supported transports and access requirements. The Python package documentation currently requires developer credentials for BLE access; SDK access credentials and a cloud-model key serve different purposes. Obtain what your chosen interface requires through Scentience, keep credentials out of notebooks and shared files, and record package versions.
+Use the [Scentience API documentation](https://scentience.github.io/docs-api/) for the installed version's examples, supported transports and access requirements. The Python package documentation currently requires developer credentials for BLE access; SDK access credentials and a cloud-model key serve different purposes. Obtain what your chosen interface requires through Scentience, keep credentials out of notebooks and shared files, and record package versions.
 
 For Python, the published package documents sampling, streaming and CSV export. Its optional metadata and missing-field rules do not establish the schema of every mobile-app export. Inspect your own file before applying the [data workflow](odk-data.md); never turn all absent fields into zero by default. See the [Python package reference](https://pypi.org/project/scentience/).
+
+## Find the right API
+
+The [documentation site](https://scentience.github.io/docs-api/) is organised by what you want the kit to do. Start from the question, not the transport.
+
+[![Map of the Scentience developer stack: the ODK feeds the app, the Bluetooth API and the Sockets APIs; recordings and streams feed local embedding models, hosted models and simulation environments; all of them feed your application.](assets/figures/odk-api-map.svg)](assets/figures/odk-api-map.svg)
+
+| You want to | Use | Start here | Course stage |
+| --- | --- | --- | --- |
+| Get credentials | Access keys | [Access keys](https://scentience.github.io/docs-api/access-keys) | [O5](odk-track.md#o5) |
+| Read a kit from your own program | Bluetooth API | [Bluetooth API](https://scentience.github.io/docs-api/ble-api) | [O5](odk-track.md#o5) |
+| Stream readings into an application | Sockets API, with Python, C++, web and Rust clients | [Sockets API](https://scentience.github.io/docs-api/sockets-api) | [O5](odk-track.md#o5) |
+| Fly or drive with olfaction in the loop | UAV Sockets API | [UAV Sockets API](https://scentience.github.io/docs-api/sockets-uav-api) | [O6](odk-track.md#o6) |
+| Train a search policy before touching hardware | Plume and navigation environments; Isaac Sim integration | [Environments](https://scentience.github.io/docs-api/envs-overview) | [O6](odk-track.md#o6) |
+| Put smell, sight and language in one vector | Embedding models, small and large | [Model serving](https://scentience.github.io/docs-api/model-serving-api) | [O7](odk-track.md#o7) |
+| Ask what a reading means, in words | OVLM, on the device or hosted | [OVLM model card](https://scentience.github.io/docs-api/model-cards-ovlm_embedded) | [O7](odk-track.md#o7) |
+| Train your own model | ScentNet, an open multimodal dataset | [ScentNet](https://scentience.github.io/docs-api/scentnet) | [Module 15](modules/15-machine-learning-and-domain-shift.md) |
+
+Worked examples for each interface are on the [examples page](https://scentience.github.io/docs-api/examples). Read the model cards before relying on a model: each states its training data, its evaluation and its intended use.
 
 ## Try a Python recording
 
@@ -100,11 +120,58 @@ with scn.ScentienceDevice(api_key=os.environ["SCENTIENCE_API_KEY"]) as kit:
 
 Record which kit connected; when several are nearby, use the package's documented device-selection option. Keep the original export and inspect its fields, timing and missingness before analysis. The code has not been tested against a physical ODK as part of this curriculum revision.
 
-## Use the OVLM as an experiment
+## Add a model
 
-Scentience's onboarding information describes two forms of the **Olfaction-Vision-Language Model (OVLM)**: a larger cloud model for enhanced multimodal understanding and an edge model within the mobile app that runs in real time without usage limits. A cloud API key is available on request. The [COLIP-2 research paper](https://arxiv.org/abs/2607.17559) provides background on olfaction–vision–language embeddings; record the actual model and version used in your experiment rather than assuming a paper identifies the deployed model.
+Three models turn a recording into something a robot or a person can use. Each takes a few lines with the [Python package](https://pypi.org/project/scentience/); install the model extras with `pip install "scentience[models]"` for the local one.
 
-In [O7](odk-track.md#o7), compare model-assisted interpretation against a simple baseline on held-out scenes. Save sensor observations, scene annotations, model outputs and latency separately. Use the documented input representation for that model; a list of gas columns is not automatically its expected feature vector. Model output is a prediction to evaluate, not ground truth for the sensor.
+**On your machine: a joint embedding.** `ColipModel` places an image and an olfactory vector in one space, so that scenes can be compared, clustered or searched by smell and sight together.
+
+```python
+import scentience as scn
+from PIL import Image
+
+model = scn.ColipModel.from_pretrained("colip-small-base")   # 512 values; "colip-large-base" gives 2,048
+olf_vec = [0.0] * 138                                        # the documented input length
+embedding = model.embed_numpy(Image.open("scene.jpg"), olf_vec)
+```
+
+**Hosted: from a molecule to words, and from a smell to a place.** `OVLClient` needs only an API key.
+
+```python
+import os
+import scentience as scn
+
+ovl = scn.OVLClient(api_key=os.environ["SCENTIENCE_API_KEY"])
+
+r = ovl.embed_molecule("CC(=C)C1CCC(C)=CC1")                  # limonene
+print([d["descriptor"] for d in r["descriptors"]])           # ranked odour descriptors
+
+with open("scene.jpg", "rb") as f:
+    g = ovl.ground(f.read(), smiles="CC(=C)C1CCC(C)=CC1", return_heatmap=True)
+print(g["regions"][0])                                        # best-scoring image region
+scn.OVLClient.save_heatmap(g, "aroma_heatmap.png")
+```
+
+`embed_sensor` accepts a short window of kit readings. The package documents that path as experimental until the sensor encoder is recalibrated to the kit, so treat its output as a hypothesis and score it against a baseline. The first hosted vision call can take a minute or two to start.
+
+**In the app: the OVLM.** The **Olfaction-Vision-Language Model** has a hosted form and an edge form inside the mobile app, which runs in real time and offline. The [COLIP-2 paper](https://arxiv.org/abs/2607.17559) gives the research background; record the model and version you actually used.
+
+In [O7](odk-track.md#o7), compare model-assisted interpretation against a simple baseline on held-out scenes. Save sensor observations, scene annotations, model outputs and latency separately. Model output is a prediction to evaluate, not ground truth for the sensor. [Module 18](modules/18-human-machine-alignment.md#models-built-to-bridge-the-two) explains what these models align and how to test it.
+
+## Build an application
+
+The fastest route from a kit to a working chemical-sensing application has four steps, and the course supplies the method for each.
+
+[![Four steps from a kit to an application: record at O0 to O2, model at O3 to O4, program at O5, deploy and defend at O6 to O7, each ending in evidence you keep.](assets/figures/odk-application-steps.svg)](assets/figures/odk-application-steps.svg)
+
+| Step | What you do | Where |
+| --- | --- | --- |
+| 1 · Record | Ten minutes of baseline and one supervised change | [O0](odk-track.md#o0)–[O2](odk-track.md#o2) |
+| 2 · Model | A threshold or small classifier that survives a new session | [O3](odk-track.md#o3)–[O4](odk-track.md#o4) |
+| 3 · Program | A logger or stream handler on the API that suits your platform | [O5](odk-track.md#o5) |
+| 4 · Deploy and defend | On a robot or a fixed node, against a baseline | [O6](odk-track.md#o6)–[O7](odk-track.md#o7) |
+
+The [applications page](applications.md) works ten cases this way, from leak localisation to food quality, each with the modules that supply its science.
 
 ## Continue through the course
 

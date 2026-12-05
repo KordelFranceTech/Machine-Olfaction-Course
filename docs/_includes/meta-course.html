@@ -1,0 +1,84 @@
+{%- comment -%}
+  Search, sharing and citation metadata that jekyll-seo-tag does not write.
+  The course record (author, publisher, year, licence, keywords) is `course:` in _config.yml,
+  which mirrors CITATION.cff. The edition is unpublished: there is no DOI and no publication
+  date, so neither is printed here.
+
+  Front matter a page may set:
+    image, image_alt   share image and its text alternative (default: the course card)
+    keywords           list or comma-separated string (default: the course keywords)
+    description        one sentence for search results and link previews
+    citation: false    leave out the citation tags (utility pages)
+{%- endcomment -%}
+{%- assign course = site.course -%}
+{%- assign home_url = '/' | absolute_url -%}
+{%- assign page_url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign is_home = false -%}
+{%- if page.url == '/' -%}{%- assign is_home = true -%}{%- endif -%}
+
+{%- comment -%} Share image: the generated cards are 1200 × 630 PNG files. {%- endcomment -%}
+{%- assign card_alt = page.image_alt -%}
+{%- assign known_card = false -%}
+{%- if page.image == '/assets/social-card.png' -%}
+  {%- assign known_card = true -%}
+  {%- unless card_alt -%}{%- capture card_alt -%}{{ site.title }}. Build a chemical sensor from first principles, then teach a robot to use it. {{ site.author.name }}, {{ course.publisher }}.{%- endcapture -%}{%- endunless -%}
+{%- elsif page.image contains '/assets/badges/' and page.image contains '-card.png' -%}
+  {%- assign known_card = true -%}
+{%- endif -%}
+{%- if known_card %}
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+{%- endif -%}
+{%- if card_alt %}
+  <meta property="og:image:alt" content="{{ card_alt | escape }}">
+  <meta name="twitter:image:alt" content="{{ card_alt | escape }}">
+{%- endif -%}
+
+{%- assign keywords = page.keywords | default: course.keywords -%}
+{%- if keywords.first -%}{%- assign keywords = keywords | join: ', ' -%}{%- endif %}
+  <meta name="keywords" content="{{ keywords | escape }}">
+  <link rel="license" href="{{ course.licence_url }}">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="{{ '/sitemap.xml' | relative_url }}">
+
+{%- assign citable = true -%}
+{%- if page.citation == false or page.url == '/search.html' or page.url == '/navigation.html' -%}{%- assign citable = false -%}{%- endif -%}
+{%- if citable -%}
+  {%- if is_home -%}
+    {%- assign cite_title = site.title -%}
+    {%- assign cite_description = course.abstract -%}
+  {%- else -%}
+    {%- assign cite_title = page.title -%}
+    {%- assign cite_description = page.description -%}
+  {%- endif %}
+  <meta name="citation_title" content="{{ cite_title | escape }}">
+  {%- unless is_home %}
+  <meta name="citation_inbook_title" content="{{ site.title | escape }}">
+  {%- endunless %}
+  <meta name="citation_author" content="{{ course.author_family | escape }}, {{ course.author_given | escape }}">
+  <meta name="citation_author_institution" content="{{ course.publisher | escape }}">
+  <meta name="citation_publisher" content="{{ course.publisher | escape }}">
+  <meta name="citation_publication_date" content="{{ course.year }}">
+  <meta name="citation_language" content="{{ site.lang | default: 'en' }}">
+  <meta name="citation_public_url" content="{{ page_url }}">
+  <meta name="citation_abstract_html_url" content="{{ page_url }}">
+  <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+  <link rel="schema.DCTERMS" href="http://purl.org/dc/terms/">
+  <meta name="DC.title" content="{{ cite_title | escape }}">
+  <meta name="DC.creator" content="{{ course.author_family | escape }}, {{ course.author_given | escape }}">
+  <meta name="DC.publisher" content="{{ course.publisher | escape }}">
+  <meta name="DC.date" content="{{ course.year }}">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.format" content="text/html">
+  <meta name="DC.language" content="{{ site.lang | default: 'en' }}">
+  <meta name="DC.identifier" content="{{ page_url }}">
+  <meta name="DC.subject" content="{{ keywords | replace: ', ', '; ' | escape }}">
+  {%- if cite_description %}
+  <meta name="DC.description" content="{{ cite_description | strip_html | normalize_whitespace | escape }}">
+  {%- endif %}
+  <meta name="DC.rights" content="Text and figures {{ course.licence_name }}; code MIT">
+  <meta name="DCTERMS.license" content="{{ course.licence_url }}">
+  {%- unless is_home %}
+  <meta name="DCTERMS.isPartOf" content="{{ home_url }}">
+  {%- endunless -%}
+{%- endif %}

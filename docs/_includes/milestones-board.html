@@ -1,0 +1,91 @@
+{%- comment -%}
+  The interactive parts of milestones.md, one per call:
+    part="status"     messages and the storage warning
+    part="bars"       a progress bar for each track
+    part="checklist"  every item, grouped by track (modules by part)
+    part="badges"     the badge grid with share actions
+    part="tools"      export, import and reset, and the script itself
+  Items, tracks and milestones come from _data/milestones.yml. Nothing here works without
+  assets/progress.js, which keeps the ticks in this browser's localStorage and sends nothing.
+{%- endcomment -%}
+{%- assign data = site.data.milestones -%}
+
+{%- if include.part == 'status' %}
+<div class="progress-ui">
+<noscript><p class="progress-warning">Ticking items and unlocking badges needs JavaScript. Without it, this page is a plain list of the items and of what each milestone requires.</p></noscript>
+<p class="progress-warning" id="progress-storage-note" hidden>This browser is not letting the page store anything, so your ticks last only until you leave this page. Export them below to keep a copy.</p>
+<p class="progress-live" id="progress-live" role="status" aria-live="polite"></p>
+</div>
+
+{%- elsif include.part == 'bars' %}
+<ul class="progress-ui progress-bars">
+{%- for track in data.tracks -%}
+  {%- assign track_items = data.items | where: "track", track.id %}
+  <li>
+    <label for="bar-{{ track.id }}">{{ track.title | escape }}</label>
+    <progress id="bar-{{ track.id }}" data-track-bar="{{ track.id }}" max="{{ track_items.size }}" value="0"></progress>
+    <span class="progress-count" data-track-count="{{ track.id }}">0 of {{ track_items.size }}</span>
+  </li>
+{%- endfor %}
+  <li>
+    <label for="bar-milestones">Milestones unlocked</label>
+    <progress id="bar-milestones" data-track-bar="milestones" max="{{ data.milestones.size }}" value="0"></progress>
+    <span class="progress-count" data-track-count="milestones">0 of {{ data.milestones.size }}</span>
+  </li>
+</ul>
+
+{%- elsif include.part == 'checklist' %}
+<div class="progress-ui">
+{%- for track in data.tracks -%}
+  {%- assign track_items = data.items | where: "track", track.id %}
+<fieldset class="progress-track" id="track-{{ track.id }}">
+  <legend>{{ track.title | escape }}</legend>
+  <p class="progress-track-note">{{ track.note | escape }} · <a href="{{ track.url | relative_url }}">Open {{ track.short | escape }}</a></p>
+  {%- if track.id == 'modules' -%}
+    {%- for part in data.parts -%}
+      {%- assign part_items = track_items | where: "part", part.id %}
+  <h3 id="part-{{ part.id }}">{{ part.title | escape }}</h3>
+  <ul class="checklist">
+      {%- for item in part_items %}
+    <li><input type="checkbox" id="item-{{ item.id }}" data-item="{{ item.id }}" data-track="{{ item.track }}"><label for="item-{{ item.id }}">{{ item.title | escape }}</label> <a href="{{ item.url | relative_url }}" aria-label="Open module {{ item.title | escape }}">Open</a></li>
+      {%- endfor %}
+  </ul>
+    {%- endfor -%}
+  {%- else %}
+  <ul class="checklist">
+    {%- for item in track_items %}
+    <li><input type="checkbox" id="item-{{ item.id }}" data-item="{{ item.id }}" data-track="{{ item.track }}"><label for="item-{{ item.id }}">{{ item.title | escape }}</label> <a href="{{ item.url | relative_url }}" aria-label="Open {{ item.title | escape }}">Open</a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+</fieldset>
+{%- endfor %}
+</div>
+
+{%- elsif include.part == 'badges' %}
+<ul class="progress-ui badge-grid">
+{%- for m in data.milestones %}
+  <li class="badge-card" id="badge-{{ m.id }}" data-milestone="{{ m.id }}">
+    <img src="{{ '/assets/badges/' | append: m.id | append: '.svg' | relative_url }}" alt="" width="168" height="168" loading="lazy" decoding="async">
+    <h3>{{ m.title | escape }}</h3>
+    <p class="badge-summary">{{ m.summary | escape }}</p>
+    <p class="badge-requires"><strong>Needs</strong> {{ m.requires | escape }}</p>
+    <p class="badge-state" data-badge-state>Locked</p>
+    <div class="badge-share" data-badge-share hidden>
+      {% include share-actions.html milestone=m %}
+    </div>
+    <p class="badge-more"><a href="{{ '/milestones/' | append: m.id | append: '.html' | relative_url }}" aria-label="About the milestone {{ m.title | escape }}">About this milestone</a></p>
+  </li>
+{%- endfor %}
+</ul>
+
+{%- elsif include.part == 'tools' %}
+<div class="progress-ui progress-tools">
+  <button type="button" id="progress-export">Export progress</button>
+  <button type="button" id="progress-import-button">Import progress</button>
+  <input type="file" id="progress-import" accept="application/json,.json" aria-label="Progress file to import" hidden>
+  <button type="button" id="progress-reset" class="progress-danger">Reset progress</button>
+</div>
+{% include progress-rules.html %}
+<script src="{{ '/assets/progress.js' | relative_url }}" defer></script>
+{%- endif -%}

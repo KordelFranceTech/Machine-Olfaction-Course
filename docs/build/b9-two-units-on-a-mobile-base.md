@@ -3,14 +3,15 @@ layout: course
 title: "B9 · Two units on a mobile base"
 short_title: "B9"
 section: build
-kicker: "Build track · Stage B9"
+kicker: "Path B · Build track · Stage B9"
 meta: "Two or three lab sessions · needs stage B7 and Modules 16 and 17"
 math: true
+description: "You make a slow wheeled robot carrying two calibrated units and a wind sensor. You prove that the two units agree on when vapour arrives, and that the robot reaches a dish of solvent in a…"
 ---
 
 **You make** a slow wheeled robot carrying two calibrated units and a wind sensor. **You prove** that the two units agree on when vapour arrives, and that the robot reaches a dish of solvent in a fan-driven plume in repeated trials.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > Follow [O6](../odk-track.md#o6) with an ODK and a separately recorded robot pose. If two kits are available, verify that the chosen app or SDK can record both, retain each identity, and check clock offsets, delivery jitter and response lag before comparing arrival times. A shared timestamp field does not prove synchrony. Use the kit’s measured response to set speed and report the spatial smear; the reference film’s 2.5 s is not an ODK response specification.
 {: .odk-box}

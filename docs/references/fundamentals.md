@@ -4,6 +4,7 @@ title: "Library: chemistry, electrochemistry and ionic liquids"
 section: library
 kicker: "Library · Parts 1 and 2"
 meta: "Reading for Modules 01–06 and stages B0–B3"
+description: "Reading for the first two parts of the course, in the order that serves the build. Tags are explained on the Library page."
 ---
 
 Reading for the first two parts of the course, in the order that serves the build. Tags are explained on the [Library page](index.md#four-lists).

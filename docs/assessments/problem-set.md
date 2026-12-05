@@ -4,6 +4,7 @@ title: "Problem set"
 kicker: "Assessments · Twenty-four problems across the five parts"
 meta: "State units and assumptions · equations and constants are in the mathematics reference"
 math: true
+description: "These problems use the public reference build and stated hypothetical cases; their numerical values are not ODK specifications. The practical ODK work is assessed in the ODK portfolio."
 ---
 
 These problems use the public reference build and stated hypothetical cases; their numerical values are not ODK specifications. The practical ODK work is assessed in the [ODK portfolio](index.md#odk-evidence). Every number comes from the module or stage named after the problem; invented values are marked. Take 25 °C and 101.325 kPa unless told otherwise. The [mathematics reference](../math-reference.md) lists the equations. Attempt each problem before you open the [solutions](solutions.md).

@@ -4,6 +4,7 @@ title: "Library: datasets and reproducibility"
 section: library
 kicker: "Library · data for the labs"
 meta: "Public records and simulators that extend the labs, and a checklist"
+description: "The labs run on synthetic data, labelled as synthetic. The public records here let you repeat a lab's method on real measurements. They teach method."
 ---
 
 The labs run on synthetic data, labelled as synthetic. The public records here let you repeat a lab's method on real measurements. They teach method. None describes the build's films or its numbers.
@@ -61,7 +62,7 @@ A simulator's output is synthetic data. Label it so.
 
 [Start with the ODK](../odk.md) collects the mobile and desktop apps, Python, Rust, C++, Web and Isaac Sim / Isaac Lab entry points supplied by Scentience. It also distinguishes local recording, edge inference and optional cloud inference. Record the interface and firmware versions used in each experiment.
 
-- [Scentience API documentation](https://scentience.ai/api-docs) and [documentation site](https://scentience.github.io/docs-api/): interface and access requirements.
+- [Scentience API documentation](https://scentience.github.io/docs-api/): interfaces, model cards, environments and access requirements.
 - [Python package](https://pypi.org/project/scentience/): documented sampling, streaming and export; check the installed version's field contract.
 - [Scentience Isaac Sim / Isaac Lab](https://github.com/Scentience/scentience-isaacsim): simulation and robotic integration; simulation results remain synthetic evidence.
 - [Your first ODK dataset](../odk-data.md): a local inspection workflow with a labelled synthetic practice export. It is not a captured ODK session or a native export-format specification.

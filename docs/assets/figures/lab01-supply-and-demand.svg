@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="331.2pt" viewBox="0 0 756 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Lab 01: four rates of oxygen supply and consumption on one logarithmic axis</title>
+<desc id="figure-description">Computed from the design values of the reference build for 21 percent oxygen at 25 degrees Celsius. Oxygen molecules strike the film surface at 3.5 × 10⁻² moles per second. A flow of 100 millilitres per minute delivers 1.4 × 10⁻⁵. Diffusion across 1 millimetre of still gas can supply 2.2 × 10⁻⁶. The electrode consumes 2.8 × 10⁻¹⁰: about 2 × 10⁻⁵ of what the flow delivers, so supply exceeds demand by four to eight orders of magnitude.</desc>
+ <title>Lab 01: four rates of oxygen supply and consumption on one logarithmic axis</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Lab 01: four rates of oxygen supply and consumption on one logarithmic axis</dc:title>
+    <dc:description>Computed from the design values of the reference build for 21 percent oxygen at 25 degrees Celsius. Oxygen molecules strike the film surface at 3.5 × 10⁻² moles per second. A flow of 100 millilitres per minute delivers 1.4 × 10⁻⁵. Diffusion across 1 millimetre of still gas can supply 2.2 × 10⁻⁶. The electrode consumes 2.8 × 10⁻¹⁰: about 2 × 10⁻⁵ of what the flow delivers, so supply exceeds demand by four to eight orders of magnitude.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 756 331.2 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.13524 292.036635 
+L 752.99976 292.036635 
+L 752.99976 20.397896 
+L 21.13524 20.397896 
+z
+" style="fill: #0c1419"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 21.13524 292.036635 
+L 21.13524 20.397896 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m36fdcaa6cf" d="M 0 0 
+L 0 3.5 
+" style="stroke: #aebec7; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="21.13524" y="292.036635" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- $\mathdefault{10^{-11}}$ -->
+      <g style="fill: #aebec7" transform="translate(3.00024 308.914604)">
+       <text>
+        <tspan style="font: 13px 'DejaVu Sans', Arial, sans-serif" x="0 8.270996" y="-0.38437500000000036">10</tspan>
+        <tspan style="font: 9.1px 'DejaVu Sans', Arial, sans-serif" x="16.666406 24.291211 30.080908" y="-5.3609375">−11</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 138.448281 292.036635 
+L 138.448281 20.397896 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="138.448281" y="292.036635" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- $\mathdefault{10^{-9}}$ -->
+      <g style="fill: #aebec7" transform="translate(123.173281 308.914604)">
+       <text>
+        <tspan style="font: 13px 'DejaVu Sans', Arial, sans-serif" x="0 8.270996" y="-0.2640625000000014">10</tspan>
+        <tspan style="font: 9.1px 'DejaVu Sans', Arial, sans-serif" x="16.666406 24.291211" y="-5.240625000000001">−9</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 255.761322 292.036635 
+L 255.761322 20.397896 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="255.761322" y="292.036635" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- $\mathdefault{10^{-7}}$ -->
+      <g style="fill: #aebec7" transform="translate(240.486322 308.914604)">
+       <text>
+        <tspan style="font: 13px 'DejaVu Sans', Arial, sans-serif" x="0 8.270996" y="-0.38437500000000036">10</tspan>
+        <tspan style="font: 9.1px 'DejaVu Sans', Arial, sans-serif" x="16.666406 24.291211" y="-5.3609375">−7</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 373.074364 292.036635 
+L 373.074364 20.397896 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="373.074364" y="292.036635" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- $\mathdefault{10^{-5}}$ -->
+      <g style="fill: #aebec7" transform="translate(357.799364 308.914604)">
+       <text>
+        <tspan style="font: 13px 'DejaVu Sans', Arial, sans-serif" x="0 8.270996" y="-0.38437500000000036">10</tspan>
+        <tspan style="font: 9.1px 'DejaVu Sans', Arial, sans-serif" x="16.666406 24.291211" y="-5.3609375">−5</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 490.387405 292.036635 
+L 490.387405 20.397896 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="490.387405" y="292.036635" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- $\mathdefault{10^{-3}}$ -->
+      <g style="fill: #aebec7" transform="translate(475.112405 308.914604)">
+       <text>
+        <tspan style="font: 13px 'DejaVu Sans', Arial, sans-serif" x="0 8.270996" y="-0.2640625000000014">10</tspan>
+        <tspan style="font: 9.1px 'DejaVu Sans', Arial, sans-serif" x="16.666406 24.291211" y="-5.240625000000001">−3</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 607.700446 292.036635 
+L 607.700446 20.397896 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="607.700446" y="292.036635" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- $\mathdefault{10^{-1}}$ -->
+      <g style="fill: #aebec7" transform="translate(592.425446 308.914604)">
+       <text>
+        <tspan style="font: 13px 'DejaVu Sans', Arial, sans-serif" x="0 8.270996" y="-0.38437500000000036">10</tspan>
+        <tspan style="font: 9.1px 'DejaVu Sans', Arial, sans-serif" x="16.666406 24.291211" y="-5.3609375">−1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 725.013487 292.036635 
+L 725.013487 20.397896 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #33454e; stroke-opacity: 0.35; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="725.013487" y="292.036635" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- $\mathdefault{10^{1}}$ -->
+      <g style="fill: #aebec7" transform="translate(713.573487 308.914604)">
+       <text>
+        <tspan style="font: 13px 'DejaVu Sans', Arial, sans-serif" x="0 8.270996" y="-0.38437500000000036">10</tspan>
+        <tspan style="font: 9.1px 'DejaVu Sans', Arial, sans-serif" x="16.666406" y="-5.3609375">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="387.0675" y="325.496166" transform="rotate(-0 387.0675 325.496166)">oxygen, mol per second (logarithmic scale)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_15">
+    <path d="M 21.13524 58.781631 
+L 581.14888 58.781631 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #56d9c9; stroke-opacity: 0.35; stroke-width: 6"/>
+   </g>
+   <g id="line2d_16">
+    <defs>
+     <path id="mf0b4d6d0d0" d="M 0 5.5 
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087 
+C 4.920485 2.857689 5.5 1.458617 5.5 0 
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087 
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5 
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087 
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0 
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087 
+C -2.857689 4.920485 -1.458617 5.5 0 5.5 
+z
+" style="stroke: #0c1419"/>
+    </defs>
+    <g clip-path="url(#p0e09da7721)">
+     <use xlink:href="#mf0b4d6d0d0" x="581.14888" y="58.781631" style="fill: #56d9c9; stroke: #0c1419"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 21.13524 117.833531 
+L 382.196371 117.833531 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #56d9c9; stroke-opacity: 0.35; stroke-width: 6"/>
+   </g>
+   <g id="line2d_18">
+    <g clip-path="url(#p0e09da7721)">
+     <use xlink:href="#mf0b4d6d0d0" x="382.196371" y="117.833531" style="fill: #56d9c9; stroke: #0c1419"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 21.13524 176.885431 
+L 334.071734 176.885431 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #56d9c9; stroke-opacity: 0.35; stroke-width: 6"/>
+   </g>
+   <g id="line2d_20">
+    <g clip-path="url(#p0e09da7721)">
+     <use xlink:href="#mf0b4d6d0d0" x="334.071734" y="176.885431" style="fill: #56d9c9; stroke: #0c1419"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path d="M 21.13524 235.93733 
+L 105.904414 235.93733 
+" clip-path="url(#p0e09da7721)" style="fill: none; stroke: #ffbe78; stroke-opacity: 0.35; stroke-width: 6"/>
+   </g>
+   <g id="line2d_22">
+    <defs>
+     <path id="m390cc20892" d="M 0 5.5 
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087 
+C 4.920485 2.857689 5.5 1.458617 5.5 0 
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087 
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5 
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087 
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0 
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087 
+C -2.857689 4.920485 -1.458617 5.5 0 5.5 
+z
+" style="stroke: #0c1419"/>
+    </defs>
+    <g clip-path="url(#p0e09da7721)">
+     <use xlink:href="#m390cc20892" x="105.904414" y="235.93733" style="fill: #ffbe78; stroke: #0c1419"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 21.13524 292.036635 
+L 21.13524 20.397896 
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 752.99976 292.036635 
+L 752.99976 20.397896 
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 21.13524 292.036635 
+L 752.99976 292.036635 
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 21.13524 20.397896 
+L 752.99976 20.397896 
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="31.464141" y="44.579611" transform="rotate(-0 31.464141 44.579611)">strikes the film surface</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #56d9c9; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="601.234203" y="61.954912" transform="rotate(-0 601.234203 61.954912)">3.5 × 10⁻² mol/s</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="31.464141" y="103.63151" transform="rotate(-0 31.464141 103.63151)">delivered by 100 mL/min</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #56d9c9; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="402.281694" y="121.006812" transform="rotate(-0 402.281694 121.006812)">1.4 × 10⁻⁵ mol/s</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="31.464141" y="162.68341" transform="rotate(-0 31.464141 162.68341)">can cross 1 mm of still gas</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #56d9c9; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="354.157057" y="180.058712" transform="rotate(-0 354.157057 180.058712)">2.2 × 10⁻⁶ mol/s</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="31.464141" y="221.73531" transform="rotate(-0 31.464141 221.73531)">consumed at the electrode</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ffbe78; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="125.989737" y="239.110612" transform="rotate(-0 125.989737 239.110612)">2.8 × 10⁻¹⁰ mol/s</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 109.360401 260.739128 
+Q 244.053464 260.739128 378.746527 260.739128 
+" style="fill: none; stroke: #aebec7; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 114.560401 263.339128 
+L 109.360401 260.739128 
+L 114.560401 258.139128 
+" style="fill: none; stroke: #aebec7; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 373.546527 258.139128 
+L 378.746527 260.739128 
+L 373.546527 263.339128 
+" style="fill: none; stroke: #aebec7; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="244.050392" y="274.622677" transform="rotate(-0 244.050392 274.622677)">the electrode takes 2 × 10⁻⁵ of what the flow delivers</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="387.0675" y="14.397896" transform="rotate(-0 387.0675 14.397896)">Oxygen supplied to the film, and oxygen the electrode consumes</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0e09da7721">
+   <rect x="21.13524" y="20.397896" width="731.86452" height="271.638739"/>
+  </clipPath>
+ </defs>
+</svg>

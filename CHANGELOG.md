@@ -4,6 +4,17 @@
 
 Prepared the current second edition as a versioned local release package. Added author/affiliation citation metadata, pinned direct computational dependencies, a file manifest and checksums. No DOI, publication date, Git release tag or public release has been assigned. The curriculum changes included in this edition are listed below.
 
+## Coverage, alignment and applications (5 December 2026)
+
+- Put Path A first on the home page, in the navigation and in every build-stage note; the reference build is labelled Path B throughout.
+- Extended the independent build's coverage: a side-stream breath inlet tested with a breath simulator (Module 07, stage B5), sampler anatomy and delivery (Module 09), the systems around the base unit with a power budget (Module 10, stage B6), free volume and a four-step working model of sensing (Module 04), film deposition methods (Module 05), breath covariates and candidate marker families (Module 12), and two further design variants.
+- Added "Two readers of one molecule" and "Models built to bridge the two" to Module 18, with short alignment notes in Modules 01, 13, 15, 17, 19 and 20.
+- Added an API map, local and hosted model examples and a four-step application route to the ODK guide; corrected the API documentation link.
+- Added an applications page of case studies, example-output figures for every lab, milestone pages with sharing, an author page, and citation and search metadata.
+- Added a case-study note to ten modules, each linking to its case on the applications page.
+- Added 45 original figures drawn by `tools/figures/coverage.py`, `applications.py`, `labs_gallery.py` and `course_maps.py`; every new reference was checked against its DOI record.
+- Added a search description to every page.
+
 ## Graduate curriculum and research integration (5 December 2026)
 
 - Made the recommended Scentience ODK path and independent reference-build path explicit in every module, preserving the five parts, twenty modules and eleven labs.

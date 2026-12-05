@@ -3,14 +3,15 @@ layout: course
 title: "B7 · Calibration"
 short_title: "B7"
 section: build
-kicker: "Build track · Stage B7"
+kicker: "Path B · Build track · Stage B7"
 meta: "Two sessions on different days · needs stages B3, B5 and B6 and Module 11"
 math: true
+description: "You make a calibration for oxygen by amperometry and for ethanol by impedance, each with a critical value and a detection limit."
 ---
 
 **You make** a calibration for oxygen by amperometry and for ethanol by impedance, each with a critical value and a detection limit. **You prove** that both limits come from blanks, and that they hold on a different day with freshly prepared standards.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > The core ODK exercise at [O3](../odk-track.md#o3) is repeatability and recovery. Extending it to calibration requires independently established concentrations at the sensor and the blank, replicate and second-day checks below. A liquid dose in a closed box is only a nominal preparation calculation until evaporation, mixing, losses and concentration are verified. Without that reference, use this stage’s synthetic datasets for detection-limit calculations and do not claim an ODK detection limit.
 {: .odk-box}

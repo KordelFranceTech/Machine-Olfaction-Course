@@ -3,13 +3,14 @@ layout: course
 title: "B6 · Base electronics"
 short_title: "B6"
 section: build
-kicker: "Build track · Stage B6"
+kicker: "Path B · Build track · Stage B6"
 meta: "Two sessions and one eight-hour run · needs stages B1 and B5 and Module 10"
+description: "You make the base: a microcontroller with radio, a data log, a heater driver and a battery around the potentiostat."
 ---
 
 **You make** the base: a microcontroller with radio, a data log, a heater driver and a battery around the potentiostat. **You prove** that it runs eight hours unattended without missing a sample, with timestamps you can trust and a flag on every fault.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > Use [O1](../odk-track.md#o1) and [O5](../odk-track.md#o5) to audit an app export and a documented SDK recording. Choose a recording duration relevant to your application, list gaps and missing fields, and record power source and versions. Inspect battery and fault data only where available. This does not require modifying kit electronics, and the reference build’s eight-hour battery target is not an ODK specification.
 {: .odk-box}
@@ -65,6 +66,20 @@ For a decreasing response, reverse the threshold comparisons. Use the unit's acq
 The heater also needs a **restoration test**, beyond reaching its temperature safely. Record a blank and a repeatable reference response, run the recovery procedure, cool to the original measurement conditions, then repeat both measurements. Do at least three cycles and include an otherwise matched no-heat recovery. Set the allowed baseline and reference-response changes from repeat runs before comparing the procedures. A restored baseline with a changed reference response fails: sensitivity may have changed. A failure requires investigation and, if the cartridge is retained, a new calibration. The firmware must keep the result invalid while cooling or while these checks fail.
 
 At B6 the reference can test repeatability without supporting an absolute concentration claim; B7 supplies the calibrated comparison. Keep any recovery schedule a measured teaching parameter for the chosen film, within the existing 50 °C cut-out and film-type restriction.
+
+## Systems checks
+
+The rest of the base unit is specified in [Module 10](../modules/10-electronics-and-embedded-systems.md#the-rest-of-the-base-unit). Add only the blocks your application needs, and test each one by breaking it.
+
+| Block | Test | Pass |
+| --- | --- | --- |
+| Store and forward | Switch the radio link off for 30 minutes of the eight-hour run | The uploaded log equals the stored log, record for record, with no reordering |
+| Encryption | Read the storage chip from a computer without the key; capture the radio traffic | No reading, identifier or position is legible |
+| Position | Log a satellite fix for 30 minutes at a surveyed outdoor point; then indoors | Scatter and offset reported; indoors the record says "no fix", not the last position |
+| Operator signals | Replay the decision cases in the table above | Each of INVALID, READY and EVENT gives its own light, sound and display state |
+| Self-check | Start with the dummy cell disconnected, then with a wrong resistor | Measurement is refused and the reason logged, both times |
+| Enclosure | Repeat the stage B1 noise floor and one stage B5 step with the lid closed and the radio transmitting | Noise within 20 % of the open-bench figure; delay within 0.5 s |
+| Tamper evidence | Open the lid during a run | The event is logged with its time; measurement continues or stops as you declared in advance |
 
 ## Acceptance test
 
