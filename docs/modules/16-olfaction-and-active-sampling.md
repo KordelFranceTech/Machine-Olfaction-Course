@@ -1,228 +1,175 @@
 ---
-layout: default
-title: '16. Biological olfaction, plumes, and active sampling'
+layout: course
+title: "Plumes and fast sensing"
+section: modules
+kicker: "Module 16 · Part 5: olfaction for robots"
+meta: "Entry-level graduate · about 4 hours · needs Modules 03 and 14"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** describe what a turbulent plume delivers to one point in time, compute how much of it a sensor of given response time keeps, detect bouts in a slow record, and say what the reference build can and cannot learn from a plume.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / 16. Biological olfaction, plumes, and active sampling
-
-**Module 16 of 18**
-
-<!-- course-navigation:end -->
-
-# 16. Biological olfaction, plumes, and active sampling
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [What biology contributes to engineering intuition](#section-what-biology-contributes-to-engineering-intuition)
-- [Structure, function, and device performance are separate evidence layers](#section-structure-function-and-device-performance-are-separate-evidence-layers)
-- [Recognition layers face an air-to-interface problem](#section-recognition-layers-face-an-air-to-interface-problem)
-- [A plume is a moving, intermittent concentration field](#section-a-plume-is-a-moving-intermittent-concentration-field)
-- [Time-of-arrival estimates have demanding assumptions](#section-time-of-arrival-estimates-have-demanding-assumptions)
-- [Active sampling changes the information available](#section-active-sampling-changes-the-information-available)
-- [Data and ground truth for localization research](#section-data-and-ground-truth-for-localization-research)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [Problems and worked answers](#section-problems-and-worked-answers)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-Smelling is an active measurement process. The organism moves, draws air across a sensory surface, adapts to recent exposure, and combines chemical evidence with context. Engineering can borrow useful principles without assuming that a sensor array is equivalent to a nose or that one molecular measurement reveals an entire percept.
+## What a plume delivers
 
-**Prerequisites:** transport, response dynamics, arrays, probability, and basic vectors. **Suggested effort:** 3 hours of study and 2 hours of simulation.
+Stand a sensor at one point downwind of a source. Turbulence has drawn the vapour into thin filaments separated by clean air, so the sensor records **whiffs**, runs of signal above a threshold, separated by **blanks**. Laser-induced fluorescence resolves this structure in space and time ([Crimaldi & Koseff 2001](https://doi.org/10.1007/s003480000263)), and has been applied to odour plumes in air ([Connor et al. 2018](https://doi.org/10.1007/s00348-018-2591-3)).
 
-<a id="section-learning-outcomes"></a>
+| Quantity | Definition | Why it matters |
+| --- | --- | --- |
+| Intermittency $$\gamma$$ | Fraction of time above threshold | How often a reading says anything |
+| Whiff duration | About $$w/U$$ for a filament of width $$w$$ in wind $$U$$ | The bandwidth a sensor needs |
+| Blank duration | Time between whiffs | How long a searcher must wait |
 
-## Learning outcomes
+A 2 cm filament in a 0.5 m/s wind passes in 40 ms. Whiffs and blanks both vary widely in length; [Celani et al. (2014)](https://doi.org/10.1103/PhysRevX.4.041015) derive the probability distributions of whiff intensity, duration and spacing from the physics of turbulent transport.
 
-- Distinguish molecular recognition, electrical transduction, neural coding, and perception.
-- Explain why a biological receptor's structure does not establish a working gas sensor.
-- Model an airborne signal as transport followed by a sensor response function.
-- Identify when two-sensor time differences can and cannot estimate transport velocity.
-- Design active sampling and localization experiments with independent ground truth.
+[![Top: a concentration trace of isolated spikes with whiff onsets and a 2.4 second blank marked. Bottom: the same trace after a 27 micrometre film, a slow curve near the mean.](../assets/figures/m16-whiffs-and-blanks.svg)](../assets/figures/m16-whiffs-and-blanks.svg)
 
-<a id="section-what-biology-contributes-to-engineering-intuition"></a>
+*Synthetic data. Puff model, 2 m from the source in a 0.5 m/s wind. Sixty-five whiffs in 20 s reach the electrode of the reference build as a handful of slow swells.*
 
-## What biology contributes to engineering intuition
+The mean converges slowly. If whiffs arrive at random at rate $$r$$ with exponentially distributed sizes, the average over a time $$T$$ has relative standard error
 
-A receptor does not generally act as a unique barcode reader for one odorant. Overlapping responses across receptors create a distributed code. Changing concentration can change which receptors respond strongly, so identity and concentration are not trivially separable. [Malnic et al., 1999](https://pubmed.ncbi.nlm.nih.gov/10089886/)
+$$ \frac{\sigma}{\mu} = \sqrt{\frac{2}{rT}} $$
 
-An engineering analogy is an array of microphones: each records a mixture of sources, and the pattern across microphones can help infer the scene. The analogy has limits. Chemical interfaces may react irreversibly, saturate, compete for binding, and recover slowly. Mixture responses can be nonlinear, making simple signal superposition unreliable.
+One whiff every 2 s needs 100 s of averaging for 20 %. A searcher cannot afford that at every step.
 
-Separate the stages:
+## Where the information is
 
-```text
-molecules in air
-    -> transport to a hydrated sensory interface
-    -> molecular interactions and receptor activation
-    -> biochemical and electrical signals
-    -> population-level processing
-    -> behavioral or perceptual interpretation
-```
+Three things a searcher wants are carried by the fluctuations, not the mean.
 
-Mammalian odorant receptors are G protein-coupled receptors. Insect receptor families include different architectures; do not describe every biological olfactory receptor as a mammalian-style GPCR. A biohybrid device must identify which biological component it uses and how recognition reaches an electrical output. [Sato et al., 2008](https://www.nature.com/articles/nature06850)
+- **Distance.** The farther the source, the more intermittent the encounters. In wind-tunnel recordings the rate of *bouts*, large and consistent rises in the signal, predicted source distance using ordinary metal-oxide sensors, and the variance of the bout count indicated crosswind offset from the centreline ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)). The estimate is largely independent of concentration, so the source strength need not be known.
+- **Direction.** The order in which an onset reaches two sensors gives a bearing, if onsets can be timed precisely enough ([Drix & Schmuker 2021](https://doi.org/10.1021/acssensors.0c02006)).
+- **Which source.** Odours from one source fluctuate together; odours from separate sources do not ([Ackels et al. 2021](https://doi.org/10.1038/s41586-021-03514-2)).
 
-[![Conceptual two-legged robot with an enclosed oval body paused beside a fern thicket, lit by teal foliage and amber rim light.](../assets/editorial/unique/u045-modules-16-olfaction-and-active-sampling.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u045-modules-16-olfaction-and-active-sampling.png)
+To detect bouts: smooth the record, differentiate it, and keep each run of steady rise whose total exceeds a threshold set from the noise.
 
-*Conceptual artwork · This imagined field robot is not a validated olfactory platform. Biological sensing motivates questions about movement, access, and timing; translating those ideas into a robot still requires an independently tested measurement model.*
+[![Bouts per minute against distance from the source: a sensor with no lag falls from about 360 to 80; the 27 micrometre film stays between 12 and 18.](../assets/figures/m16-bout-rate-distance.svg)](../assets/figures/m16-bout-rate-distance.svg)
 
-<a id="section-structure-function-and-device-performance-are-separate-evidence-layers"></a>
+*Synthetic data. Puff model on the plume axis. The fast sensor's bout rate falls more than fourfold between 0.5 m and 6 m; the film's changes 1.5-fold. The size of the relation depends on the flow, so calibrate it where you use it.*
 
-## Structure, function, and device performance are separate evidence layers
+## The sensor as a filter
 
-A receptor structure can reveal a binding environment and motivate hypotheses about interactions. Functional assays then test whether a ligand changes receptor signaling. Device experiments test whether the biological component survives immobilization, remains accessible, and generates a useful measurable response. These are linked but distinct achievements.
+A sensor does not report the concentration $$c(t)$$ at its inlet. To a linear approximation it reports
 
-A 2023 study resolved the structural basis of recognition in a human odorant receptor. A 2024 study used engineered consensus receptors to obtain additional structural and functional information. These advances support mechanistic questions and design hypotheses; they do not establish lifetime, manufacturing yield, or field robustness for a future biohybrid sensor. [Billesbølle et al., 2023](https://pubmed.ncbi.nlm.nih.gov/36922591/), [de March et al., 2024](https://pubmed.ncbi.nlm.nih.gov/39478229/)
+$$ y(t) = \int_0^\infty h(s)\,c(t-s)\,ds + b(t) + n(t) $$
 
-A computational structure prediction is still further removed from validated device behavior. It does not by itself determine ligand affinity, signaling efficacy, vapor delivery, immobilization orientation, or readout sensitivity. Ask which quantities were measured and which were inferred before converting structural insight into an engineering specification.
+where $$h$$ is the impulse response of the sampling path and sensing element together, $$b$$ a drifting baseline and $$n$$ noise. In frequency, the plume's spectrum $$S_c(f)$$ is multiplied by $$\lvert H(f)\rvert^2$$. A fluctuation survives only where the product stands above the noise.
 
-<a id="section-recognition-layers-face-an-air-to-interface-problem"></a>
+For the film of the reference build, $$H$$ follows from diffusion ([Module 03](03-transport-and-partitioning.md)). With vapour at the top face of a film of thickness $$L$$ that does not consume it, the concentration at the electrode plane has
 
-## Recognition layers face an air-to-interface problem
+$$ H(f) = \frac{1}{\cosh\sqrt{j\,2\pi f L^2/D}}, \qquad f_c = 0.39\,\frac{D}{L^2} $$
 
-An airborne molecule must reach the recognition layer, enter the local medium, and encounter an accessible site. Strong affinity cannot compensate for a sample path that removes the molecule. A layer that binds strongly may respond sensitively but regenerate poorly. A hydrated interface may preserve biological function while becoming highly sensitive to water loss and humidity changes.
+where $$f_c$$ is the half-power corner. For $$L = 27$$ µm and $$D = 3\times10^{-10}$$ m²/s, $$L^2/D = 2.4$$ s and $$f_c = 0.16$$ Hz.
 
-For a simple reversible binding model:
+| Sensor | Reaches | Basis |
+| --- | --- | --- |
+| Reference build, 27 µm film | 0.16 Hz | Derived above; $$D$$ to confirm by measurement |
+| Same film at one third the thickness | 1.4 Hz | Same formula |
+| Metal-oxide sensor read as a level | Seconds | Datasheets; described as slow by [Drix & Schmuker (2021)](https://doi.org/10.1021/acssensors.0c02006) |
+| Metal-oxide sensor, onsets extracted | Onset times good enough to compare two sensors | Kalman filtering and deadband sampling ([Drix & Schmuker 2021](https://doi.org/10.1021/acssensors.0c02006)) |
+| Miniature electronic nose with fast heater modulation | Pulses of tens of milliseconds classified; patterns to 60 Hz | [Dennler et al. 2024](https://doi.org/10.1126/sciadv.adp1764) |
 
-```text
-dtheta/dt = k_on*c*(1-theta) - k_off*theta
+[![Top: power spectrum of a synthetic plume trace, flat to 1 hertz, and the much smaller part that passes a 27 micrometre film. Bottom: bars showing how far up in frequency five sensors reach.](../assets/figures/m16-spectrum-and-passbands.svg)](../assets/figures/m16-spectrum-and-passbands.svg)
 
-At equilibrium:
-theta = c/(K_d + c)
-K_d = k_off/k_on
-```
+*Synthetic data in the top panel. Half the plume's variance lies above 3 Hz; the 27 µm film keeps 9 % of the total. Film bars are derived; the mouse and electronic-nose bars are published values.*
 
-`theta` is fractional occupancy, `c` is concentration in the medium at the binding site, `k_on` has reciprocal-concentration reciprocal-time units, and `k_off` has reciprocal-time units. This model assumes independent equivalent sites and one ligand class. Real receptors and mixtures can violate those assumptions.
+There are two ways to buy bandwidth.
 
-### Worked example: affinity versus dynamic range
+**Thin the film.** The corner scales as $$1/L^2$$. One third of the dose gives nine times the bandwidth and three times the steady current ([Module 05](05-ionic-liquids-and-materials.md)), until the flow cell's flush time takes over as the slowest step.
 
-Use synthetic `K_d = 2 micromolar`. At `c = 0.2 micromolar`, occupancy is 0.091; at 2 micromolar it is 0.5; at 20 micromolar it is 0.909. Near saturation, large concentration changes produce small occupancy changes. A sensor with high affinity can therefore have a narrow useful range. If the electrical signal is not proportional to occupancy, a separate transduction model is needed.
+**Undo the filter in software.** Dividing by $$H$$ restores the waveform and multiplies the noise by $$1/\lvert H(f)\rvert$$: 8 at 1 Hz, 25 at 2 Hz, about 3,000 at 10 Hz for the 27 µm film. Deconvolution therefore buys a factor of a few, not a hundred. The practical route gives up the waveform and keeps *events*: bouts, or onset times. [Dennler et al. (2025)](https://doi.org/10.1088/2634-4386/add0dc) argue that such event-driven processing suits odour signals, which are sparse in time and not band-limited by turbulence.
 
-The gas-phase concentration cannot be inserted into this equation without a partition or transport relationship. A statement such as “the receptor responds at a liquid concentration” is not automatically an airborne detection limit.
+## What animals do
 
-> **Did you know?** A concentration at a binding site and a concentration in air are different quantities. Connecting them requires a transport or partition model before an affinity result can support an airborne measurement claim.
-{: .learning-break}
+Animals sample actively. Mammals sniff, insects sweep their antennae, and both move through the plume, so the stimulus is partly of their own making ([Crimaldi et al. 2022](https://doi.org/10.1007/s10827-021-00798-1)).
 
-<a id="section-a-plume-is-a-moving-intermittent-concentration-field"></a>
+Their receptors are fast enough to use the fine structure. Odour pulse patterns ten milliseconds long produce distinct responses in mouse olfactory receptor neurons, and mice discriminate correlated from uncorrelated odour pairs at fluctuation rates up to 40 Hz ([Ackels et al. 2021](https://doi.org/10.1038/s41586-021-03514-2)).
 
-## A plume is a moving, intermittent concentration field
+Two lessons carry over. Sampling is part of the sensor: pump, tubing and flow cell all belong to $$h$$ ([Module 07](07-sampling-and-fluidics.md)). And bandwidth is worth paying for: the electronic nose of [Dennler et al. (2024)](https://doi.org/10.1126/sciadv.adp1764) was built to match animal time scales, and exceeds those reported for mice. What animals *do* with a whiff, surging and casting, is the subject of [Module 17](17-navigation-by-scent.md).
 
-Airflow transports molecules while turbulence stretches and mixes the plume. At a stationary point, concentration may alternate between brief encounters and long gaps. A single instantaneous concentration gradient need not point toward the source.
+## A case study in reading claims
 
-A simplified advection-diffusion equation is:
+Fast, event-based olfaction attracts neuromorphic hardware, chips that compute with spikes. One exchange shows how to read the claims.
 
-```text
-partial c/partial t + u dot grad(c) = D*Laplacian(c) + q - k*c
-```
+| Step | What was reported |
+| --- | --- |
+| Claim: [Imam & Cleland (2020)](https://doi.org/10.1038/s42256-020-0159-4) | A spiking algorithm modelled on the mammalian olfactory bulb, run on a neuromorphic chip, learned odours from one presentation and identified them under strong interference, using recordings from chemosensor arrays in a wind tunnel |
+| The data: [Dennler et al. (2022)](https://doi.org/10.1016/j.snb.2022.131668) | In a standard wind-tunnel benchmark, gases had been recorded in separate batches clustered in time. The sensor baseline *before any gas arrived* was largely enough to infer the gas |
+| Critique: [Dennler, van Schaik & Schmuker (2024)](https://doi.org/10.1038/s42256-024-00952-1) | A partial replication. The dataset suffers from drift and a non-randomised protocol; the model generalises poorly across repeated presentations of one gas; a hash table solves the stated task with equal or better accuracy and runtime |
+| Reply: [Moyal, Imam & Cleland (2024)](https://doi.org/10.1038/s42256-024-00951-2) | Published beside the critique. Read both before taking a side |
 
-Here `c` is amount concentration, `u` is velocity, `D` is a molecular or explicitly modeled effective diffusivity, `q` is a source term per volume per time, and `k` is a first-order loss rate. Using an effective diffusivity to represent turbulence is a model closure, not a universal material constant. Walls, obstacles, buoyancy, changing wind, and source intermittency complicate the field.
+> **How to read a claim**
+>
+> Four questions for any recognition result on gas-sensor data. What does a trivial baseline score: nearest neighbour, or a lookup table? Can the label be predicted from something other than the stimulus, such as the time of recording or the baseline before exposure? Were the test presentations recorded on a different day from the training ones ([Module 15](15-machine-learning-and-domain-shift.md))? Does "identify" mean recognising a new presentation, or restoring a stored one from a corrupted copy?
+{: .claim-box}
 
-A sensor observes this field only after its own response dynamics:
+## The reference build on this axis
 
-```text
-y_i(t) = integral from s=0 to infinity of
-         [h_i(s)*c(x_i(t-s), t-s) ds] + b_i(t) + noise_i(t)
-```
+The film responds in seconds. Whiffs last tens of milliseconds. The build is a slow sensor and should be used as one.
 
-The response kernel `h_i` represents the combined sampling and sensing process when a linear approximation is reasonable. Motion, spatial averaging, nonlinear chemistry, and saturation may require a richer model. Even this simple expression shows why a delayed reading belongs to a past exposure history, not necessarily the sensor's current location.
-
-[![Conceptual guarded quadrotor hovering in a courtyard with three archways and artistic colored wisps suggesting alternative observations.](../assets/editorial/unique/u070-modules-16-olfaction-and-active-sampling.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u070-modules-16-olfaction-and-active-sampling.png)
-
-*Conceptual artwork · Where to move and when to sample can change the information available. The glow and wisps are visual metaphors, not an optimized path, a concentration field, or a demonstrated source-finding capability.*
-
-<a id="section-time-of-arrival-estimates-have-demanding-assumptions"></a>
-
-## Time-of-arrival estimates have demanding assumptions
-
-For a feature moving unchanged along the line between two fixed sensors, separation `d` and arrival difference `Delta_t` give `u_parallel = d/Delta_t`. This estimates transport along that baseline, not automatically the source direction or distance. The feature must remain recognizable, clocks must be synchronized, and channel dynamics must be comparable.
-
-### Worked example: sensor lag looks like slower airflow
-
-Let two sensors be separated by 0.10 m along a uniform flow of 0.20 m/s. The ideal transport lag is 0.50 s. Suppose their first-order time constants are 2 s and 5 s. For identical step exposures, the 50% crossing delay of each sensor is `tau*ln(2)`.
-
-```text
-observed threshold lag
-  = transport lag + (tau_2 - tau_1)*ln(2)
-  = 0.50 + 3*0.6931
-  = 2.579 s
-
-naive inferred speed = 0.10/2.579 = 0.0388 m/s
-```
-
-The naive estimate is wrong by more than a factor of five, although the electronics could timestamp every sample perfectly. Swapping the slow and fast sensors can even reverse the sign of the apparent lag. Calibration of sensor dynamics is essential, and uncertainty in that calibration must enter the velocity estimate.
-
-[![Inputs at two locations are separated by 0.50 second, but first-order output traces with 2-second and 5-second time constants cross 50 percent 2.58 seconds apart.](../assets/figures/f16-response-mismatch.svg)](../assets/figures/f16-response-mismatch.svg)
-
-**Separate arrival from response.** Original analytic rendering of the worked step example: uniform transport, identical step amplitude, synchronized clocks, and first-order time constants of 2 s and 5 s. The input lag is 0.50 s, whereas the output 50% crossing lag is 2.58 s. This is a controlled step calculation, not a simulated turbulent plume or a localization result. **Predict:** what happens to the apparent crossing order if the two time constants are exchanged? Select the figure to open it at full size.
-
-For `u = d/Delta_t`, independent small uncertainties give:
-
-```text
-(u_u/u)^2 approximately equals (u_d/d)^2 + (u_Delta_t/Delta_t)^2
-```
-
-With `d = 0.10 +/- 0.005 m` and `Delta_t = 0.50 +/- 0.10 s` as standard uncertainties, relative uncertainty is approximately 20.6%. This ignores systematic response mismatch and plume deformation, which can dominate.
-
-Cross-correlation can estimate a lag from whole traces, but a correlation peak is not proof of shared transport. Common electrical noise, humidity changes, and synchronized sampling artifacts also correlate signals. Validate lag estimators with independent flow measurements and known signal delivery before interpreting them spatially.
-
-<a id="section-active-sampling-changes-the-information-available"></a>
-
-## Active sampling changes the information available
-
-Active sampling can mean controlling flow, changing sample presentation, repositioning the sensor, or choosing when to collect another measurement. Each action trades information against time, power, and disturbance of the scene. Drawing air faster can shorten transport delay while changing residence time or drying a sensitive interface.
-
-An active controller should know its goal. Maximizing instantaneous response may favor moving into a locally concentrated filament, while minimizing uncertainty about source location may favor another direction. Vergassola, Villermaux, and Shraiman introduced infotaxis as a search strategy based on expected information gain under sparse cues. Its performance is conditional on the assumed detection and transport model. [Vergassola et al., 2007](https://www.nature.com/articles/nature05464)
-
-For a discrete source-location belief `p_j`, uncertainty can be represented by Shannon entropy:
-
-```text
-H = -sum_j p_j*log2(p_j)     [bits]
-expected information gain(action)
-  = H_before - expected H_after_action
-```
-
-Two equally likely source locations have entropy 1 bit. If an ideal action always distinguishes them, expected posterior entropy is zero and the action gains 1 bit. Real sensors miss encounters and produce false positives, so the expected gain is smaller. A model that ignores missed detections may become confidently wrong after a quiet period.
-
-> **Pause and predict** A search robot pauses after recording no encounter. How should its next sampling decision change if brief plumes can be missed, airflow can carry the plume elsewhere, or the current reading still contains a response to its previous position?
-{: .learning-break}
-
-<a id="section-data-and-ground-truth-for-localization-research"></a>
-
-## Data and ground truth for localization research
-
-A plume experiment should record sensor positions, pose uncertainty, wind measurements, timestamps, source operation, and independent concentration or delivery information where feasible. “The robot moved toward the source once” is an observation, not a general localization accuracy estimate. Vary source location, airflow, obstacles, background, and starting position.
-
-Public flow-modulation data provide a useful route to studying temporal information without generating gases in class. The UCI dataset describes 58 time series from a 16-channel metal-oxide array under modulated flow. The transduction and experimental conditions remain specific to that dataset. [UCI, gas sensor array under flow modulation](https://www.archive.ics.uci.edu/dataset/308/gas+sensor+array+under+flow+modulation)
-
-For a synthetic exercise, use a known transport lag and response kernels, then deliberately violate one assumption at a time. The [plume and timing lab](../labs/07-plume-and-timing.md) shows how response mismatch corrupts time differences. It establishes the behavior of the mathematical model, not the accuracy of a physical localization instrument.
-
-<a id="section-design-decision-carried-forward"></a>
-
-## Design decision carried forward
-
-**Choice:** decide whether the device reports only a local sample result or attempts spatial inference. **Criteria:** response time, synchronization, motion uncertainty, available airflow information, and validation cost. **Evidence:** controlled timing tests and independent spatial trials. **Artifact:** a timing budget separating transport, sensor, filter, processing, and communication delays, plus a statement of which spatial conclusions are supported. Add this to the [design studio](../design-studio.md).
-
-<a id="section-problems-and-worked-answers"></a>
-
-## Problems and worked answers
-
-1. **Predicted receptor structure:** What device properties remain unknown? **Answer:** Binding and signaling behavior, sample access, immobilization effects, electrical coupling, selectivity, stability, and calibration transfer.
-2. **Persistent binding:** Why can strong binding hurt a reusable sensor? **Answer:** Slow dissociation can increase carryover and recovery time, reducing independent sample throughput.
-3. **Two sensors:** Does one measured lag determine a two-dimensional source location? **Answer:** No. It provides at most a constrained transport observation under assumptions; source inversion needs more information.
-4. **No detection:** Is silence evidence that no source exists? **Answer:** Only probabilistically and under a validated detection model. Intermittent plumes can create long gaps.
-5. **Moving instrument:** Where should a delayed reading be placed on a map? **Answer:** Use a stated observation model and pose history, with uncertainty. Assigning it to the latest position without accounting for lag can smear or displace the inferred plume.
-
-<!-- course-footer:start -->
----
-
-[Previous: 15. Machine learning, uncertainty, and domain shift](15-machine-learning-and-domain-shift.md) · [All modules](index.md) · [Next: 17. Research frontiers and how to read the evidence](17-research-frontiers.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+| A 27 µm film allows | and forbids |
+| --- | --- |
+| Detecting within seconds that a plume is present | Resolving single whiffs: one 75 ms long reads 6 % of its height |
+| A time-averaged level for mapping ([Module 17](17-navigation-by-scent.md)) | Estimating distance from whiff rate |
+| Slow bouts, as the plume wanders on and off the inlet | Separating sources by correlations at tens of hertz |
+| Comparing arrival times at two units, with lags matched and many bouts pooled | Timing one whiff between two nearby inlets |
+| Surge-and-cast at a speed chosen from $$d = v\tau$$ | Fast driving |
+
+> **In the build**
+>
+> [Stage B9](../build/b9-two-units-on-a-mobile-base.md) puts two units on a robot. It matches their lags on a common step, compares arrival times with the inlets in line with the wind, uses bouts rather than levels as the contact signal, and sets the robot's speed from the film's response time. The diffusion coefficient behind every number here comes from the thickness series of [stage B2](../build/b2-electrode-and-film.md). [Lab 07](../labs/07-plume-and-timing.md) rehearses the timing analysis.
+{: .build-box}
+
+> **With the ODK**
+>
+> Set a kit one, two and three metres downwind of an open dish of ethanol, with a desk fan behind the dish. Log five minutes at each distance. Compare the fraction of time above threshold and the number of bouts with this module's picture, and note what the kit's sampling rate cannot resolve. See the [ODK route](../odk.md).
+{: .odk-box}
+
+> **Variants**
+>
+> - **Thinner film.** The first upgrade; dose control and the electrode's finger pitch set the limit.
+> - **Metal-oxide sensor with bout detection.** Off-the-shelf parts and an analysis light enough for a microcontroller ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)).
+> - **Fast electronic nose.** High-bandwidth readout and tightly controlled sensing parameters ([Dennler et al. 2024](https://doi.org/10.1126/sciadv.adp1764)). A 2026 preprint pairs such a nose with optical ground truth in turbulent plumes ([arXiv:2604.19626](https://arxiv.org/abs/2604.19626)).
+> - **Event-based encoding.** Transmit only changes; a review of neuromorphic principles for olfaction covers event generation, encoding and learning ([Dennler et al. 2025](https://doi.org/10.1088/2634-4386/add0dc)).
+{: .variants-box}
+
+## Check yourself
+
+1. A filament 3 cm wide crosses the inlet in a 0.4 m/s wind. How long is the whiff, and roughly what fraction of its height does the 27 µm film report? The film's impulse response peaks at $$1.85\,D/L^2$$.
+
+   <details markdown="1"><summary>Answer</summary>
+
+   $$0.03/0.4 = 75$$ ms, far shorter than $$L^2/D = 2.4$$ s. The film reports about duration times peak impulse response: $$0.075 \times 1.85/2.43 = 0.057$$, or 6 %.
+   </details>
+
+2. Whiffs arrive at random, one every 2 s on average, with exponentially distributed sizes. How long must a parked robot average to know the mean within 20 %? How well does it know the bout rate after the same time?
+
+   <details markdown="1"><summary>Answer</summary>
+
+   $$T = 2/(r\,\epsilon^2) = 2/(0.5 \times 0.04) = 100$$ s. In 100 s it counts about 50 bouts, a relative error of $$1/\sqrt{50} = 14$$ %, and the count does not depend on source strength.
+   </details>
+
+3. A paper reports 97 % accuracy in identifying ten gases with a new spiking network on a public dataset recorded over many months. Name three checks.
+
+   <details markdown="1"><summary>Answer</summary>
+
+   Were the gases recorded in batches clustered in time? Does a classifier given only the baseline before exposure beat chance? What does a lookup table or nearest-neighbour baseline score? A fourth: was the test set recorded on different days from the training set?
+   </details>
+
+> **Key papers**
+>
+> - Crimaldi & Koseff (2001), [High-resolution measurements of the spatial and temporal scalar structure of a turbulent plume](https://doi.org/10.1007/s003480000263), *Exp. Fluids* 31, 90–102.
+> - Celani, Villermaux & Vergassola (2014), [Odor landscapes in turbulent environments](https://doi.org/10.1103/PhysRevX.4.041015), *Phys. Rev. X* 4, 041015.
+> - Schmuker, Bahr & Huerta (2016), [Exploiting plume structure to decode gas source distance using metal-oxide gas sensors](https://doi.org/10.1016/j.snb.2016.05.098), *Sens. Actuators B* 235, 636–646.
+> - Drix & Schmuker (2021), [Resolving fast gas transients with metal oxide sensors](https://doi.org/10.1021/acssensors.0c02006), *ACS Sens.* 6, 688–692.
+> - Ackels et al. (2021), [Fast odour dynamics are encoded in the olfactory system and guide behaviour](https://doi.org/10.1038/s41586-021-03514-2), *Nature* 593, 558–563.
+> - Dennler et al. (2024), [High-speed odor sensing using miniaturized electronic nose](https://doi.org/10.1126/sciadv.adp1764), *Sci. Adv.* 10, eadp1764.
+> - Dennler, van Schaik & Schmuker (2024), [Limitations in odour recognition and generalization in a neuromorphic olfactory circuit](https://doi.org/10.1038/s42256-024-00952-1), *Nat. Mach. Intell.* 6, 1451–1453.
+> - Dennler, True, van Schaik & Schmuker (2025), [Neuromorphic principles for machine olfaction](https://doi.org/10.1088/2634-4386/add0dc), *Neuromorph. Comput. Eng.* 5, 023001.
+{: .key-papers}

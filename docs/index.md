@@ -1,139 +1,62 @@
 ---
 layout: default
-title: 'Machine Olfaction & Molecular Sensing Course'
+title: 'Foundations of Machine Olfaction'
 ---
 
 <a id="page-top"></a>
 
-<!-- course-navigation:start -->
-**Home** · [Start](getting-started.md) · [Modules](modules/index.md) · [Labs](labs/index.md) · [Projects](projects/index.md) · [Library](references/index.md) · [Site map](navigation.md)
+# Foundations of Machine Olfaction
 
-<!-- course-navigation:end -->
+**Build a chemical sensor from first principles, then teach a robot to use it.**
 
-# Machine Olfaction & Molecular Sensing
+![A ripple across a liquid surface becomes an electrical signal.](assets/scenes/hero.webp){: width="1600" height="901"}
 
-**Learn how molecules become measurements, and how measurements become useful decisions for robots.**
-
-[![A ripple across an electrolyte becomes an abstract electrical signal.](assets/figures/molecules-to-signal-hero.png)](assets/figures/molecules-to-signal-hero.png)
-
-*From an invisible chemical world to a measurable signal.*
-
-<!-- course-toc:start -->
-<details markdown="1">
-<summary>On this page</summary>
-
-- [The learning tree](#section-the-learning-tree)
-- [What you will be able to do](#section-what-you-will-be-able-to-do)
-- [Choose a route](#section-choose-a-route)
-- [A note about evidence](#section-a-note-about-evidence)
-
-</details>
-<!-- course-toc:end -->
-
-A camera receives light. A microphone receives pressure waves. A chemical sensor must do something more physically intimate: bring molecules to a material, allow a molecular interaction, and measure the resulting change. The chemistry, plumbing, electronics, and inference all become part of the instrument.
-
-This curriculum develops those connections at university engineering level. Its central question is practical: **what evidence would make a chemical measurement trustworthy outside the experiment that first demonstrated it?**
+A camera receives light and a microphone receives pressure. A chemical sensor has to bring molecules to a material, let them react, and measure the change. This course follows that chain by building one instrument, an ionic-liquid electrochemical vapour sensor, and then putting it on a robot. It is written for first-year graduate students in mathematics, computer science, engineering and the physical sciences.
 
 | Start here | What you will find |
 | --- | --- |
-| [New to the course](getting-started.md) | Prerequisite diagnostic and a first design exercise |
-| [Study the 18 modules](modules/index.md) | Six subject groups with a guided lesson sequence |
-| [Practice in the labs](labs/index.md) | Eight computational and engineering-design assignments |
-| [Choose a project](projects/index.md) | Documented teaching systems, simulations, and independent extensions |
-| [Find a specific topic](navigation.md) | Every page, grouped by subject and searchable with browser Find |
+| [What you will build](the-device.md) | The instrument, its design values and its parts |
+| [Build track](build-ladder.md) | Ten stages, each with an acceptance test and a synthetic dataset |
+| [ODK route](odk.md) | The same experiments on a ready-made kit, with no sensor to build |
+| [Modules](modules/index.md) | The reasoning behind every stage, in five parts |
+| [Labs](labs/index.md) | Eleven notebooks, one for each stage and theme |
+| [Prerequisite check](getting-started.md) | A short diagnostic and a bridge for your background |
 
-<a id="section-the-learning-tree"></a>
+## The instrument
 
-## The learning tree
+[![Block diagram of the reference build from sample inlet to calibrated reading, each block labelled with its build stage.](assets/figures/device-signal-chain.svg)](assets/figures/device-signal-chain.svg)
 
-[![Five linked questions connect a defined measurand, interfacial interaction, electrical measurement, calibrated interpretation, and an independent challenge.](assets/figures/learning-chain.svg)](assets/figures/learning-chain.svg)
+A thin film of ionic liquid on a gold electrode absorbs vapour. A potentiostat reads the film by current and by impedance. Everything else in the instrument exists to deliver an unaltered sample to that film and to turn its response into a number with an uncertainty.
 
-*Original conceptual map.*
+## Five parts
 
-**Read the visual:** where would you place a control that tests whether humidity explains a response?
+| Part | Question it answers | Modules | Build stages |
+| --- | --- | --- | --- |
+| 1 · Foundations | What is being measured, and how fast can it arrive? | [01](modules/01-molecules-and-measurement.md)–[03](modules/03-transport-and-partitioning.md) | [B0](build/b0-model-and-parts.md)–[B1](build/b1-potentiostat-check.md) |
+| 2 · The sensing element | What happens in the film and at the electrode? | [04](modules/04-electrode-interfaces.md)–[06](modules/06-electrochemical-methods.md) | [B2](build/b2-electrode-and-film.md)–[B3](build/b3-choose-the-potential.md) |
+| 3 · The instrument | How does a sample reach the film unchanged? | [07](modules/07-sampling-and-fluidics.md)–[11](modules/11-calibration-and-uncertainty.md) | [B4](build/b4-cartridge-and-contacts.md)–[B7](build/b7-calibration.md) |
+| 4 · Signals to meaning | What can an array and a model legitimately claim? | [12](modules/12-breath-sensing-and-clinical-evidence.md)–[15](modules/15-machine-learning-and-domain-shift.md) | [B8](build/b8-four-element-array.md) |
+| 5 · Olfaction for robots | How does a machine find a smell, agree with people about it, and combine it with other senses? | [16](modules/16-olfaction-and-active-sampling.md)–[20](modules/20-system-design-and-evidence.md) | [B9](build/b9-two-units-on-a-mobile-base.md) |
 
-```text
-Machine olfaction and molecular sensing
-|
-+-- Molecular foundations
-|   +-- Concentration, chemical identity, and measurement
-|   +-- Thermodynamics, redox, and reference potentials
-|   +-- Diffusion, convection, and phase partitioning
-|
-+-- Sensing interfaces
-|   +-- Electrodes, double layers, and adsorption
-|   +-- Ionic liquids, water, and material selection
-|   +-- Current, potential, and impedance measurements
-|
-+-- Sampling and instruments
-|   +-- Tubes, flow, filters, and humidity
-|   +-- Storage, valves, modularity, and contamination
-|   +-- Potentiostats, noise, digitization, and embedded systems
-|
-+-- Evidence and inference
-|   +-- Calibration, uncertainty, and detection limits
-|   +-- Arrays, signal features, and model validation
-|   +-- Drift, unknown mixtures, and changing environments
-|
-+-- Applications and research
-    +-- Breath research and clinical evidence
-    +-- Biological olfaction and active sampling
-    +-- Emerging materials, realistic benchmarks, and design tradeoffs
-```
+![A walking robot follows a trail of vapour across a forest floor.](assets/scenes/robot-field-explorer.webp){: loading="lazy" decoding="async" width="1600" height="901"}
 
-The branches share a trunk: an end-to-end measurement chain. A sophisticated classifier cannot restore an analyte lost in a sampling tube. A selective interaction cannot compensate for an unstable reference electrode. A low instrumental noise floor cannot establish clinical usefulness. The course shows how to connect each local result to the whole system.
+## Three ways through
 
-<a id="section-what-you-will-be-able-to-do"></a>
-
-## What you will be able to do
-
-By the end, you should be able to derive a simple electrochemical response model, design a sampling path around its assumptions, choose an electrical measurement mode, construct an uncertainty budget, evaluate an array's information content, and defend a validation plan. You should also be able to read a new paper and identify which part of that chain it actually demonstrates.
-
-[![Three snapshots compare current inlet concentration and delayed effective state at 20, 28, and 55 seconds; the disconnected reading at 28 seconds is explicitly unreported even though the model has a state.](assets/figures/unique/u030-docs-index.svg)](assets/figures/unique/u030-docs-index.svg)
-
-*One question you will learn to answer: does the signal represent the sample now, or its recent history? These three synthetic snapshots come from the [integrated worked example](integrated-example.md); a modeled state can exist even when no valid reading is available. They are not measured device performance.*
-
-The program includes:
-
-- Eighteen modules with worked examples and exercises.
-- Eight labs spanning units, transport, impedance, calibration, array design, drift, plume timing, and a system capstone.
-- An integrated signal-chain example, staged build ladder, and nine independent derivative-project proposals.
-- A mathematics reference, glossary, instructor guide, and assessments with solutions.
-- Annotated references and a guide to public data, including explicit limits on transferring results between sensing technologies.
-
-[![An exploration robot can detect the invisible chemical environment.](assets/editorial/robot-field-explorer.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-field-explorer.png)
-
-*What would a robot need to know before following a chemical signal? Transport, response time, uncertainty, and the next sampling action all enter the decision.*
-
-The central design outcome is to derive the architecture from its requirements, explain why every subsystem is necessary, and propose useful independently documented variations. Follow the [design studio](design-studio.md), run the [integrated example](integrated-example.md), and develop a project through the [build ladder](build-ladder.md).
-
-<a id="section-choose-a-route"></a>
-
-## Choose a route
-
-| Your goal | Suggested entrance |
+| You have | Route |
 | --- | --- |
-| Learn the complete engineering chain | [Full curriculum and semester schedule](curriculum.md) |
-| Enter from electrical engineering or computer science | [Chemistry and transport bridge](getting-started.md) followed by modules 01–06 |
-| Enter from chemistry or materials science | Modules 01–06 as review, then [electronics](modules/10-electronics-and-embedded-systems.md), [calibration](modules/11-calibration-and-uncertainty.md), and [inference](modules/15-machine-learning-and-domain-shift.md) |
-| Evaluate a published device result | [Evidence-reading guide](references/index.md) and [system design](modules/18-system-design-and-responsible-use.md) |
-| Run a seminar or project course | [Teaching guide](teaching-guide.md) and [capstone studio](labs/08-capstone-studio.md) |
+| A bench, a potentiostat and about a semester | Follow the [build track](build-ladder.md), reading each module before its stage |
+| A Scentience Olfactory Development Kit | Skip the sensor build. Follow the [ODK route](odk.md): record with the kit from stage B5 on, and in the labs |
+| A laptop | Read the modules and do each stage's analysis on its synthetic dataset; add the [labs](labs/index.md) |
+| A seminar to run | Use the [teaching guide](teaching-guide.md) and the [course plan](curriculum.md) |
 
-<a id="section-a-note-about-evidence"></a>
+## How the course treats evidence
 
-## A note about evidence
+Every design value is traced to a paper, a datasheet or a derivation on the page. Where no independent source exists, the value is marked as one to confirm by measurement. Synthetic data are labelled as synthetic. The build is not a medical device and is never tested on people.
 
-The course distinguishes physical laws used with explicit assumptions, engineering approximations, individual research demonstrations, and capabilities awaiting validation. An equation is useful only over its stated domain. A reported detection limit belongs to the particular procedure that produced it. An observed association between a breath pattern and a health condition does not by itself establish a diagnosis.
+Every stage, module and lab carries a green **With the ODK** note that says what to do with a kit at that point.
 
-> **Pause and predict** A robot moves on, but its chemical reading is still responding to the previous location. Would you change its speed, its sampling policy, or its signal model first? The course helps you distinguish transport delay, surface response, and software averaging before making that decision.
-{: .learning-break}
+Sources checked: 4 December 2026.
 
-Computational labs use clearly identified synthetic data unless a public dataset is explicitly introduced. They are designed for learning and model criticism. They do not constitute device validation, clinical practice, or instructions for human sampling.
-
-**Research checked: 22 November 2026.** Begin with the [prerequisite diagnostic](getting-started.md), or go directly to [Module 01: molecules and measurement](modules/01-molecules-and-measurement.md).
-
-<!-- course-footer:start -->
 ---
 
-[Back to top](#page-top) · [Site map](navigation.md) · [Course home](index.md)
-<!-- course-footer:end -->
+[Back to top](#page-top) · [Site map](navigation.md)

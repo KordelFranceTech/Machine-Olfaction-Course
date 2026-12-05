@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="417.6pt" viewBox="0 0 756 417.6" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Why the flow cell is a straight channel</title>
+<desc id="figure-description">Two side views, not to scale. Top: the flow cell of the reference build. Gas enters at one end of a straight channel 1 millimetre high between the flow lid and the cartridge, passes over the film in its well and leaves at the opposite end. Mean speed 0.21 metres per second, Reynolds number 24, transit 0.10 seconds, and diffusion across the 1 millimetre of gas takes about 0.1 seconds. Bottom: a channel with a blind pocket 10 millimetres deep, which the flow does not sweep. It exchanges with the stream by diffusion only, in about 10 seconds or a hundred transit times, and appears in the signal as a slow tail.</desc>
+ <title>Why the flow cell is a straight channel</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Why the flow cell is a straight channel</dc:title>
+    <dc:description>Two side views, not to scale. Top: the flow cell of the reference build. Gas enters at one end of a straight channel 1 millimetre high between the flow lid and the cartridge, passes over the film in its well and leaves at the opposite end. Mean speed 0.21 metres per second, Reynolds number 24, transit 0.10 seconds, and diffusion across the 1 millimetre of gas takes about 0.1 seconds. Bottom: a channel with a blind pocket 10 millimetres deep, which the flow does not sweep. It exchanges with the stream by diffusion only, in about 10 seconds or a hundred transit times, and appears in the signal as a slow tail.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 417.6 
+L 756 417.6 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 74.428766 88.75014 
+L 474.42851 88.75014 
+L 474.42851 54.45018 
+L 74.428766 54.45018 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 74.428766 129.910092 
+L 474.42851 129.910092 
+L 474.42851 88.75014 
+L 74.428766 88.75014 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #56d9c9; opacity: 0.13"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 74.428766 171.070044 
+L 474.42851 171.070044 
+L 474.42851 129.910092 
+L 74.428766 129.910092 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 188.714407 135.398086 
+L 360.142869 135.398086 
+L 360.142869 129.910092 
+L 188.714407 129.910092 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 19.283755 109.330116 
+Q 44.07112 109.330116 66.846024 109.330116 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 60.846024 106.330116 
+L 66.846024 109.330116 
+L 60.846024 112.330116 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 479.9984 109.330116 
+Q 506.569269 109.330116 531.127677 109.330116 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 525.127677 106.330116 
+L 531.127677 109.330116 
+L 525.127677 112.330116 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 108.568051 125.108098 
+Q 123.498767 125.108098 137.199645 125.108098 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 131.199645 122.108098 
+L 137.199645 125.108098 
+L 131.199645 128.108098 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 108.568905 117.219107 
+Q 141.60717 117.219107 173.415599 117.219107 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 167.415599 114.219107 
+L 173.415599 117.219107 
+L 167.415599 120.219107 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 108.569521 109.330116 
+Q 147.641621 109.330116 185.483882 109.330116 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 179.483882 106.330116 
+L 185.483882 109.330116 
+L 179.483882 112.330116 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 108.568905 101.441125 
+Q 141.60717 101.441125 173.415599 101.441125 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 167.415599 98.441125 
+L 173.415599 101.441125 
+L 167.415599 104.441125 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 108.568051 93.552134 
+Q 123.498767 93.552134 137.199645 93.552134 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 131.199645 90.552134 
+L 137.199645 93.552134 
+L 131.199645 96.552134 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 402.999984 97.115087 
+Q 402.999984 110.016304 402.999984 122.917521 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 399.999984 103.115087 
+L 402.999984 97.115087 
+L 405.999984 103.115087 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 405.999984 116.917521 
+L 402.999984 122.917521 
+L 399.999984 116.917521 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 74.428766 301.409892 
+L 474.42851 301.409892 
+L 474.42851 267.109932 
+L 74.428766 267.109932 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #56d9c9; opacity: 0.13"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 245.857227 383.729796 
+L 303.000048 383.729796 
+L 303.000048 301.409892 
+L 245.857227 301.409892 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #ff8f8f; opacity: 0.16"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 19.283755 284.259912 
+Q 44.07112 284.259912 66.846024 284.259912 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 60.846024 281.259912 
+L 66.846024 284.259912 
+L 60.846024 287.259912 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 479.9984 284.259912 
+Q 506.569269 284.259912 531.127677 284.259912 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 525.127677 281.259912 
+L 531.127677 284.259912 
+L 525.127677 287.259912 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 108.571974 284.259912 
+Q 274.429505 284.259912 439.057199 284.259912 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 433.057199 281.259912 
+L 439.057199 284.259912 
+L 433.057199 287.259912 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 274.428638 315.266098 
+Q 274.428638 342.569454 274.428638 369.872809 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #ff8f8f; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 271.428638 321.266098 
+L 274.428638 315.266098 
+L 277.428638 321.266098 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #ff8f8f; stroke: #ff8f8f; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 277.428638 363.872809 
+L 274.428638 369.872809 
+L 271.428638 363.872809 
+z
+" clip-path="url(#p1b6a8cd114)" style="fill: #ff8f8f; stroke: #ff8f8f; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 24.428798 205.370004 
+L 731.571202 205.370004 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #33454e; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 74.428766 267.109932 
+L 474.42851 267.109932 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #56d9c9; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 74.428766 301.409892 
+L 245.857227 301.409892 
+L 245.857227 383.729796 
+L 303.000048 383.729796 
+L 303.000048 301.409892 
+L 474.42851 301.409892 
+" clip-path="url(#p1b6a8cd114)" style="fill: none; stroke: #56d9c9; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 700 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="24.428798" y="23.686626" transform="rotate(-0 24.428798 23.686626)">The build: one straight channel, every part of it swept</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="274.428638" y="74.497504" transform="rotate(-0 274.428638 74.497504)">flow lid</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="274.428638" y="155.445409" transform="rotate(-0 274.428638 155.445409)">cartridge with the film in its well</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="90.808138" transform="rotate(-0 17.285945 90.808138)">in</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="535.142757" y="90.808138" transform="rotate(-0 535.142757 90.808138)">out</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #c1a5ff; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="411.571407" y="112.089491" transform="rotate(-0 411.571407 112.089491)">1 mm</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="74.497504" transform="rotate(-0 556.571314 74.497504)">mean speed 0.21 m/s</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="99.193475" transform="rotate(-0 556.571314 99.193475)">Reynolds number 24: laminar</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="123.889446" transform="rotate(-0 556.571314 123.889446)">transit 0.10 s</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="148.585417" transform="rotate(-0 556.571314 148.585417)">across 1 mm by diffusion: 0.1 s</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 700 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="24.428798" y="232.967163" transform="rotate(-0 24.428798 232.967163)">What the build avoids: a blind pocket beside the stream</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ff8f8f; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(313.714327 341.646334)">10 mm deep,</text>
+    <text style="fill: #ff8f8f; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(313.714327 353.404037)">not swept</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="276.867268" transform="rotate(-0 556.571314 276.867268)">exchanges by diffusion only</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="301.563239" transform="rotate(-0 556.571314 301.563239)">ℓ²/D = 10 s: 100 transits</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="326.25921" transform="rotate(-0 556.571314 326.25921)">shows up as a slow tail</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1b6a8cd114">
+   <rect x="3.00024" y="3.00024" width="749.99952" height="411.59952"/>
+  </clipPath>
+ </defs>
+</svg>

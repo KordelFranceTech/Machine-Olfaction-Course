@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="360pt" viewBox="0 0 756 360" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Three descriptions of one vapour and the maps between them</title>
+<desc id="figure-description">Diagram with three boxes. Molecules, described by structure, mixture and concentration, map to a human percept, measured by descriptor ratings and similarity judgements, through about 400 receptor types that differ between people; structure-to-percept models learn this map. Molecules map to an array response of four numbers through partition, diffusion and reaction. A two-headed arrow between array response and human percept marks the comparison made in this module: the geometry of the two spaces, not their values.</desc>
+ <title>Three descriptions of one vapour and the maps between them</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Three descriptions of one vapour and the maps between them</dc:title>
+    <dc:description>Diagram with three boxes. Molecules, described by structure, mixture and concentration, map to a human percept, measured by descriptor ratings and similarity judgements, through about 400 receptor types that differ between people; structure-to-percept models learn this map. Molecules map to an array response of four numbers through partition, diffusion and reaction. A two-headed arrow between array response and human percept marks the comparison made in this module: the geometry of the two spaces, not their values.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 756 360 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.500222 161.153049 
+L 237.00009 161.153049 
+Q 244.500085 161.153049 244.500085 154.581012 
+L 244.500085 79.659787 
+Q 244.500085 73.08775 237.00009 73.08775 
+L 31.500222 73.08775 
+Q 24.000227 73.08775 24.000227 79.659787 
+L 24.000227 154.581012 
+Q 24.000227 161.153049 31.500222 161.153049 
+z
+" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 518.99991 161.153049 
+L 724.499778 161.153049 
+Q 731.999773 161.153049 731.999773 154.581012 
+L 731.999773 79.659787 
+Q 731.999773 73.08775 724.499778 73.08775 
+L 518.99991 73.08775 
+Q 511.499915 73.08775 511.499915 79.659787 
+L 511.499915 154.581012 
+Q 511.499915 161.153049 518.99991 161.153049 
+z
+" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 275.250066 325.453981 
+L 480.749934 325.453981 
+Q 488.249929 325.453981 488.249929 318.881944 
+L 488.249929 243.960719 
+Q 488.249929 237.388682 480.749934 237.388682 
+L 275.250066 237.388682 
+Q 267.750071 237.388682 267.750071 243.960719 
+L 267.750071 318.881944 
+Q 267.750071 325.453981 275.250066 325.453981 
+z
+" clip-path="url(#p3f9e91461e)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 248.748793 117.120399 
+Q 377.999659 117.120399 505.238064 117.120399 
+" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 499.238064 114.120399 
+L 505.238064 117.120399 
+L 499.238064 120.120399 
+z
+" clip-path="url(#p3f9e91461e)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 136.07337 163.942054 
+Q 214.873248 199.270033 291.836771 233.774728 
+" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 287.589096 228.58269 
+L 291.836771 233.774728 
+L 285.134536 234.057645 
+z
+" clip-path="url(#p3f9e91461e)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 464.159517 233.776393 
+Q 541.12304 199.271697 618.086562 164.767002 
+" clip-path="url(#p3f9e91461e)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 470.861753 234.059309 
+L 464.159517 233.776393 
+L 468.407192 228.584354 
+z
+" clip-path="url(#p3f9e91461e)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 611.384327 164.484086 
+L 618.086562 164.767002 
+L 613.838888 169.959041 
+z
+" clip-path="url(#p3f9e91461e)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(105.698711 107.416196)">Molecules</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(80.405898 120.293681)">structure, mixture,</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(94.426914 133.171165)">concentration</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(577.158594 107.416196)">Human percept</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(568.97293 120.293681)">descriptor ratings,</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(559.278789 133.171165)">similarity judgements</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(334.571328 271.717128)">Array response</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(339.185703 284.594613)">four numbers</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(340.199141 297.472097)">per exposure</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="94.118269" transform="rotate(-0 378 94.118269)">structure-to-percept models</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(309.444023 149.415297)">about 400 receptor types;</text>
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(345.153867 161.173)">panels differ</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(54.415371 206.147413)">partition, diffusion,</text>
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(37.573535 217.905117)">reaction (Modules 03–06)</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(599.123648 206.005437)">this module: compare</text>
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(600.45482 218.323031)">geometry, not values</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="14.397896" transform="rotate(-0 378 14.397896)">Three descriptions of one vapour</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3f9e91461e">
+   <rect x="3.00024" y="28.397896" width="749.99952" height="328.601864"/>
+  </clipPath>
+ </defs>
+</svg>

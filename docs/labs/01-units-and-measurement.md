@@ -1,137 +1,88 @@
 ---
-layout: default
-title: 'Lab 01: units and the measurement chain'
+layout: course
+title: "Units and measurement"
+section: labs
+kicker: "Lab 01 · goes with stage B0"
+meta: "About 2 hours · needs Modules 01 to 03"
+math: true
 ---
 
-<a id="page-top"></a>
+**Question.** Air is 21 % oxygen. How many oxygen molecules reach the film each second, what current should they give, and which input decides how far that prediction can be trusted?
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [**Labs**](index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Labs](index.md) / Lab 01: units and the measurement chain
-
-**Lab 01 of 8**
-
-<!-- course-navigation:end -->
-
-# Lab 01: units and the measurement chain
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Question](#section-question)
-- [Model](#section-model)
-- [Reproducible calculation](#section-reproducible-calculation)
-- [Tasks](#section-tasks)
-- [Worked interpretation](#section-worked-interpretation)
-- [Failure analysis](#section-failure-analysis)
-- [Design decision carried forward](#section-design-decision-carried-forward)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Time:** 2 hours. **Preparation:** Modules 01–02. **Tools:** calculator or standard-library Python.
+## What you need
 
-<a id="section-question"></a>
+- The notebook [`lab01-units-and-measurement.ipynb`](../assets/notebooks/lab01-units-and-measurement.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab01_units_and_measurement.py`.
+- [`b0-inputs.csv`](../assets/data/build/b0-inputs.csv): the design values of [stage B0](../build/b0-model-and-parts.md), each with a range. The ranges are judgements, not measurements.
+- Three relations from [Module 01](../modules/01-molecules-and-measurement.md) and [Module 03](../modules/03-transport-and-partitioning.md):
 
-## Question
+$$ c_g = \frac{xP}{RT}, \qquad K = \frac{c_\mathrm{film}}{c_g}, \qquad i_\mathrm{ss} = \frac{nFADKc_g}{L} $$
 
-A sensor produces an electrical response to material delivered through a gas stream. Can you connect a gas-phase mole fraction to a count of molecules, and then to an upper-bound electrochemical charge, without confusing concentration with flow or electrical signal with material captured?
-
-The invented scenario uses a generic species at 2 ppm by mole, 100 kPa, and 298.15 K. Gas flows at 100 mL/min under these same conditions for 30 s. Assume an ideal gas. First calculate the amount delivered to the sampling system, not the amount captured by an electrode.
-
-<a id="section-model"></a>
-
-## Model
-
-[![A 50 mL gas delivery contains 4.034 nanomoles of target in the lab model; hypothetical mean currents decrease from about 12.974 to 0.130 microamperes as conversion falls from 100 to 1 percent.](../assets/figures/unique/u022-labs-01-units-and-measurement.svg)](../assets/figures/unique/u022-labs-01-units-and-measurement.svg)
-
-*Original Lab 01 calculation using 2 ppm, 100 kPa, 298.15 K, and 100 mL/min for 30 s. The current bars assume the stated capture fraction and one electron per captured target; they are supply-based teaching bounds, not measured sensitivity. Open the image for a larger view.*
-
-**Read the visual:** Which arrow changes if the pressure changes while amount fraction stays fixed?
-
-```text
-n_total = P*Q*t/(R*T)
-n_target = x*n_total
-N_target = n_target*N_A
-charge_if_all_target_reacts = n_e*F*n_target
-```
-
-`Q` must be in cubic metres per second. The electron stoichiometry `n_e=1` is a hypothetical teaching assumption. Complete capture and complete electron transfer are upper-bound assumptions; they are not a sensing model for an arbitrary vapor.
-
-<a id="section-reproducible-calculation"></a>
-
-## Reproducible calculation
-
-```python
-R = 8.314462618
-F = 96485.33212
-NA = 6.02214076e23
-P = 100000.0
-T = 298.15
-x = 2.0e-6
-flow_ml_min = 100.0
-duration_s = 30.0
-Q = flow_ml_min * 1e-6 / 60.0
-c = x * P / (R * T)
-n = c * Q * duration_s
-charge = F * n
-print(f"gas concentration: {c:.6e} mol/m^3")
-print(f"target delivered: {n:.6e} mol")
-print(f"molecules delivered: {n*NA:.6e}")
-print(f"one-electron upper-bound charge: {charge:.6e} C")
-print(f"upper-bound mean current: {charge/duration_s:.6e} A")
-for capture_fraction in [1.0, 0.1, 0.01]:
-    print(f"capture {capture_fraction:.2f}: "
-          f"{capture_fraction*charge/duration_s:.6e} A")
-assert 4e-9 < n < 4.1e-9
-assert 1.2e-5 < charge/duration_s < 1.4e-5
-```
-
-Expected scale: roughly 4 nanomoles delivered, 2.4 quadrillion molecules, and 13 microamperes of mean current under the deliberately extreme complete-conversion assumption. A real measured current may be much smaller, larger because of background reactions, or unrelated to this direct-conversion model. Never treat the upper bound as a sensitivity specification.
-
-[![A roasted coffee bean and coarse grounds rest on a dark spoon, with soft steam in the background.](../assets/editorial/unique/u002-labs-01-units-and-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u002-labs-01-units-and-measurement.png)
-
-*Conceptual artwork · A recognizable source does not tell us how many molecules reach the inlet. Use the mass balance before interpreting the electrical output.*
-
-<a id="section-tasks"></a>
+The notebook runs as it stands. Lines marked `# TASK` are the ones you change.
 
 ## Tasks
 
-1. Reproduce the amount by first calculating the 50 mL gas volume delivered and then applying the ideal-gas law.
-2. Repeat at 20 ppb with every other input unchanged. Explain why the target amount changes linearly.
-3. Suppose measured integrated charge is 1 microcoulomb. Compute an apparent capture-and-conversion fraction. State why an unmeasured background current prevents interpreting that fraction as collection efficiency.
-4. If gas concentration is supplied on a dry basis and the sample contains 5% water by mole, derive the wet-basis target mole fraction under ideal mixing. Keep total wet pressure fixed.
-5. Identify which physical observations would be needed to distinguish poor collection from slow reaction or an electronics gain error.
+1. **Convert.** Take oxygen at 21 %, carbon dioxide at 5 %, water at 50 % relative humidity, and ethanol, acetone and isopropanol at 100 ppm, all at 25 °C and 101.325 kPa. Give each as a partial pressure, in mol/m³, in mg/m³ and in molecules per cm³. Then find what an oxygen sensor calibrated at sea level reads in air at 84 kPa. *Hand in* the table and the reading.
+2. **Wet and dry.** Dry air is humidified at constant pressure, first to 75 % relative humidity at 25 °C, then to 90 % at 34 °C. *Hand in* the oxygen fraction in each case.
+3. **Count arrivals.** For oxygen in air over the film, compute four rates in mol/s: molecules striking the 37 mm² surface, $$c_g\bar v/4$$ with mean speed $$\bar v = \sqrt{8RT/\pi M}$$; the most that can diffuse across 1 mm of still gas; the amount delivered at 100 mL/min; and the amount the electrode consumes, $$i_\mathrm{ss}/nF$$. *Hand in* the four rates on one logarithmic chart, and the flow at which the electrode would consume 1 % of what is delivered.
+4. **Predict.** From `b0-inputs.csv` compute the film thickness, $$K$$, the oxygen concentration at the top of the film, the plateau current, the slope in µA per percent of oxygen, and $$L^2/D$$. Then enter the thickness in micrometres instead of metres and see what comes out. *Hand in* the six numbers and one assertion that would catch the slip.
+5. **Rank the inputs.** The model is a product of powers. Turn each 95 % range into a standard deviation of the logarithm, add the variances, and check the result by Monte Carlo. *Hand in* each input's share of the variance, the 90 % interval of the prediction, and a decision: is it worth more to measure the solubility to 20 % or the film volume to 2 %?
 
-<a id="section-worked-interpretation"></a>
+## What good work shows
 
-## Worked interpretation
+<details markdown="1">
+<summary>Show</summary>
 
-At 20 ppb, mole fraction is one hundredth of the starting value, so amount and the hypothetical charge are one hundredth as large. For the original case, 1 microcoulomb divided by about 389 microcoulombs gives an apparent fraction near 0.00257, or 0.257%. This fraction combines every unmodeled process between inlet and charge integration.
+**Task 1.** A fraction fixes the partial pressure only once the total pressure is given, and the concentration only once the temperature is given too.
 
-The dry-to-wet conversion is `x_wet = x_dry*(1-y_water)` when the dry mixture's relative composition is preserved. Thus 2 ppm dry becomes 1.9 ppm wet for 5% water. Removing moisture can change both concentration basis and analyte recovery; those effects need separate treatment.
+| Gas | Partial pressure | mol/m³ | mg/m³ |
+| --- | --- | --- | --- |
+| Oxygen, 21 % | 21.3 kPa | 8.58 | 2.75 × 10⁵ |
+| Carbon dioxide, 5 % | 5.07 kPa | 2.04 | 9.0 × 10⁴ |
+| Water, 50 % relative humidity (1.6 %) | 1.58 kPa | 0.64 | 1.15 × 10⁴ |
+| Ethanol, 100 ppm | 10.1 Pa | 4.09 × 10⁻³ | 188 |
+| Acetone, 100 ppm | 10.1 Pa | 4.09 × 10⁻³ | 237 |
+| Isopropanol, 100 ppm | 10.1 Pa | 4.09 × 10⁻³ | 246 |
 
-> **Pause and predict** Double the flow while keeping concentration and exposure duration fixed. The delivered amount doubles in this model, but the measured current need not double unless the capture, reaction, and background assumptions also hold.
-{: .learning-break}
+Oxygen in air is 5.2 × 10¹⁸ molecules per cm³; ethanol at 100 ppm is 2.5 × 10¹⁵. At 84 kPa the sea-level calibration reads 17.4 %, although the air is still 21 % oxygen.
 
-<a id="section-failure-analysis"></a>
+**Task 2.** Water takes 2.3 % of the mixture in the first case and 4.7 % in the second, so oxygen falls to 20.5 % and 20.0 %. Dilution costs 2 to 5 % of the oxygen signal. Stage B3 finds a much larger change in humid air, and of the opposite sign: the humidity problem is chemistry, not arithmetic.
 
-## Failure analysis
+**Task 3.**
 
-Changing a flow controller's setting may change the total delivered target amount without changing concentration. A current-time integral may include double-layer charging. An instrument reporting “ppm” is already applying a calibration model; it does not directly count gas molecules. The purpose of the mass balance is to reveal such assumptions before a response is interpreted.
+| Rate | mol/s |
+| --- | --- |
+| Striking the film surface | 3.5 × 10⁻² |
+| Delivered by 100 mL/min | 1.4 × 10⁻⁵ |
+| Able to cross 1 mm of still gas | 2.2 × 10⁻⁶ |
+| Consumed at the electrode | 2.8 × 10⁻¹⁰ |
 
-<a id="section-design-decision-carried-forward"></a>
+Supply exceeds demand by four to eight orders of magnitude. The film sets the current, and the sample leaves almost untouched. The consumed fraction is $$ADK/(LQ) = 2\times10^{-5}$$ at every concentration. It reaches 1 % only below 0.2 mL/min, and only there would the current depend on the pump.
 
-## Design decision carried forward
+**Task 4.** 27 µm; $$K = 0.095$$; 0.82 mol/m³; 27 µA; 1.28 µA per percent; 1.0 s. With the thickness in micrometres the model returns 27 pA, a million times too small, and gives no warning. An assertion that the thickness lies between 1 µm and 1 mm catches it.
 
-Create a unit ledger for your project: concentration basis, temperature, pressure, flow conditions, integration duration, reference potential, and output units. Identify the quantity that is a specification and the quantity that is merely an instrument setting. Add one check preventing a thousand-fold unit error.
+**Task 5.** Solubility carries 72 % of the variance and the diffusion coefficient 25 %. Area, volume, well area and pressure share the remaining 3 %. The 90 % interval is 14 to 53 µA, a factor of two either way, and the Monte Carlo agrees. Measuring the solubility to 20 % narrows the interval to 18 to 40 µA. Measuring the volume to 2 % changes nothing you can see. The prediction deserves two significant figures at most.
 
-<!-- course-footer:start -->
----
+</details>
 
-[Previous: Computational and design laboratories](index.md) · [All labs](index.md) · [Next: Lab 02: transport, recovery, and storage](02-transport-and-storage.md)
+> **In the build**
+>
+> [Stage B0](../build/b0-model-and-parts.md) files this prediction and its interval before anything is bought, and uses it to choose the film volume and the 100 µA range. [Stage B3](../build/b3-choose-the-potential.md) measures the plateau in dry air and closes the factor-of-two test. From then on the measured product $$DK$$ replaces the two inputs that carry 97 % of the variance.
+{: .build-box}
 
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **With the ODK**
+>
+> Print one kit record and redo Task 1 with its measured pressure, temperature and humidity in place of 25 °C and 101.325 kPa. The size of the change is the error you avoid by logging conditions. See the [ODK route](../odk.md).
+{: .odk-box}
+
+## Going further
+
+- **Other partition coefficients.** Take Henry's law constants for ethanol, acetone and isopropanol in water from [Sander (2023)](https://doi.org/10.5194/acp-23-10901-2023), convert each to $$K = H^{cp}RT$$, and compare with 0.095 for oxygen in the film. State the convention of every constant you copy.
+- **Charge is not a count.** In [`b3-oxygen-steps.csv`](../assets/data/build/b3-oxygen-steps.csv) (synthetic), integrate the current over the 21 % step and divide by $$F$$ times the oxygen delivered in that minute at 100 mL/min. Compare with the fraction from Task 3, then repeat without subtracting the baseline.

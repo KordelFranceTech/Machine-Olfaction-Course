@@ -1,0 +1,110 @@
+---
+layout: default
+---
+{%- comment -%}
+  Course page layout. Navigation, breadcrumb, title, contents list and
+  previous/next links are generated from front matter:
+
+    section:     modules | build | labs | projects | library   (optional)
+    kicker:      short line above the title, e.g. "Module 05 · Part 2"
+    meta:        short line under the title, e.g. effort and prerequisites
+    Previous/next links and the jump strip come from _data/order.yml, so the
+    reading order lives in one place. prev_url/prev_title and next_url/next_title
+    in front matter are used only for a page that no track lists.
+{%- endcomment -%}
+{%- assign sections = "modules|Modules|/modules/,build|Build track|/build-ladder.html,labs|Labs|/labs/,projects|Projects|/projects/,library|Library|/references/" | split: "," -%}
+
+{%- comment -%} Find this page's track and its neighbours among pages that exist. {%- endcomment -%}
+{%- assign live_urls = site.pages | map: "url" -%}
+{%- assign track = nil -%}
+{%- assign candidate = site.data.order[page.section] -%}
+{%- if candidate -%}
+  {%- assign candidate_urls = candidate | map: "url" -%}
+  {%- if candidate_urls contains page.url -%}{%- assign track = candidate -%}{%- endif -%}
+{%- endif -%}
+{%- unless track -%}
+  {%- for pair in site.data.order -%}
+    {%- assign candidate_urls = pair[1] | map: "url" -%}
+    {%- if candidate_urls contains page.url -%}{%- assign track = pair[1] -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endunless -%}
+{%- assign prev_item = nil -%}
+{%- assign next_item = nil -%}
+{%- if track -%}
+  {%- assign seen_self = false -%}
+  {%- for item in track -%}
+    {%- unless live_urls contains item.url -%}{%- continue -%}{%- endunless -%}
+    {%- if item.url == page.url -%}
+      {%- assign seen_self = true -%}
+    {%- elsif seen_self -%}
+      {%- assign next_item = item -%}{%- break -%}
+    {%- else -%}
+      {%- assign prev_item = item -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- else -%}
+  {%- if page.prev_url -%}{%- assign prev_url = page.prev_url -%}{%- assign prev_title = page.prev_title -%}{%- endif -%}
+  {%- if page.next_url -%}{%- assign next_url = page.next_url -%}{%- assign next_title = page.next_title -%}{%- endif -%}
+{%- endif -%}
+{%- if prev_item -%}{%- assign prev_url = prev_item.url -%}{%- assign prev_title = prev_item.title -%}{%- endif -%}
+{%- if next_item -%}{%- assign next_url = next_item.url -%}{%- assign next_title = next_item.title -%}{%- endif -%}
+
+<a id="page-top"></a>
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Course home</a>
+  {%- for entry in sections -%}
+    {%- assign parts = entry | split: "|" -%}
+    {%- if parts[0] == page.section -%}
+      {%- unless page.url == parts[2] or page.section_root -%}
+  <span aria-hidden="true">/</span> <a href="{{ parts[2] | relative_url }}">{{ parts[1] }}</a>
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endfor %}
+  <span aria-hidden="true">/</span> <span aria-current="page">{{ page.short_title | default: page.title }}</span>
+</nav>
+
+{%- if track and page.section %}
+{%- assign strip_count = 0 -%}
+{%- for item in track -%}{%- if item.short and live_urls contains item.url -%}{%- assign strip_count = strip_count | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if strip_count > 2 %}
+<nav class="track-strip" aria-label="Jump to another page in this track">
+  {%- for item in track -%}
+    {%- unless item.short -%}{%- continue -%}{%- endunless -%}
+    {%- if item.url == page.url %}
+  <span class="track-here" aria-current="page" title="{{ item.title | escape }}">{{ item.short }}</span>
+    {%- elsif live_urls contains item.url %}
+  <a href="{{ item.url | relative_url }}" title="{{ item.title | escape }}">{{ item.short }}</a>
+    {%- else %}
+  <span class="track-missing" title="{{ item.title | escape }} (not yet published)">{{ item.short }}</span>
+    {%- endif -%}
+  {%- endfor %}
+</nav>
+{%- endif -%}
+{%- endif %}
+
+<header class="page-head">
+  {%- if page.kicker %}
+  <p class="kicker">{{ page.kicker }}</p>
+  {%- endif %}
+  <h1>{{ page.title }}</h1>
+  {%- if page.meta %}
+  <p class="page-meta">{{ page.meta }}</p>
+  {%- endif %}
+</header>
+
+{{ content }}
+
+{%- if prev_url or next_url %}
+<nav class="pager" aria-label="Previous and next pages">
+  {%- if prev_url %}
+  <a class="pager-prev" href="{{ prev_url | relative_url }}"><span>Previous</span>{{ prev_title }}</a>
+  {%- else %}
+  <span></span>
+  {%- endif %}
+  {%- if next_url %}
+  <a class="pager-next" href="{{ next_url | relative_url }}"><span>Next</span>{{ next_title }}</a>
+  {%- endif %}
+</nav>
+{%- endif %}
+
+<p class="page-foot"><a href="#page-top">Back to top</a> · <a href="{{ '/search.html' | relative_url }}">Search</a> · <a href="{{ '/navigation.html' | relative_url }}">Site map</a> · <a href="{{ '/' | relative_url }}">Course home</a> · Text and figures <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>

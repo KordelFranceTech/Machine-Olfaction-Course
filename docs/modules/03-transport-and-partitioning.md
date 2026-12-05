@@ -1,304 +1,172 @@
 ---
-layout: default
-title: 'Transport, partitioning, and response time'
+layout: course
+title: "Transport and partitioning"
+section: modules
+kicker: "Module 03 · Part 1: foundations"
+meta: "Entry-level graduate · about 4 hours · needs Modules 01 and 02"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** follow a molecule from the gas stream to the electrode, estimate how long each step takes, turn a Henry's law constant into a partition coefficient, and derive the steady current of a thin film.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / Transport, partitioning, and response time
-
-**Module 03 of 18**
-
-<!-- course-navigation:end -->
-
-# 03. Transport, partitioning, and response time
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [Follow one molecule through the system](#section-follow-one-molecule-through-the-system)
-- [Conservation comes before fitting](#section-conservation-comes-before-fitting)
-- [Diffusion: motion down a concentration gradient](#section-diffusion-motion-down-a-concentration-gradient)
-- [Convection and electromigration](#section-convection-and-electromigration)
-- [Partitioning across a gas/liquid interface](#section-partitioning-across-a-gas-liquid-interface)
-- [Ideal diffusion-limited current after a potential step](#section-ideal-diffusion-limited-current-after-a-potential-step)
-- [Resistances to mass transfer](#section-resistances-to-mass-transfer)
-- [Adsorption and memory](#section-adsorption-and-memory)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [Problems and worked answers](#section-problems-and-worked-answers)
-- [Further study](#section-further-study)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Level:** undergraduate engineering. **Suggested effort:** 6–8 hours. **Prerequisites:** Modules 01–02; derivatives and simple differential equations.
+## The path of one molecule
 
-<a id="section-learning-outcomes"></a>
+A molecule in the sample is carried by the flow, wanders across a layer of still gas, dissolves in the film, wanders again, and only then meets the gold.
 
-## Learning outcomes
+[![The layers between gas stream and electrode, the time to cross each, and the oxygen concentration through them.](../assets/figures/m03-transport-path.svg)](../assets/figures/m03-transport-path.svg)
 
-You will construct a material balance; distinguish diffusion, convection, and electromigration; translate between gas and liquid concentrations without mixing Henry-law conventions; estimate response times; derive an ideal diffusion-current response; and recognize when sampling hardware dominates the apparent sensor dynamics.
+Two mechanisms do the carrying. **Convection** moves molecules with the gas at its velocity $$u$$. **Diffusion** is the net drift of randomly moving molecules from where there are more to where there are fewer, at a rate set by the diffusion coefficient $$D$$ (Fick's first law):
 
-<a id="section-follow-one-molecule-through-the-system"></a>
+$$ J = -D\,\frac{\partial c}{\partial x} $$
 
-## Follow one molecule through the system
+$$J$$ is the flux in mol/(m²·s). A third mechanism, migration in an electric field, acts on ions only; the vapours here are neutral.
 
-A molecule released into air has no obligation to arrive promptly at a sensor. It travels with the gas, undergoes random thermal motion, encounters walls, and may enter a liquid film. Within the film it can diffuse, adsorb, react, or return to the gas. The electrical output therefore reflects a history of delivery and interaction.
+| Step | Mechanism | Time scale | Oxygen in the reference build |
+| --- | --- | --- | --- |
+| Flow channel | Convection | $$V/Q$$ | 0.1 s, for the 0.16 mL channel at 100 mL/min |
+| Still gas above the film | Diffusion in gas | $$\delta^2/D_g$$ | 0.05 s, for 1 mm |
+| Film surface | Partition | Taken as instant | $$K = 0.095$$ |
+| Film | Diffusion in liquid | $$L^2/D$$ | 1.0 s, for 27 µm |
+| Gold | Reaction | Set by the potential ([Module 02](02-thermodynamics-and-redox.md)) | Instant on the plateau |
 
-A useful conceptual pathway is:
+Diffusion coefficients in air are a few times 10⁻⁵ m²/s ([Massman 1998](https://doi.org/10.1016/S1352-2310%2897%2900391-9)); the table uses 2 × 10⁻⁵. In the ionic liquid, oxygen has $$D = 7.3\times10^{-10}$$ m²/s ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834)). The liquid is slower by more than four orders of magnitude, so the film is the slow diffusion step although it is almost forty times thinner than the gas layer.
 
-```text
-Bulk gas
-  → inlet and connecting volume
-  → gas boundary layer
-  → gas/liquid interface
-  → liquid film
-  → electrode interface
-  → electrical record
-```
+The plumbing upstream can be slower than any of these. A well-mixed volume $$V$$ flushed at flow rate $$Q$$ obeys $$V\,dc/dt = Q(c_\mathrm{in} - c)$$, so after a step it reaches 90 % of the new level in $$2.3\,V/Q$$: 6.9 s for the 5 mL dryer of stage B5. A one-second film cannot be seen to respond faster than the volumes ahead of it fill ([Module 07](07-sampling-and-fluidics.md)).
 
-Each arrow can impose delay or loss. The pathway also works in reverse during recovery. A material that strongly accumulates a compound can improve the amount present near the electrode but can retain it long after the external concentration falls. Sensitivity and recovery time can therefore compete.
+## Diffusion and its clock
 
-[![Conceptual tracked robot in a coastal stone passage as artistic teal and amber ribbons bend around wet rock toward the sea.](../assets/editorial/unique/u043-modules-03-transport-and-partitioning.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u043-modules-03-transport-and-partitioning.png)
+Conservation of molecules turns Fick's first law into the diffusion equation:
 
-*Conceptual robotics artwork · For a moving robot, the sample reaching the instrument has a transport history. The illuminated wisps are artistic cues, not measured gas trajectories or a demonstrated search capability.*
+$$ \frac{\partial c}{\partial t} = D\,\frac{\partial^2 c}{\partial x^2} $$
 
-<a id="section-conservation-comes-before-fitting"></a>
+Its solutions share one scaling. A disturbance crosses a distance $$L$$ in a time of order
 
-## Conservation comes before fitting
+$$ t \sim \frac{L^2}{D} $$
 
-For a defined control volume, write accumulation as inflow minus outflow plus generation. For a well-mixed chamber of fixed volume `V`, equal inlet/outlet volumetric flow `Q`, and no wall loss or reaction:
+Halve the film and it responds four times faster. The numerical factor in front depends on what happens at the two faces of the film, and so on the readout.
 
-```text
-V dc/dt = Q(c_in - c)
-tau_chamber = V/Q
-```
+| Readout | Condition at the gold | Time to 90 % after a step in the gas |
+| --- | --- | --- |
+| Amperometry on the plateau | Every molecule consumed: $$c = 0$$ | $$0.30\,L^2/D$$ |
+| Impedance | Nothing consumed: no flux | $$1.03\,L^2/D$$ |
 
-`c` is amount concentration, `V` is in m³, and `Q` is actual volumetric flow in m³/s at chamber conditions. A standard-volume flow reported by a mass-flow controller must be converted if its reference temperature and pressure differ.
+[![Left: concentration profiles in a film after a step. Right: the current reaches 90 percent at 0.30 L squared over D, the concentration at an inert base at 1.03.](../assets/figures/m03-film-response.svg)](../assets/figures/m03-film-response.svg)
 
-For a step from zero to constant `c_in`:
+*Computed from the series solution of the diffusion equation in `tools/figures/part1.py`.*
 
-```text
-c(t)/c_in = 1 - exp(-t/tau_chamber)
-t90 = ln(10) tau_chamber ≈ 2.303 tau_chamber
-```
+The current settles more than three times sooner because a consuming electrode needs only the straight-line profile, not a full film. For a 27 µm film that is 0.3 s for oxygen by amperometry, and 2.5 s by impedance for a vapour with $$D = 3\times10^{-10}$$ m²/s.
 
-This is a chamber model, not a universal sensor model. A long tube with nearly plug flow can introduce an approximate transport delay. A real chamber may contain stagnant regions or short-circuit paths. Measure the impulse or step response of the sampling path before attributing its dynamics to a sensing material.
+Before the profile reaches the top of the film, the electrode cannot tell that the film is thin. After a potential step the current then follows the Cottrell equation for an unbounded liquid ([IUPAC](https://goldbook.iupac.org/terms/view/09069/html)):
 
-### Worked example 1: A fast sensor in a slow chamber
+$$ i(t) = nFAc\,\sqrt{\frac{D}{\pi t}} $$
 
-Take `V = 5 mL` and `Q = 100 mL/min`. Then `tau = 0.050 min = 3.0 s`, and `t90 = 6.91 s`. An electrode that responds internally in 0.1 s cannot make the chamber concentration reach its final value faster.
+It decays as $$t^{-1/2}$$ until about $$L^2/\pi D$$, 0.3 s for oxygen in the build's film, and then levels off at the steady value derived below.
 
-If the sensor itself has a 2 s first-order time constant, the two stages form a cascade. Its total step response is not a single exponential with an exact time constant of 5 s. For distinct time constants `tau_1` and `tau_2`, the normalized response is:
+## Partitioning: how much gets in
 
-```text
-y(t) = 1 - [tau_1 exp(-t/tau_1) - tau_2 exp(-t/tau_2)]
-             /(tau_1 - tau_2)
-```
+At equilibrium a gas at partial pressure $$p$$ dissolves in a liquid to a concentration given by Henry's law. In one common convention:
 
-For `tau_1 = 3 s` and `tau_2 = 2 s`, `y(10 s) ≈ 0.9065`. The combined 90% response is near 9.8 s. Cascaded dynamics can conceal a material improvement unless the flow path is characterized independently.
+$$ c_\mathrm{liquid} = H^{cp}\,p, \qquad K = \frac{c_\mathrm{liquid}}{c_\mathrm{gas}} = H^{cp}RT $$
 
-> **Pause and predict** A moving robot records ten times faster while its chamber volume and flow stay fixed. Does the gas arrive sooner? The extra samples describe the same physical turnover more densely, so assigning each reading to the robot’s current location still requires attention to transport history.
-{: .learning-break}
+$$K$$ is the dimensionless **partition coefficient**. Other sources use the inverse constant, mole fractions or molality. Never copy a "Henry constant" without its defining equation and units; [Sander's conversion tables](https://henrys-law.org/henry/convert.html?Htype=HscpSI&Hval=1) list the conventions.
 
-<a id="section-diffusion-motion-down-a-concentration-gradient"></a>
+**Worked example.** [EMIM][NTf₂] holds 3.9 mol/m³ of oxygen under one atmosphere of oxygen ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834), as tabulated by [Tanner et al. 2014](https://doi.org/10.1016/j.jelechem.2014.05.022)). Then $$H^{cp} = 3.9/101\,325 = 3.85\times10^{-5}$$ mol/(m³·Pa) and
 
-## Diffusion: motion down a concentration gradient
+$$ K = 3.85\times10^{-5} \times 8.314 \times 298.15 = 0.095 $$
 
-Fick's first law in one dimension is:
+The film holds a tenth of the concentration in the gas above it. In air, $$c_\mathrm{film} = 0.095 \times 8.58 = 0.82$$ mol/m³.
 
-```text
-J = -D dc/dx
-```
+[![Left: partition coefficients from 0.03 for oxygen in water to 4,700 for ethanol in water. Right: time to fill a film against partition coefficient.](../assets/figures/m03-partition.svg)](../assets/figures/m03-partition.svg)
 
-`J` is molar flux in mol/(m² s), `D` is diffusion coefficient in m²/s, and `dc/dx` is in mol/m⁴. The negative sign means that the net flux points down the concentration gradient. Random molecular motion occurs in both directions; the gradient creates an imbalance.
+*Water values from [Sander (2023)](https://doi.org/10.5194/acp-23-10901-2023). The right panel assumes a 27 µm film, 1 mm of still gas, $$D = 3\times10^{-10}$$ and $$D_g = 10^{-5}$$ m²/s.*
 
-Combining this constitutive relation with conservation and constant `D` yields Fick's second law:
+Partition coefficients span five orders of magnitude, and that has three consequences for the build.
 
-```text
-partial c/partial t = D partial²c/partial x²
-```
+1. **Water steals polar vapours.** Liquid water holds 4,700 times the gas-phase concentration of ethanol. A film of condensate in a tube, or a damp dryer, removes ethanol and isopropanol from the sample long before it removes oxygen.
+2. **$$K$$ in the film must be measured.** No independent source gives it for ethanol, acetone or isopropanol in this film. Treat any value as a design value to confirm.
+3. **Strong partitioning is slow.** A film can fill no faster than the gas layer supplies it. The supply time is $$KL\delta/D_g$$, which overtakes $$L^2/D$$ once $$K$$ exceeds $$D_gL/(D\delta)$$, about 900 under the assumptions above. For $$K = 4{,}700$$ it is 13 s, and it then depends on flow. Emptying takes as long: a film that concentrates a vapour also remembers it.
 
-Boundary conditions are essential. Is the outer edge held at a fixed concentration? Is the electrode a perfect sink? Is the film sealed? Does the surface react at a finite rate? The same differential equation produces very different signals under different boundary conditions.
+## The steady current of a thin film
 
-[![Concentration starts at zero at a perfectly consuming electrode and approaches the initial bulk concentration farther away. At later times, the depleted region extends farther into the solution.](../assets/figures/f03-diffusion-profiles.svg)](../assets/figures/f03-diffusion-profiles.svg)
+Hold the electrode on the plateau, so that $$c = 0$$ at the gold. The top of the film stays at $$Kc_g$$. At steady state the profile between them is a straight line, and Fick's law gives the flux:
 
-**Read the boundary conditions.** Original analytical profiles `c/c₀ = erf[x/(2√(Dt))]` for an initially uniform, semi-infinite solution with a perfect sink at `x = 0`, fixed `D = 10⁻¹⁰ m²/s`, and no convection or migration. The drawn curves are model outputs, not experimental measurements. Select the image for its full-size version.
+$$ J = \frac{DKc_g}{L} $$
 
-**Explain:** why can concentration farther from the surface fall while the concentration exactly at the ideal sink remains zero?
+Each molecule delivers $$n$$ electrons over an electrode of area $$A$$:
 
-The dimensional timescale for diffusion across a length `L` is:
+$$ i_\mathrm{ss} = \frac{nFADKc_g}{L} $$
 
-```text
-tau_D ~ L²/D
-```
+**Worked example.** For oxygen in air on the build's three-electrode chip: $$n = 1$$, $$A = 12.6$$ mm², $$D = 7.3\times10^{-10}$$ m²/s, $$Kc_g = 0.82$$ mol/m³ and $$L = 27$$ µm.
 
-The numerical prefactor depends on geometry and how response time is defined. Use the scaling to compare designs, not as an exact `t90` formula.
+$$ i_\mathrm{ss} = \frac{96\,485 \times 1.26\times10^{-5} \times 7.3\times10^{-10} \times 0.82}{27\times10^{-6}} \approx 27\ \mathrm{µA} $$
 
-### Worked example 2: Film thickness is powerful
+The equation says four things.
 
-Let `D = 1 × 10^-10 m²/s`, an illustrative slow-liquid value. For `L = 10 µm`, the diffusion timescale is `1 s`. For `L = 100 µm`, it is `100 s`. A tenfold increase in thickness causes a hundredfold increase in this timescale.
+- **Linear in $$c_g$$.** The calibration is a straight line through zero: 1.3 µA per percent of oxygen.
+- **Inverse in $$L$$.** A thinner film gives more current, and gives it sooner.
+- **Proportional to $$DK$$.** Only the product, the film's permeability, can be found from a plateau. Both factors change with temperature and water content.
+- **Independent of flow, if the gas keeps up.** For oxygen it does. The film's resistance to transport, $$L/DK = 3.9\times10^{5}$$ s/m, is 8,000 times that of the gas layer, $$\delta/D_g = 50$$ s/m.
 
-If the film also increases capacity tenfold, the design tradeoff becomes visible: more storage does not necessarily provide faster or more useful sensing. Thickness variation across a manufactured surface can produce a distribution of relaxation times even when the chemistry is identical.
+The electrode also leaves the sample almost untouched. It consumes $$i_\mathrm{ss}/nF = 2.8\times10^{-10}$$ mol/s, while 100 mL/min of air delivers $$1.4\times10^{-5}$$ mol/s of oxygen.
 
-[![On logarithmic axes, the diffusion scale L squared over D rises from one second at ten micrometres to one hundred seconds at one hundred micrometres for a constant diffusion coefficient.](../assets/figures/f03-thickness-timescale.svg)](../assets/figures/f03-thickness-timescale.svg)
+> **In the build**
+>
+> [Stage B0](../build/b0-model-and-parts.md) turns $$i_\mathrm{ss}$$ and $$L^2/D$$ into code and predicts 27 µA before anything is bought. [Stage B2](../build/b2-electrode-and-film.md) checks that the response time grows as thickness squared. [Stage B3](../build/b3-choose-the-potential.md) measures the oxygen plateau. [Stage B5](../build/b5-sampling-path.md) measures how much of each polar vapour the filter and dryer take.
+{: .build-box}
 
-**Read the scaling.** Original plot of `L²/D` using the worked example’s fixed diffusion coefficient. Both axes are logarithmic. The curve is a dimensional timescale, not an exact 90% response-time prediction. Select the image for its full-size version.
+> **With the ODK**
+>
+> Time a step. Hold a vial of ethanol under a kit, then take it away, and read $$t_{90}$$ for the rise and for the fall. Compare with the 2.5 s derived here for a 27 µm film. The slower of the sensor and the air path to it sets what you can resolve. See the [ODK route](../odk.md).
+{: .odk-box}
 
-**Predict:** if thickness doubles while the diffusion coefficient halves, by what factor does this timescale increase?
+> **Variants**
+>
+> - **Microelectrodes.** At a microdisc, diffusion converges from the sides and reaches a steady state without a thin film. The oxygen diffusion coefficient used here was measured at a gold microdisc ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834)).
+> - **Membrane cells.** Commercial amperometric cells put a gas-permeable membrane over a liquid electrolyte, and the membrane then sets $$D$$, $$K$$ and $$L$$. Ionic liquids allow the membrane to be left out ([Buzzeo et al. 2004](https://doi.org/10.1021/ac040042w)).
+> - **Preconcentration.** A sorbent with a large $$K$$ collects a trace vapour for minutes and releases it on heating: sensitivity bought with time.
+{: .variants-box}
 
-<a id="section-convection-and-electromigration"></a>
+> **How to read a claim**
+>
+> A response time means little without the film thickness, the readout, the cell volume and the flow rate. Ask whether the step in the gas was itself verified, whether the time scaled as thickness squared (diffusion in the film) or changed with flow (supply), and whether recovery was reported as well as response.
+{: .claim-box}
 
-## Convection and electromigration
+## Check yourself
 
-Fluid motion carries dissolved or gaseous material. A dilute-solution flux expression for a species of charge number `z` is:
+1. A film is thinned from 54 µm to 27 µm. What happens to the steady current, to the response time, and to the amount of vapour the film holds at equilibrium?
 
-```text
-J = -D grad(c) - (z F D/RT)c grad(phi) + c u
-      diffusion      electromigration       convection
-```
+   <details markdown="1"><summary>Answer</summary>
 
-`u` is fluid velocity in m/s. This Nernst–Planck form uses assumptions about dilute behavior and mobility. Concentrated electrolytes can require activity gradients and coupled transport descriptions. Neutral VOC molecules have `z = 0`, so the direct electromigration term vanishes for them. Electric fields may still change their environment or influence charged intermediates.
+   The current doubles ($$1/L$$), the response time falls fourfold ($$L^2$$), and the amount held halves ($$L$$).
+   </details>
 
-The Péclet number compares convection with diffusion over a specified length:
+2. A source gives, for acetone in water at 25 °C, $$p/c_\mathrm{liquid} = 3.7$$ Pa·m³/mol. Find $$H^{cp}$$ and $$K$$.
 
-```text
-Pe = U L/D
-```
+   <details markdown="1"><summary>Answer</summary>
 
-A large `Pe` along a channel means axial transport is mostly convective; it does not mean diffusion across a thin boundary layer is irrelevant. Define the direction and length scale before using a dimensionless number. The official [COMSOL electrochemistry model documentation](https://doc.comsol.com/6.4/doc/com.comsol.help.echem/ElectrochemistryModuleUsersGuide.pdf) provides examples of coupling ionic transport and electrode boundary conditions.
+   The source uses the inverse convention. $$H^{cp} = 1/3.7 = 0.27$$ mol/(m³·Pa) and $$K = 0.27 \times 8.314 \times 298.15 = 670$$.
+   </details>
 
-<a id="section-partitioning-across-a-gas-liquid-interface"></a>
+3. A 135 µm film of [EMIM][NTf₂] on the 12.6 mm² disc is stepped to the plateau potential in air. For how long does the current decay as $$t^{-1/2}$$, and where does it settle?
 
-## Partitioning across a gas/liquid interface
+   <details markdown="1"><summary>Answer</summary>
 
-At equilibrium, a dilute gas species can have a concentration in a liquid different from its concentration in the gas. One explicit Henry-law convention is:
+   Until about $$L^2/\pi D = (135\times10^{-6})^2/(\pi \times 7.3\times10^{-10}) = 8$$ s. It settles at $$27 \times 27/135 = 5.4$$ µA.
+   </details>
 
-```text
-c_liquid = H_s^cp p_A
-H_s^cp units: mol/(m³ Pa)
-```
-
-Combining this with `c_gas = p_A/(RT)` gives a dimensionless concentration ratio:
-
-```text
-K_lg = c_liquid/c_gas = H_s^cp RT
-```
-
-Other publications use an inverse constant or a different concentration basis. Never copy a number labeled “Henry constant” without its equation and units. [Sander's 2023 compilation](https://acp.copernicus.org/articles/23/10901/2023/) supplies a consistent water-solvent convention and references to measurements. It does not supply universal values for other solvents or ionic liquids.
-
-### Worked example 3: Two phases, one partial pressure
-
-For a hypothetical solute at 298.15 K, let `H_s^cp = 2.0 × 10^-3 mol/(m³ Pa)` and `p_A = 0.10 Pa`:
-
-```text
-c_liquid = 2.0 × 10^-4 mol/m³
-c_gas = 0.10/(8.314462618 × 298.15)
-      = 4.034 × 10^-5 mol/m³
-K_lg = 4.958
-```
-
-The liquid concentration is about five times the gas concentration on the same mol/m³ basis. This statement concerns equilibrium concentration, not rate, selectivity in a mixture, or available electroactive fraction. Strong equilibrium partitioning can coexist with slow arrival.
-
-At low concentration, this linear relation can be useful. At higher loading, chemical reaction, association, saturation, or nonideal behavior may invalidate it. If the material changes composition as it absorbs water, the partition coefficient itself can change during an experiment.
-
-[![An illuminated liquid boundary separates sparse amber flecks above from richer teal light below.](../assets/editorial/unique/u034-modules-03-transport-and-partitioning.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u034-modules-03-transport-and-partitioning.png)
-
-*Conceptual artwork · Equilibrium partitioning describes where molecules can accumulate. Transport describes how quickly that distribution is approached; these are different design questions.*
-
-<a id="section-ideal-diffusion-limited-current-after-a-potential-step"></a>
-
-## Ideal diffusion-limited current after a potential step
-
-Consider a planar electrode contacting a semi-infinite, initially uniform solution of an electroactive species. Assume excess supporting electrolyte suppresses migration, convection is absent, the potential step makes the electrode a perfect sink, and diffusion coefficient and area are constant. Solving Fick's equation under these conditions gives the magnitude of the Cottrell current:
-
-```text
-|i(t)| = n F A c_bulk sqrt[D/(pi t)]
-```
-
-The formal result is singular at `t = 0`; real instruments, charge-transfer kinetics, and double-layer charging prevent that idealized infinite current from being measured. The [IUPAC Cottrell entry](https://goldbook.iupac.org/terms/view/09069/html) states the boundary conditions explicitly. Use them as a checklist before fitting `i` against `t^-1/2`.
-
-Take `n = 1`, `A = 1 mm²`, `c_bulk = 1 mol/m³`, and `D = 10^-9 m²/s`. At `t = 1 s`, the calculated current is `1.72 µA`. At `t = 4 s`, it is `0.861 µA`. A square-root decay does not imply that the total amount reacted has stopped increasing: the integrated charge grows approximately as `sqrt(t)` in this ideal model.
-
-<a id="section-resistances-to-mass-transfer"></a>
-
-## Resistances to mass transfer
-
-For a simple one-dimensional, steady diffusion film of thickness `L`, with concentration drop `Delta c`:
-
-```text
-J ≈ (D/L) Delta c = k_m Delta c
-k_m = D/L       [m/s]
-```
-
-Gas-side transfer, interface partitioning, liquid transport, and reaction can all contribute. Resistances can sometimes be added after expressing every driving force on the same concentration basis. Adding a gas-side resistance to a liquid-side resistance without accounting for partitioning is dimensionally and physically misleading.
-
-A useful experiment varies one transport condition. If response changes strongly with flow at fixed composition, gas delivery may matter. If response time scales with film thickness squared, diffusion is a candidate explanation. Neither observation alone proves a unique mechanism; adsorption kinetics, thermal effects, or morphology changes may correlate with the manipulated variable.
-
-> **Notice this** A response that changes with flow points toward delivery as a possible limitation. It does not identify one unique mechanism: compare predicted changes with independent transport observations before assigning the effect to the electrode.
-{: .learning-break}
-
-<a id="section-adsorption-and-memory"></a>
-
-## Adsorption and memory
-
-For a simple reversible surface population with fractional occupancy `theta`:
-
-```text
-dtheta/dt = k_ads c (1 - theta) - k_des theta
-theta_eq = K c/(1 + K c),  K = k_ads/k_des
-```
-
-At low `Kc`, occupancy is approximately linear in concentration. At high `Kc`, it saturates. On removing the analyte, this model predicts decay with a time constant `1/k_des`. Surface heterogeneity, competitive adsorption, and irreversible fouling can produce more complex behavior.
-
-A downstream algorithm cannot fully reconstruct concentration information that has been lost through unknown irreversible retention. Include blanks after strong exposures, randomize presentation order, and record the recovery trajectory. A sensor with excellent single-exposure separation can fail when memory from the previous sample dominates the next one.
-
-<a id="section-design-decision-carried-forward"></a>
-
-## Design decision carried forward
-
-**Decision:** choose a sample-path volume, flow regime, and film transport scale consistent with the required response and recovery times. **Criteria:** chamber turnover, diffusion time, partitioning, wall loss, and analyte consumption. **Evidence:** a material balance, a dimensional timescale table, and a proposed independent measurement of the sampling-path response.
-
-**Artifact:** a transport budget assigning a delay or response contribution to each stage, with assumptions and uncertainty. Include a blank-flush test and a recovery criterion. Carry this budget into the [design studio](../design-studio.md) before choosing an acquisition rate; rapid digitization cannot undo slow unknown transport.
-
-> **Why it matters** The blank after an exposure contains information about the previous sample. A long recovery tail can reveal retained material that a single end-of-exposure reading would hide.
-{: .learning-break}
-
-<a id="section-problems-and-worked-answers"></a>
-
-## Problems and worked answers
-
-1. **Thickness scaling.** A film is reduced from 30 to 15 µm without changing `D`. What happens to the characteristic diffusion time?
-
-   **Answer:** it becomes one quarter as large because time scales with length squared. Actual response may remain limited by another process.
-
-2. **Chamber flushing.** How much time does the ideal well-mixed chamber require to reduce an initial concentration to 1% after switching to clean gas?
-
-   **Answer:** `t = ln(100) V/Q = 4.605 V/Q`. This assumes no continuing release from walls or the sensor.
-
-3. **Partition convention.** A source reports `p_A/c_liquid = 500 Pa m³/mol`. Express the equivalent `H_s^cp`.
-
-   **Answer:** `H_s^cp = 1/500 = 0.002 mol/(m³ Pa)`. The reciprocal is valid only because the numerator and denominator definitions match.
-
-4. **Cottrell critique.** A 100 µm finite film is analyzed for several hours using a semi-infinite planar model. What should be checked?
-
-   **Answer:** compare `sqrt(Dt)` with film thickness and electrode dimensions; evaluate depletion, replenishment, convection, charging, and drift. Once diffusion explores the boundaries, the semi-infinite assumption fails.
-
-<a id="section-further-study"></a>
-
-## Further study
-
-Consult [Sander's conversion tables](https://henry.mpch-mainz.gwdg.de/henry/convert.html?Htype=HscpSI&Hval=1) for a worked example of convention management, and [IUPAC's electroanalytical terminology](https://doi.org/10.1515/pac-2018-0109) for formal transport-current definitions. The [foundations bibliography](../references/fundamentals.md) records the scope of each source.
-
-<!-- course-footer:start -->
----
-
-[Previous: Thermodynamics, redox, and electrode potential](02-thermodynamics-and-redox.md) · [All modules](index.md) · [Next: Electrode interfaces and electrical transduction](04-electrode-interfaces.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Massman (1998), [A review of the molecular diffusivities of H₂O, CO₂, CH₄, CO, O₃, SO₂, NH₃, N₂O, NO, and NO₂ in air, O₂ and N₂ near STP](https://doi.org/10.1016/S1352-2310%2897%2900391-9), *Atmos. Environ.* 32, 1111–1127.
+> - Buzzeo, Klymenko, Wadhawan, Hardacre, Seddon & Compton (2003), [Voltammetry of oxygen in the room-temperature ionic liquids … : one-electron reduction to form superoxide](https://doi.org/10.1021/jp0304834), *J. Phys. Chem. A* 107, 8872–8878.
+> - Buzzeo, Hardacre & Compton (2004), [Use of room temperature ionic liquids in gas sensor design](https://doi.org/10.1021/ac040042w), *Anal. Chem.* 76, 4583–4588.
+> - Tanner, Xiong, Barnes & Compton (2014), [One electron oxygen reduction in room temperature ionic liquids: a comparative study of Butler–Volmer and symmetric Marcus–Hush theories using microdisc electrodes](https://doi.org/10.1016/j.jelechem.2014.05.022), *J. Electroanal. Chem.* 727, 59–68.
+> - Sander (2023), [Compilation of Henry's law constants (version 5.0.0) for water as solvent](https://doi.org/10.5194/acp-23-10901-2023), *Atmos. Chem. Phys.* 23, 10901–12440.
+{: .key-papers}

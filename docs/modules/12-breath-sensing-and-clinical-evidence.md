@@ -1,236 +1,156 @@
 ---
-layout: default
-title: '12 · Breath sensing and clinical evidence'
+layout: course
+title: "Breath sensing and clinical evidence"
+section: modules
+kicker: "Module 12 · Part 4: signals to meaning"
+meta: "Entry-level graduate · about 4 hours · needs Modules 08 and 11"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** say why exhaled breath is a hard sample, work out the resolution a breath sensor needs from published cut points, and find three common flaws in a study that claims a sensor detects a condition.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / 12 · Breath sensing and clinical evidence
-
-**Module 12 of 18**
-
-<!-- course-navigation:end -->
-
-# 12 · Breath sensing and clinical evidence
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [1. From metabolism to a sensor feature](#section-1-from-metabolism-to-a-sensor-feature)
-- [2. Three separate validation questions](#section-2-three-separate-validation-questions)
-- [3. State the intended use before selecting metrics](#section-3-state-the-intended-use-before-selecting-metrics)
-- [4. Worked example: prevalence changes the meaning of a positive](#section-4-worked-example-prevalence-changes-the-meaning-of-a-positive)
-- [5. Study design that tests generalization](#section-5-study-design-that-tests-generalization)
-- [6. Worked example: precision and sample size](#section-6-worked-example-precision-and-sample-size)
-- [7. Recent evidence: read the design, not only the AUC](#section-7-recent-evidence-read-the-design-not-only-the-auc)
-- [8. Calibration, utility, and uncertainty in model outputs](#section-8-calibration-utility-and-uncertainty-in-model-outputs)
-- [9. Ethics, privacy, and scope of classroom work](#section-9-ethics-privacy-and-scope-of-classroom-work)
-- [10. Design decision carried forward](#section-10-design-decision-carried-forward)
-- [11. Exercises and worked answers](#section-11-exercises-and-worked-answers)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-Breath is attractive because it can carry information about chemistry within and around the body. The engineering challenge is to preserve and measure that information. The clinical challenge is different: determine whether a result improves a defined decision for a defined population. A detectable molecule, a statistically different group average, and a useful diagnostic test are three distinct achievements.
+## Why breath is a hard sample
 
-**Level and time:** upper-division undergraduate to beginning graduate; 6–8 hours. **Prerequisites:** [sampling](07-sampling-and-fluidics.md), [calibration and uncertainty](11-calibration-and-uncertainty.md), conditional probability, and basic study design. Activities use published aggregate results and synthetic examples; they do not require collecting human samples.
+A breath test looks for a few parts per billion (ppb, molecules per 10⁹ molecules of gas) of one compound, in gas that is nothing like the dry air of a calibration.
 
-<a id="section-learning-outcomes"></a>
+| What arrives | How much | What it does |
+| --- | --- | --- |
+| Water vapour | 42–91 % relative humidity at 31–35 °C ([Mansour et al. 2020](https://doi.org/10.1016/j.snb.2019.127371)): 2 to 5 % of the gas | Outnumbers a 25 ppb target two million to one; condenses below about 33 °C; raises the film's conductance |
+| Carbon dioxide | 4–6 %, over a hundred times room air | Reacts with the superoxide formed when oxygen is reduced ([Buzzeo et al. 2004](https://doi.org/10.1021/jp031121z)) |
+| Less oxygen | Down about as much as CO₂ is up; the lungs trade them roughly mole for mole | A 5-point fall is 6.5 µA on the stage B3 calibration |
+| Heat | 31–35 °C into a cell near 25 °C | Changes the film's viscosity and every diffusion coefficient |
+| The person | Food and exercise; the room air just inhaled ([Unterkofler et al. 2015](https://doi.org/10.1088/1752-7155/9/3/036002)) | Moves the reading with no change in health |
 
-## Learning outcomes
+None of this averages away: each effect is systematic and differs between people, rooms and days. So collection is standardised ([Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016)); exhaled nitric oxide, for instance, is read at a fixed exhalation flow of 50 mL/s ([Olin et al. 2007](https://doi.org/10.1378/chest.06-2928)).
 
-- Separate analytical validation, clinical validation, and clinical utility.
-- Explain how physiology, ambient air, and sampling affect breath measurements.
-- Calculate sensitivity, specificity, predictive values, and simple precision estimates.
-- Critically compare internal, temporal, and external validation.
-- Draft a responsible evidence plan for a proposed breath-sensing application.
+## How fine a sensor: exhaled nitric oxide
 
-<a id="section-1-from-metabolism-to-a-sensor-feature"></a>
+Exhaled nitric oxide has published reference ranges and clinical cut points, so it shows in numbers what "enough resolution" means. The build never measures it: nitric oxide is toxic, and this is an exercise on paper.
 
-## 1. From metabolism to a sensor feature
+| Quantity | Value | Source |
+| --- | --- | --- |
+| Healthy adults, geometric mean | 17.9 ppb | [Travers et al. 2007](https://doi.org/10.1164/rccm.200609-1346OC) |
+| Healthy adults, reference range | 7.8–41.1 ppb | Travers et al. 2007 |
+| Upper limit of normal, by age and height | 24.0–54.0 ppb | [Olin et al. 2007](https://doi.org/10.1378/chest.06-2928) |
+| Adult cut points | Below 25 ppb low; 25–50 intermediate; above 50 high | [Dweik et al. 2011](https://doi.org/10.1164/rccm.9120-11ST) |
+| Children's cut points | 20 and 35 ppb | Dweik et al. 2011 |
 
-A plausible chain is:
+The healthy range straddles the first cut point, and the bands are 25 ppb wide. Suppose a reading has standard uncertainty $$u$$ ([Module 11](11-calibration-and-uncertainty.md)) and normal error. A true value $$x$$ is read on the wrong side of a cut point $$c$$ with probability
 
-```text
-biological process -> production or uptake of compounds
-     -> transport in blood and tissues -> exchange in airways
-     -> exhaled sample -> sample conditioning -> electrical response
-     -> model output -> possible clinical decision
-```
+$$ P = \Phi\!\left(-\frac{\lvert x - c\rvert}{u}\right) $$
 
-Every step can vary without a change in the disease of interest. Diet, medications, exercise, ambient exposure, oral processes, and comorbid conditions can change measured chemistry. Ventilation, blood flow, airway exchange, and sampling fraction can change how a systemic compound appears in breath.
+where $$\Phi$$ is the standard normal distribution function. Keeping $$P$$ below 5 % needs $$\lvert x - c\rvert \ge 1.645\,u$$.
 
-A mechanistic model helps explain why simple subtraction of room-air concentration is not always sufficient. [Unterkofler et al.](https://doi.org/10.1088/1752-7155/9/3/036002) developed and tested a physiological model that explicitly incorporates inhaled VOC concentration. Its assumptions and studied compounds limit its scope; it should not be applied indiscriminately to every breath analyte.
+[![Exhaled nitric oxide cut points at 25 and 50 ppb with published healthy ranges, above curves of the fraction of readings placed in the wrong band for sensor uncertainties of 2, 5 and 10 ppb.](../assets/figures/m12-feno-resolution.svg)](../assets/figures/m12-feno-resolution.svg)
 
-The [ERS technical standard](https://doi.org/10.1183/13993003.00965-2016) supplies professional guidance on standardizing collection and analysis. Standardization improves comparability, but even perfectly comparable measurements need clinical evidence before being used for diagnosis.
+*Top: published values. Bottom: calculated from the formula above, not measured.*
 
-[![Conceptual teal and amber ribbons winding through an empty glass conservatory atrium, illustrating invisible transport and mixing.](../assets/editorial/unique/u031-modules-12-breath-sensing-and-clinical-evidence.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u031-modules-12-breath-sensing-and-clinical-evidence.png)
+- The typical healthy adult, at 17.9 ppb, sits 7.1 ppb below the first cut point. Placing that person correctly 95 % of the time needs $$u \le 4.3$$ ppb.
+- At $$u = 5$$ ppb only true values from 33 to 42 ppb are safely "intermediate". At $$u = 10$$ ppb none are.
+- A useful instrument needs $$u$$ near 3 ppb, in gas that is up to 5 % water.
 
-*Conceptual artwork · The sample reaching a sensor has passed through a chain of transport and mixing. The visible ribbons are an artistic aid, not a breath measurement or a model of physiology.*
+As a current, that is very little. In stage B3, 21 % oxygen gives 27 µA, and 25 ppb is $$1.2\times10^{-7}$$ of that fraction. If nitric oxide behaved in the film as oxygen does, which no source shows, 25 ppb would give about 3 pA and 3 ppb about 0.4 pA: the bottom of the potentiostat's range, beside an oxygen current eight million times larger.
 
-<a id="section-2-three-separate-validation-questions"></a>
+## What a study must show
 
-## 2. Three separate validation questions
+A reading becomes a clinical claim in three steps. Each needs its own evidence.
 
-**Analytical validity:** does the instrument measure its specified chemical or electrical quantity with adequate recovery, precision, selectivity, and uncertainty? The comparison might be to an established laboratory method or a characterized reference material.
+| Question | Evidence | The reference build |
+| --- | --- | --- |
+| **Analytical validity.** Does the instrument measure what it says, in breath-like gas? | Recovery, interference and uncertainty in simulated breath | Stages B5 and B7 |
+| **Clinical validity.** In the people it is meant for, does the reading track the condition? | The intended population; an independent reference standard; a cut-off fixed in advance; every participant accounted for | Not attempted |
+| **Clinical utility.** Are people better off when the result is acted on? | Comparison with current practice | Not attempted |
 
-**Clinical validity:** in the intended population, how well does the output relate to the condition or outcome of interest? This requires a justified reference standard, representative participants, and evaluation that avoids using the test data to tune the result.
+For a yes-or-no test, count true positives (TP), false negatives (FN), false positives (FP) and true negatives (TN) against the reference standard:
 
-**Clinical utility:** does using the test improve decisions or outcomes compared with the current pathway, considering errors, downstream testing, burden, and costs? High discrimination alone cannot answer this question.
+$$ \text{sensitivity} = \frac{TP}{TP+FN}, \qquad \text{specificity} = \frac{TN}{TN+FP}, \qquad \text{PPV} = \frac{TP}{TP+FP} $$
 
-A sensor array may classify a breath pattern without identifying individual molecules. That can still be a valid research approach, but the feature should be called a pattern or model output rather than an identified biomarker molecule. Chemical identification requires independent analytical evidence. Similarly, a breath pattern associated with infection need not be a direct measurement of a pathogen; it may reflect host response or other correlated processes.
+Sensitivity and specificity describe the test among people whose status is known. The positive predictive value (PPV) is what a positive result means to the person holding it, and it depends on *prevalence*, the fraction of those tested who have the condition.
 
-<a id="section-3-state-the-intended-use-before-selecting-metrics"></a>
+[STARD 2015](https://doi.org/10.1136/bmj.h5527) lists what a report of diagnostic accuracy must state. [QUADAS-2](https://doi.org/10.7326/0003-4819-155-8-201110180-00009) asks where bias enters: the selection of participants, the conduct of the test and the choice of its cut-off, the reference standard, and whether everyone enrolled is analysed. An array that separates two groups has found a pattern, not a molecule.
 
-## 3. State the intended use before selecting metrics
+## Three traps in one study
 
-A triage test, a population-screening test, a confirmatory test, and a monitoring tool face different requirements. A triage tool may aim to reduce unnecessary follow-up while missing very few cases. A monitoring tool may emphasize within-person change. A population screen operates at a different prevalence from a specialist referral clinic.
+Take an invented study. A breath sensor is tried on 200 people at a specialist clinic; by the reference standard, 100 have the condition. The paper reports sensitivity 90 % and specificity 95 %.
 
-Define the population, setting, role, reference standard, timing, and consequences of each possible result. Then select a threshold and metrics. Choosing a cutoff after examining the final evaluation cohort makes the reported performance optimistic unless that selection is explicitly accounted for.
+**Trap 1: prevalence.** In the clinic, 90 of 95 positives are true, a PPV of 94.7 %. Now screen 10,000 people of whom 1 % have the condition. The 100 affected give 90 true positives and the 9,900 unaffected give 495 false ones, so the PPV is 90/585 = 15.4 %. With prevalence $$\pi$$,
 
-For binary results:
+$$ \text{PPV} = \frac{\text{sens}\cdot\pi}{\text{sens}\cdot\pi + (1-\text{spec})(1-\pi)} $$
 
-```text
-sensitivity = TP / (TP + FN)
-specificity = TN / (TN + FP)
-PPV = TP / (TP + FP)
-NPV = TN / (TN + FN)
-```
+[![Two-by-two tables for the same test at 50 percent and 1 percent prevalence, each with a bar showing the share of positives that are true.](../assets/figures/m12-evidence-tables.svg)](../assets/figures/m12-evidence-tables.svg)
 
-Sensitivity and specificity condition on reference status. Positive and negative predictive values condition on the test result. Even sensitivity and specificity can change across populations because case severity, competing conditions, and measurement circumstances change; they are not universal constants attached to the instrument.
+*Synthetic data. The same test, with the same sensitivity and specificity. Only the population changed.*
 
-> **Pause and predict** Keep sensitivity and specificity fixed, then imagine moving the same test into a population where the condition is much less common. Before calculating, predict which group will supply most of the positive results.
-{: .learning-break}
+**Trap 2: exclusions made after unblinding.** The methods say 240 people were enrolled and 40 runs with a "defective sensor response" were excluded. The 40 were picked after the reference results were known, and every one was a run the sensor got wrong: 20 missed cases and 20 false alarms. Put them back: sensitivity 90/120 = 75 %, specificity 95/120 = 79 %, accuracy 77 % instead of 92.5 %, and a PPV of 3.5 % at 1 % prevalence. A fault rule is legitimate only if written before the study, applied without sight of the answer, and reported with the number of runs it removed.
 
-<a id="section-4-worked-example-prevalence-changes-the-meaning-of-a-positive"></a>
+**Trap 3: a cut-off chosen by the test runs.** The cut-off between positive and negative was "the value that best separated the groups", in the same runs it was scored on. Such a cut-off fits their noise ([Leeflang et al. 2008](https://doi.org/10.1373/clinchem.2007.096032)). In simulation, a sensor whose best real accuracy is 77 % reports 79 % with 120 runs per group and 81 % with 20; a sensor with no information reports 59 % with 20. The same circle closes when a "healthy baseline" is computed from the readings being classified. Fix every constant on one set of people and test on another.
 
-## 4. Worked example: prevalence changes the meaning of a positive
+[![Left: reported accuracy rises from 77 to 100 percent as wrong runs are excluded after unblinding, but stays flat under a blind rule. Right: accuracy reported with a self-chosen cut-off exceeds accuracy on new runs, most at small study sizes.](../assets/figures/m12-exclusion-and-threshold.svg)](../assets/figures/m12-exclusion-and-threshold.svg)
 
-Consider an invented study setting with 10,000 people, 1% prevalence, 90% sensitivity, and 95% specificity. These are classroom assumptions, not performance claims for a device.
+*Synthetic data. Left: the invented study. Right: 4,000 simulated studies at each size.*
 
-| Reference status | Test positive | Test negative | Total |
-| --- | ---: | ---: | ---: |
-| Condition present | 90 | 10 | 100 |
-| Condition absent | 495 | 9,405 | 9,900 |
-| Total | 585 | 9,415 | 10,000 |
+Even an honest count is an estimate. Ninety correct out of 100 is 90 %, with a 95 % Wilson interval of 82.6 to 94.5 %.
 
-```text
-PPV = 90/585 = 15.4%
-NPV = 9405/9415 = 99.89%
-```
+> **In the build**
+>
+> The reference build is never tested on people and makes no diagnostic claim. Its breath work ends at analytical validity: [stage B5](../build/b5-sampling-path.md) tests the sampling path with simulated breath (4–6 % CO₂, 42–91 % relative humidity, 31–35 °C), and [stage B7](../build/b7-calibration.md) gives the detection limit. [Stage B8](../build/b8-four-element-array.md) applies the remedies for traps 2 and 3: a fault rule written before any label is read, and a test day the model has never seen.
+{: .build-box}
 
-Most positive results are false positives in this example, despite apparently strong sensitivity and specificity. The high NPV partly reflects the low prevalence. At 20% prevalence with the same assumed sensitivity and specificity:
+> **With the ODK**
+>
+> A kit changes nothing here. It is sold for research use, and in this course it is never used on people: the same rule as for the reference build. This module is about evidence, and its three traps wait for any sensor. See the [ODK route](../odk.md).
+{: .odk-box}
 
-```text
-PPV = (0.90 × 0.20) / [(0.90 × 0.20) + (0.05 × 0.80)]
-    = 81.8%
-```
+> **Variants**
+>
+> - **Offline sampling.** Collect breath in a bag and analyse it later; storage losses join the error budget ([Module 09](09-sample-storage-and-modularity.md)).
+> - **Patterns instead of molecules.** An electronic-nose model for lung cancer, moved unchanged to a second site, scored an area under the curve of 0.61 until adapted there ([Lee et al. 2024](https://doi.org/10.1186/s12931-024-02840-z)).
+> - **Other samples.** Urine headspace, with trained dogs alongside chemical profiling ([Guest et al. 2021](https://doi.org/10.1371/journal.pone.0245530)); removing bias from the chromatography data improved the classifier ([Rotteveel et al. 2025](https://doi.org/10.1371/journal.pone.0314742)).
+{: .variants-box}
 
-This arithmetic is why performance in a referral clinic cannot be directly translated into population-screening predictive values. It also shows why a positive research signal should not be presented as an individual diagnosis.
+> **How to read a claim**
+>
+> Find six things in any breath-sensor paper. Who was enrolled, and what fraction had the condition? Was the sensor read without knowledge of the reference standard? When were the cut-off and the baseline fixed? How many runs were excluded, by what rule, decided when? Were the test people, days and sites separate from the training ones? Are counts and intervals given, not percentages alone?
+{: .claim-box}
 
-<!-- teaching-visual:f12-natural-frequencies -->
-[![A synthetic cohort of 10000 people splits into 100 with a condition and 9900 without it. Ninety of those with the condition and 495 of those without it test positive. Only 90 of the 585 positive results are true positives, giving 15.4 percent positive predictive value.](../assets/figures/f12-natural-frequencies.svg)](../assets/figures/f12-natural-frequencies.svg)
+## Check yourself
 
-**Count people before interpreting percentages.** Original natural-frequency diagram using the invented cohort above: `1%` prevalence, `90%` sensitivity, and `95%` specificity. Box areas are schematic and are not proportional to population sizes. These are classroom assumptions, not observed performance or a clinical recommendation. Select the figure to open it at full size.
+1. A test has sensitivity 90 % and specificity 95 %. What is the PPV at 20 % prevalence?
 
-**Pause and predict:** At the same assumed sensitivity and specificity, which branch grows when prevalence rises to 20%, and why does the fraction of true positives among all positives increase?
+   <details markdown="1"><summary>Answer</summary>
 
-<a id="section-5-study-design-that-tests-generalization"></a>
+   $$\dfrac{0.90\times0.20}{0.90\times0.20 + 0.05\times0.80} = \dfrac{0.18}{0.22} = 81.8$$ %. The test has not changed; the population has.
+   </details>
 
-## 5. Study design that tests generalization
+2. A nitric oxide sensor has $$u = 4$$ ppb. Which true values are placed in the intermediate band at least 95 % of the time?
 
-An internal random split estimates performance under a particular sharing of the original dataset. It may not expose differences between sites, times, devices, or clinical pathways. A temporal test set evaluates later data. An external cohort can test transfer across a meaningful boundary, provided the model and threshold are fixed before evaluation.
+   <details markdown="1"><summary>Answer</summary>
 
-Keep repeated measurements from one participant together. If one person's breaths appear in both training and test sets, the model may recognize that person. Similar leakage occurs when preprocessing, feature selection, imputation, or normalization uses the entire dataset before splitting.
+   From $$25 + 1.645\times4 = 31.6$$ ppb to $$50 - 1.645\times4 = 43.4$$ ppb. Closer to either cut point, more than one reading in twenty lands in the neighbouring band.
+   </details>
 
-A case-control comparison between very ill patients and exceptionally healthy volunteers can exaggerate separation relative to the actual clinical problem. Diseased controls and realistic alternative diagnoses may be essential. Record who was excluded, why samples failed, and whether indeterminate results were counted. Removing every difficult sample can make a system appear more reliable than its operating workflow.
+3. A paper enrolled 150 people, analysed 120 and reports 90 % accuracy. Thirty runs "failed quality control". What do you ask, and what is the worst case?
 
-[STARD 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4623764/) provides a primary reporting framework for diagnostic-accuracy studies. [TRIPOD+AI (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11019967/) addresses transparent reporting of clinical prediction models using regression or machine learning. Reporting completeness helps readers evaluate a study; adherence to a checklist does not itself prove low bias or clinical usefulness.
+   <details markdown="1"><summary>Answer</summary>
 
-<a id="section-6-worked-example-precision-and-sample-size"></a>
+   Ask whether the rule was written before the study, whether it was applied without knowing the reference result or the sensor's answer, and how the 30 split between the groups. If all 30 were errors, accuracy is $$108/150 = 72$$ %.
+   </details>
 
-## 6. Worked example: precision and sample size
-
-Suppose a synthetic evaluation correctly identifies 90 of 100 reference-positive participants. The estimated sensitivity is 90%. A normal approximation gives standard error:
-
-```text
-SE ≈ sqrt[p_hat(1 - p_hat)/n]
-   = sqrt(0.9 × 0.1/100) = 0.03
-```
-
-A more appropriate bounded interval, such as the Wilson interval, is approximately 82.6% to 94.5% at 95% confidence. “90% sensitivity” is therefore not a precise known constant. Report the numerator, denominator, interval method, and interval.
-
-For a rough planning exercise, target a margin of error `d = 0.05` around anticipated sensitivity `p = 0.90`:
-
-```text
-n_positive ≈ 1.96^2 p(1-p)/d^2
-           = 138.3, rounded up to 139 reference-positive participants
-```
-
-This is a simple approximation, not a complete clinical sample-size calculation. If only 10% of recruits have the condition, obtaining 139 positive participants would require about 1,390 recruits before accounting for exclusions, missing reference outcomes, clustering, or other design requirements. Precision of specificity, subgroup performance, and external validation may require additional participants.
-
-[![A conceptual overhead robot supports a tray of closed, unlabelled glass containers in a laboratory bay.](../assets/editorial/unique/u062-modules-12-breath-sensing-and-clinical-evidence.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u062-modules-12-breath-sensing-and-clinical-evidence.png)
-
-*Conceptual artwork · This imagined sample-handling scene is not a validated diagnostic platform. Automation belongs to the collection and measurement workflow; clinical conclusions still require evidence about the intended population, reference standard, and decision.*
-
-<a id="section-7-recent-evidence-read-the-design-not-only-the-auc"></a>
-
-## 7. Recent evidence: read the design, not only the AUC
-
-Two original studies illustrate progress toward more demanding evaluation. They concern electronic noses; their results should not be transferred to an unrelated electrochemical architecture.
-
-[Lee et al. (2024)](https://doi.org/10.1186/s12931-024-02840-z) prospectively recruited 231 participants across two centers. Direct transfer to the second site's cohort produced an AUC of 0.61; augmentation and fine-tuning strategies improved reported results. The learning question is how much target-site information each strategy used and what remains independently evaluated. Adaptation can be useful, but an adapted model and an untouched external validation answer different questions.
-
-[Buma et al. (2025)](https://doi.org/10.1016/j.annonc.2025.03.013) evaluated 364 participants with clinical or radiological suspicion of lung cancer in two outpatient settings. For the existing model, reported AUC differed between the COPD subgroup and the full cohort, 0.92 and 0.80 respectively. This is an instructive example of performance depending on the evaluation population. It does not establish effectiveness as a general-population screening program.
-
-These examples support studying cross-site robustness and prospective evaluation as central engineering goals. They do not establish that every breath feature is disease-specific, that calibration transfers automatically, or that a classifier replaces a clinical reference standard. For a current literature review, inspect later independent studies, corrections, and exact deployment conditions rather than constructing a ranking from incomparable headline metrics.
-
-<a id="section-8-calibration-utility-and-uncertainty-in-model-outputs"></a>
-
-## 8. Calibration, utility, and uncertainty in model outputs
-
-A model can rank participants well while producing poorly calibrated probabilities. If outputs near 0.8 correspond to only 50% observed outcomes, decisions based on those probabilities may be inappropriate. Evaluate calibration separately from discrimination, using data that were not used to fit the calibration mapping.
-
-AUC summarizes ranking over thresholds. It does not identify the useful operating point, show how many samples fail, or quantify the consequences of a false reassurance. Include the fixed-threshold confusion matrix, uncertainty intervals, failed-test rate, and performance in relevant subgroups. Decision analysis can compare a proposed pathway with existing alternatives using explicit assumptions about benefits and harms.
-
-An uncertainty estimate from a neural network is not automatically a reliable measure of clinical uncertainty. Test whether it identifies actual failure cases and distribution shifts. A system may need to abstain when input quality or population applicability is insufficient.
-
-> **Notice this** Automated sample handling and a high ranking metric answer different questions from clinical utility. For a proposed robotic workflow, still count incorrect results, failed samples, and abstentions at the chosen threshold, then ask which decision the study actually tested.
-{: .learning-break}
-
-<a id="section-9-ethics-privacy-and-scope-of-classroom-work"></a>
-
-## 9. Ethics, privacy, and scope of classroom work
-
-The [World Medical Association Declaration of Helsinki, revised in 2024](https://www.wma.net/policies-post/wma-declaration-of-helsinki/), is a primary ethics framework for medical research involving human participants. An institutionally approved study needs appropriate oversight, consent arrangements, privacy protections, and a justified protocol. This course's exercises use synthetic data or published aggregate evidence and do not authorize human recruitment or clinical testing.
-
-Breath records can contain sensitive inferences even when names are removed. Minimize identifiers, control access, define retention, and document permitted uses. Keep an individual's care separate from an unvalidated classroom model. A scientifically interesting output is not a reason to deliver an unsupported health judgment to a participant.
-
-<a id="section-10-design-decision-carried-forward"></a>
-
-## 10. Design decision carried forward
-
-In the [design studio](../design-studio.md), the student project may produce a validated chemical measurement or a research pattern score. Specify exactly which one it produces and what the user interface may say. Your deliverable is an evidence ladder separating bench performance, analytical validation, clinical validation, and utility; a synthetic participant-flow diagram; and a locked evaluation plan. Compare the evidence required for environmental demonstration with that required for a clinical intended use. Progression requires independent evidence at each level. A mouthpiece and a classifier do not, by themselves, make a diagnostic instrument.
-
-<a id="section-11-exercises-and-worked-answers"></a>
-
-## 11. Exercises and worked answers
-
-1. **Metric distinction.** Is `nA/ppb` clinical sensitivity? **Answer:** no. It is a possible unit of analytical sensitivity; clinical sensitivity is a proportion conditional on reference-positive status.
-2. **Prevalence.** With 50% prevalence, 90% sensitivity, and 95% specificity, calculate PPV. **Answer:** `0.45/(0.45 + 0.025) = 94.7%`. The changed predictive value does not mean the instrument changed.
-3. **Leakage.** Each participant supplies ten traces, and traces are randomly split. **Answer:** group by participant before fitting any data-dependent preprocessing or model. For deployment across sites or time, include those additional held-out boundaries.
-4. **External adaptation.** A model is fine-tuned on half the new site's labels and evaluated on the rest. **Answer:** describe it as target-site adaptation followed by held-out evaluation; do not imply zero-data transfer.
-5. **Evidence plan.** A sensor separates two clinical groups in one hospital. **Answer criterion:** propose analytical interference checks, a fixed model and threshold, representative controls, prospective external data, failure accounting, and a plan for testing whether use improves a defined decision.
-
-<!-- course-footer:start -->
----
-
-[Previous: 11 · Calibration and uncertainty](11-calibration-and-uncertainty.md) · [All modules](index.md) · [Next: 13. Arrays, selectivity, and identifiable mixtures](13-arrays-and-selectivity.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Horváth et al. (2017), [A European Respiratory Society technical standard: exhaled biomarkers in lung disease](https://doi.org/10.1183/13993003.00965-2016), *Eur. Respir. J.* 49, 1600965.
+> - Dweik et al. (2011), [An official ATS clinical practice guideline: interpretation of exhaled nitric oxide levels (FENO) for clinical applications](https://doi.org/10.1164/rccm.9120-11ST), *Am. J. Respir. Crit. Care Med.* 184, 602–615.
+> - Travers et al. (2007), [Reference ranges for exhaled nitric oxide derived from a random community survey of adults](https://doi.org/10.1164/rccm.200609-1346OC), *Am. J. Respir. Crit. Care Med.* 176, 238–242.
+> - Mansour et al. (2020), [Measurement of temperature and relative humidity in exhaled breath](https://doi.org/10.1016/j.snb.2019.127371), *Sens. Actuators B* 304, 127371.
+> - Bossuyt et al. (2015), [STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies](https://doi.org/10.1136/bmj.h5527), *BMJ* 351, h5527.
+> - Whiting et al. (2011), [QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies](https://doi.org/10.7326/0003-4819-155-8-201110180-00009), *Ann. Intern. Med.* 155, 529–536.
+> - Leeflang, Moons, Reitsma & Zwinderman (2008), [Bias in sensitivity and specificity caused by data-driven selection of optimal cutoff values: mechanisms, magnitude, and solutions](https://doi.org/10.1373/clinchem.2007.096032), *Clin. Chem.* 54, 729–737.
+{: .key-papers}

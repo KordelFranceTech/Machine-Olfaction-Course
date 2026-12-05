@@ -1,191 +1,163 @@
 ---
-layout: default
-title: 'Integrated worked example: from a gas input to a valid reading'
+layout: course
+title: "Integrated example"
+section: projects
+kicker: "Projects · One reading, end to end"
+meta: "About 1 hour · Python standard library only · goes with stages B0 and B3"
+math: true
 ---
 
-<a id="page-top"></a>
+**You follow** one reading through the reference build: gas with 10 % oxygen goes in, and "10.0 ± 0.3 % oxygen" comes out. Every input is a design value from [stage B3](build/b3-choose-the-potential.md). Nothing here is a measurement.
 
-<!-- course-navigation:start -->
-[Home](index.md) · [Start](getting-started.md) · [Modules](modules/index.md) · [Labs](labs/index.md) · [**Projects**](projects/index.md) · [Library](references/index.md) · [Site map](navigation.md)
-
-[Course home](index.md) / [Projects](projects/index.md) / Integrated worked example: from a gas input to a valid reading
-
-<!-- course-navigation:end -->
-
-# Integrated worked example: from a gas input to a valid reading
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Interface contract](#section-interface-contract)
-- [Complete runnable example](#section-complete-runnable-example)
-- [What to observe](#section-what-to-observe)
-- [Experiments that turn the example into engineering](#section-experiments-that-turn-the-example-into-engineering)
-- [Design artifact](#section-design-artifact)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-The individual labs study different parts of the instrument. This example connects them through explicit interfaces and units. It is a **fully synthetic teaching system**: the transduction coefficients, recovery, time constants, and operating values are invented. They do not describe a demonstrated sensing chemistry or a commercial device.
+## The chain
 
-The example's purpose is to show what an integrated model must specify. It is not evidence of molecular selectivity, an electrochemical operating recipe, or a clinical classifier.
+| Step | Relation | At 10 % oxygen |
+| --- | --- | --- |
+| Gas | $$c_g = x\,p/(RT)$$ | 4.09 mol/m³ at 25 °C and 1 atm |
+| Partitioning | $$c_f = K c_g$$ | $$K = 0.095$$, so 0.390 mol/m³ |
+| Film transport | $$t_{90} = 0.30\,L^2/D$$ | 0.30 s |
+| Current | $$i_\mathrm{ss} = nFADc_f/L$$ | 12.8 µA |
+| Noise | $$\sigma_s/\sqrt{N}$$ | 0.10 µA per sample; 0.010 µA over 20 s |
+| Calibration | $$x_0 = (y_0 - a)/b$$ | $$b = 1.28$$ µA per percent |
+| Decision | Value with uncertainty, below the limit, or invalid | 10.0 ± 0.3 % |
 
-<a id="section-interface-contract"></a>
+**Partitioning.** The solubility of oxygen in [EMIM][NTf₂], taken as 3.9 mol/m³ under one atmosphere of oxygen, is the least certain input. Dividing it by the gas concentration at one atmosphere, 40.9 mol/m³, gives $$K$$.
 
-## Interface contract
+**Film transport.** The electrode consumes every oxygen molecule that reaches it. After a step at the top of the film, the current follows
 
-| Stage | Input | Output | Assumption |
-| --- | --- | --- | --- |
-| Sample path | Inlet mole fraction in ppm | Chamber gas-equivalent concentration in ppm | First-order turnover with fixed recovery |
-| Sensing dynamics | Chamber concentration | Effective sensed concentration in ppm | First-order lag; no chemical species discrimination |
-| Transduction | Effective concentration and RH in percent | Current in A | Invented linear constitutive relation |
-| Readout | Current | Voltage in V | Ideal inverting TIA around a bias voltage |
-| Digitization | Voltage | Unsigned integer code and clipping status | Ideal finite-resolution ADC |
-| Interpretation | Code, calibration, RH, and quality flags | Effective concentration or invalid result | Known calibration, correct units, valid hardware |
+$$ \frac{i(t)}{i_\mathrm{ss}} = 1 + 2\sum_{n=1}^{\infty}(-1)^n \exp\!\left(-\frac{n^2\pi^2 D t}{L^2}\right) $$
 
-An effective sensed concentration is a model state. It is not an assertion that gas and liquid concentrations share the same numerical value. A real gas-to-liquid interface requires a partition model and a physically validated response relationship. Here those complexities are deliberately replaced by a declared synthetic transduction law.
+and reaches 90 % at $$0.30\,L^2/D = 0.30$$ s in the 27 µm film. That is quicker than the $$1.03\,L^2/D$$ of stage B2, where nothing is consumed at the base. The gas cell is slower: a 3 s flush needs 14 s to come within 1 %. So B3 holds each step for 60 s and averages the last 20 s.
 
-```text
-I = b + g*c_effective + h*(RH - RH_reference)
-V = V_bias - R_feedback*I
-ADC_code = round(V/V_span * (2^N - 1)), if V lies inside the ADC range
-c_est = [(V_bias - V_digitized)/R_feedback - b - h*(RH-RH_reference)]/g
-```
+**Uncertainty.** A straight-line fit to $$n$$ standards, with residual standard deviation $$s$$, gives
 
-The simulator knows the inlet history for evaluation. The inversion function never receives that truth. Its estimate is of the delayed effective state. Dividing by sample-path recovery estimates inlet concentration only after equilibration under this model; it cannot undo a transient simply by multiplication.
+$$ u_\mathrm{fit} = \frac{s}{b}\sqrt{1 + \frac{1}{n} + \frac{(x_0-\bar x)^2}{S_{xx}}}, \qquad u = \sqrt{u_\mathrm{fit}^2 + (0.015\,x_0)^2} $$
 
-[![Conceptual rounded wheeled robot beneath a stone arcade, with separate teal and amber light shafts and lingering translucent wisps.](assets/editorial/unique/u066-docs-integrated-example.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u066-docs-integrated-example.png)
+where $$S_{xx} = \sum_i (x_i-\bar x)^2$$. The 1.5 % is the uncertainty of a gas standard blended with two 2 % flow meters ([Module 11](modules/11-calibration-and-uncertainty.md)), taken as common to all levels. The report is $$x_0 \pm 2u$$.
 
-*Conceptual artwork · A mobile robot needs to distinguish acquisition time from the history contained in a reading. The code below models two response stages but no robot motion; the glow and wisps are artistic metaphors, not a computed trajectory.*
-
-<a id="section-complete-runnable-example"></a>
-
-## Complete runnable example
-
-This block requires only Python's standard library and writes no files. It uses the exact two-stage response over each interval with constant inlet concentration. The time constants differ; the equal-time-constant limit would need its own expression.
+## Run it
 
 ```python
-from math import exp
+import random
+import statistics as st
+from math import exp, log, pi, sqrt
 
-DT = 0.5
-TAU_CHAMBER = 2.0
-TAU_SENSOR = 4.0
-RECOVERY = 0.90
-BASELINE_A = 5e-9
-GAIN_A_PER_PPM = 8e-9
-HUMIDITY_A_PER_PERCENT = 0.08e-9
-RH_REFERENCE = 50.0
-R_FEEDBACK_OHM = 2e6
-V_BIAS = 1.2
-V_SPAN = 2.4
-ADC_MAX = 2**16 - 1
+F, R, T, P = 96485.0, 8.314, 298.15, 101325.0   # C/mol, J/(mol K), K, Pa
+A, L = 1.26e-5, 27e-6       # m² (4 mm gold disc); m (1 µL over 37 mm²)
+D, S = 7.3e-10, 3.9         # m²/s; mol/m³ under 1 atm of oxygen (assumed)
+BASELINE, NOISE, DT = 0.40, 0.10, 0.2   # µA; µA rms per sample; s between samples
+TAU_CELL, FULL_SCALE = 3.0, 100.0       # s to flush the gas cell; µA input range
+U_STANDARD = 0.015          # relative; gas blended with two 2 % flow meters
 
 
-def advance(chamber, sensor, inlet_ppm):
-    target = RECOVERY * inlet_ppm
-    a = exp(-DT/TAU_CHAMBER)
-    b = exp(-DT/TAU_SENSOR)
-    new_chamber = target + (chamber-target)*a
-    new_sensor = (target + (sensor-target)*b
-                  + (chamber-target)*TAU_CHAMBER
-                  /(TAU_CHAMBER-TAU_SENSOR)*(a-b))
-    return new_chamber, new_sensor
+def gas_concentration(x):   # percent by volume -> mol/m³
+    return x / 100 * P / (R * T)
 
 
-def acquire(sensor_ppm, rh_percent, connected=True, overrange=False):
-    if not connected:
-        return None, "FAULT"
-    current = (BASELINE_A + GAIN_A_PER_PPM*sensor_ppm
-               + HUMIDITY_A_PER_PERCENT*(rh_percent-RH_REFERENCE))
-    if overrange:
-        current = 2e-6  # Injected electronics test fault, not chemistry.
-    voltage = V_BIAS - R_FEEDBACK_OHM*current
-    if not 0.0 <= voltage <= V_SPAN:
-        return None, "CLIPPED"
-    return round(voltage/V_SPAN*ADC_MAX), "VALID"
+K = S / gas_concentration(100)          # partition coefficient, film over gas
 
 
-def infer(code, quality, rh_percent):
-    if quality != "VALID" or code is None:
-        return None
-    measured_voltage = code/ADC_MAX*V_SPAN
-    current = (V_BIAS-measured_voltage)/R_FEEDBACK_OHM
-    return (current-BASELINE_A
-            - HUMIDITY_A_PER_PERCENT*(rh_percent-RH_REFERENCE)) / GAIN_A_PER_PPM
+def steady_current(x):      # µA, one electron per oxygen molecule
+    return F * A * D * K * gas_concentration(x) / L * 1e6
 
 
-chamber = sensor = 0.0
-largest_error = 0.0
-fault_states = []
-print("time_s inlet_truth_ppm effective_ppm estimate_ppm status")
-for step in range(1, int(60/DT)+1):
-    t = step*DT
-    interval_start = t-DT
-    inlet = 2.0 if 10.0 <= interval_start < 40.0 else 0.0
-    rh = 60.0 if 20.0 <= t < 40.0 else 50.0
-    chamber, sensor = advance(chamber, sensor, inlet)
-    code, quality = acquire(sensor, rh, connected=(t != 28.0),
-                            overrange=(t == 45.0))
-    estimate = infer(code, quality, rh)
-    if estimate is not None:
-        largest_error = max(largest_error, abs(estimate-sensor))
-    else:
-        fault_states.append((t, quality))
-    if t in {5.0, 10.0, 20.0, 28.0, 35.0, 40.0, 45.0, 55.0, 60.0}:
-        shown = "None" if estimate is None else f"{estimate:.4f}"
-        print(f"{t:6.1f} {inlet:15.1f} {sensor:13.4f} {shown:>12} {quality}")
+def film_fraction(t):       # i(t)/i_ss after a step at the top of the film
+    return 1 + 2 * sum((-1) ** n * exp(-(n * pi) ** 2 * D * t / L ** 2) for n in range(1, 40))
 
-half_code_error_ppm = V_SPAN/ADC_MAX/2/R_FEEDBACK_OHM/GAIN_A_PER_PPM
-assert largest_error <= half_code_error_ppm + 1e-12
-assert fault_states == [(28.0, "FAULT"), (45.0, "CLIPPED")]
-print(f"largest quantization error: {largest_error:.6f} ppm")
-print(f"half-code theoretical bound: {half_code_error_ppm:.6f} ppm")
+
+def reading(x, rng, seconds=20):        # mean current over the end of a step, µA
+    samples = round(seconds / DT)
+    return st.fmean(BASELINE + steady_current(x) + rng.gauss(0, NOISE) for _ in range(samples))
+
+
+rng = random.Random(4)
+levels = [0, 5, 10, 15, 21]             # percent oxygen in dry nitrogen
+means = [reading(x, rng) for x in levels]
+n, xbar, ybar = len(levels), st.fmean(levels), st.fmean(means)
+sxx = sum((x - xbar) ** 2 for x in levels)
+slope = sum((x - xbar) * (y - ybar) for x, y in zip(levels, means)) / sxx
+intercept = ybar - slope * xbar
+s_fit = sqrt(sum((y - intercept - slope * x) ** 2 for x, y in zip(levels, means)) / (n - 2))
+blank = [BASELINE + rng.gauss(0, NOISE) for _ in range(100)]
+limit = 3.3 * st.stdev(blank) / slope   # detection limit for one sample, percent
+
+
+def uncertainty(x0):        # standard uncertainties in percent oxygen: fit, gas standard
+    u_fit = s_fit / slope * sqrt(1 + 1 / n + (x0 - xbar) ** 2 / sxx)
+    return u_fit, U_STANDARD * x0
+
+
+def report(current, status="ok"):
+    if status != "ok" or not 0 <= current < 0.95 * FULL_SCALE:
+        return "invalid"
+    x0 = (current - intercept) / slope
+    if x0 < limit:
+        return f"below the detection limit of {limit:.2f} %"
+    u = sqrt(sum(term ** 2 for term in uncertainty(x0)))
+    return f"{x0:.1f} ± {2 * u:.1f} % oxygen (k = 2)"
+
+
+t90_film = 0.3035 * L ** 2 / D
+assert abs(film_fraction(t90_film) - 0.90) < 0.001
+assert abs(steady_current(21) - 26.9) < 0.1 and abs(slope - 1.28) < 0.01
+print(f"gas      {gas_concentration(10):.2f} mol/m³")
+print(f"film     {K * gas_concentration(10):.3f} mol/m³ (K = {K:.4f})")
+print(f"settling film {t90_film:.2f} s to 90 %; cell {TAU_CELL * log(100):.0f} s to 99 %")
+print(f"current  {steady_current(10):.2f} µA above a {BASELINE:.2f} µA baseline")
+print(f"fit      slope {slope:.3f} µA per %, intercept {intercept:.2f} µA, residual {s_fit:.3f} µA")
+print("budget   fit %.3f %%, gas standard %.3f %%" % uncertainty(10))
+print("unknown ", report(reading(10, rng)))
+print("blank   ", report(reading(0, rng)))
+print("overload", report(250.0))
+print("lifted  ", report(0.0, status="contact"))
 ```
 
-<a id="section-what-to-observe"></a>
+It prints:
 
-## What to observe
+```text
+gas      4.09 mol/m³
+film     0.390 mol/m³ (K = 0.0954)
+settling film 0.30 s to 90 %; cell 14 s to 99 %
+current  12.82 µA above a 0.40 µA baseline
+fit      slope 1.282 µA per %, intercept 0.41 µA, residual 0.009 µA
+budget   fit 0.008 %, gas standard 0.150 %
+unknown  10.0 ± 0.3 % oxygen (k = 2)
+blank    below the detection limit of 0.26 %
+overload invalid
+lifted   invalid
+```
 
-[![A 2 ppm inlet pulse produces a delayed effective response approaching 1.8 ppm. Valid inferred values track that response, with missing readings at the injected disconnection and clipping events.](assets/figures/integrated-response.svg)](assets/figures/integrated-response.svg)
+## Read the result
 
-*Original plot generated from the exact synthetic code above. The effective state includes the invented 90% recovery and two first-order response stages. Colored markers show valid estimates; missing fault readings are not zeroes. Open the image for a larger view.*
+[![Left: the current after a step to 10 percent oxygen, limited by the gas cell and not by the film. Right: the calibration line, with the unknown reading mapped back to oxygen and its uncertainty band.](assets/figures/proj-integrated-walk.svg)](assets/figures/proj-integrated-walk.svg)
 
-**Read the visual:** why can the estimate agree with the effective state while disagreeing with the instantaneous inlet concentration?
+*Synthetic data. Drawn by running the code above; the model that made the unknown also made the calibration.*
 
-The inlet steps to 2 ppm, but the effective signal approaches 1.8 ppm because of the invented 90% recovery. The two dynamic stages delay the rise and produce a tail after the inlet returns to zero. At 28 s, disconnection yields no concentration. At 45 s, a deliberately excessive current yields a clipped status and no concentration. Neither becomes a numeric zero or a confident negative.
+- **Noise is not the uncertainty.** The fit contributes 0.008 % oxygen and the gas standard 0.15 %. A quieter amplifier would change nothing. A better flow meter would.
+- **One session only.** [Module 11](modules/11-calibration-and-uncertainty.md) adds the 6 % shift in sensitivity found on a second day at stage B7, and the interval grows to ± 0.8 %.
+- **Calibration absorbs the model.** Errors in $$K$$, $$D$$, $$A$$ and $$L$$ cancel while they stay the same between calibration and use, which is why stage B0 accepts a factor of two. So hold temperature, film thickness and water content steady.
+- **Dry gas only.** In humid air the same oxygen gives a larger current (stage B3), and this calibration would read high.
+- **Three outcomes.** A blank reports "below the detection limit". An overload or a lifted cartridge reports "invalid", although the lifted cartridge reads zero current.
 
-At 20 s, the humidity term changes the raw current. Because this synthetic model supplies the exact coefficient and an error-free RH measurement, the inverse removes that term. This ideal success is a useful baseline for deliberately breaking the assumptions. It is not evidence that humidity compensation is easy in a real device.
+The limit of 0.26 % is for one 0.2 s sample, as in stage B3. [Module 20](modules/20-system-design-and-evidence.md) shows how far averaging can lower it.
 
-The quantization-only error bound is approximately 0.001144 ppm of the effective state. It is emphatically not a detection limit: the model contains no analog noise, calibration uncertainty, cross-sensitivity, reference instability, reference-concentration uncertainty, or material drift.
+## Break it
 
-> **Did you know?** A robot can receive a numerically accurate estimate of a delayed sensor state. That is still different from the inlet concentration at the robot’s current position and instant. The code’s distinction between inlet truth and effective state helps expose this timing question before any motion model is added.
-{: .learning-break}
+1. Set `L = 135e-6`, the 5 µL film. Predict the current and the film's settling time before you run it.
+2. Multiply the unknown's current by 1.5, the humid-air factor in the synthetic B3 data, and leave the calibration alone. What does the report say, and which extra measurement would catch it?
+3. Replace oxygen with ethanol read by impedance. Which rows of the table survive?
 
-<a id="section-experiments-that-turn-the-example-into-engineering"></a>
+> **With the ODK**
+>
+> Run the same chain on your own numbers. Replace `levels` with the ethanol levels you made in a closed box and `means` with the kit's mean reading at each, replace `blank` with your blank readings, and keep the fit, the limit and `report` as they are. See the [ODK route](odk.md).
+{: .odk-box}
 
-## Experiments that turn the example into engineering
-
-1. **Humidity-model error:** use an incorrect humidity coefficient only in `infer`. Quantify the apparent target change at the humidity transition.
-2. **Calibration transfer:** change the true gain in `acquire` while leaving the calibration fixed. Distinguish offset and gain errors.
-3. **Common-mode drift:** add the same changing current offset to several channels. Show why averaging does not remove it.
-4. **Unknown interferent:** add a second response contribution in `acquire` that the inverse does not model. Determine which extra independent measurement would be needed to resolve it.
-5. **Adaptive sampling:** alter the inlet history or chamber timescale and compare decision latency. Keep all changes and power implications explicit.
-6. **Quality logic:** distinguish hardware validity from a steady-state condition. A valid transient measurement can still be inappropriate for steady-state inlet quantitation.
-7. **Parameter uncertainty:** propagate recovery and calibration uncertainty rather than reporting the quantization bound as total uncertainty.
-
-<a id="section-design-artifact"></a>
-
-## Design artifact
-
-Create a version of the interface table for your project. Each boundary must specify physical meaning, unit, reference condition, timing, uncertainty, and invalid-state behavior. Replace a synthetic relationship with a measured one only when the new evidence supports the substitution. This is how separate subsystem demonstrations become a coherent instrument.
-
-[Continue the physical build ladder](build-ladder.md) · [Choose a derivative project](derivative-projects.md)
-
-<!-- course-footer:start -->
----
-
-[Previous: Design studio: derive an integrated sensing system](design-studio.md) · [Project routes](projects/index.md) · [Next: Build ladder: from models to a physical demonstrator](build-ladder.md)
-
-[Back to top](#page-top) · [Site map](navigation.md) · [Course home](index.md)
-<!-- course-footer:end -->
+Then write your own chain into a [design dossier](design-studio.md), one row per step, each with its source.

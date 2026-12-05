@@ -1,0 +1,17 @@
+---
+layout: course
+title: "Search"
+kicker: "Find a term on any page"
+meta: "Searches titles and page text in your browser; nothing is sent anywhere"
+---
+
+<div class="site-search">
+  <label for="search-box">Search the course</label>
+  <input id="search-box" type="search" autocomplete="off" placeholder="for example: detection limit, surge, cell constant" data-index="{{ '/search.json' | relative_url }}">
+  <p id="search-status" role="status" aria-live="polite"></p>
+  <ol id="search-results"></ol>
+</div>
+
+<noscript>Search needs JavaScript. The <a href="{{ '/navigation.html' | relative_url }}">site map</a> lists every page.</noscript>
+
+<script src="{{ '/assets/search.js' | relative_url }}" defer></script>

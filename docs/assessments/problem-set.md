@@ -1,124 +1,87 @@
 ---
-layout: default
-title: 'Integrated engineering problem set'
+layout: course
+title: "Problem set"
+kicker: "Assessments · Twenty-four problems across the five parts"
+meta: "State units and assumptions · equations and constants are in the mathematics reference"
+math: true
 ---
 
-<a id="page-top"></a>
+Every number comes from the module or stage named after the problem; invented values are marked. Take 25 °C and 101.325 kPa unless told otherwise. The [mathematics reference](../math-reference.md) lists the equations. Attempt each problem before you open the [solutions](solutions.md).
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Assessments](index.md) / Integrated engineering problem set
-
-<!-- course-navigation:end -->
-
-# Integrated engineering problem set
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [1. Concentration and chemical potential](#section-1-concentration-and-chemical-potential)
-- [2. Competing transport times](#section-2-competing-transport-times)
-- [3. Current and charging](#section-3-current-and-charging)
-- [4. Impedance](#section-4-impedance)
-- [5. Fluidics](#section-5-fluidics)
-- [6. Conditioning and storage](#section-6-conditioning-and-storage)
-- [7. Readout design](#section-7-readout-design)
-- [8. Correlated channels](#section-8-correlated-channels)
-- [9. Diagnostic interpretation](#section-9-diagnostic-interpretation)
-- [10. Data leakage](#section-10-data-leakage)
-- [11. Mechanism versus fit](#section-11-mechanism-versus-fit)
-- [12. Design synthesis and independent extension](#section-12-design-synthesis-and-independent-extension)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-All numerical systems below are hypothetical. State units and assumptions in every answer. Use the [worked solutions](solutions.md) after making an independent attempt.
+## Part 1 · Foundations
+{: #part-1}
 
-<a id="section-1-concentration-and-chemical-potential"></a>
+**1 · Amounts.** Ethanol headspace (46.07 g/mol) is diluted to 2,000 ppm at 22 °C and 98.0 kPa. (a) Find its partial pressure, amount concentration and mass concentration. (b) The room warms to 30 °C at the same pressure. Which of the three change, and by how much? (c) *Kit variant.* You inject 30 µL of liquid ethanol (0.789 g/mL) into a closed 25 L box at 22 °C and 98.0 kPa. What amount fraction results? Is it inside the 2,000 ppm limit of the [ODK route](../odk.md)? ([Module 01](../modules/01-molecules-and-measurement.md))
 
-## 1. Concentration and chemical potential
+**2 · Potential.** A fast one-electron oxygen wave has $$E_{1/2} = -1.00$$ V. (a) By how much does an equilibrium potential move when $$a_\mathrm{Ox}/a_\mathrm{Red}$$ rises from 1 to 50? (b) What fraction of the plateau flows at −1.10 V and at −1.15 V? (c) The reference drifts by 10 mV. By what percentage of the plateau does the current change at −1.10 V, and at the half-wave? ([Module 02](../modules/02-thermodynamics-and-redox.md))
 
-A gas mixture contains a generic target at 500 ppb by mole, total pressure 100 kPa, and 300 K. Calculate target partial pressure and molar concentration. For a one-electron reduction at 300 K, compute the equilibrium potential change if the oxidized-to-reduced activity ratio increases by a factor of ten. Explain why the gas concentration calculation does not determine that activity ratio at an electrode.
+**3 · Partition and steady current.** *Invented liquid.* A candidate liquid dissolves 2.6 mol/m³ of oxygen under one atmosphere of oxygen, with $$D = 4.0\times10^{-10}$$ m²/s. (a) Find $$H^{cp}$$ and $$K$$. (b) Predict the plateau in air for a 27 µm film on the 12.6 mm² disc, with one electron per molecule. (c) Find $$t_{90}$$ by amperometry. (d) Compare both with [EMIM][NTf₂]. Which input of the reference prediction is least certain? ([Module 03](../modules/03-transport-and-partitioning.md), [stage B0](../build/b0-model-and-parts.md))
 
-<a id="section-2-competing-transport-times"></a>
+**4 · Two clocks.** A 2 µL film in the 37 mm² well is read by impedance for a vapour with $$D = 3\times10^{-10}$$ m²/s. The gas reaches it through the 5 mL dryer at 100 mL/min. (a) Find $$t_{90}$$ of the film alone and of the dryer alone. (b) On bypass the largest volume is the 0.5 mL filter housing. Find its $$t_{90}$$. (c) Why is the response time of the chain not the sum of the 90 % times? ([Module 03](../modules/03-transport-and-partitioning.md), [Module 07](../modules/07-sampling-and-fluidics.md))
 
-## 2. Competing transport times
+## Part 2 · The sensing element
+{: #part-2}
 
-Compare a 50 µm sensing film with diffusion coefficient `2e-10 m^2/s` against a 25 mL perfectly mixed chamber flowing at 5 mL/s. Calculate the film scale `L^2/D` and the chamber time constant. Which should be investigated first as a possible response bottleneck? Why cannot their time constants simply be treated as experimentally established response times?
+**5 · Charging current.** In a nitrogen blank at 0.05 V/s the forward and return sweeps lie 0.15 µA apart. (a) Find the capacitance. (b) How far apart are the sweeps at 0.5 V/s? (c) In 2 % oxygen a thin film shows a plateau. Using the stage B3 slope of 1.28 µA per percent, how large is it at 0.05 V/s and at 0.5 V/s? Say how sweep rate separates the two currents. ([Module 04](../modules/04-electrode-interfaces.md))
 
-<a id="section-3-current-and-charging"></a>
+**6 · Cell constant.** Filled with 0.01 mol/L potassium chloride (0.1413 S/m), a chip reads 61.2 Ω after contacts are subtracted. (a) Find the cell constant. (b) Predict the film resistance under [EMIM][NTf₂] (0.91 S/m) and under [EMIM][BF₄] (1.55 S/m). (c) A fit to the [EMIM][NTf₂] film returns $$R_s = 11.9$$ Ω, of which 2.1 Ω is contacts. Does the film pass the stage B2 check? (d) Find the ohmic drop at 30 µA. ([Module 04](../modules/04-electrode-interfaces.md), [stage B2](../build/b2-electrode-and-film.md))
 
-## 3. Current and charging
+**7 · Thickness series.** Load the synthetic file [`b2-humidity-step.csv`](../assets/data/build/b2-humidity-step.csv). For each of the four films find the $$t_{90}$$ of the fall in series resistance. Fit $$\log t_{90}$$ against $$\log L$$. Does the slope pass stage B2? What diffusion coefficient for water in the film do the four values give? ([stage B2](../build/b2-electrode-and-film.md))
 
-A 2 µF interface experiences a linear voltage ramp of 20 mV/s. Calculate its ideal charging current. A simultaneous measured current is 60 nA. Explain why attributing all measured current to a target reaction would be unjustified. List two controls.
+**8 · Constant-phase element.** The good film of stage B2 fits $$Z = R_s + 1/(Q(j\omega)^{\alpha})$$ with $$R_s = 11.1$$ Ω, $$Q = 4.5\times10^{-7}$$ S·s<sup>0.9</sup> and $$\alpha = 0.90$$. (a) Find the magnitude and phase at 1 Hz. Does the film pass the −75° check? (b) At what frequency has the element fallen to $$R_s$$? (c) Find $$\lvert Z\rvert$$ at 100 kHz. Why is that not the film resistance? ([Module 06](../modules/06-electrochemical-methods.md))
 
-<a id="section-4-impedance"></a>
+**9 · Operating potential.** In the synthetic data of stage B3 the half-wave is at −1.00 V in dry air and −0.90 V in humid air. The humid trace has fallen 1 µA below its plateau at −1.43 V. (a) Apply the two 150 mV rules. (b) At the chosen potential the slope is 1.28 µA per percent, and single blank samples scatter by 0.10 µA once drift is removed. Find the critical value and the detection limit in percent oxygen. (c) Humid air reads 40 µA where dry air reads 27 µA. What does an uncompensated instrument report in humid air? ([Module 06](../modules/06-electrochemical-methods.md), [Module 11](../modules/11-calibration-and-uncertainty.md))
 
-## 4. Impedance
+**10 · Mechanism versus fit.** A spectrum fits a series resistance and a constant-phase element with residuals under 1 %. After an ethanol step, $$Q$$ is 8 % higher. A student concludes that ethanol adsorbs on the gold. Give three other explanations. Design controls that separate them. Say what a two-terminal spectrum can never tell you. ([Module 04](../modules/04-electrode-interfaces.md), [Module 06](../modules/06-electrochemical-methods.md))
 
-An ideal `R_s + (R_ct parallel C)` circuit has `R_s=200 Ω`, `R_ct=20 kΩ`, and `C=0.5 µF`. Find its characteristic frequency and its real and negative-imaginary components at that frequency. Would a change in `R_ct` uniquely establish that a particular analyte was present?
+## Part 3 · The instrument
+{: #part-3}
 
-<a id="section-5-fluidics"></a>
+**11 · Flow.** The inlet tube is replaced by 0.50 m of 1.5 mm bore PTFE, at 100 mL/min. For air take 1.18 kg/m³ and $$1.85\times10^{-5}$$ Pa·s. (a) Find the mean speed, Reynolds number, volume, transit time and pressure drop. (b) Compare the pressure drop and the wall delay with the 2 mm, 0.20 m tube of Module 07. ([Module 07](../modules/07-sampling-and-fluidics.md))
 
-## 5. Fluidics
+**12 · Condensation.** Simulated breath at 33 °C and 80 % relative humidity enters tubing at 24 °C. (a) Find the water partial pressure, the mole fraction of water and the dew point. (b) Does water condense? (c) What dilution with dry gas brings the dew point down to 20 °C, and what does it cost? ([Module 08](../modules/08-humidity-filtration-and-conditioning.md))
 
-Air is approximated as Newtonian with density `1.2 kg/m^3` and viscosity `1.8e-5 Pa*s`. A circular tube is 0.2 m long and 2 mm in diameter. Flow is 100 mL/min at the stated conditions. Estimate mean velocity, Reynolds number, tube volume, residence time, and laminar pressure drop. List unmodeled contributions.
+**13 · Recovery and storage.** For ethanol the filter's recovery is 0.97 and the dryer's is 0.80, each with a relative standard uncertainty of 3 %. (a) Find the recovery through both, and its uncertainty if the two errors are independent. (b) Both were measured against one humidity reading, so their errors move together. What is the uncertainty now? (c) A stored sample loses the vapour at 0.02 per hour. How long can it wait if 95 % must remain? What is left after eight hours? ([Module 08](../modules/08-humidity-filtration-and-conditioning.md), [Module 09](../modules/09-sample-storage-and-modularity.md))
 
-[![Artistic colored wisps suggest a chemical sample moving through an unseen air path.](../assets/editorial/invisible-plumes.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/invisible-plumes.png)
+**14 · Readout.** The oxygen current reaches 40 µA in humid air. The amplifier output can swing 1 V, and a 16-bit converter spans 2.5 V. (a) Choose $$R_f$$ from 10 kΩ, 100 kΩ and 1 MΩ. (b) What is one code worth in current and in percent oxygen? (c) In a 5 Hz bandwidth, compare the thermal noise of $$R_f$$, the shot noise of 27 µA and the noise of the converter's step. Which limits resolution? (d) Someone fits 100 kΩ. What must the firmware do? ([Module 10](../modules/10-electronics-and-embedded-systems.md))
 
-*Conceptual artwork · Carry the sample’s history into the next problems. The visible plume is a conceptual cue, not data for the calculations.*
+## Part 4 · Signals to meaning
+{: #part-4}
 
-<a id="section-6-conditioning-and-storage"></a>
+**15 · Predictive value.** A test has sensitivity 0.95 and specificity 0.90. (a) Find the positive predictive value at a prevalence of 1 % and of 20 %. (b) A nitric oxide reading has a standard uncertainty of 5 ppb. A person's true value is 30 ppb. How often is the reading below the 25 ppb cut point? What uncertainty keeps that under 5 %? ([Module 12](../modules/12-breath-sensing-and-clinical-evidence.md))
 
-## 6. Conditioning and storage
+**16 · Array.** Module 13 gives the response matrix: E1 and E2 (1.0, 1.3, 4.4), E3 (1.5, 1.1, 13), E4 (0.255, 0.495, 2.60), in percent per 1,000 ppm of ethanol, per 1,000 ppm of acetone and per 10 % relative humidity. (a) The four elements read 3.47, 3.47, 6.70 and 1.41 %. Find the three unknowns. (b) Find the singular values and the condition number. (c) Remove E4. What is the rank, and what is lost? (d) Four identical elements each have a standard deviation of 2 units and a pairwise correlation of 0.5. Find the standard deviation of their mean. What would independent elements give? ([Module 13](../modules/13-arrays-and-selectivity.md))
 
-A conditioning element transmits 90% of a target contribution, while a storage stage retains 80%. Assuming independent multiplicative recovery with no contamination, calculate total recovery. If each stage has independent relative standard uncertainty 5%, find relative standard uncertainty of the product. Explain what changes if the recovery errors share a humidity dependence.
+**17 · Leakage.** Stage B8 records 29 runs on each of six days. A student splits the 174 runs at random and reports 99 % accuracy. (a) What does that number test? (b) Give the split for "works on a new day" and for "works on a new cartridge". (c) Name three steps that must be fitted on training data only. (d) A grouped test gets 5 of 5 held-out exposures right. How low could the true accuracy be, at 95 % confidence? ([Module 15](../modules/15-machine-learning-and-domain-shift.md), [stage B8](../build/b8-four-element-array.md))
 
-<a id="section-7-readout-design"></a>
+## Part 5 · Olfaction for robots
+{: #part-5}
 
-## 7. Readout design
+**18 · Smear and speed.** A robot drives at 0.2 m/s with the 27 µm film, $$t_{90} = 2.5$$ s, through a plume of half-width 0.3 m. (a) Find the smear. (b) What speed keeps the smear to half the half-width? (c) What film thickness and dose would allow 0.2 m/s at that smear? What happens to the steady current? (d) A filament 4 cm wide passes in a 0.5 m/s wind. How long is the whiff, and what fraction of its height does the 27 µm film report? The film's impulse response peaks at $$1.85\,D/L^2$$, with $$D = 3\times10^{-10}$$ m²/s. ([Module 16](../modules/16-olfaction-and-active-sampling.md), [Module 17](../modules/17-navigation-by-scent.md))
 
-A signal spans 0–50 nA, and a proposed TIA uses a 20 MΩ feedback resistor. Find output swing. With a 2 V ideal 16-bit ADC span, compute voltage step and equivalent input-current step. Why is this not the system's limit of detection? What happens if a 2 µA charging transient occurs?
+**19 · A map by hand.** *Invented readings.* A robot on a line reads 120, 480 and 60 ppm at $$x = 0.0$$, 0.5 and 1.5 m. Use Kernel DM+V with $$\sigma = 0.4$$ m and $$\sigma_\Omega = 1.0$$. (a) Find the weights, $$\Omega$$, $$\alpha$$ and the map value at $$x = 0.6$$ m. (b) Repeat at $$x = 3.0$$ m. (c) Say in one sentence what $$\alpha$$ did. ([Module 17](../modules/17-navigation-by-scent.md))
 
-<a id="section-8-correlated-channels"></a>
+**20 · Panel ceiling.** Raters on a panel correlate pairwise at 0.25. (a) Find the ceiling for a panel of 8 and for a panel of 20. (b) How well would two separate panels of 8 agree? (c) How many raters does a ceiling of 0.95 need? ([Module 18](../modules/18-human-machine-alignment.md))
 
-## 8. Correlated channels
+**21 · Representational similarity.** *Invented data.* Four stimuli: ethanol (E), isopropanol (I), acetone (A) and an ethanol–acetone mixture (M).
 
-Four identical channels have individual standard deviation 2 units and equal pairwise correlation 0.5. Find the standard deviation of their average. Compare it with independent-channel averaging. What kinds of experiments would help determine whether the correlation is caused by electronics or sample handling?
+| Pair | EI | EA | EM | IA | IM | AM |
+| --- | --- | --- | --- | --- | --- | --- |
+| Array distance | 0.14 | 0.29 | 0.15 | 0.20 | 0.11 | 0.16 |
+| Panel dissimilarity | 0.30 | 0.80 | 0.45 | 0.70 | 0.50 | 0.40 |
 
-<a id="section-9-diagnostic-interpretation"></a>
+(a) Check the EA entry of the array: scale the ethanol and acetone columns of Problem 16 to unit length and find their distance. (b) Rank each row and find the Spearman correlation. (c) Relabel the stimuli of one matrix in all 24 ways and rescore. Two relabellings, the true one included, score at least as high. What is the p-value? What is the smallest that any test on four stimuli can give? (d) Split-half correlations are 0.85 for the array and 0.70 for the panel. Find the ceiling. (e) What does the score show? ([Module 18](../modules/18-human-machine-alignment.md))
 
-## 9. Diagnostic interpretation
+**22 · A belief update.** A camera gives three candidate sources with priors 0.6, 0.3 and 0.1 for A, B and C. The robot records a hit. A is 1.0 m straight upwind of it. B is 3.0 m upwind and 0.5 m to the side. C is downwind. Use the hit model of Module 19 with its parameters. (a) Find the three likelihoods. (b) Find the posterior. (c) The next reading, at the same place, is a miss. Update again. ([Module 19](../modules/19-multimodal-fusion.md))
 
-A hypothetical test has sensitivity 0.95 and specificity 0.90. Compute positive predictive value at prevalence 0.01 and 0.20, assuming performance transfers. Identify why this calculation alone cannot justify a health claim or deployment.
+**23 · Where fusion fails.** Continue from Problem 22. (a) Both units log the same whiff and each is entered as an independent hit. What does the probability of A become, against the value for one update? (b) The robot drives at 0.25 m/s with a lag of 2.5 s over cells of 0.25 m. By how many cells is an unshifted reading misfiled? What speed keeps the error to one cell? (c) The camera misses the true source, which sits in an empty cell. With no floor, what is that cell's posterior after any number of hits? What is its prior with $$\epsilon = 0.1$$ on a 100-cell grid? ([Module 19](../modules/19-multimodal-fusion.md))
 
-> **Pause and predict** Before choosing an evaluation method, finish the sentence: “This model must work on a new ____.” The missing word determines which observations should remain independent in the next problem.
-{: .learning-break}
-
-<a id="section-10-data-leakage"></a>
-
-## 10. Data leakage
-
-There are five devices, each measured 100 times on each of three days. A student randomly splits all rows and reports excellent classification. Propose two different held-out designs for two different deployment goals. Name at least three transformations that must be fitted without access to final-test data.
-
-<a id="section-11-mechanism-versus-fit"></a>
-
-## 11. Mechanism versus fit
-
-A spectrum fits a resistor-capacitor model with very small residuals. The student interprets a capacitance change as a unique molecular recognition event. Construct at least three alternative explanations and design a sequence of controls that distinguishes them. State what electrical measurements alone may still leave ambiguous.
-
-<a id="section-12-design-synthesis-and-independent-extension"></a>
-
-## 12. Design synthesis and independent extension
-
-Choose a sensing application and produce a one-page architecture. Include sample path, sensing interface, measurement mode, environmental context, calibration, decision states, and module interfaces. Then propose one useful adjacent project that can be pursued from independently documented public sources. State its acceptance test, what it omits from the first architecture, and why technical differences do not establish freedom to operate.
-
-[Worked solutions](solutions.md) · [Design studio](../design-studio.md)
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+**24 · Budgets and averaging.** (a) Five independent error shares are 5, 4, 4, 3 and 2 %. Find the total. Which share do you halve first, and what does that give? (b) The first two shares turn out to follow one temperature reading. Find the total, against a limit of 10 %. (c) A blank has white noise of 0.10 µA per sample, one sample every 0.2 s, and drifts at 0.0006 µA/s. Find the averaging time that minimises the Allan deviation, and the detection limit there for a slope of 1.28 µA per percent. Compare what 100 s of averaging promises if you ignore drift with what it delivers. ([Module 20](../modules/20-system-design-and-evidence.md))

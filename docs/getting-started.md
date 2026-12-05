@@ -1,137 +1,121 @@
 ---
-layout: default
-title: 'Getting started and prerequisite diagnostic'
+layout: course
+title: "Prerequisite check"
+kicker: "Start here · Ten questions and a route"
+meta: "About 30 minutes · the course assumes calculus, linear algebra, probability and basic programming"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this check you know** which gaps to close before Module 01, and which of the three routes through the course suits what you have.
 
-<!-- course-navigation:start -->
-[Home](index.md) · **Start** · [Modules](modules/index.md) · [Labs](labs/index.md) · [Projects](projects/index.md) · [Library](references/index.md) · [Site map](navigation.md)
-
-[Course home](index.md) / Getting started and prerequisite diagnostic
-
-<!-- course-navigation:end -->
-
-# Getting started and prerequisite diagnostic
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [A first encounter with the measurement chain](#section-a-first-encounter-with-the-measurement-chain)
-- [What background do you need?](#section-what-background-do-you-need)
-- [Diagnostic questions](#section-diagnostic-questions)
-- [Worked diagnostic answers](#section-worked-diagnostic-answers)
-- [How to read an equation](#section-how-to-read-an-equation)
-- [Learning routes by background](#section-learning-routes-by-background)
-- [Your first design artifact](#section-your-first-design-artifact)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-The goal is to become a designer who can explain each subsystem, not simply recognize its name. Keep a design notebook alongside the readings. After each module, record one decision, the assumptions supporting it, a plausible alternative, and a test that could overturn your choice. These records accumulate into the [design studio](design-studio.md).
+## What is assumed
 
-<a id="section-a-first-encounter-with-the-measurement-chain"></a>
+Questions 1 to 7 cover what the course assumes. Miss more than two and you should close the gap first; each answer names a bridge. Questions 8 to 10 cover chemistry and circuits, which the course does not assume. A miss there only tells you which module to read slowly.
 
-## A first encounter with the measurement chain
+Work each question on paper before you open its answer.
 
-Imagine that an instrument reports a rise in electrical current when a vapor enters its inlet. At least six explanations are possible: the target participates in a redox reaction; a different molecule reacts; water changes ionic conductivity; the interface charges; the temperature changes reaction or transport rates; or the electronics offset changes. The first task is to design observations that separate these explanations.
+## Ten questions
 
-A useful engineering statement has four pieces: a defined input, a proposed mechanism, a measured output, and a discriminating control. For example: “At fixed temperature and humidity, compare the electrical response with and without a generic target in a verified flow stream, and repeat with plausible interferents.” This is a statement about an experiment's logic, not a prescription for a particular chemical formulation.
+1. **Calculus.** A sensor obeys $$\tau\,dy/dt + y = x$$. The input $$x$$ steps from 0 to 1. What is $$y$$ after one time constant, and when does it reach 0.9?
 
-Begin by drawing:
+   <details markdown="1"><summary>Answer</summary>
 
-```text
-environment -> inlet -> conditioning -> sensing interface
-                                      -> electrical measurement
-                                      -> features -> inference -> decision
-```
+   $$y = 1 - e^{-t/\tau}$$, so 0.63 at $$t = \tau$$, and 0.9 at $$t = \tau\ln 10 = 2.3\,\tau$$. Bridge: first-order linear equations in [OpenStax Calculus, volume 2, chapter 4](https://openstax.org/books/calculus-volume-2/pages/4-introduction). Used in [Module 07](modules/07-sampling-and-fluidics.md#a-mixing-volume-smears) and [Module 14](modules/14-signal-processing-and-features.md#the-film-is-the-first-filter).
+   </details>
 
-Then add feedback paths. Flow affects transport; the electrical stimulus can alter the interface; a sampling decision changes the next measurement; calibration information changes how a signal is interpreted. A working instrument is an interacting system.
+2. **Calculus.** Diffusion across a layer of thickness $$L$$ takes a time of order $$L^2/D$$. What are the units of $$D$$? What does halving $$L$$ do?
 
-<a id="section-what-background-do-you-need"></a>
+   <details markdown="1"><summary>Answer</summary>
 
-## What background do you need?
+   m²/s. The time falls fourfold: 2.4 s becomes 0.6 s for 27 µm and $$D = 3\times10^{-10}$$ m²/s. Bridge: [Module 03](modules/03-transport-and-partitioning.md#diffusion-and-its-clock) derives it; you need only partial derivatives to follow.
+   </details>
 
-| Area | Minimum working knowledge | Where it becomes useful |
+3. **Probability.** A test is positive for 90 % of affected people and negative for 95 % of unaffected people. One person in a hundred is affected. What fraction of positives are true?
+
+   <details markdown="1"><summary>Answer</summary>
+
+   $$0.90\times0.01/(0.90\times0.01 + 0.05\times0.99) = 15$$ %. Bridge: conditional probability in [Blitzstein & Hwang, *Introduction to Probability*](https://doi.org/10.1201/9780429428357), chapter 2. Used in [Module 12](modules/12-breath-sensing-and-clinical-evidence.md#three-traps-in-one-study) and [Module 19](modules/19-multimodal-fusion.md).
+   </details>
+
+4. **Probability.** One reading has a standard deviation of 0.2. What is the standard deviation of the mean of 100 independent readings? Name one error that averaging does not remove.
+
+   <details markdown="1"><summary>Answer</summary>
+
+   $$0.2/\sqrt{100} = 0.02$$. Anything the readings share survives: an offset, a drift, a wrong standard. Bridge: [Module 13](modules/13-arrays-and-selectivity.md#redundancy-and-shared-error).
+   </details>
+
+5. **Linear algebra.** Two sensors read $$y_1 = c_A + c_B$$ and $$y_2 = 2c_A + 2c_B$$. Can you recover both concentrations?
+
+   <details markdown="1"><summary>Answer</summary>
+
+   No. The second row is twice the first, so the matrix has rank 1: one equation, two unknowns. Bridge: [Boyd & Vandenberghe, *Introduction to Applied Linear Algebra*](https://doi.org/10.1017/9781108583664), chapters on linear independence and least squares.
+   </details>
+
+6. **Linear algebra.** Solve $$2a + 0.5b = 6.5$$, $$0.5a + 2b = 3.5$$. Then say why rows (1, 1) and (1, 1.01) would make a poor pair of sensors.
+
+   <details markdown="1"><summary>Answer</summary>
+
+   $$a = 3$$, $$b = 1$$. The second pair is almost parallel: the readings differ by $$0.01\,b$$, so a small error in either moves $$b$$ a hundredfold. Its condition number is 402 against 1.7. Bridge: [Module 13](modules/13-arrays-and-selectivity.md#rank-and-conditioning).
+   </details>
+
+7. **Programming.** Write a few lines that load [`b3-oxygen-steps.csv`](assets/data/build/b3-oxygen-steps.csv), skip its comment lines, and print the mean current at each oxygen level.
+
+   <details markdown="1"><summary>Answer</summary>
+
+   ```python
+   import pandas as pd
+   df = pd.read_csv("b3-oxygen-steps.csv", comment="#")
+   print(df.groupby("oxygen_percent")["current_ua"].mean())
+   ```
+
+   Any language will do; the labs use Python with numpy, scipy, pandas and matplotlib. Bridge: the [Python tutorial](https://docs.python.org/3/tutorial/), then [10 minutes to pandas](https://pandas.pydata.org/docs/user_guide/10min.html).
+   </details>
+
+8. **Chemistry.** Air is 21 % oxygen. How many moles of oxygen are in a cubic metre at 25 °C and 101.325 kPa?
+
+   <details markdown="1"><summary>Answer</summary>
+
+   $$c = xP/RT = 0.21 \times 101\,325/(8.314 \times 298.15) = 8.6$$ mol/m³. Taught in [Module 01](modules/01-molecules-and-measurement.md#four-ways-to-state-an-amount).
+   </details>
+
+9. **Chemistry.** A molecule gains one electron at an electrode. Is it oxidised or reduced? What current flows when $$2.8\times10^{-10}$$ mol/s react?
+
+   <details markdown="1"><summary>Answer</summary>
+
+   Reduced. Each mole carries $$F = 96\,485$$ C, so $$i = 96\,485 \times 2.8\times10^{-10} = 27$$ µA. Taught in [Module 02](modules/02-thermodynamics-and-redox.md#an-electrode-sets-the-energy-of-electrons).
+   </details>
+
+10. **Circuits.** 27 µA flows through a 10 kΩ resistor. What voltage appears across it? What is the impedance of a 1.2 µF capacitor at 1 Hz?
+
+    <details markdown="1"><summary>Answer</summary>
+
+    $$V = iR = 0.27$$ V. $$\lvert Z\rvert = 1/(2\pi f C) = 133$$ kΩ, with the current leading the voltage by 90°. Taught in [Module 10](modules/10-electronics-and-embedded-systems.md#two-amplifiers-around-a-cell) and [Module 06](modules/06-electrochemical-methods.md#impedance-and-what-a-band-cannot-fix).
+    </details>
+
+## Read slowly if you come from
+
+| Background | Slow down for | Because |
 | --- | --- | --- |
-| Chemistry | Moles, charge balance, bonding, oxidation/reduction, equilibrium | Chemical identity and interfacial mechanisms |
-| Calculus | Derivatives, integrals, first-order differential equations | Transients, diffusion, filtering |
-| Circuits | Ohm's law, impedance, Kirchhoff's laws, feedback | Potential control and current measurement |
-| Linear algebra | Vectors, matrices, solving small systems, rank | Sensor arrays and inverse problems |
-| Probability | Mean, variance, conditional probability, independent events | Uncertainty, diagnostic evidence, classifier evaluation |
-| Programming | Variables, loops, functions, tables | Reproducing computational exercises |
+| Mathematics, computer science | Modules [02](modules/02-thermodynamics-and-redox.md), [04](modules/04-electrode-interfaces.md) and [10](modules/10-electronics-and-embedded-systems.md) | Potentials, interfaces and amplifiers are new vocabulary |
+| Chemistry | Modules [10](modules/10-electronics-and-embedded-systems.md), [13](modules/13-arrays-and-selectivity.md) and [15](modules/15-machine-learning-and-domain-shift.md) | Noise, conditioning and held-out tests decide what a result means |
+| Electrical or mechanical engineering | Modules [02](modules/02-thermodynamics-and-redox.md), [03](modules/03-transport-and-partitioning.md) and [05](modules/05-ionic-liquids-and-materials.md) | The film, not the circuit, sets speed and sensitivity |
 
-Programming is useful but not a prerequisite for the first examples. The core labs use Python's standard library and can be checked with a calculator. Install software according to your institution's practices; the course does not require an online account or a proprietary dataset.
+The [glossary](glossary.md) defines every term once. The [mathematics reference](math-reference.md) lists every equation with its assumptions.
 
-[![Hands peel a tangerine over a dark tabletop, with a curled peel and tiny backlit droplets.](assets/editorial/unique/u001-docs-getting-started.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u001-docs-getting-started.png)
+## Choose a route
 
-*Conceptual artwork · A familiar aroma is a starting point for curiosity. Engineering begins by deciding which quantity an instrument should report and which other changes could imitate it.*
+| Route | You need | You do |
+| --- | --- | --- |
+| [Bench build](build-ladder.md) | A bench, a potentiostat, about a semester | Every stage in hardware |
+| [ODK](odk.md) | A ready-made kit, the Scentience Olfactory Development Kit; a computer with Bluetooth | Stages B5 to B9 on your own recordings; B1 to B4 on synthetic data |
+| Data only | A laptop | Every stage on its synthetic dataset |
 
-<a id="section-diagnostic-questions"></a>
-
-## Diagnostic questions
-
-Work these before reading the answers. A missed question identifies a topic to review, not a reason to stop.
-
-1. Convert 250 ppb by mole into a dimensionless mole fraction. At 100 kPa, what is its partial pressure under an ideal-gas approximation?
-2. A sensor produces 8 nA. What voltage magnitude does an ideal 10 MΩ transimpedance stage produce? What additional information determines the sign and whether the amplifier saturates?
-3. A first-order response has time constant 4 s. What fraction of its final change has occurred after 4 s? After 12 s?
-4. A signal changes from 1.0 to 1.1 arbitrary units, while its independent random standard deviation is 0.2 units per observation. What is the standard deviation of the mean of 100 independent observations? What kind of uncertainty is not removed by averaging?
-5. Two outputs are `y1 = cA + cB` and `y2 = 2*cA + 2*cB`. Can they uniquely recover both concentrations?
-6. A classifier has sensitivity 0.90 and specificity 0.95. For a population with 0.01 prevalence, what fraction of positive results are expected to be true positives, assuming those performance values transfer to that population?
-7. If a gas sample spends 2 s in a tube, does every molecule arrive at exactly 2 s? Identify at least two reasons why not.
-8. Does a good fit of a resistor-capacitor model prove a particular molecular mechanism? Explain.
-
-> **Pause and predict** Before opening the worked reasoning, mark the answer you are most confident about and the assumption you are least confident about. Check both: a correct number can still answer a different physical question.
-{: .learning-break}
-
-<a id="section-worked-diagnostic-answers"></a>
-
-## Worked diagnostic answers
-
-**1.** `250 ppb = 250 * 10^-9 = 2.50 * 10^-7`. Partial pressure is mole fraction times total pressure: `2.50 * 10^-7 * 100000 Pa = 0.025 Pa`. Mole fraction is not mass concentration, and a dry-basis quantity needs care when compared with a wet sample.
-
-**2.** `I*R = 8 * 10^-9 A * 10^7 Ω = 0.080 V`. An inverting stage has a negative current-to-voltage sign under its chosen convention. Supply rails, output swing, common-mode limits, bias point, and electrode wiring determine whether the result is achievable.
-
-**3.** The normalized step response is `1 - exp(-t/tau)`: 0.632 at one time constant and 0.950 at three. A first-order model assumes a stable, linear, lumped process. Several transport and electronics stages can produce a more complicated response.
-
-**4.** Independent averaging gives `0.2/sqrt(100) = 0.02`. Calibration bias, correlated drift, and common-mode humidity effects do not vanish simply because the same condition was sampled often. A smaller standard error is not automatically improved accuracy.
-
-**5.** No. The second equation repeats the first with a different gain. There is one independent equation for two unknowns. For example, `(cA,cB)=(1,0)` and `(0,1)` both give `(y1,y2)=(1,2)`.
-
-**6.** Among 10,000 people, expect 100 with the condition, 90 true positives, and `9900*0.05 = 495` false positives. Positive predictive value is `90/(90+495) = 0.1538`, about 15.4%. This is a conditional-probability exercise, not evidence for any clinical test.
-
-**7.** Velocity varies across a laminar tube; molecules diffuse across streamlines; surfaces can adsorb and release molecules; fittings add dead volume. The residence time calculated as volume/flow is an average under specified conditions.
-
-**8.** No. Several physical processes can produce similar electrical spectra. A defensible mechanism needs independent perturbations, controls, and often a second measurement modality. Fit quality addresses one model-data relationship, not uniqueness.
-
-<a id="section-how-to-read-an-equation"></a>
-
-## How to read an equation
-
-Write its units beside every symbol. Ask what was held fixed during its derivation. Test zero-input and large-input limits. Then estimate a plausible order of magnitude before entering numbers into code. If an equation predicts an infinite current at time zero, that may signal an idealization rather than a physical event your instrument should reproduce.
-
-For a paper, distinguish the quantity calculated by the authors from the quantity measured by their instrument. A fitted diffusion coefficient, a nominal gas concentration, and a measured output current are different evidence types. Copying all three into a spreadsheet does not give them equal status.
-
-[![A generic wheeled inspection robot travels through an industrial service corridor with pipes.](assets/editorial/robot-inspection.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/robot-inspection.png)
-
-*Conceptual artwork · A robot’s next action depends on what a reading means. Use the learning routes below to connect sample integrity, electrical limits, and interpretation before proposing a sensing action; this scene demonstrates no detection capability.*
-
-<a id="section-learning-routes-by-background"></a>
-
-## Learning routes by background
-
-Electrical engineers should spend extra time on activity, chemical equilibrium, and mass transport before interpreting electrical fits. Chemists should work through feedback stability, amplifier limits, sampling, and validation splits before trusting a compact instrument. Data scientists should begin with sample provenance and transport before optimizing a classifier. Mechanical engineers should connect flow design to interfacial sensitivity rather than treating the sensor as a perfect terminal boundary condition.
-
-<a id="section-your-first-design-artifact"></a>
-
-## Your first design artifact
-
-Write a one-page problem statement for an invented educational application. Define the target quantity, sample matrix, environmental range, response time, acceptable error, and intended action. List three confounders and one condition under which the instrument should refuse to decide. Choose whether your final project will be an [integrated sensing system](design-studio.md) or an [adjacent independent project](derivative-projects.md).
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](navigation.md) · [Course home](index.md)
-<!-- course-footer:end -->
+All three read the same twenty [modules](modules/index.md) and do the same eleven [labs](labs/index.md). The [course plan](curriculum.md) schedules each route. Then start with [what you will build](the-device.md).

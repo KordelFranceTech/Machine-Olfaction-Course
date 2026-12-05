@@ -1,256 +1,161 @@
 ---
-layout: default
-title: 'Ionic liquids and sensing-material selection'
+layout: course
+title: "Ionic liquids for the sensing film"
+section: modules
+kicker: "Module 05 · Part 2: the sensing element"
+meta: "Entry-level graduate · about 4 hours · needs Modules 03 and 04"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** choose an ionic liquid for a vapour-sensing film from property data, size the film, predict its response time, and say what water will do to it.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / Ionic liquids and sensing-material selection
-
-**Module 05 of 18**
-
-<!-- course-navigation:end -->
-
-# 05. Ionic liquids and sensing-material selection
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [Why a liquid can be an engineered material](#section-why-a-liquid-can-be-an-engineered-material)
-- [Separate bulk behavior from interfacial behavior](#section-separate-bulk-behavior-from-interfacial-behavior)
-- [Conductivity is collective ion motion](#section-conductivity-is-collective-ion-motion)
-- [Viscosity, diffusion, and temperature](#section-viscosity-diffusion-and-temperature)
-- [Water is a component, not merely contamination](#section-water-is-a-component-not-merely-contamination)
-- [Electrochemical stability is conditional](#section-electrochemical-stability-is-conditional)
-- [Interfacial ordering: strong science, careful inference](#section-interfacial-ordering-strong-science-careful-inference)
-- [Material selection is a multiobjective problem](#section-material-selection-is-a-multiobjective-problem)
-- [Film retention and reproducibility](#section-film-retention-and-reproducibility)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [Problems and worked answers](#section-problems-and-worked-answers)
-- [Further study](#section-further-study)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Level:** advanced undergraduate engineering. **Suggested effort:** 7–9 hours. **Prerequisites:** Modules 01–04; intermolecular forces and introductory materials science.
+## Three jobs for one liquid
 
-<a id="section-learning-outcomes"></a>
+An ionic liquid is a salt that melts below 100 °C. A *room-temperature* ionic liquid is one that is liquid at the temperature you use it. In the sensing film it does three jobs at once.
 
-## Learning outcomes
+1. **Electrolyte.** It carries ionic current between the gold fingers. Its conductivity $$\kappa$$ sets the ohmic drop.
+2. **Collector.** Vapour dissolves in it. The partition coefficient $$K = c_\mathrm{film}/c_\mathrm{gas}$$ sets how much target reaches the electrode.
+3. **A film that stays.** Its vapour pressure is negligible, so a layer tens of micrometres thick does not dry out as water or an organic solvent would. That is why [ionic-liquid gas sensors can work without a membrane](https://doi.org/10.1021/ac040042w).
 
-You will distinguish ionic liquids from conventional electrolytes; explain how cation, anion, impurities, and water influence material behavior; evaluate conductivity, transport, retention, and stability as coupled design variables; assess evidence for an interfacial mechanism; and build a defensible material-selection matrix.
+These are separate properties. A liquid can conduct well and still dissolve the target poorly. A fourth property, how the ions arrange themselves at the charged gold surface, is the subject of [Module 04](04-electrode-interfaces.md).
 
-<a id="section-why-a-liquid-can-be-an-engineered-material"></a>
+## Four candidates and one impostor
 
-## Why a liquid can be an engineered material
+Imidazolium salts are the usual starting point: fluid, conductive and well characterised ([Rehman & Zeng 2012](https://doi.org/10.1021/ar200330v); [Silvester 2019](https://doi.org/10.1016/j.coelec.2019.03.001)).
 
-An ionic liquid is composed predominantly of ions and is liquid under the stated conditions. The commonly used category includes salts with melting points below 100 °C; a room-temperature ionic liquid must actually be liquid at the relevant room-temperature condition. Neither term implies a single chemistry or a universal operating range.
+[![Conductivity against viscosity at 25 °C for four imidazolium ionic liquids, with a note that BMIM chloride is a solid at that temperature.](../assets/figures/il-property-map.svg)](../assets/figures/il-property-map.svg)
 
-Many familiar salts are crystalline at room temperature. Changing ion size, shape, asymmetry, and interactions can frustrate efficient crystal packing and alter phase behavior. The resulting liquid can provide an ion-conducting environment and a medium into which gas molecules partition. In a sensor, those are separate functions that must both be evaluated.
+| Liquid | Viscosity (mPa·s) | Conductivity (mS/cm) | With water | Use in the build |
+| --- | --- | --- | --- | --- |
+| [EMIM][NTf₂] | 32.5 | 9.1 | Does not mix; holds about 2 % by mass when saturated | First film |
+| [EMIM][BF₄] | 37 | 15.5 | Mixes fully; anion hydrolyses | Contrasting second film |
+| [EMIM][OTf] | 44 | 9.1 | Mixes fully | Variant |
+| [BMIM][BF₄] | 104 | 3.5 | Mixes fully; anion hydrolyses | Shows the cost of viscosity |
+| [BMIM]Cl | solid | — | Strongly hygroscopic | Not usable as supplied |
 
-Possible cation families include imidazolium, pyrrolidinium, ammonium, and phosphonium structures. Anions vary in size, coordination, hydrogen-bond acceptance, hydrophobicity, and chemical stability. Naming an ion family is only the beginning of a material description. Composition, water content, impurities, temperature, and preparation history can materially change the result.
+Values are medians at 25 °C across datasets in [NIST ILThermo](https://ilthermo.boulder.nist.gov). Water and halide impurities move them by tens of percent, so treat a supplier's certificate as part of the specification.
 
-This module uses generic candidate labels rather than a device-specific formulation. The goal is to learn how to choose and validate a material, not to mistake one named salt for a universally selective sensing layer.
+Two patterns are worth remembering:
 
-<a id="section-separate-bulk-behavior-from-interfacial-behavior"></a>
+- **The cation's chain sets the pace.** Going from ethyl to butyl with the same anion triples the viscosity and cuts conductivity fourfold.
+- **The anion sets the water behaviour.** Bis(trifluoromethylsulfonyl)imide repels water; tetrafluoroborate and triflate welcome it.
 
-## Separate bulk behavior from interfacial behavior
+[BMIM]Cl appears on many lists of room-temperature ionic liquids, yet its stable crystal melts near 67–69 °C. It stays liquid at 25 °C only when supercooled or when it has absorbed water, and then its properties depend on how much. Check the melting point before you trust the name.
 
-Bulk measurements ask how the material behaves away from the electrode: viscosity, conductivity, density, gas solubility, and phase stability. Interfacial measurements ask how it wets a surface, organizes near charge, supports reactions, and responds to adsorbed molecules. Good bulk conductivity does not guarantee good electrode kinetics. Strong gas solubility does not guarantee selective electrical response.
+## Water decides more than the name does
 
-The following table provides a first design worksheet:
+A vapour sensor breathes humid air, so water is an ingredient, not a contaminant.
 
-| Property | Why it matters | Useful evidence | Common incomplete inference |
-| --- | --- | --- | --- |
-| Conductivity | Ohmic loss and power requirements | Temperature-dependent measurement with a known cell constant | High ion concentration must mean high conductivity |
-| Viscosity and diffusivity | Arrival and recovery time | Rheology and diffusion measurements under actual water content | Low volatility means fast sensing |
-| Gas partition coefficient | Local analyte availability | Equilibrium uptake at defined temperature and composition | Strong uptake proves unique recognition |
-| Wetting and retention | Film continuity and mechanical durability | Contact-angle, imaging, orientation, and aging tests | A deposited volume guarantees uniform thickness |
-| Electrochemical stability | Background reactions and lifetime | Blank scans and holds on the actual electrode/reference system | A literature “window” is a universal voltage limit |
-| Chemical compatibility | Housing, seals, and contaminants | Exposure and leachate studies | A stable liquid is compatible with every polymer |
+- **Uptake.** Every candidate absorbs water from humid air. [EMIM][NTf₂] stops near 2 % by mass ([Jacquemin et al. 2006](https://doi.org/10.1039/b513231b)); the miscible ones have no such ceiling. Water lowers viscosity and raises conductivity, so the baseline moves with humidity.
+- **A narrower window.** The potential range in which the liquid itself is inert shrinks as water content rises ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)). A potential that is safe in a dried film can sit on a water wave in a humid one. Stage B3 measures this directly.
+- **Water at the electrode.** How water sits at the charged surface, not just how much the bulk holds, affects when it reacts ([Chen et al. 2020](https://www.nature.com/articles/s41467-020-19469-3)).
+- **Hydrolysis.** Tetrafluoroborate reacts slowly with water, faster when warm, and releases hydrogen fluoride ([Freire et al. 2010](https://doi.org/10.1021/jp903292n)). A wet [BF₄]⁻ film drifts, and it must never be heated to dry it.
 
-Use the [IUPAC electroanalytical terminology](https://doi.org/10.1515/pac-2018-0109) to keep conductivity, electrode potential, current density, and stability observations distinct when recording these measurements.
+> **Safety**
+>
+> Imidazolium ionic liquids irritate skin and eyes and are harmful to aquatic life. Wear gloves and eye protection, work over a tray, and collect waste. Treat wet tetrafluoroborate liquids as a possible source of hydrogen fluoride. Read the supplier's safety data sheet first.
+{: .safety-box}
 
-[![A dense cluster of translucent pebble-like forms shares intertwined teal and amber reflections.](../assets/editorial/unique/u035-modules-05-ionic-liquids-and-materials.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u035-modules-05-ionic-liquids-and-materials.png)
+## From droplet to film
 
-*Conceptual artwork · Many moving ions do not automatically imply independent charge transport. This conceptual scene is not a molecular simulation or a candidate formulation.*
+A volume $$V$$ spread over a well of area $$A$$ gives a film of thickness
 
-<a id="section-conductivity-is-collective-ion-motion"></a>
+$$ L = \frac{V}{A} $$
 
-## Conductivity is collective ion motion
+The reference build uses a 37 mm² well, so 1 µL gives 27 µm and 5 µL gives 135 µm.
 
-For a uniform slab with a simple through-thickness current path:
+A molecule entering at the top needs a time of order
 
-```text
-R = L/(kappa A)
-```
+$$ t \approx \frac{L^2}{D} $$
 
-`L` is path length in m, `A` is cross-sectional area in m², and conductivity `kappa` is in S/m. This relation does not directly describe a fringing-field interdigitated geometry without an appropriate cell constant or field solution.
+to reach the electrode. For small gases in these liquids $$D$$ is of order 10⁻¹⁰ to 10⁻⁹ m²/s; oxygen in [EMIM][NTf₂] has $$D = 7.3\times10^{-10}$$ m²/s ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834)). A 27 µm film therefore responds in roughly 1 to 7 s, and a 135 µm film in 18 s to 3 min.
 
-An independent-ion approximation gives a Nernst–Einstein conductivity:
+[![Left: diffusion time against film thickness for three diffusion coefficients. Right: how steady current, capacity and response time scale with deposited volume.](../assets/figures/il-film-tradeoffs.svg)](../assets/figures/il-film-tradeoffs.svg)
 
-```text
-kappa_NE = (F²/RT) sum[z_i² D_i c_i]
-```
+Thickness trades three things against each other:
 
-In concentrated ionic materials, ion motions can be correlated. Measured conductivity can differ from this independent-ion estimate, and a diffusion coefficient for one species cannot automatically be substituted for all charge carriers. Such a mismatch is not necessarily a measurement failure; it can reveal collective behavior. State the convention before quoting any correlation ratio.
-
-### Worked example 1: Conductivity and geometry
-
-Consider a hypothetical uniform slab with `L = 50 µm`, `A = 1 mm²`, and `kappa = 0.20 S/m`:
-
-```text
-R = (50 × 10^-6)/(0.20 × 10^-6) = 250 Ω
-```
-
-At `10 µA`, the corresponding drop is `2.5 mV`. If aging lowers conductivity to `0.020 S/m`, resistance becomes `2.5 kΩ` and the drop becomes `25 mV`. A device that interprets small changes in electrode potential can therefore be affected by a material change that first appears merely electrical.
-
-The calculation is deliberately geometric and generic. A real device needs the correct current path, contact resistances, and interfacial contributions before this estimate becomes a prediction.
-
-<a id="section-viscosity-diffusion-and-temperature"></a>
-
-## Viscosity, diffusion, and temperature
-
-A molecule moving through a liquid experiences interactions with the surrounding material. As a rough continuum model for a dilute spherical probe, the Stokes–Einstein relation is:
-
-```text
-D ≈ k_B T/(6 pi eta_visc r)
-```
-
-`eta_visc` is dynamic viscosity in Pa s, `r` is effective hydrodynamic radius in m, and `k_B` is Boltzmann's constant. Molecular-scale ionic systems can depart from this model. It is best used here as a scaling hypothesis: if all else were unchanged, higher viscosity would tend to reduce diffusion.
-
-### Worked example 2: A transport tradeoff
-
-At 298 K, take an illustrative probe radius of `0.30 nm` and viscosity `0.050 Pa s`. The continuum estimate gives `D ≈ 1.46 × 10^-11 m²/s`. For a 10 µm diffusion length, `L²/D ≈ 6.9 s`.
-
-Reducing viscosity by half would double this model's diffusion coefficient and halve the timescale. However, a real formulation change may also alter partitioning, conductivity, interfacial chemistry, and film retention. The calculation therefore motivates a measurement rather than replacing one.
-
-Temperature often changes several properties at once. An Arrhenius-like fit can be useful over a limited interval, but glass-forming or strongly associated liquids may show non-Arrhenius behavior. Include the fitting range and avoid extrapolating a convenient empirical relation through a phase transition.
-
-> **Why it matters** A material change that improves diffusion can also change partitioning, conductivity, and retention. Treat a promising single-property improvement as a reason to remeasure the coupled properties, rather than as a complete material-selection result.
-{: .learning-break}
-
-<a id="section-water-is-a-component-not-merely-contamination"></a>
-
-## Water is a component, not merely contamination
-
-Even a material described as hydrophobic can contain or acquire water. Water can change viscosity, conductivity, gas solubility, interfacial structure, reaction pathways, and the apparent stability window. In a gas sensor exposed to varying humidity, water uptake may be an operating variable rather than a one-time preparation defect.
-
-[Chen and colleagues' 2020 primary study](https://www.nature.com/articles/s41467-020-19469-3) combined simulations and measurements to examine how water's interfacial environment affected electrolyte stability in selected ionic-liquid systems. The transferable lesson is that bulk water content alone may not fully describe water's electrochemical role. The work does not establish a universal remedy or a sensing formulation for every ionic liquid.
-
-A useful experimental matrix includes dry and humid gas blanks, humid target exposures, and humidity-only transitions. If a sensor is trained only on dry blanks and humid targets, a classifier can learn humidity rather than target chemistry. Material characterization and statistical design must therefore be coordinated.
-
-Water content should be reported with a defined basis, such as mass fraction, alongside the measurement method and sampling history. Relative humidity in the gas is not the same quantity as water fraction in the liquid. Their relationship can involve equilibrium sorption and a substantial equilibration time.
-
-<a id="section-electrochemical-stability-is-conditional"></a>
-
-## Electrochemical stability is conditional
-
-An electrochemical window is inferred from the onset of processes under a specified measurement protocol. It depends on electrode material, impurities, water, scan rate, temperature, reference scale, and the current threshold used to define onset. A wide published window is not permission to apply arbitrary potentials in another cell.
-
-For a sensing material, establish the blank response under the actual conditions first. A useful observation is not merely “no visible peak,” but a bounded background current, reproducible return to baseline, and absence of progressive changes during repeated operation. Slow decomposition can escape a fast scan yet matter over hours.
-
-The [practical cyclic-voltammetry guide by Elgrishi and colleagues](https://doi.org/10.1021/acs.jchemed.7b00361) provides a foundation for careful electrochemical measurements. Module 06 translates those ideas into a set of diagnostic methods. Neither a clean scan nor a stable impedance fit is sufficient by itself to establish long-term material safety or durability.
-
-[![A conceptual robot arm arranges a metal coupon beside ceramic, polymer, and a closed vial.](../assets/editorial/unique/u059-modules-05-ionic-liquids-and-materials.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u059-modules-05-ionic-liquids-and-materials.png)
-
-*Conceptual robotics artwork · An automated materials comparison still needs blanks, controlled conditions, and independent evidence. The closed-vial scene illustrates laboratory work, not a formulation or a sensing architecture.*
-
-<a id="section-interfacial-ordering-strong-science-careful-inference"></a>
-
-## Interfacial ordering: strong science, careful inference
-
-Ionic liquids can exhibit spatially varying ion populations near charged surfaces. Theoretical descriptions of overscreening, crowding, and ion packing help explain why dilute-solution pictures can be inadequate. [Karu and colleagues' 2024 computational study](https://doi.org/10.1016/j.electacta.2024.144829) compared model interfaces for numerous ions and emphasized constraints on packing and charge compensation within feasible stability conditions.
-
-This supports studying ion identity and potential as variables that affect interfacial organization. Interfacial ordering alone does not establish molecular recognition or analytical selectivity. Structural measurements, uptake measurements, interference studies, and reproducibility experiments answer different questions and should be interpreted separately.
-
-An appropriate mechanistic program asks:
-
-1. Does potential change a measured structural or spectroscopic observable?
-2. Does the target alter that observable differently from plausible interferents?
-3. Does the change track an independent measure of uptake or chemical transformation?
-4. Does the electrical response remain discriminative across mixtures, humidity, devices, and time?
-5. Can a simpler explanation, such as conductivity change or water uptake, explain the same observations?
-
-Recent interface imaging, including [Ai and colleagues' 2025 study](https://doi.org/10.1073/pnas.2421635122), makes this an active and experimentally demanding research direction. Transferring a mechanism from an energy-storage interface to vapor sensing remains an inference to test, not an established equivalence.
-
-<a id="section-material-selection-is-a-multiobjective-problem"></a>
-
-## Material selection is a multiobjective problem
-
-Suppose two synthetic candidate films give the following measurements under the same test conditions:
-
-| Metric | Candidate A | Candidate B |
+| Quantity | Scales as | A film five times thicker gives |
 | --- | --- | --- |
-| Target response slope | 8 arbitrary units per µmol/mol | 5 arbitrary units per µmol/mol |
-| Blank standard deviation | 2 arbitrary units | 0.5 arbitrary units |
-| Recovery to within 5% of baseline | 180 s | 25 s |
-| Humidity-only shift across test range | 12 arbitrary units | 2 arbitrary units |
+| Steady diffusion-limited current, $$nFADKc_g/L$$ | $$1/L$$ | one fifth of the current |
+| Vapour held at equilibrium, $$K c_g A L$$ | $$L$$ | five times the capacity |
+| Response time, $$L^2/D$$ | $$L^2$$ | twenty-five times the wait |
 
-The ratio of blank standard deviation to response slope is `0.25 µmol/mol` for A and `0.10 µmol/mol` for B. This is a local noise-equivalent concentration estimate under a linear model, not a validated detection limit. Candidate A has the larger slope, but B offers a better combination of local signal-to-noise, recovery, and humidity stability in this constructed example.
+So "thicker is more sensitive" holds only for a readout that integrates what the film has absorbed. For steady amperometry the thinner film gives more current, sooner.
 
-[![Candidate A has noise-equivalent concentration 0.25 micromoles per mole and recovery time 180 seconds, while candidate B has 0.10 micromoles per mole and 25 seconds.](../assets/figures/f05-material-tradeoffs.svg)](../assets/figures/f05-material-tradeoffs.svg)
+**Worked example.** The instrument must respond within 5 s to a vapour with $$D = 3\times10^{-10}$$ m²/s. Then $$L \le \sqrt{D t} = \sqrt{3\times10^{-10}\times5} = 39$$ µm, which on 37 mm² is at most 1.4 µL. The build uses 1 µL.
 
-**Read competing requirements.** Original visualization of the synthetic table above. Lower values are preferable on these two axes. A’s larger raw response slope does not overcome its larger blank variability in this example. The left-hand ratio is not a validated detection limit. Select the image for its full-size version.
+Diffusion slows roughly in proportion to viscosity, so expect [BMIM][BF₄] to be about three times slower than the [EMIM] liquids at equal thickness. That is an estimate to test, not a law.
 
-**Explain:** what additional evidence would be needed before selecting B for an actual humid-gas application?
+## Choosing for the build
 
-Do not hide tradeoffs inside one weighted score before the requirements are clear. For a fast-changing plume, recovery may be decisive. For a slowly varying process, long-term drift may matter more. A Pareto comparison identifies candidates for which improving one requirement worsens another.
+| Requirement | Property that decides | Choice |
+| --- | --- | --- |
+| Stay liquid and stable in humid air | Melting point; hydrolysis; water uptake | [NTf₂]⁻ anion |
+| Respond in seconds | Viscosity; thickness | [EMIM]⁺ cation; 1 µL |
+| Small ohmic drop | Conductivity | Any of the four (see below) |
+| A second, different film for the array | Different solvation of the same vapours | [EMIM][BF₄], accepting drift |
 
-<a id="section-film-retention-and-reproducibility"></a>
+Ohmic drop is rarely the limit. An interdigitated electrode with cell constant 8.16 m⁻¹ under [EMIM][NTf₂] ($$\kappa = 0.91$$ S/m) has a film resistance of $$8.16/0.91 = 9.0$$ Ω. At 30 µA that is 0.27 mV.
 
-## Film retention and reproducibility
+> **In the build**
+>
+> First film: 1 µL of [EMIM][NTf₂] in a 37 mm² well, 27 µm thick. Second film for the array: [EMIM][BF₄], stored dry and never heated. [Stage B2](../build/b2-electrode-and-film.md) deposits the film, checks its resistance against $$K_\mathrm{cell}/\kappa$$ and measures response time against thickness.
+{: .build-box}
 
-A film must remain where the model assumes it is. Thickness, wetting, continuity, and contact with electrical conductors affect reproducibility. A support or porous scaffold may improve retention but adds diffusion pathways, sorption sites, and manufacturing variation. Mechanical orientation, vibration, thermal cycling, and repeated humid exposure should be part of durability testing.
+> **With the ODK**
+>
+> A kit's sensing materials are fixed, so there is no film to choose. Read this module to learn why one material answers one vapour more than another. Then compare the kit's channels on ethanol and on water vapour at [stage B8](../build/b8-four-element-array.md). See the [ODK route](../odk.md).
+{: .odk-box}
 
-Low vapor pressure does not mean harmless. Aerosol formation, spills, decomposition, leaching, and incompatible materials remain separate concerns. Material selection should use the supplier's current safety documentation and institutional handling requirements. This curriculum does not require students to synthesize ionic liquids or expose people to candidate formulations.
+> **Variants**
+>
+> - **Other ions.** Pyrrolidinium and phosphonium cations trade conductivity for a wider stable window.
+> - **Gel films.** Mixing the liquid into a polymer such as PVDF-HFP gives a film that survives tilting and vibration ([Lee et al. 2020](https://doi.org/10.1039/C9AN02153A)).
+> - **Capacitive readout.** Tracking the capacitance of the liquid–gold interface, instead of a current, reached parts-per-billion sulfur dioxide with little response to seven other gases ([Wang et al. 2016](https://doi.org/10.1021/acs.analchem.5b04677)).
+> - **Hot arrays.** Negligible volatility allows [arrays that work at high temperature](https://doi.org/10.1021/ac0608669).
+{: .variants-box}
 
-> **Notice this** The larger response slope is not always the better engineering choice. Compare that slope with blank variability, recovery time, humidity response, and the decision the instrument must support.
-{: .learning-break}
+> **How to read a claim**
+>
+> When a paper reports an ionic-liquid gas sensor, look for five things: the water content and how it was controlled; the film volume and area; the reference electrode; whether oxygen was present; and how the detection limit was computed. A result that omits two of these cannot be reproduced.
+{: .claim-box}
 
-<a id="section-design-decision-carried-forward"></a>
+## Check yourself
 
-## Design decision carried forward
+1. You deposit 2 µL on a 37 mm² well. A target has $$D = 5\times10^{-10}$$ m²/s. Estimate the response time.
 
-**Decision:** select a material family and retention concept for a hypothetical gas-sensing interface. **Criteria:** conductivity, transport timescale, gas partitioning, water response, potential stability, manufacturability, and evidence of discriminating information. **Evidence:** public property data plus a proposed blank/interferent/aging matrix; label missing evidence explicitly.
+   <details markdown="1"><summary>Answer</summary>
 
-**Artifact:** a two-page material down-selection memo with a property table, a Pareto comparison, a proposed independent mechanism test, and acceptance criteria. Keep all numerical candidates generic unless independently sourced. Carry this memo into the [design studio](../design-studio.md), where material assumptions must agree with sampling and electronics.
+   $$L = 2/37$$ mm $$= 54$$ µm. $$L^2/D = (54\times10^{-6})^2/(5\times10^{-10}) \approx 5.8$$ s.
+   </details>
 
-<a id="section-problems-and-worked-answers"></a>
+2. A colleague proposes [BMIM]Cl because "chloride binds polar vapours strongly". Give two objections.
 
-## Problems and worked answers
+   <details markdown="1"><summary>Answer</summary>
 
-1. **Window comparison.** Two papers report different stability windows for the same nominal liquid. List four conditions to compare first.
+   It is a solid at 25 °C unless supercooled or wet, so the film's state is uncontrolled. It is strongly hygroscopic, so its viscosity, conductivity and window will follow the room's humidity. Strong binding also slows recovery.
+   </details>
 
-   **Answer:** electrode material, reference scale, water/impurity content, and scan rate or current-onset criterion. Temperature and conditioning history also matter.
+3. Doubling film thickness doubled the charge collected after a long exposure but halved the steady current. Is that consistent with diffusion control?
 
-2. **Signal versus noise.** Candidate C doubles response slope but triples blank standard deviation. Does its local noise-equivalent concentration improve?
+   <details markdown="1"><summary>Answer</summary>
 
-   **Answer:** no. The ratio increases by `3/2`, meaning worse local concentration resolution under the same linear assumptions.
+   Yes. Capacity scales as $$L$$ and steady current as $$1/L$$. The time to reach either should have risen fourfold; check that too.
+   </details>
 
-3. **Mechanistic inference.** An impedance change and a simulation image both change with applied potential. What is still missing before concluding analyte-specific recognition?
-
-   **Answer:** independent target uptake or chemistry evidence; interferent and mixture controls; correspondence between simulated and measured conditions; reproducibility; and exclusion of conductivity, water, or degradation explanations.
-
-4. **Retention tradeoff.** A scaffold prevents film motion but increases response time fourfold. Give a useful next test.
-
-   **Answer:** vary scaffold thickness or pore structure while measuring independent uptake and electrical response. Check whether time scales with length squared and whether the scaffold itself retains analyte. The aim is to separate transport from interfacial reaction changes.
-
-<a id="section-further-study"></a>
-
-## Further study
-
-The [annotated foundations references](../references/fundamentals.md) distinguish the theoretical, computational, and experimental evidence used here. Read one primary paper closely enough to state what was measured, what was modeled, and what remains an inference.
-
-<!-- course-footer:start -->
----
-
-[Previous: Electrode interfaces and electrical transduction](04-electrode-interfaces.md) · [All modules](index.md) · [Next: Electrochemical methods and model validation](06-electrochemical-methods.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Buzzeo, Hardacre & Compton (2004), [Use of room temperature ionic liquids in gas sensor design](https://doi.org/10.1021/ac040042w), *Anal. Chem.* 76, 4583–4588.
+> - O'Mahony, Silvester, Aldous, Hardacre & Compton (2008), [Effect of water on the electrochemical window and potential limits of room-temperature ionic liquids](https://doi.org/10.1021/je800678e), *J. Chem. Eng. Data* 53, 2884–2891.
+> - Freire, Neves, Marrucho, Coutinho & Fernandes (2010), [Hydrolysis of tetrafluoroborate and hexafluorophosphate counter ions in imidazolium-based ionic liquids](https://doi.org/10.1021/jp903292n), *J. Phys. Chem. A* 114, 3744–3749.
+> - Fedorov & Kornyshev (2014), [Ionic liquids at electrified interfaces](https://doi.org/10.1021/cr400374x), *Chem. Rev.* 114, 2978–3036.
+> - Silvester (2019), [New innovations in ionic liquid–based miniaturised amperometric gas sensors](https://doi.org/10.1016/j.coelec.2019.03.001), *Curr. Opin. Electrochem.* 15, 7–17.
+{: .key-papers}

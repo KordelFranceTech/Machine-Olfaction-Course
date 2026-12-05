@@ -1,180 +1,101 @@
 ---
-layout: default
-title: 'Lab 07. Transport timing and sensor response mismatch'
+layout: course
+title: "Plume and timing"
+section: labs
+kicker: "Lab 07 · goes with stage B9"
+meta: "About 3 hours · needs Modules 14 and 16"
+math: true
 ---
 
-<a id="page-top"></a>
+**Question.** Two units sit 0.40 m apart along a 0.40 m/s wind. Can their records recover the one second between them, what does a difference between the units do to that second, and can a count of bouts tell how far away the source is?
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [**Labs**](index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Labs](index.md) / Lab 07. Transport timing and sensor response mismatch
-
-**Lab 07 of 8**
-
-<!-- course-navigation:end -->
-
-# Lab 07. Transport timing and sensor response mismatch
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Question](#section-question)
-- [Model and assumptions](#section-model-and-assumptions)
-- [Run the known-answer calculation](#section-run-the-known-answer-calculation)
-- [Explain the apparent reversed direction](#section-explain-the-apparent-reversed-direction)
-- [Extend the model one assumption at a time](#section-extend-the-model-one-assumption-at-a-time)
-- [Relate the exercise to active olfaction](#section-relate-the-exercise-to-active-olfaction)
-- [Deliverable and assessment](#section-deliverable-and-assessment)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Time:** 2–3 hours. **Prerequisites:** [Module 14](../modules/14-signal-processing-and-features.md) and [Module 16](../modules/16-olfaction-and-active-sampling.md). **Equipment:** Python 3, standard library only. **Data:** synthetic step signals with known response dynamics.
+## What you need
 
-<a id="section-question"></a>
+- The notebook [`lab07-plume-and-timing.ipynb`](../assets/notebooks/lab07-plume-and-timing.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab07_plume_and_timing.py`.
+- [`b9-common-step.csv`](../assets/data/build/b9-common-step.csv) and [`b9-tandem.csv`](../assets/data/build/b9-tandem.csv): the bench step and the parked-robot records of [stage B9](../build/b9-two-units-on-a-mobile-base.md). They are synthetic. The notebook also makes a toy plume with a known transit time.
+- The film as a filter, from [Module 14](../modules/14-signal-processing-and-features.md) and [Module 16](../modules/16-olfaction-and-active-sampling.md), and the one line behind lag matching:
 
-## Question
+$$ t_{90} = 1.03\,\frac{L^2}{D}, \qquad y_A = h_A \ast c, \qquad y_C = h_C \ast c(t - \Delta) $$
 
-If one sensor responds after another, how much of the difference comes from molecular transport and how much comes from the instruments? This exercise demonstrates that even a simple threshold-timing method can infer the wrong speed or direction when channel dynamics differ.
+Then $$h_C \ast y_A$$ and $$h_A \ast y_C$$ have passed through the same two filters and differ only by the transit time $$\Delta$$. The notebook runs as it stands. Lines marked `# TASK` are the ones you change.
 
-This is a controlled timing model, not a realistic turbulent-plume simulation. A step is chosen so that the true answer can be derived exactly. The model isolates one source of error before adding the many complications of outdoor transport.
+## Tasks
 
-<a id="section-model-and-assumptions"></a>
+1. **Fit the units.** Fit a gain, a delay and $$L^2/D$$ to each record of the common step, then to its first 3 s only. *Hand in* the fits, the half-rise times, the pairs within the stage's limit of 0.2 s, and what the short fit changed.
+2. **Time the arrival.** On 240 s records 2 m downwind, cross-correlate units A and B as raw readings and as rising rates. *Hand in* the lags from four records, the width of each correlation peak, the wind speed implied, and the scatter over 20 s pieces.
+3. **Mismatch.** Put unit C (1.5 µL film, longer tube) downwind of A, then upwind. With equal tubes, sweep the downwind film from 0.6 to 2.0 µL. Try to repair C's lag by subtracting one number: its extra dead time, half-rise time or mean delay, or the lag between A and C on the common step. *Hand in* the plot of lag against film volume, the volumes that keep the lag within 25 %, and the four repaired lags with a verdict.
+4. **Match the lags.** Filter each record with the other unit's fitted response and correlate again, on the practice plume and at the three stations of `b9-tandem.csv`. Misstate C's $$L^2/D$$ by 10 % and 20 %. *Hand in* the table of lags, the sensitivity to the fit, what matching costs, and, at station 3, how fixed 10 s windows compare with windows grown to three bouts.
+5. **Count bouts.** Count bouts per minute on the plume axis from 0.5 m to 6 m, for a sensor with no lag and for the 27 µm film. Halve and double the source. *Hand in* both curves, the distance a halved source reads as, the scatter of a 30 s count, and whether the reference build can use this cue.
 
-## Model and assumptions
+## What good work shows
 
-Two fixed sensors lie 0.10 m apart along uniform flow at 0.20 m/s. A concentration step reaches the first at time zero and the second after 0.50 s. Each sensor has unity steady-state gain and a first-order response. There is no noise, saturation, baseline drift, clock error, or plume deformation.
+<details markdown="1">
+<summary>Show</summary>
 
-For arrival time `t_a`, sensor time constant `tau`, and threshold fraction `q`:
+**Task 1.**
 
-```text
-y(t) = 0                                  for t < t_a
-y(t) = 1 - exp[-(t-t_a)/tau]              for t >= t_a
-threshold time = t_a - tau*ln(1-q)
-```
+| Unit | Delay | $$L^2/D$$ | Half rise |
+| --- | --- | --- | --- |
+| A | 0.40 s | 2.44 s | 1.33 s |
+| B | 0.42 s | 2.54 s | 1.39 s |
+| C | 0.92 s | 5.40 s | 2.97 s |
 
-The threshold is a fraction of the same final response for both channels. If their steady-state gains differed and a common absolute threshold were used, another bias would appear.
+A and B pass. C is 1.64 s behind A. Fitted to the first 3 s alone, unit C returns a gain of 0.90 and $$L^2/D = 4.9$$ s: before the plateau, gain and time scale trade against each other. Record the step until it is flat.
 
-> **Pause and predict** Gas reaches the upstream location first in every case. Can the slower upstream instrument cross the threshold second? Predict the order before running the model, then explain why precise robot timestamps alone would not remove this response mismatch.
-{: .learning-break}
+**Task 2.** Raw readings give 1.05 s and rising rates 1.04 s, with a peak 1.1 s wide against 1.9 s. Four records give 1.02 to 1.04 s, a wind of 0.38 to 0.39 m/s. The small excess is real: unit B's tube and slightly thicker film add about 0.04 s. All 48 pieces of 20 s fall within 25 % of the truth, with a scatter of 0.03 to 0.08 s.
 
-<a id="section-run-the-known-answer-calculation"></a>
+**Task 3.** With C downwind the lag is 1.90 s and the wind reads 0.21 m/s. With C upwind it is 0.11 s, a wind of almost 4 m/s. With equal tubes the lag stays within 25 % only from about 0.7 to 1.3 µL; each 10 % of film volume moves it by about 8 %.
 
-## Run the known-answer calculation
+| Number subtracted | Value | Lag that remains |
+| --- | --- | --- |
+| Extra dead time and tube | 0.82 s | 1.09 s |
+| Extra half-rise time | 1.64 s | 0.26 s |
+| Extra mean delay | 2.00 s | −0.10 s |
+| Lag on the common step, same processing | 1.08 s | 0.82 s |
 
-```python
-from math import exp, log, ceil, sqrt
+A unit has no single delay. The correlation peak follows the onsets, so the bias of 0.90 s lies nearest the dead-time figure. It also depends on the processing: it is 1.26 s with 1.5 s of smoothing.
 
-separation_m = 0.10
-true_speed_m_s = 0.20
-transport_lag_s = separation_m / true_speed_m_s
-sample_period_s = 0.001
-threshold = 0.5
+**Task 4.**
 
+| Station | A then B | A then C | A then C, matched |
+| --- | --- | --- | --- |
+| 1, on the axis at 1 m | 1.04 s | 1.96 s | 0.99 s |
+| 2, on the axis at 2 m | 1.04 s | 1.94 s | 0.99 s |
+| 3, at 3 m and 0.5 m off the axis | 0.97 s | 1.88 s | 0.90 s |
 
-def crossing(arrival, tau, q, dt):
-    # Uniform samples include t = 0; result is the first sampled crossing.
-    final_time = arrival - tau * log(1 - q) + 2 * dt
-    for k in range(ceil(final_time / dt) + 1):
-        t = k * dt
-        response = 0.0 if t < arrival else 1 - exp(-(t - arrival) / tau)
-        if response >= q:
-            return t
-    raise RuntimeError("No crossing within computed interval")
+On the practice plume, matching returns 1.00 to 1.02 s for any smoothing from 0.3 to 1.5 s. An error of 10 % in C's $$L^2/D$$ leaves 0.07 s and 20 % leaves 0.15 s. Matching costs bandwidth: both records now carry both films, and the correlation peak widens from 1.3 s to 1.9 s. At station 3, 15 of 24 fixed windows land within 25 % of 1.0 s and the rest scatter from −1.7 s to 4.0 s. The four windows grown to three bouts, 40 to 70 s long, all do.
 
+**Task 5.**
 
-def evaluate(tau_1, tau_2):
-    t1 = crossing(0.0, tau_1, threshold, sample_period_s)
-    t2 = crossing(transport_lag_s, tau_2, threshold, sample_period_s)
-    observed_lag = t2 - t1
-    exact_lag = transport_lag_s + (tau_2 - tau_1) * (-log(1 - threshold))
-    assert abs(observed_lag - exact_lag) <= sample_period_s + 1e-12
-    return observed_lag, separation_m / observed_lag
+| Distance | 0.5 m | 1 m | 2 m | 3 m | 6 m |
+| --- | --- | --- | --- | --- | --- |
+| Sensor with no lag, bouts per minute | 167 | 113 | 74 | 57 | 34 |
+| 27 µm film, bouts per minute | 9.1 | 6.2 | 2.7 | 0.9 | 0 |
 
+The fast sensor's count falls fivefold. A halved source lowers its count at 2 m to 63, which reads as 2.7 m; a doubled one reads as 1.7 m. The level changes fourfold meanwhile, so the count is the steadier cue. A 30 s count scatters by 20 %, with about twice the variance of random arrivals, because the wandering plume delivers whiffs in clusters.
 
-for name, tau1, tau2 in [
-    ("matched", 2.0, 2.0),
-    ("second slower", 2.0, 5.0),
-    ("first slower", 5.0, 2.0),
-]:
-    lag, speed = evaluate(tau1, tau2)
-    print(f"{name:14s}: lag={lag: .3f} s, naive speed={speed: .4f} m/s")
+The film's count follows the level: 0.1, 2.7 and 7.6 per minute at 2 m for the three source strengths. With a source eight times stronger and a threshold of one standard deviation of each record, it counts 7 to 8 per minute at every distance: the wander of the plume, not its whiffs. The reference build cannot read distance from bouts, as Module 16 says. That module's figure uses a different plume model, so its counts differ.
 
-# Idealized independent standard-uncertainty propagation.
-u_distance = 0.005
-u_lag = 0.10
-relative_u = sqrt((u_distance / separation_m) ** 2
-                  + (u_lag / transport_lag_s) ** 2)
-print(f"Ideal relative standard uncertainty = {100 * relative_u:.2f}%")
-```
+</details>
 
-Expected output:
+> **In the build**
+>
+> [Stage B9](../build/b9-two-units-on-a-mobile-base.md) starts with the common step. It accepts a pair whose half-rise times agree within 0.2 s and matches the lags of any other. Its tandem test asks for a lag within 25 % of boom length over wind speed, from windows holding at least three bouts per unit. A bout there is a sign of contact, not a range finder.
+{: .build-box}
 
-```text
-matched       : lag= 0.500 s, naive speed= 0.2000 m/s
-second slower : lag= 2.579 s, naive speed= 0.0388 m/s
-first slower  : lag=-1.579 s, naive speed=-0.0633 m/s
-Ideal relative standard uncertainty = 20.62%
-```
+> **With the ODK**
+>
+> Log a kit one to three metres downwind of a dish of ethanol and a desk fan, under stage B9's safety rules, and run Task 5 on it. Two kits on one connection, split by `UID`, give Tasks 2 to 4: a gas channel from each replaces `unit_a` and `unit_b`. Measure each kit's response time first. See the [ODK route](../odk.md).
+{: .odk-box}
 
-Minor changes in the last printed digit can occur if sampling or floating-point threshold handling is changed. The assertion checks the sampled lag against the analytic value to within one sample interval.
+## Going further
 
-<a id="section-explain-the-apparent-reversed-direction"></a>
-
-## Explain the apparent reversed direction
-
-[![Two response plots compare matched time constants with a slower upstream sensor. Gas arrives downstream 0.50 seconds later in both, but the slower upstream response reverses the order of 50 percent threshold crossings.](../assets/figures/timing-mismatch.svg)](../assets/figures/timing-mismatch.svg)
-
-*Original analytical plot of this lab’s noiseless first-order model. Dots mark exact 50% crossings; printed code results use sampled crossings. Physical arrival order is unchanged. Open the image for a larger view.*
-
-**Read the visual:** predict what increasing the threshold from 50% to 90% will do to the mismatch error before running the extension.
-
-The upstream sensor in the third case is slow. The downstream sensor sees the concentration step later but crosses half of its final response earlier. The naive negative speed is therefore an instrument-response artifact. It does not mean that the gas traveled upstream.
-
-The matched case works because both response delays cancel under the deliberately ideal assumptions. That cancellation can fail if the signals have different shapes, the channels saturate differently, or baseline and gain changes alter threshold interpretation. Matching nominal sensor models is not the same as matching every physical response kernel.
-
-The final uncertainty calculation includes distance and lag uncertainty but excludes systematic model mismatch. It would be inappropriate to report 20.62% as the complete uncertainty for the mismatched cases. A precise estimate conditional on a false model can be precisely wrong.
-
-<a id="section-extend-the-model-one-assumption-at-a-time"></a>
-
-## Extend the model one assumption at a time
-
-1. Change the threshold to 0.1 and 0.9. Derive how mismatch bias scales with `-ln(1-q)`. **Answer guide:** higher threshold fractions produce larger response-delay differences for first-order sensors.
-2. Add a constant clock offset of 0.05 s to the second channel. Quantify the speed error even when the time constants match.
-3. Add Gaussian measurement noise using a fixed seed. Compare first crossing with a persistence rule, and report both false crossings and added delay.
-4. Replace the step with a finite pulse. Does each sensor reach the same fraction of the input's nominal steady response before the pulse ends?
-5. Add a moving sensor position. Explain why each recorded value represents exposure history rather than only the current position.
-
-A useful advanced extension is to estimate lag with cross-correlation and compare it with threshold timing. Include a shared nuisance signal to test whether correlation follows chemistry or the nuisance. Do not assume that using a more elaborate estimator removes physical ambiguity.
-
-[![Conceptual square-bodied rover viewed from above on cracked black basalt, with artistic teal wisps ahead and amber wisps behind.](../assets/editorial/unique/u067-labs-07-plume-and-timing.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u067-labs-07-plume-and-timing.png)
-
-*Conceptual artwork · Moving from fixed sensors to a robot adds pose history to the timing question. The glow and wisps are artistic cues, not outputs of this lab or evidence that the pictured rover can locate a chemical source.*
-
-<a id="section-relate-the-exercise-to-active-olfaction"></a>
-
-## Relate the exercise to active olfaction
-
-In intermittent environments, actions can be selected to gain information about a source instead of following a noisy instantaneous gradient. The foundational infotaxis study formulates this idea probabilistically. It provides a research direction, not a guarantee that a two-sensor device can locate any source. [Vergassola, Villermaux, and Shraiman, 2007](https://www.nature.com/articles/nature05464)
-
-For experimental data, distinguish electrical response time, sample-path delay, and actual flow transport. An independent flow reference and controlled delivery experiment are needed before assigning spatial meaning to measured lags. A motion sensor can support pose estimation but does not independently establish chemical transport velocity.
-
-<a id="section-deliverable-and-assessment"></a>
-
-## Deliverable and assessment
-
-Submit a Markdown timing budget with separate rows for sample transport, each channel's response, filtering, timestamp uncertainty, and decision logic. Include the expected results, one extension, and a statement of the conditions under which a speed estimate would be valid.
-
-Assessment: derivation and units (25%), reproducible simulation (25%), identification of systematic errors (30%), and a practical validation design (20%). Explicitly label all numerical results as simulated.
-
-**Design artifact carried forward:** a synchronization and response-calibration specification, including when spatial inference must be disabled. Add it to the [design studio](../design-studio.md).
-
-<!-- course-footer:start -->
----
-
-[Previous: Lab 06. Drift, leakage, and honest validation](06-drift-and-validation.md) · [All labs](index.md) · [Next: Lab 08. Capstone design and evidence studio](08-capstone-studio.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+- **Real sensors.** [Schmuker, Bahr & Huerta (2016)](https://doi.org/10.1016/j.snb.2016.05.098) found in a wind tunnel that the bout rate of metal-oxide sensors predicted distance to the source. A public wind-tunnel record of [72 such sensors](https://doi.org/10.24432/C5JP5N) ([Vergara et al. 2013](https://doi.org/10.1016/j.snb.2013.05.027)) is a place to try the count on real signals. Read [Module 15](../modules/15-machine-learning-and-domain-shift.md) on that dataset's drift first.

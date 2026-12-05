@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="403.2pt" viewBox="0 0 756 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The gas path of the reference build, sized at 100 millilitres per minute</title>
+<desc id="figure-description">Block diagram of the gas path. Sample, then an inlet tube of PTFE with a 2 millimetre bore (0.63 millilitres, 0.38 seconds, 16 pascals), a particle filter of about 1 micrometre (0.5 millilitres, 0.3 seconds, about 180 pascals from an example datasheet rating), then either a silica-gel dryer (5 millilitres, 3.0 seconds, pressure drop to be measured) or a bypass, then a straight-channel flow cell (0.16 millilitres, 0.10 seconds, 1 pascal), and last a flow meter and pump, so the sample never passes through the pump. On bypass the path holds 1.3 millilitres and takes 0.8 seconds; through the dryer, 6.3 millilitres and 3.8 seconds. The film responds in about 2.5 seconds.</desc>
+ <title>The gas path of the reference build, sized at 100 millilitres per minute</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The gas path of the reference build, sized at 100 millilitres per minute</dc:title>
+    <dc:description>Block diagram of the gas path. Sample, then an inlet tube of PTFE with a 2 millimetre bore (0.63 millilitres, 0.38 seconds, 16 pascals), a particle filter of about 1 micrometre (0.5 millilitres, 0.3 seconds, about 180 pascals from an example datasheet rating), then either a silica-gel dryer (5 millilitres, 3.0 seconds, pressure drop to be measured) or a bypass, then a straight-channel flow cell (0.16 millilitres, 0.10 seconds, 1 pascal), and last a flow meter and pump, so the sample never passes through the pump. On bypass the path holds 1.3 millilitres and takes 0.8 seconds; through the dryer, 6.3 millilitres and 3.8 seconds. The film responds in about 2.5 seconds.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 756 403.2 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.428801 172.471118 
+L 111.571599 172.471118 
+Q 118.714452 172.471118 118.714452 165.831799 
+L 118.714452 116.700839 
+Q 118.714452 110.06152 111.571599 110.06152 
+L 19.428801 110.06152 
+Q 12.285948 110.06152 12.285948 116.700839 
+L 12.285948 165.831799 
+Q 12.285948 172.471118 19.428801 172.471118 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 144.428721 172.471118 
+L 236.571519 172.471118 
+Q 243.714372 172.471118 243.714372 165.831799 
+L 243.714372 116.700839 
+Q 243.714372 110.06152 236.571519 110.06152 
+L 144.428721 110.06152 
+Q 137.285868 110.06152 137.285868 116.700839 
+L 137.285868 165.831799 
+Q 137.285868 172.471118 144.428721 172.471118 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 269.428641 172.471118 
+L 361.571439 172.471118 
+Q 368.714292 172.471118 368.714292 165.831799 
+L 368.714292 116.700839 
+Q 368.714292 110.06152 361.571439 110.06152 
+L 269.428641 110.06152 
+Q 262.285788 110.06152 262.285788 116.700839 
+L 262.285788 165.831799 
+Q 262.285788 172.471118 269.428641 172.471118 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 394.428561 125.995885 
+L 486.571359 125.995885 
+Q 493.714212 125.995885 493.714212 119.356566 
+L 493.714212 76.864925 
+Q 493.714212 70.225606 486.571359 70.225606 
+L 394.428561 70.225606 
+Q 387.285708 70.225606 387.285708 76.864925 
+L 387.285708 119.356566 
+Q 387.285708 125.995885 394.428561 125.995885 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 394.428561 212.307032 
+L 486.571359 212.307032 
+Q 493.714212 212.307032 493.714212 205.667713 
+L 493.714212 163.176072 
+Q 493.714212 156.536753 486.571359 156.536753 
+L 394.428561 156.536753 
+Q 387.285708 156.536753 387.285708 163.176072 
+L 387.285708 205.667713 
+Q 387.285708 212.307032 394.428561 212.307032 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 519.428481 172.471118 
+L 611.571279 172.471118 
+Q 618.714132 172.471118 618.714132 165.831799 
+L 618.714132 116.700839 
+Q 618.714132 110.06152 611.571279 110.06152 
+L 519.428481 110.06152 
+Q 512.285628 110.06152 512.285628 116.700839 
+L 512.285628 165.831799 
+Q 512.285628 172.471118 519.428481 172.471118 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 644.428401 172.471118 
+L 736.571199 172.471118 
+Q 743.714052 172.471118 743.714052 165.831799 
+L 743.714052 116.700839 
+Q 743.714052 110.06152 736.571199 110.06152 
+L 644.428401 110.06152 
+Q 637.285548 110.06152 637.285548 116.700839 
+L 637.285548 165.831799 
+Q 637.285548 172.471118 644.428401 172.471118 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 122.141835 141.266319 
+Q 128.000039 141.266319 131.845781 141.266319 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 125.845781 138.266319 
+L 131.845781 141.266319 
+L 125.845781 144.266319 
+z
+" clip-path="url(#p3784404602)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 247.141755 141.266319 
+Q 252.999959 141.266319 256.845701 141.266319 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 250.845701 138.266319 
+L 256.845701 141.266319 
+L 250.845701 144.266319 
+z
+" clip-path="url(#p3784404602)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 622.141515 141.266319 
+Q 627.999719 141.266319 631.845461 141.266319 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 625.845461 138.266319 
+L 631.845461 141.266319 
+L 625.845461 144.266319 
+z
+" clip-path="url(#p3784404602)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 370.935098 132.786032 
+Q 377.999933 116.369028 384.269266 101.800584 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 379.141864 106.12606 
+L 384.269266 101.800584 
+L 384.653205 108.497792 
+z
+" clip-path="url(#p3784404602)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 370.935098 149.746607 
+Q 377.999933 166.163611 384.269266 180.732054 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 384.653205 174.034847 
+L 384.269266 180.732054 
+L 379.141864 176.406578 
+z
+" clip-path="url(#p3784404602)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 495.935018 99.951714 
+Q 502.999853 116.368718 509.269186 130.937162 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 509.653125 124.239954 
+L 509.269186 130.937162 
+L 504.141784 126.611686 
+z
+" clip-path="url(#p3784404602)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 495.935018 182.580924 
+Q 502.999853 166.16392 509.269186 151.595476 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 504.141784 155.920953 
+L 509.269186 151.595476 
+L 509.653125 158.292684 
+z
+" clip-path="url(#p3784404602)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 13.714519 247.495423 
+L 617.285561 247.495423 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #33454e; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="65.5002" y="144.301632" transform="rotate(-0 65.5002 144.301632)">Sample</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(165.259925 138.284811)">Inlet tube</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(145.733206 150.042514)">PTFE, 2 mm bore</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(282.222423 138.284811)">Particle filter</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(285.220665 150.042514)">about 1 µm</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(425.803241 95.129238)">Dryer</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(417.595194 106.886941)">silica gel</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="440.49996" y="187.319236" transform="rotate(-0 440.49996 187.319236)">Bypass</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(542.813317 138.284811)">Flow cell</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(522.71156 150.042514)">straight channel</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(661.056323 138.284811)">Flow meter</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(663.847027 150.042514)">and pump</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(633.475581 190.028534)">last in line: the sample</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(636.213081 201.226347)">never passes through</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(666.317769 212.424159)">the pump</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="270.310724" transform="rotate(-0 17.285945 270.310724)">volume</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="190.50012" y="270.310724" transform="rotate(-0 190.50012 270.310724)">0.63 mL</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="315.50004" y="270.310724" transform="rotate(-0 315.50004 270.310724)">0.5 mL</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="440.49996" y="270.310724" transform="rotate(-0 440.49996 270.310724)">5.0 mL</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="565.49988" y="270.310724" transform="rotate(-0 565.49988 270.310724)">0.16 mL</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="296.868" transform="rotate(-0 17.285945 296.868)">transit time</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="190.50012" y="296.868" transform="rotate(-0 190.50012 296.868)">0.38 s</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="315.50004" y="296.868" transform="rotate(-0 315.50004 296.868)">0.3 s</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="440.49996" y="296.868" transform="rotate(-0 440.49996 296.868)">3.0 s</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="565.49988" y="296.868" transform="rotate(-0 565.49988 296.868)">0.10 s</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="323.425276" transform="rotate(-0 17.285945 323.425276)">pressure drop</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="190.50012" y="323.425276" transform="rotate(-0 190.50012 323.425276)">16 Pa</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="315.50004" y="323.425276" transform="rotate(-0 315.50004 323.425276)">about 180 Pa</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="440.49996" y="323.425276" transform="rotate(-0 440.49996 323.425276)">measure it</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="565.49988" y="323.425276" transform="rotate(-0 565.49988 323.425276)">1 Pa</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="361.933326" transform="rotate(-0 17.285945 361.933326)">On bypass the path holds 1.3 mL and takes 0.8 s. Through the dryer: 6.3 mL and 3.8 s.</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="386.498806" transform="rotate(-0 17.285945 386.498806)">For comparison, the 27 µm film responds in about 2.5 s. Filter value from an example datasheet rating.</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="14.397896" transform="rotate(-0 378 14.397896)">The gas path of the reference build, sized at 100 mL/min</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3784404602">
+   <rect x="3.00024" y="28.397896" width="749.99952" height="371.801864"/>
+  </clipPath>
+ </defs>
+</svg>

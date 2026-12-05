@@ -1,105 +1,107 @@
 ---
-layout: default
-title: 'Glossary across chemistry, electronics, and inference'
+layout: course
+title: "Glossary"
+kicker: "Study tools · One line per term"
+meta: "Each entry links the module or page that develops it"
+math: true
 ---
 
-<a id="page-top"></a>
+Terms as the course uses them. For formal wording see the [IUPAC Gold Book](https://goldbook.iupac.org/) and the [International Vocabulary of Metrology](https://jcgm.bipm.org/vim/en/).
 
-<!-- course-navigation:start -->
-[Home](index.md) · [Start](getting-started.md) · [Modules](modules/index.md) · [Labs](labs/index.md) · [Projects](projects/index.md) · [Library](references/index.md) · [Site map](navigation.md)
+<details markdown="1">
+<summary>On this page</summary>
 
-[Course home](index.md) / Glossary across chemistry, electronics, and inference
+* TOC
+{:toc}
 
-<!-- course-navigation:end -->
+</details>
 
-# Glossary across chemistry, electronics, and inference
+## A to C
 
-These are teaching definitions. They describe how terms are used in this course; formal terminology should be checked against the cited technical source when writing a specification. For chemical terminology, use the [IUPAC Gold Book](https://goldbook.iupac.org/). For measurement terminology, use the [JCGM VIM](https://jcgm.bipm.org/vim/en/).
+- **Acceptance test.** The numbers a build stage must meet before the next one starts. [Build track](build-ladder.md)
+- **Activity.** Effective concentration; equal to concentration only in dilute solution. [Module 02](modules/02-thermodynamics-and-redox.md)
+- **Aliasing.** A frequency above half the sampling rate appearing as a lower one. [Module 10](modules/10-electronics-and-embedded-systems.md)
+- **Allan deviation.** Noise left after averaging for a time $$T$$; shows where drift takes over. [Module 20](modules/20-system-design-and-evidence.md)
+- **Amperometry.** Holding a potential and reading the current of the reaction it drives. [Module 06](modules/06-electrochemical-methods.md)
+- **Analyte.** The species a measurement is about. [Module 01](modules/01-molecules-and-measurement.md)
+- **Baseline.** The signal with no analyte, removed before features are computed. [Module 14](modules/14-signal-processing-and-features.md)
+- **Blank.** The whole measurement with no analyte in it; its scatter sets the detection limit. [Module 11](modules/11-calibration-and-uncertainty.md)
+- **Bout.** A large, consistent rise in a sensor record as a plume crosses. [Module 16](modules/16-olfaction-and-active-sampling.md)
+- **Calibration.** The measured relation between reading and reference value, under stated conditions. [Module 11](modules/11-calibration-and-uncertainty.md)
+- **Calibration transfer.** Rescaling a model for a new day or device from a few standards. [Module 15](modules/15-machine-learning-and-domain-shift.md)
+- **Cartridge.** The removable carrier that holds chip and film and seats on spring contacts. [Module 09](modules/09-sample-storage-and-modularity.md)
+- **Cell constant.** Geometric factor $$K_\mathrm{cell}$$, in m⁻¹, with film resistance $$K_\mathrm{cell}/\kappa$$. [Module 04](modules/04-electrode-interfaces.md)
+- **Charging current.** Current that charges the double layer, $$C\,dE/dt$$, with no reaction. [Module 04](modules/04-electrode-interfaces.md)
+- **Chronoamperometry.** Stepping the potential and recording current against time. [Module 06](modules/06-electrochemical-methods.md)
+- **Condition number.** Largest singular value over smallest; how strongly an array amplifies noise. [Module 13](modules/13-arrays-and-selectivity.md)
+- **Constant-phase element.** Impedance $$1/(Q(j\omega)^\alpha)$$: a capacitor when $$\alpha = 1$$, a non-uniform interface when less. [Module 06](modules/06-electrochemical-methods.md)
+- **Counter electrode.** The electrode that carries the balancing current. [Module 10](modules/10-electronics-and-embedded-systems.md)
+- **Critical value.** The net reading above which you report "detected". [Module 11](modules/11-calibration-and-uncertainty.md)
+- **Cyclic voltammetry.** Sweeping the potential there and back while recording current. [Module 06](modules/06-electrochemical-methods.md)
 
-| Term | Working meaning and common confusion |
-| --- | --- |
-| Activity | Effective thermodynamic abundance relative to a standard state. It is dimensionless and is not always numerically equal to concentration. |
-| Adsorption | Accumulation at an interface. Distinguish from absorption into a bulk phase. |
-| Aerosol | Particles or droplets suspended in a gas. A dissolved molecule, vapor molecule, and aerosol-borne molecule can follow different sample paths. |
-| Aliasing | High-frequency variation represented incorrectly after sampling. Digital filtering after sampling cannot undo arbitrary aliasing. |
-| Analyte | The substance or constituent being investigated. A sensor's response may also include interferents. |
-| Array | Multiple sensing channels considered together. Channel count is not the same as independent information count. |
-| Baseline | A reference signal state used for comparison. Its definition may be a blank, a pre-exposure interval, or a fitted trend. |
-| Bias | In measurement, a systematic displacement; in electronics, an imposed operating level; in statistics, a property of an estimator or sampling process. State which meaning applies. |
-| Biomarker | A measured characteristic associated with a biological process or condition. An association does not guarantee a specific diagnosis. |
-| Blank | A measurement intended to represent the analytical procedure without the target contribution. A zero entered into a computer is not a procedural blank. |
-| Calibration | Establishing a relationship between indications and reference values under specified conditions. It is distinct from adjusting the instrument. |
-| Calibration transfer | Maintaining an inference relationship across devices, batches, or conditions. Transfer requires evidence on the receiving domain. |
-| Capacitance | Change in stored charge per change in potential under stated conditions. Interfacial capacitance may vary with potential, frequency, composition, and history. |
-| Charge-transfer resistance | A small-signal parameter describing a local current-potential slope within an electrochemical model. It is not a unique identifier of a molecule. |
-| Chemoresistor | A material whose electrical resistance changes with chemical environment. It need not be an electrochemical cell with a liquid electrolyte. |
-| Common-mode error | A disturbance shared across channels. Averaging or voting does not remove it automatically. |
-| Concentration | A quantity of substance relative to a quantity of mixture. Specify whether the basis is amount, mass, or volume. |
-| Confounder | A variable linked to both a measured predictor and an outcome, creating an alternative explanation for association. |
-| Counter electrode | Electrode carrying the balancing current in a three-electrode measurement. Distinct from the reference electrode. |
-| Cross-sensitivity | Response to substances or conditions other than the intended target. It can be a liability for a single channel and useful diversity in an array. |
+## D to H
 
-[![A large water bead rests at the edge of a dark leaf, revealing a curved liquid boundary.](assets/editorial/unique/u078-docs-glossary.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u078-docs-glossary.png)
+- **Dead volume.** A pocket beside the flow that exchanges by diffusion alone and causes slow tails. [Module 07](modules/07-sampling-and-fluidics.md)
+- **Detection limit.** The true level detected with stated probability, here 95 %, computed from blank scatter. [Module 11](modules/11-calibration-and-uncertainty.md)
+- **Dew point.** The temperature at which the water already in a gas would saturate it. [Module 08](modules/08-humidity-filtration-and-conditioning.md)
+- **Diffusion.** Net drift of randomly moving molecules towards lower concentration. [Module 03](modules/03-transport-and-partitioning.md)
+- **Domain shift.** A difference between the data a model learned from and the data it meets. [Module 15](modules/15-machine-learning-and-domain-shift.md)
+- **Double layer.** The layer of charge where an electrode meets an electrolyte. [Module 04](modules/04-electrode-interfaces.md)
+- **Drift.** Slow change of baseline or sensitivity with time. [Module 15](modules/15-machine-learning-and-domain-shift.md)
+- **Electrochemical window.** The potential range in which the liquid itself is inert; water narrows it. [Module 05](modules/05-ionic-liquids-and-materials.md)
+- **Evidence ladder.** Five rungs from simulation to independent replication; the rung limits the claim. [Module 20](modules/20-system-design-and-evidence.md)
+- **Faradaic current.** Current from electron transfer in a reaction, as distinct from charging. [Module 04](modules/04-electrode-interfaces.md)
+- **Gas distribution map.** A map of mean concentration, and of its variance, built from point readings. [Module 17](modules/17-navigation-by-scent.md)
+- **Half-wave potential.** The potential at which the current is half its plateau. [Module 02](modules/02-thermodynamics-and-redox.md)
+- **Henry's law.** Dissolved concentration proportional to partial pressure; state the convention. [Module 03](modules/03-transport-and-partitioning.md)
 
-*Conceptual artwork · A boundary can be part of the measurement. As you read the next terms, distinguish movement through a phase from accumulation at its surface.*
+## I to O
 
-| Term | Working meaning and common confusion |
-| --- | --- |
-| Dead volume | Sample-containing volume that contributes delay, mixing, or retained material without serving the intended measurement. |
-| Desiccant | A material used to remove moisture. It may also change target recovery or introduce contaminants. |
-| Diffusion | Molecular transport arising from random motion and chemical-potential gradients. Simple Fickian models are approximations of this behavior. |
-| Domain shift | A change in the data-generating conditions between model development and use. Time, hardware, humidity, and population can all define domains. |
-| Double layer | Interfacial charge organization near an electrode. Its structure depends on the electrolyte and operating conditions. |
-| Drift | Time-dependent change in the instrument or its response relationship. It can affect offsets, gains, selectivity, kinetics, or noise. |
-| Electrochemical window | An operationally defined potential interval over which unwanted decomposition is acceptably small under a specified test. It is not an unconditional material constant. |
-| Electrode potential | Potential assigned relative to a reference convention. “One volt” is incomplete without the relevant reference and measurement context. |
-| Electrolyte | Medium providing ionic conduction. Conduction does not itself demonstrate analyte recognition. |
-| Equivalent circuit | Electrical model matching aspects of a response. More than one circuit or mechanism can explain a finite dataset. |
-| Faradaic current | Current associated with electron-transfer reactions across an interface. Total measured current can include capacitive and parasitic contributions. |
-| Feature | A representation derived from a measurement for inference. Feature extraction must be fitted or chosen without contaminating test data. |
-| Fouling | Accumulation or reaction of material that changes a sensing surface's behavior. It can alter kinetics and transport together. |
-| Ground truth | Informal name for reference labels or values. In engineering, their provenance and uncertainty must still be stated. |
-| Headspace | Gas region above or around a sample. Its composition depends on equilibrium, kinetics, geometry, and history. |
-| Henry coefficient | A gas-liquid partition parameter with several conventions. Always state numerator, denominator, units, solvent, and temperature. |
-| Hysteresis | Dependence of response on the path by which a state was reached. An increasing-concentration calibration may not describe recovery. |
-| Identifiability | Whether observations can distinguish the parameters or mechanisms in a model. Excellent fitting cannot fix nonidentifiability. |
-| Impedance | Complex voltage-to-current ratio for a specified perturbation and operating state. The usual linear interpretation requires small-signal and stationarity conditions. |
-| Interferent | Substance or condition affecting the measurement of the intended target. Effects can be additive, competitive, or nonlinear. |
-| Ionic liquid | A salt that is liquid over a relevant temperature range. The room-temperature subset is often abbreviated RTIL. |
-| Limit of detection | A procedure-specific detection threshold defined with a statistical convention. It differs from a single visually noticeable response. |
-| Limit of quantification | A level at which a method meets defined quantitative performance criteria. A universal fixed multiplier is inadequate without context. |
+- **Identifiability.** Whether the data could have fixed a fitted parameter at all. [Module 06](modules/06-electrochemical-methods.md)
+- **Impedance.** Complex ratio of a small alternating voltage to its current, against frequency. [Module 06](modules/06-electrochemical-methods.md)
+- **Infotaxis.** Search that moves to reduce the expected entropy of a belief about the source. [Module 17](modules/17-navigation-by-scent.md)
+- **Interdigitated electrode.** Two interleaved metal combs on a chip, bridged by the film. [Module 04](modules/04-electrode-interfaces.md)
+- **Interferent.** Anything other than the analyte that changes the reading. [Module 13](modules/13-arrays-and-selectivity.md)
+- **Intermittency.** The fraction of time a point in a plume reads above threshold. [Module 16](modules/16-olfaction-and-active-sampling.md)
+- **Ionic liquid.** A salt that melts below 100 °C; a room-temperature one is liquid in use. [Module 05](modules/05-ionic-liquids-and-materials.md)
+- **Likelihood.** The probability of the reading obtained, as a function of the hypothesis. [Module 19](modules/19-multimodal-fusion.md)
+- **Measurand.** The quantity you intend to measure: species, unit, place, time, conditions. [Module 01](modules/01-molecules-and-measurement.md)
+- **ODK.** The Scentience Olfactory Development Kit (ODK-1), a ready-made research instrument with several chemical sensors. [ODK route](odk.md)
+- **Ohmic drop.** Voltage lost across the film's resistance, $$iR$$. [Module 02](modules/02-thermodynamics-and-redox.md)
+- **Overpotential.** Departure of the electrode potential from its equilibrium value. [Module 02](modules/02-thermodynamics-and-redox.md)
 
-[![Translucent orbs at different depths catch teal and amber reflections in an abstract conceptual scene.](assets/editorial/unique/u032-docs-glossary.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u032-docs-glossary.png)
+## P to R
 
-*Conceptual artwork · A molecular event, an electrical response, and a reported quantity are different descriptions. Precise vocabulary keeps the connections between them explicit.*
+- **Partition coefficient.** Equilibrium ratio $$K$$ of concentration in the film to concentration in the gas. [Module 03](modules/03-transport-and-partitioning.md)
+- **Perceptual descriptor.** A word, such as "fruity", against which a panel scores a smell. [Module 18](modules/18-human-machine-alignment.md)
+- **Plateau.** The diffusion-limited current: every arriving molecule reacts. [Module 02](modules/02-thermodynamics-and-redox.md)
+- **Plume.** Vapour downwind of a source: filaments at any instant, a cone only on average. [Module 16](modules/16-olfaction-and-active-sampling.md)
+- **Posterior.** Belief after a reading: prior times likelihood, normalised. [Module 19](modules/19-multimodal-fusion.md)
+- **Potentiostat.** The instrument that holds an electrode at a set potential and measures its current. [Module 10](modules/10-electronics-and-embedded-systems.md)
+- **Quasi-reference.** A bare metal pad, silver here, used as reference; its potential moves with the liquid. [Module 04](modules/04-electrode-interfaces.md)
+- **Recovery.** Response through a path element divided by response on bypass. [Module 08](modules/08-humidity-filtration-and-conditioning.md)
+- **Reference build.** The course's instrument: an ionic-liquid film on a gold interdigitated electrode. [What you will build](the-device.md)
+- **Reference electrode.** An electrode of stable potential, carrying almost no current, that others are set against. [Module 02](modules/02-thermodynamics-and-redox.md)
+- **Relative humidity.** Water's partial pressure over its saturation pressure at the same temperature. [Module 08](modules/08-humidity-filtration-and-conditioning.md)
+- **Representational similarity.** Rank correlation between two systems' pairwise distances over the same stimuli. [Module 18](modules/18-human-machine-alignment.md)
+- **Response matrix.** Entry $$S_{ij}$$ is the response of element $$i$$ per unit of vapour $$j$$. [Module 13](modules/13-arrays-and-selectivity.md)
+- **Response time.** Time to reach 90 % of the final value after a step, $$t_{90}$$. [Module 03](modules/03-transport-and-partitioning.md)
+- **Reynolds number.** Inertia over viscous drag; tube flow is laminar below about 2,000. [Module 07](modules/07-sampling-and-fluidics.md)
 
-| Term | Working meaning and common confusion |
-| --- | --- |
-| Measurand | The quantity intended to be measured, including the conditions needed to define it. |
-| Non-Faradaic response | Electrical behavior without net interfacial electron-transfer reaction in the idealized description, often involving charging or polarization. |
-| Open-set recognition | Inference that allows a sample to fall outside known classes. A closed-set classifier always choosing a label does not identify every molecule. |
-| Overpotential | Electrode potential departure from the equilibrium value for a specified reaction. |
-| Partition coefficient | Ratio describing equilibrium distribution between phases under a defined convention. It does not by itself describe transfer rate. |
-| Permeation | Passage through a material, often involving sorption and diffusion. It differs from leakage through an opening. |
-| Potentiostat | Feedback instrument controlling an electrode potential relative to a reference while measuring or supporting current flow. |
-| Precision | Closeness among repeated measurements under specified conditions. High precision can coexist with systematic error. |
-| Reference electrode | Electrode intended to provide a stable comparison potential while carrying negligible measurement current. |
-| Recovery | Fraction of a target contribution retained through an analytical process, defined relative to a specified reference. |
-| Repeatability | Precision under closely held conditions. It is narrower than reproducibility across laboratories or devices. |
-| Selectivity | Ability to determine a target in the presence of other contributions under defined conditions. It requires an interference context. |
-| Sensitivity | In calibration, slope of response versus quantity; in classification, true-positive rate. Always identify the intended meaning. |
-| Specificity | In diagnostic classification, true-negative rate. Chemical usage sometimes differs; prefer an explicit definition. |
-| Standard uncertainty | Uncertainty expressed as a standard deviation. It is not the same quantity as maximum error. |
-| Stationarity | Statistical or physical properties remaining sufficiently stable over a measurement interval for the chosen analysis. |
-| Transimpedance amplifier | Circuit converting input current to output voltage with a gain expressed in ohms. |
-| Validation | Evidence that a method meets requirements for its intended use. A correct code implementation is only one component. |
-| VOC | Volatile organic compound. The boundaries can depend on scientific or regulatory context; not all gases or biomarkers are VOCs. |
-| Working electrode | Electrode at which the process of primary analytical interest is investigated. |
+## S to Z
 
-[Return to the curriculum](curriculum.md)
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](navigation.md) · [Course home](index.md)
-<!-- course-footer:end -->
+- **Selectivity.** The ability to report one vapour in the presence of others. [Module 13](modules/13-arrays-and-selectivity.md)
+- **Semantic prior.** A prior on source location from the objects a camera recognises. [Module 19](modules/19-multimodal-fusion.md)
+- **Sensitivity.** In calibration, the slope; in classification, the fraction of true cases found. [Module 11](modules/11-calibration-and-uncertainty.md)
+- **Sensor fusion.** Combining readings of different kinds into one estimate. [Module 19](modules/19-multimodal-fusion.md)
+- **Simulated breath.** Test gas at 4–6 % CO₂, 42–91 % relative humidity and 31–35 °C. Never a person. [Module 08](modules/08-humidity-filtration-and-conditioning.md)
+- **Smear.** The distance a robot travels during the sensor's response time, $$d = v\tau$$. [Module 17](modules/17-navigation-by-scent.md)
+- **Specificity.** The fraction of unaffected cases correctly called negative. [Module 12](modules/12-breath-sensing-and-clinical-evidence.md)
+- **Standard uncertainty.** Uncertainty expressed as a standard deviation. [Module 11](modules/11-calibration-and-uncertainty.md)
+- **Surge–cast.** Search rule: drive upwind after a hit, sweep crosswind after losing the plume. [Module 17](modules/17-navigation-by-scent.md)
+- **Synthetic data.** Data made by a model plus noise and labelled so; never a measurement. [Build track](build-ladder.md#data-only-route)
+- **Transimpedance amplifier.** A circuit that turns current into voltage through a feedback resistor. [Module 10](modules/10-electronics-and-embedded-systems.md)
+- **Uncertainty budget.** A table of every error source and its contribution, combined in quadrature. [Module 11](modules/11-calibration-and-uncertainty.md)
+- **Volatile organic compound.** A carbon-based vapour; excludes oxygen, carbon dioxide and water. [Module 01](modules/01-molecules-and-measurement.md)
+- **Whiff.** One encounter with a plume filament: a brief excursion above threshold. [Module 16](modules/16-olfaction-and-active-sampling.md)
+- **Working electrode.** The electrode at which the reaction of interest happens. [Module 04](modules/04-electrode-interfaces.md)

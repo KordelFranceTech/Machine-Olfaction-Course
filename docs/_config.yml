@@ -1,5 +1,5 @@
-title: "Machine Olfaction & Molecular Sensing"
-description: "A university engineering curriculum connecting molecules, electrochemistry, instrumentation, and machine olfaction."
+title: "Foundations of Machine Olfaction"
+description: "Build a chemical sensor from first principles, then teach a robot to use it. An entry-level graduate course in machine olfaction."
 lang: en
 theme: minima
 markdown: kramdown
@@ -7,6 +7,8 @@ highlighter: rouge
 kramdown:
   input: GFM
   hard_wrap: false
+  math_engine: mathjax
+  toc_levels: "2"
 plugins:
   - jekyll-relative-links
   - jekyll-seo-tag
@@ -17,7 +19,13 @@ relative_links:
 navigation:
   - title: Home
     url: /
-  - title: Start
+  - title: The build
+    url: /the-device.html
+  - title: Build track
+    url: /build-ladder.html
+  - title: ODK route
+    url: /odk.html
+  - title: Prerequisites
     url: /getting-started.html
   - title: Modules
     url: /modules/
@@ -27,6 +35,8 @@ navigation:
     url: /projects/
   - title: Library
     url: /references/
+  - title: Search
+    url: /search.html
   - title: Site map
     url: /navigation.html
 sass:

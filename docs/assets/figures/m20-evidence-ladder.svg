@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="446.4pt" viewBox="0 0 756 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">An evidence ladder from simulation to independent replication</title>
+<desc id="figure-description">Diagram of five rungs of evidence, weakest at the bottom. One, model or simulation: supports the claim that the design could work if the inputs are right; reached at stage B0 and on the data-only route. Two, one device on one day: this device responded under these conditions; stages B2 and B3. Three, blanks, repeats and interferents: the response is repeatable and belongs to the analyte; stages B5 and B7. Four, a new day and a new device: the result survives a change of day, film and cartridge; stages B4, B7 and B8. Five, independent replication: another group, building from your dossier, gets the same result. Each rung supports a stronger claim and costs more work.</desc>
+ <title>An evidence ladder from simulation to independent replication</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>An evidence ladder from simulation to independent replication</dc:title>
+    <dc:description>Diagram of five rungs of evidence, weakest at the bottom. One, model or simulation: supports the claim that the design could work if the inputs are right; reached at stage B0 and on the data-only route. Two, one device on one day: this device responded under these conditions; stages B2 and B3. Three, blanks, repeats and interferents: the response is repeatable and belongs to the analyte; stages B5 and B7. Four, a new day and a new device: the result survives a change of day, film and cartridge; stages B4, B7 and B8. Five, independent replication: another group, building from your dossier, gets the same result. Each rung supports a stronger claim and costs more work.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 446.4 
+L 756 446.4 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.571653 422.330435 
+L 233.000093 422.330435 
+Q 240.142945 422.330435 240.142945 415.945791 
+L 240.142945 373.80714 
+Q 240.142945 367.422496 233.000093 367.422496 
+L 26.571653 367.422496 
+Q 19.428801 367.422496 19.428801 373.80714 
+L 19.428801 415.945791 
+Q 19.428801 422.330435 26.571653 422.330435 
+z
+" clip-path="url(#p6f9fcc7b7f)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 38.000218 352.09935 
+L 244.428657 352.09935 
+Q 251.571509 352.09935 251.571509 345.714706 
+L 251.571509 303.576055 
+Q 251.571509 297.191411 244.428657 297.191411 
+L 38.000218 297.191411 
+Q 30.857365 297.191411 30.857365 303.576055 
+L 30.857365 345.714706 
+Q 30.857365 352.09935 38.000218 352.09935 
+z
+" clip-path="url(#p6f9fcc7b7f)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 49.428782 281.868265 
+L 255.857221 281.868265 
+Q 263.000074 281.868265 263.000074 275.483621 
+L 263.000074 233.344971 
+Q 263.000074 226.960326 255.857221 226.960326 
+L 49.428782 226.960326 
+Q 42.285929 226.960326 42.285929 233.344971 
+L 42.285929 275.483621 
+Q 42.285929 281.868265 49.428782 281.868265 
+z
+" clip-path="url(#p6f9fcc7b7f)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 60.857346 211.637181 
+L 267.285785 211.637181 
+Q 274.428638 211.637181 274.428638 205.252537 
+L 274.428638 163.113886 
+Q 274.428638 156.729242 267.285785 156.729242 
+L 60.857346 156.729242 
+Q 53.714493 156.729242 53.714493 163.113886 
+L 53.714493 205.252537 
+Q 53.714493 211.637181 60.857346 211.637181 
+z
+" clip-path="url(#p6f9fcc7b7f)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 72.28591 141.406096 
+L 278.714349 141.406096 
+Q 285.857202 141.406096 285.857202 135.021452 
+L 285.857202 92.882801 
+Q 285.857202 86.498157 278.714349 86.498157 
+L 72.28591 86.498157 
+Q 65.143057 86.498157 65.143057 92.882801 
+L 65.143057 135.021452 
+Q 65.143057 141.406096 72.28591 141.406096 
+z
+" clip-path="url(#p6f9fcc7b7f)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 727.999776 412.666549 
+Q 727.999776 251.85922 727.999776 92.728942 
+" clip-path="url(#p6f9fcc7b7f)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 724.999776 98.728942 
+L 727.999776 92.728942 
+L 730.999776 98.728942 
+z
+" clip-path="url(#p6f9fcc7b7f)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 242.285801 394.876465 
+L 288.714343 394.876465 
+" clip-path="url(#p6f9fcc7b7f)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 253.714365 324.645381 
+L 288.714343 324.645381 
+" clip-path="url(#p6f9fcc7b7f)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 265.142929 254.414296 
+L 288.714343 254.414296 
+" clip-path="url(#p6f9fcc7b7f)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 276.571493 184.183211 
+L 288.714343 184.183211 
+" clip-path="url(#p6f9fcc7b7f)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 288.000058 113.952127 
+L 288.714343 113.952127 
+" clip-path="url(#p6f9fcc7b7f)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.857371" y="60.321117" transform="rotate(-0 20.857371 60.321117)">Evidence</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="299.428622" y="60.321117" transform="rotate(-0 299.428622 60.321117)">Supports the claim</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="60.321117" transform="rotate(-0 556.571314 60.321117)">Reached in the build at</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="129.785873" y="397.911778" transform="rotate(-0 129.785873 397.911778)">1  Model or simulation</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 391.894957)">The design could work,</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 403.65266)">if the inputs are right</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="397.773809" transform="rotate(-0 556.571314 397.773809)">B0; the data-only route</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="141.214437" y="327.680693" transform="rotate(-0 141.214437 327.680693)">2  One device, one day</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 321.663873)">This device responded</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 333.421576)">under these conditions</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #8dbdff; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="327.542724" transform="rotate(-0 556.571314 327.542724)">B2, B3</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(101.407064 251.290812)">3  Blanks, repeats,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(120.479173 263.608405)">interferents</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 251.432788)">The response is repeatable</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 263.190491)">and belongs to the analyte</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #56d9c9; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="257.31164" transform="rotate(-0 556.571314 257.31164)">B5, B7</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="164.071565" y="187.218524" transform="rotate(-0 164.071565 187.218524)">4  New day, new device</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 181.201703)">The result survives a change</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 192.959407)">of day, film and cartridge</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ffbe78; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="556.571314" y="187.080555" transform="rotate(-0 556.571314 187.080555)">B4, B7, B8</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="175.50013" y="116.987439" transform="rotate(-0 175.50013 116.987439)">5  Independent replication</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 110.970619)">Another group, building from</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.428622 122.728322)">your dossier, gets the same</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #c1a5ff; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(556.571314 110.970619)">your dossier and data,</text>
+    <text style="fill: #c1a5ff; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(556.571314 122.728322)">in other hands</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(716.530396 321.064462) rotate(-90)">stronger claim, more work</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="14.397896" transform="rotate(-0 378 14.397896)">An evidence ladder: what each rung lets you claim</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6f9fcc7b7f">
+   <rect x="3.00024" y="28.397896" width="749.99952" height="415.001864"/>
+  </clipPath>
+ </defs>
+</svg>

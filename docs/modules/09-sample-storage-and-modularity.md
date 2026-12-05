@@ -1,243 +1,178 @@
 ---
-layout: default
-title: '09 · Sample storage and modularity'
+layout: course
+title: "Sample storage and the cartridge"
+section: modules
+kicker: "Module 09 · Part 3: the instrument"
+meta: "Entry-level graduate · about 4 hours · needs Modules 05, 07 and 08"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** set a holding time for a stored gas sample, budget the contact resistance and leakage of a removable sensor cartridge, and say when a liquid film will stay where you put it.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / 09 · Sample storage and modularity
-
-**Module 09 of 18**
-
-<!-- course-navigation:end -->
-
-# 09 · Sample storage and modularity
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [1. A container is part of the measurement](#section-1-a-container-is-part-of-the-measurement)
-- [2. Four processes that must not be confused](#section-2-four-processes-that-must-not-be-confused)
-- [3. Worked example: a holding-time criterion](#section-3-worked-example-a-holding-time-criterion)
-- [4. Compressible reservoirs change the flow problem](#section-4-compressible-reservoirs-change-the-flow-problem)
-- [5. Worked example: connector dead volume](#section-5-worked-example-connector-dead-volume)
-- [6. Modularity is an agreement between subsystems](#section-6-modularity-is-an-agreement-between-subsystems)
-- [7. Keep a usable history record](#section-7-keep-a-usable-history-record)
-- [8. Validation matrix and acceptance logic](#section-8-validation-matrix-and-acceptance-logic)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [9. Exercises and worked answers](#section-9-exercises-and-worked-answers)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-Collecting gas and measuring it later separates two engineering tasks: preserving the sample and interpreting the detector. That separation can make measurements practical, but it introduces a clock. A sealed container is a chemical environment, not a frozen record of the atmosphere. Replaceable sensing modules introduce a second boundary: the system must know which physical component, calibration, and history produced each result.
+## A stored sample keeps changing
 
-**Level and time:** upper-division undergraduate; 5–7 hours. **Prerequisites:** [sampling and fluidics](07-sampling-and-fluidics.md), [humidity and conditioning](08-humidity-filtration-and-conditioning.md), gas laws, and first-order differential equations.
+The build stores gas whenever you make a test atmosphere in a bag and use it later. A sealed container is a chemical environment with a clock running, not a frozen record.
 
-<a id="section-learning-outcomes"></a>
+| Process | What happens | How it shows | Test |
+| --- | --- | --- | --- |
+| Leak | Gas flows through a gap | Pressure falls; room air gets in | Pressure hold |
+| Permeation | Molecules dissolve in the wall and diffuse through it, at a rate set by permeability × area × partial-pressure difference ÷ thickness | Loss with no change in pressure; water moves too | Recovery against time |
+| Sorption | Molecules stick to the wall or dissolve in it, and return later | Loss at first, then carry-over into the next fill | A clean fill straight after a sample |
+| Reaction and background | The sample reacts, or the wall releases vapours of its own | Loss, or a signal from clean gas | A blank stored as long as the sample |
 
-## Learning outcomes
+A container that holds pressure can still lose a vapour by the last three. The simplest useful model lumps the losses into a rate $$k$$ and the wall's own emission into a source $$b$$:
 
-- Distinguish pressure leakage, permeation, adsorption, reaction, and outgassing.
-- Calculate simple holding-time and dilution limits with explicit assumptions.
-- Explain how compressible reservoirs and one-way valves affect delivery.
-- Design a modular interface specification spanning mechanics, chemistry, electronics, and data.
-- Construct a sample-history record and a defensible acceptance decision.
+$$ \frac{dc}{dt} = -k\,c + b, \qquad c(t) = c_0\,e^{-kt} + \frac{b}{k}\left(1 - e^{-kt}\right) $$
 
-<a id="section-1-a-container-is-part-of-the-measurement"></a>
+**Worked example.** A vapour is lost at $$k = 0.015$$ per hour and you need 95 % of it. Then $$t \le -\ln(0.95)/k = 3.4$$ h. Overnight, 8 h, leaves 89 %. Now let the bag release 0.5 units per hour into a sample that started at 20 units. After 8 h the reading is 21.5 and still rising toward $$b/k = 33$$. The sample is being lost and replaced at once.
 
-## 1. A container is part of the measurement
+[![Left: vapour remaining in a stored sample against time, crossing the 95 percent limit at 3.4 hours. Right: the original sample falling, container background rising, and their sum rising slowly.](../assets/figures/m09-storage-loss.svg)](../assets/figures/m09-storage-loss.svg)
 
-Consider a nominal concentration `c_0` at collection. The later value can be changed by loss to walls, release from walls, permeation, leaks, gas-phase chemistry, and water redistribution. Some mechanisms remove target molecules; others add chemically indistinguishable molecules from contamination. A blank and a recovery test are therefore complementary.
+A steady reading therefore proves nothing. Only a blank bag stored beside the sample separates $$b$$ from $$k$$.
 
-A useful teaching balance for a rigid, well-mixed, constant-volume container is:
+Measured rates depend on the compound and the bag. [Beauchamp et al. (2008)](https://doi.org/10.1088/1752-7155/2/4/046001) found compound-dependent losses, and changes in humidity, in Tedlar bags. [Mochalski et al. (2013)](https://doi.org/10.1039/C2AN36193K) compared three bag materials for 41 breath compounds and found that stability depended on the material and on how the bag was filled. There is no universal holding time. In the build, make a test atmosphere and use it in the same session.
 
-```text
-V dc/dt = -k_loss V c + r_background + Q_leak(c_out - c)
+## The cartridge as an interface
 
-V: m^3
-c, c_out: mol m^-3
-k_loss: s^-1
-r_background: mol s^-1
-Q_leak: m^3 s^-1
-```
+The sensing element is a consumable: films age, pick up contamination, and differ across an array. So the chip sits on a removable *cartridge*: a carrier with the electrode chip and its film on top, a rim around the film, and gold pads underneath that land on spring-loaded pins in the base. A gasket seals it under the flow lid.
 
-This assumes that the leak exchanges equal volumes at approximately constant conditions. It is not a general model for an evacuated canister filling from the environment. It also lumps several chemical processes into `k_loss`; that parameter can depend on concentration, humidity, temperature, and surface history.
+A removable part is an agreement with the base, and each clause can fail on its own.
 
-If background and leakage vanish, `c(t) = c_0 exp(-k_loss t)`. If background is present, a sample can initially decline and later approach a nonzero plateau. Such a plateau should not be mistaken for a stable original sample.
+| Interface | What must hold | Tested in |
+| --- | --- | --- |
+| Electrical | Contact resistance steady; leakage negligible | [B4](../build/b4-cartridge-and-contacts.md) |
+| Fluidic | Gasket seals; no dead volume added | B4 |
+| Mechanical | Film stays in its well | B4, by repeating the film check from [B2](../build/b2-electrode-and-film.md) |
+| Chemical | Nothing carried over; nothing released by carrier, glue or gasket | Blanks in [B5](../build/b5-sampling-path.md) |
+| Data | Identity, cell constant and calibration travel with the cartridge | B6, B7 |
 
-Original storage studies demonstrate why broad labels such as “inert bag” are insufficient. [Mochalski et al.](https://doi.org/10.1039/C2AN36193K) compared multiple polymer containers for 41 breath-related compounds and found that sample integrity depended on the material and filling conditions. [Beauchamp et al.](https://doi.org/10.1088/1752-7155/2/4/046001) likewise documented compound-dependent changes during storage. Their findings motivate compound-specific validation, not a universal allowable holding time.
+## Contacts
 
-[![Color spreading from tea into clear water as a visual metaphor for change over time.](../assets/editorial/time-and-memory.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/time-and-memory.png)
+A spring-loaded pin is a gold-plated plunger in a barrel, pushed by a spring with a force $$F$$ of about 1 N. Two metal surfaces touch only at small spots, and current has to squeeze through them. For one round spot of radius $$a$$ between pieces of a metal with resistivity $$\rho$$, the *constriction resistance* is ([Holm 1967](https://doi.org/10.1007/978-3-662-06688-1))
 
-*Conceptual artwork · A stored sample continues to evolve. Tea spreading through water illustrates the idea of history; it does not model gas-storage kinetics.*
+$$ R_c = \frac{\rho}{2a}, \qquad \pi a^2 H \approx F $$
 
-<a id="section-2-four-processes-that-must-not-be-confused"></a>
+The second relation says the spot grows until the metal's hardness $$H$$ carries the load.
 
-## 2. Four processes that must not be confused
+**Worked example.** For gold, $$\rho = 2.4\times10^{-8}$$ Ω·m. Take $$H \approx 1$$ GPa for hard gold plating and $$F = 1$$ N. Then $$a = \sqrt{F/\pi H} = 18$$ µm and $$R_c = 0.7$$ mΩ.
 
-**Leakage** is bulk flow through an unintended opening. It often responds strongly to pressure difference. A pressure-decay test can help detect it, but only within the sensitivity and conditions of the test.
+Clean metal on metal is negligible. The 2 Ω or so that [stage B2](../build/b2-electrode-and-film.md) subtracts is leads, traces and the pin's own sliding joint, plus films on the surfaces: oxide, dust, a trace of ionic liquid. Films are what change from one insertion to the next. Gold is used because it forms no insulating oxide. Once the plating wears through, the metal beneath oxidises, and the resistance creeps and jumps.
 
-**Permeation** is molecular transport through a material. A container can hold pressure while allowing an analyte to diffuse through its wall. Permeation depends on solubility in the material, diffusion within it, thickness, area, and the concentration gradient.
+Contact resistance is in series with the film, so it adds directly. The film is 9.0 Ω. A shift of 0.5 Ω is 5.6 % of that: a third of the B2 tolerance, and the size of a real vapour response read by impedance. That is the reason for the limit in stage B4.
 
-**Adsorption and absorption** store molecules on a surface or within a material. Reversible storage can suppress the first exposure and contaminate the next. The relevant wall capacity relative to the gas inventory often grows as surface-to-volume ratio increases.
+[![Left: a spring pin pressing on a gold pad, with the contact spot and its constriction resistance. Right: the pins in series with the film and the carrier surface in parallel with it.](../assets/figures/m09-contact-and-leakage.svg)](../assets/figures/m09-contact-and-leakage.svg)
 
-**Outgassing and reaction** create or transform chemical species. A pristine-looking component may release manufacturing residues. A cleaning agent can become an interferent. Oxygen, moisture, and light can change the chemistry during storage.
+## Leakage
 
-An idealized membrane expression illustrates permeation:
+The carrier's surface between two pads is a second path, in parallel with the film. Its current is $$i_\mathrm{leak} = V/R_\mathrm{leak}$$. At the stage B4 limit of 1 GΩ and 1 V that is 1 nA.
 
-```text
-molar transfer rate = (permeability × area / thickness) × partial-pressure difference
-```
+Against the 27 µA that oxygen in air gives ([stage B3](../build/b3-choose-the-potential.md)), 1 nA is nothing. Against a trace target that yields nanoamps, it is the whole signal. Leakage also moves with humidity, because surfaces carry a thin layer of water, so it imitates a response.
 
-Permeability units must match the expression used. Do not combine a value stated in a customary polymer unit with SI dimensions without conversion. A steady-state permeability calculation also omits the initial diffusion lag through the wall.
+**Worked example.** A smear of ionic liquid 1 µm thick and 1 mm wide bridges 2 mm between pads. With $$\kappa = 0.91$$ S/m its resistance is
 
-<a id="section-3-worked-example-a-holding-time-criterion"></a>
+$$ R = \frac{\ell}{\kappa\,w\,t} = \frac{2\times10^{-3}}{0.91 \times 10^{-3} \times 10^{-6}} = 2.2\ \mathrm{M\Omega} $$
 
-## 3. Worked example: a holding-time criterion
+five hundred times below the limit. Like the film it carries transient and alternating current freely, up to 0.45 µA at 1 V.
 
-Suppose an independently characterized hypothetical analyte decays with `k_loss = 0.015 h^-1` in a specified storage system. The analytical requirement is at least 95% recovery from storage loss alone.
+[![Log-log plot of leakage current at 1 V against insulation resistance, with the oxygen current, a trace-target current, the 1 gigaohm limit and an ionic-liquid smear marked.](../assets/figures/m09-leakage-current.svg)](../assets/figures/m09-leakage-current.svg)
 
-```text
-c(t)/c_0 = exp(-0.015 t) >= 0.95
-t <= -ln(0.95)/0.015 = 3.42 h
-```
+The usual sources are ionic liquid that has crept over the rim, fingerprints, cleaning residue and condensed water. Handle cartridges by the edges with gloves, and test insulation with a blank cartridge before trusting a small current.
 
-At eight hours, the model predicts `exp(-0.12) = 88.7%` recovery. A system advertised simply as “usable overnight” would not meet this particular 95% criterion. Yet 3.42 h is only a model-based limit: uncertainty in `k_loss`, background, and concentration dependence must be considered before it becomes an operating requirement.
+## Keeping the film in the well
 
-Now add a constant background source equal to `0.5 concentration-units/h`, with `c_0 = 20 units`. The solution is:
+Whether a liquid holds its shape against gravity is decided by the *Bond number*, the ratio of its weight to the surface-tension force over a length $$\ell$$ ([de Gennes et al. 2004](https://doi.org/10.1007/978-0-387-21656-0)):
 
-```text
-c(t) = c_0 exp(-k t) + (b/k)[1 - exp(-k t)]
-b/k = 0.5/0.015 = 33.3 units
-```
+$$ \mathrm{Bo} = \frac{\rho\,g\,\ell^2}{\gamma}, \qquad \ell_c = \sqrt{\frac{\gamma}{\rho g}} $$
 
-The measured concentration rises despite simultaneous target loss. A recovery calculation could look reassuring while the sample is being replaced by container background. The distinction requires a matched blank and a chemically appropriate reference, not just repeated readings of the same bag.
+It equals 1 at the *capillary length* $$\ell_c$$. For [EMIM][NTf₂] at 25 °C, with density 1,520 kg/m³ and surface tension $$\gamma \approx 36$$ mN/m ([NIST ILThermo](https://ilthermo.boulder.nist.gov)), $$\ell_c = 1.55$$ mm.
 
-<!-- teaching-visual:f09-storage-background -->
-[![An ideal storage-loss curve falls below 95 percent recovery at 3.42 hours. In a second panel, original sample concentration decreases while constant background adds analyte, causing the measured total to rise.](../assets/figures/f09-storage-background.svg)](../assets/figures/f09-storage-background.svg)
+| Length | $$\ell$$ | Bo | Verdict |
+| --- | --- | --- | --- |
+| Rim height | 0.3 mm | 0.04 | Surface tension shapes the edge; the liquid does not slump over the rim |
+| 1 µL gathered into a drop | 0.62 mm | 0.16 | Holds together at any angle |
+| 5 µL gathered into a drop | 1.06 mm | 0.47 | Still holds |
+| Film across the well | 3.45 mm | 4.9 | Gravity wins: a tilted film runs to the low side |
 
-**Separate survival from the measured total.** Original analytical plots for `k = 0.015 h^-1`. The left panel excludes background and leakage. The right panel uses the worked example `c_0 = 20` teaching units and a constant background source of `0.5 units/h`; its total is the sum of the original-sample and accumulated-background contributions. The same analyte can be lost and added simultaneously. Select the figure to open it at full size.
+So the rim keeps the liquid in the well at any orientation, but it does not keep the film flat. Tilted by $$\theta$$, a film of thickness $$h$$ and viscosity $$\mu$$ creeps downhill. Balancing viscous drag against the weight of the layer gives a mean speed
 
-**Pause and predict:** Which observation would reveal the orange total to be misleading: another repeat of the stored sample, or a matched storage blank—and why?
+$$ u = \frac{\rho\,g\,h^2 \sin\theta}{3\,\mu} $$
 
-<a id="section-4-compressible-reservoirs-change-the-flow-problem"></a>
+[![Left: Bond number against length scale, with the rim, the deposit as a drop and the film across the well marked. Right: time for a film to creep across the well against tilt angle for three thicknesses.](../assets/figures/m09-film-tilt.svg)](../assets/figures/m09-film-tilt.svg)
 
-## 4. Compressible reservoirs change the flow problem
+For the 27 µm film ($$\mu = 32.5$$ mPa·s) that is 0.11 mm/s when vertical: across the 6.9 mm well in about a minute. At 10° it takes six minutes. Speed rises as $$h^2$$, so a 135 µm film crosses in 2.5 s.
 
-A flexible reservoir can deliver gas without a large pressure swing if it collapses smoothly as gas leaves. In the ideal well-mixed, nonreactive limit, removal of gas with the same composition as the reservoir does not change the remaining mole fraction. It reduces the number of molecules available.
+A film that has run to one side is thin at the top and thick at the bottom. Its current scales as $$1/L$$ and its response time as $$L^2$$ ([Module 05](05-ionic-liquids-and-materials.md)), so its calibration no longer applies. Levelling again is slower still, because only the slope of the liquid's own surface drives it. The rule for the build: keep cartridges level in use and in storage, tolerate tilts of a few seconds, and after anything longer repeat the film check from stage B2. These are estimates for a smooth surface, to confirm by measurement.
 
-Real reservoirs can fold, occlude outlets, or change their surface-to-volume ratio as they empty. Manual compression produces time-varying pressure and flow. If sensor response depends on delivery rate, an operator's handling can become a hidden predictor. A compressible compartment therefore does not guarantee constant flow or constant concentration at the detector.
+## Carry-over between cartridges
 
-For a rigid container, `PV = nRT` connects sample withdrawal to pressure. A change in pressure can also affect leaks, valve opening, and detector response. Engineering comparisons should state whether flow is actively regulated, pressure-driven, or produced by reservoir compression.
+| Route | Example | Guard |
+| --- | --- | --- |
+| Onto the pads | Ionic liquid, skin salts | Gloves; insulation test |
+| Into the film | Vapours from glue, gasket or a freshly printed carrier; cleaning solvent | Air the parts; run a new cartridge in clean gas first |
+| From the last sample | Vapour dissolved in gasket, lid and tubing, released into the next run | A blank after each exposure |
 
-A one-way valve adds directionality but not perfect isolation. Important properties include opening pressure, reverse leakage, flow resistance, hysteresis, dead volume, and chemical compatibility. “One-way” is a functional category, not a claim that no molecule can ever travel backward. A valve can mechanically work while contaminating the gas that passes through it.
+Report carry-over as the response to the blank divided by the response to the sample before it.
 
-> **Notice this** Mechanical isolation and chemical preservation are different properties. A component can hold pressure yet allow permeation, retain a target, or release background material, so a seal check cannot replace a recovery test.
-{: .learning-break}
+A cartridge also carries an identity: chip and liquid lot, deposition date, cell constant, calibration. Two cartridges that fit the same socket are not interchangeable until their calibrations say so. Changing the cartridge must change the coefficients.
 
-<a id="section-5-worked-example-connector-dead-volume"></a>
+> **In the build**
+>
+> The cartridge is a printed or machined carrier holding a purchased chip, with a rim at least 0.3 mm high around the 37 mm² well and gold pads on spring-loaded pins. [Stage B4](../build/b4-cartridge-and-contacts.md) inserts it twenty times: contact resistance must stay within 0.5 Ω of its first value, insulation between adjacent pins above 1 GΩ, and the gasket must not leak.
+{: .build-box}
 
-## 5. Worked example: connector dead volume
+> **With the ODK**
+>
+> Seal a kit in a closed box at 500 ppm ethanol ([ODK route](../odk.md)) and log for a day. The slow fall of the plateau is this module's storage loss, measured. Fit its time constant, then change the box material and repeat.
+{: .odk-box}
 
-A connector contains `0.20 mL` of surrounding gas before attachment. A collected sample contributes `2.00 mL`. Assume complete mixing, the same pressure and temperature, and no chemical loss. Let target concentration be `100 ppb` in the sample and `5 ppb` in the connector.
+> **Variants**
+>
+> - **Four-wire contacts.** Two pins on each pad, one to carry current and one to sense voltage, take contact resistance out of the reading.
+> - **Guard trace.** A conductor held at the sensing pad's potential, placed between it and its neighbour, leaves no voltage to drive leakage.
+> - **Gel film.** Mixing the liquid into a polymer gives a film that survives tilting ([Lee et al. 2020](https://doi.org/10.1039/C9AN02153A)).
+{: .variants-box}
 
-```text
-c_mix = (2.00 × 100 + 0.20 × 5)/(2.00 + 0.20)
-      = 91.36 ppb
-```
+> **How to read a claim**
+>
+> For stored samples, look for the container material, fill volume, storage time and temperature, recovery for each compound, and a blank stored alongside. For a replaceable sensor, look for contact resistance and leakage after repeated insertions, the spread between cartridges, and whether each cartridge had its own calibration.
+{: .claim-box}
 
-The apparent target reduction is 8.64%, even though neither the container nor the sensor removed a molecule. A low-concentration sample can suffer the opposite error if the connector contains a higher concentration than the sample.
+## Check yourself
 
-Now a sensing chamber draws `20 mL/min` for `30 s`, requiring `10 mL`. A reservoir with `8 mL` of usable volume cannot sustain that nominal exposure. The engineering response is to revise the duration, flow, or sample volume and validate the resulting measurement. Silently substituting a shorter trace may change the model's input distribution.
+1. A stored sample keeps 90 % of a vapour after 5 h. Estimate $$k$$ and the longest storage that keeps 98 %.
 
-For a variable-flow reservoir, calculate delivered amount by integrating molar flow over time. A single nominal flow and a start/stop timestamp can miss substantial underdelivery.
+   <details markdown="1"><summary>Answer</summary>
 
-<a id="section-6-modularity-is-an-agreement-between-subsystems"></a>
+   $$k = -\ln(0.90)/5 = 0.021$$ per hour. $$t = -\ln(0.98)/k = 0.96$$ h, if the loss stays first-order and nothing is released.
+   </details>
 
-## 6. Modularity is an agreement between subsystems
+2. At 1 Hz the film's interface in stage B2 is a constant-phase element with admittance $$Q\omega^{\alpha}$$ at a phase of +81°, where $$Q = 4.5\times10^{-7}\ \mathrm{S\,s^{0.9}}$$ and $$\alpha = 0.9$$. A resistive leak of 2.2 MΩ appears across the pads. What phase does the instrument now read?
 
-A replaceable sensing cartridge is useful only if the host can interpret it correctly. Mechanical fit is one part of that agreement.
+   <details markdown="1"><summary>Answer</summary>
 
-| Interface | Questions the specification must answer |
-| --- | --- |
-| Mechanical | Does attachment seal reproducibly? Can partial insertion be detected? |
-| Fluidic | What are dead volume, resistance, direction, and allowable pressure? |
-| Chemical | What backgrounds and recoveries are acceptable after storage and use? |
-| Electrical | What connections, ranges, isolation, and fault states are supported? |
-| Calibration | Which coefficients apply to this unit and operating range? |
-| Digital | How are identity, units, timestamps, revisions, and invalid states represented? |
-| Operational | What establishes replacement, expiration, or failed quality control? |
+   Admittances in parallel add. The interface contributes $$4.5\times10^{-7} \times (2\pi)^{0.9} = 2.35$$ µS at 81°, which is $$0.37 + 2.32j$$ µS. The leak adds 0.45 µS, giving $$0.82 + 2.32j$$ µS, at 70.5°. The impedance phase is −70.5°, which fails the −75° check in B2. A leak can look like a wet film.
+   </details>
 
-A shared connector does not make two modules analytically interchangeable. Manufacturing variation can change area, film thickness, resistance, or sensitivity. The base instrument must either use a justified common calibration or load an appropriate module-specific calibration. Changing the module should not silently preserve coefficients fitted to a previous unit.
+3. A 54 µm film is held at 30° for 20 s. How far does the liquid move, and does it matter?
 
-The [BIPM's JCGM publications](https://www.bipm.org/en/committees/jc/jcgm/publications) provide metrological vocabulary and uncertainty frameworks for distinguishing a device identity from a valid measurement result. Traceability concerns the result and its documented calibration chain, not merely the existence of a serial number.
+   <details markdown="1"><summary>Answer</summary>
 
-[![A conceptual robot gripper lowers a closed glass jar into a foam-lined transport case.](../assets/editorial/unique/u060-modules-09-sample-storage-and-modularity.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u060-modules-09-sample-storage-and-modularity.png)
+   $$u = 1520 \times 9.81 \times (54\times10^{-6})^2 \times 0.5 / (3 \times 0.0325) = 0.22$$ mm/s, so 4.5 mm in 20 s: two-thirds of the well. The film is no longer uniform. A 27 µm film would have moved 1.1 mm.
+   </details>
 
-*Conceptual robotics artwork · Robotic handling makes sample identity and history especially visible as engineering requirements. A timestamped transfer does not establish chemical preservation; this scene supplies no container design or storage qualification.*
-
-<a id="section-7-keep-a-usable-history-record"></a>
-
-## 7. Keep a usable history record
-
-A sample record should allow an independent analyst to reconstruct the important transformations. For a classroom design exercise, use pseudonymous identifiers and synthetic values:
-
-```text
-sample_id: teaching-sample-017
-collection_start / collection_end: recorded with timezone
-container_id and material lot: recorded
-initial volume or collection flow integral: recorded
-pressure / temperature / humidity: measured where relevant
-conditioning state and component identifiers: recorded
-storage interval and temperature history: recorded
-module_id and calibration_revision: recorded
-acquisition clock and firmware_revision: recorded
-quality_control_result: pass / fail / indeterminate, with reason
-```
-
-This is a schema example, not a request to collect human data. The value of each field should be justified by a possible bias or decision. Avoid accumulating identifiers that do not help the scientific purpose. A container label can support chain of custody while a separate access-controlled record handles sensitive context.
-
-A calibration revision should be immutable once used for a reported result. If a correction is necessary, preserve the original result and record how the revised one was computed. Without that distinction, a software update can make historical data impossible to reproduce.
-
-<a id="section-8-validation-matrix-and-acceptance-logic"></a>
-
-## 8. Validation matrix and acceptance logic
-
-An efficient validation design varies factors that are plausibly coupled: container material, fill fraction, storage duration, humidity, concentration, and repeated-use history. Include blanks, independent reference samples, and enough replicates to quantify variability. A small exploratory matrix can identify dominant factors before a larger confirmatory study.
-
-The [EPA Method TO-15A resource](https://www.epa.gov/amtic/compendium-methods-determination-toxic-organic-compounds-ambient-air) offers a mature example of linking sampling vessels with cleanliness and analytical performance. Its method-specific requirements should inform the questions asked, not be presented as certification of a different device.
-
-Acceptance criteria should be specified before examining the final validation data. Possible criteria include recovery range, blank contribution, maximum uncertainty, and timing error. An output can be indeterminate because the sample history is incomplete even if the sensor trace looks clean. “No reliable result” is a valid system state.
-
-> **Why it matters** An apparently stable concentration can hide simultaneous loss and contamination. A matched blank and an independent reference answer questions that repeating the same stored sample cannot resolve.
-{: .learning-break}
-
-<a id="section-design-decision-carried-forward"></a>
-
-## Design decision carried forward
-
-For the [design studio](../design-studio.md), audit one independently published container or connection study, or compare synthetic storage-loss models. Document measurement conditions, recovery, blanks, timing, and uncertainty. Your artifact is a source-based evidence table and a sensitivity analysis identifying the most informative follow-up measurement. Any physical implementation must follow the selected public design and its applicable requirements. Storage and serviceability remain separate optional studies unless the student's own application establishes a need to combine them.
-
-<a id="section-9-exercises-and-worked-answers"></a>
-
-## 9. Exercises and worked answers
-
-1. **First-order loss.** A hypothetical sample retains 90% after five hours. Estimate `k` and the time to 98% recovery. **Answer:** `k = -ln(0.90)/5 = 0.0211 h^-1`; `t_98 = -ln(0.98)/k = 0.959 h` under the same model and conditions.
-2. **Pressure versus chemistry.** A container passes a pressure-hold test but loses a target compound. **Answer:** permeation, sorption, or reaction can cause chemical loss without detectable bulk leakage.
-3. **Valve selection.** Two one-way valves have the same opening pressure. Are they interchangeable? **Answer:** no. Reverse leakage, resistance, dead volume, materials, contamination, and cycling behavior also matter.
-4. **Calibration identity.** A replacement module produces twice the baseline current of the previous one but the same standard-gas increment. Must its sensitivity be halved? **Answer:** no. Baseline and sensitivity are different parameters. Re-establish calibration and operating validity rather than infer slope from offset.
-5. **Design deliverable.** Draft an acceptance policy for a stored sample with an unknown storage temperature. **Answer criterion:** state which performance assumptions depend on temperature and whether available evidence permits a result. Do not fill missing history with the nominal laboratory temperature.
-
-<!-- course-footer:start -->
----
-
-[Previous: 08 · Humidity, filtration, and conditioning](08-humidity-filtration-and-conditioning.md) · [All modules](index.md) · [Next: 10 · Electronics and embedded systems](10-electronics-and-embedded-systems.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Beauchamp, Herbig, Gutmann & Hansel (2008), [On the use of Tedlar bags for breath-gas sampling and analysis](https://doi.org/10.1088/1752-7155/2/4/046001), *J. Breath Res.* 2, 046001.
+> - Mochalski, King, Unterkofler & Amann (2013), [Stability of selected volatile breath constituents in Tedlar, Kynar and Flexfilm sampling bags](https://doi.org/10.1039/C2AN36193K), *Analyst* 138, 1405.
+> - Holm (1967), [Electric Contacts](https://doi.org/10.1007/978-3-662-06688-1), Springer.
+> - de Gennes, Brochard-Wyart & Quéré (2004), [Capillarity and Wetting Phenomena](https://doi.org/10.1007/978-0-387-21656-0), Springer.
+> - Lee, Hussain, López-Salas, MacFarlane & Silvester (2020), [Thin films of poly(vinylidene fluoride-co-hexafluoropropylene)-ionic liquid mixtures as amperometric gas sensing materials for oxygen and ammonia](https://doi.org/10.1039/C9AN02153A), *Analyst* 145, 1915–1924.
+{: .key-papers}

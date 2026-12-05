@@ -1,146 +1,96 @@
 ---
-layout: default
-title: 'Teaching guide and seminar plans'
+layout: course
+title: "Teaching guide"
+kicker: "For instructors · Running the build, marking it, and doing without a lab"
+meta: "Read with the course plan, which holds the two schedules"
 ---
 
-<a id="page-top"></a>
+**After this page you can** staff and stock the build for a class, mark it against evidence, anticipate where each part goes wrong, and run the course with kits or with no hardware at all.
 
-<!-- course-navigation:start -->
-[Home](index.md) · [Start](getting-started.md) · [Modules](modules/index.md) · [Labs](labs/index.md) · [Projects](projects/index.md) · [Library](references/index.md) · [Site map](navigation.md)
-
-[Course home](index.md) / Teaching guide and seminar plans
-
-<!-- course-navigation:end -->
-
-# Teaching guide and seminar plans
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Before the first meeting](#section-before-the-first-meeting)
-- [A repeatable class structure](#section-a-repeatable-class-structure)
-- [Demonstrations that expose misconceptions](#section-demonstrations-that-expose-misconceptions)
-- [Journal-club sequence](#section-journal-club-sequence)
-- [A design review midway through the course](#section-a-design-review-midway-through-the-course)
-- [Managing different resource levels](#section-managing-different-resource-levels)
-- [Assessing independent innovation](#section-assessing-independent-innovation)
-- [Adaptation and accessibility](#section-adaptation-and-accessibility)
-- [End-of-course reflection](#section-end-of-course-reflection)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-Teach the course as a connected design problem. Students should repeatedly move between a physical model, a measured or simulated observation, and a decision about a device. This is especially valuable in mixed cohorts: an electrical engineer may understand noise but miss sample chemistry, while a chemist may understand redox behavior but overlook feedback and data leakage.
+## The build in a teaching lab
 
-The intended outcome is an engineer who can derive a complete sensing architecture and also recognize useful independent extensions. The [design studio](design-studio.md) supplies the integration sequence; the [derivative projects](derivative-projects.md) supply alternatives for different facilities and interests.
+**Groups of three.** One potentiostat serves one group. One student handles the cell, one keeps the build log, one runs the analysis. Rotate at every stage.
 
-<a id="section-before-the-first-meeting"></a>
+**Before the first session**
 
-## Before the first meeting
+- Everyone reads [Scope and safe use](responsible-innovation.md) and the safety data sheets for both ionic liquids.
+- Order chips and liquids first; stage B2 cannot start without them. Count from the stage pages: four interdigitated chips for the B2 thickness series, one three-electrode chip for B3, four films for the B8 array, two units for B9. Add spares.
+- A film takes 1 µL, which is 1.5 mg. A one-gram bottle of each liquid serves a whole class. Store both dry.
+- Shared by the class: nitrogen and dry air, a balance reading 0.01 mg, humidity jars, and for B9 a clear lane of about 5 m by 3 m with a fan.
 
-Ask students to attempt the diagnostic and bring an example of a measurement they trust. Have them identify the quantity, reference, uncertainty, and decision attached to it. A thermometer, a battery meter, or a weather record is enough. This establishes that measurement is an inference process before the chemistry becomes specialized.
+**What each stage costs.** Allow three hours a session. The stage pages give the detail.
 
-Create groups with complementary backgrounds. Assign rotating roles: mechanism reviewer, units reviewer, data-provenance reviewer, and design integrator. These are responsibilities, not permanent disciplinary identities.
+| Stage | Sessions | Prepare |
+| --- | --- | --- |
+| [B0](build/b0-model-and-parts.md) | One afternoon at a desk | Nothing |
+| [B1](build/b1-potentiostat-check.md) | 1 | Dummy cells of known resistors and a capacitor |
+| [B2](build/b2-electrode-and-film.md) | 1, plus an overnight check | Potassium chloride standard, dry store, humidity jar |
+| [B3](build/b3-choose-the-potential.md) | 1 | Gas blending with two flow meters; a bubbler |
+| [B4](build/b4-cartridge-and-contacts.md) | 1 | Printed carriers, gaskets, spring pins |
+| [B5](build/b5-sampling-path.md) | 2 | Filters, dryers, solvent headspace, simulated breath |
+| [B6](build/b6-base-electronics.md) | 2, plus an eight-hour run | Microcontroller boards, batteries, a computer to log against |
+| [B7](build/b7-calibration.md) | 2, on different days | Fresh standards each day |
+| [B8](build/b8-four-element-array.md) | 6, on six days | A place to store cartridges dry between days |
+| [B9](build/b9-two-units-on-a-mobile-base.md) | 2 or 3 | Robot, wind sensor, lane, dish with a lid |
 
-<a id="section-a-repeatable-class-structure"></a>
+Do not let a group start a stage until the one before it passes. A fault left at B2 becomes a mystery at B8.
 
-## A repeatable class structure
+## Mixing routes
 
-For a 90-minute meeting:
+A ready-made kit, the Scentience Olfactory Development Kit, can stand in for the sensor from stage B5 on ([ODK route](odk.md)), and every stage ships a synthetic dataset.
 
-1. Spend 10 minutes on an observable puzzle, such as a faster response accompanied by lower recovery.
-2. Spend 20 minutes developing the minimum physical model and writing its assumptions.
-3. Spend 20 minutes on a worked example with an independent unit or limiting-case check.
-4. Spend 20 minutes comparing competing explanations or design options in small groups.
-5. Spend 15 minutes updating the design notebook with a decision and verification criterion.
-6. Use the last 5 minutes for an exit question: what observation would change today's conclusion?
+- **One bench.** One group builds B1 to B4 and demonstrates each acceptance test. The others work those stages on synthetic data.
+- **Two shared kits.** Groups book them for B5 to B8, then use them as a pair for B9 and the Part 5 labs. Each group first measures the kit's own response time and detection limit: the course's worked numbers belong to the reference build.
+- **Marking.** The same tests apply on every route. Each result is labelled bench, kit or synthetic.
 
-Shorter meetings can split the calculation and design discussion. Avoid using all available time to introduce more equations; students need to decide when an equation is appropriate.
+The [course plan](curriculum.md#mixing-routes) lists the combinations.
 
-[![A conceptual desktop robot sorts a wooden sphere, cube, and triangular prism into separate trays.](assets/editorial/unique/u064-docs-teaching-guide.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u064-docs-teaching-guide.png)
+## Assessing
 
-*Conceptual artwork · Ask what automation would repeat—and what it would fail to notice. Use the demonstrations below to separate a repeatable procedure from a justified interpretation; the image is an imagined setting, not a validated workflow.*
+| Evidence | Weight | Marked on |
+| --- | --- | --- |
+| Acceptance tests, from the build log | 30 % | Each check against the stage's pass value; failures diagnosed, not hidden |
+| Labs 01 to 07 and 09 to 11 | 25 % | The items each lab asks to be handed in |
+| [Problem set](assessments/problem-set.md) | 20 % | Method, units and the stated assumption |
+| [Design dossier](design-studio.md) and its defence in Lab 08 | 25 % | The [dossier rubric](assessments/index.md#dossier) |
 
-<a id="section-demonstrations-that-expose-misconceptions"></a>
+- **A failed test, diagnosed, earns the marks.** Ask for the symptom, the cause from the stage's "When it fails" table, and the repeat. A pass with no log earns none.
+- **Fix limits first.** The dossier's requirements are dated before any data are taken ([Module 20](modules/20-system-design-and-evidence.md)).
+- **Ask for one hand calculation** beside each coded result.
+- **Synthetic is not measured.** A report that presents synthetic data as a measurement is returned.
 
-## Demonstrations that expose misconceptions
+## Sticking points by part
 
-**A sensor with a perfect fit and the wrong story.** Generate an RC spectrum and invite several physical interpretations. Ask what additional observation would distinguish them. Then discuss why better residuals do not establish a unique mechanism.
+| Part | Students tend to | Show them |
+| --- | --- | --- |
+| 1 | Treat ppm as a concentration | The film counts moles per volume, $$c = xP/RT$$ ([Module 01](modules/01-molecules-and-measurement.md)) |
+| 1 | Take $$L^2/D$$ as the response time | The coefficient is 0.30 or 1.03, set by the readout ([Module 03](modules/03-transport-and-partitioning.md)) |
+| 2 | Look up an operating potential | A potential is against a reference, and a quasi-reference moves ([stage B3](build/b3-choose-the-potential.md)) |
+| 2 | Read the film resistance off the curve at 100 kHz | 18.7 Ω on the curve, 11.1 Ω from the fit ([Module 06](modules/06-electrochemical-methods.md)) |
+| 3 | Take a detection limit from a t-test | It comes from blanks, and must hold on day two ([Module 11](modules/11-calibration-and-uncertainty.md)) |
+| 4 | Split rows at random | Hold out whole days ([Module 15](modules/15-machine-learning-and-domain-shift.md)) |
+| 5 | Climb the gradient | In a plume the instantaneous gradient points across a filament ([Module 17](modules/17-navigation-by-scent.md)) |
+| 5 | Report an alignment score alone | It needs its ceiling and a baseline ([Module 18](modules/18-human-machine-alignment.md)) |
+| 5 | Count one whiff as several readings | One update per bout ([Module 19](modules/19-multimodal-fusion.md)) |
 
-**A faster sample path with a worse sample.** Use Lab 02 to show that loss lowers a plateau and can shorten the time to reach 90% of that plateau. Ask each group to define the response metric before comparing designs.
+## Without a lab
 
-**An array with more channels but less useful information.** Compare duplicated and independent response vectors in Lab 05. Introduce common-mode humidity error. Ask why majority voting may fail even when each channel appears individually reliable.
+Use the [ten-week plan](curriculum.md#ten-weeks-on-data).
 
-**An excellent classifier that learned the acquisition schedule.** Use Lab 06. Let students inspect the data dictionary and predict the result before running the split. Require them to define the deployment question that each split answers.
+- **Each stage** is done from its "Without a bench" section. Several synthetic files hold a case that fails its acceptance test; finding it is the exercise.
+- **Each lab** is a notebook that runs offline. The [labs index](labs/index.md) explains how.
+- **In class,** work one stage analysis live each week, then give the time to Part 5: search, alignment and fusion need no hardware.
+- **Say what was not done.** A data-only cohort has passed the analysis of each stage, not the stage. Nothing on this route supports a claim about a real sensor, and the dossier says so.
 
-**A clinically impressive percentage with weak predictive value.** Work the prevalence example without attaching it to a disease or device. Ask why population selection and reference methods must be inspected before transporting sensitivity and specificity.
-
-<a id="section-journal-club-sequence"></a>
-
-## Journal-club sequence
-
-Use three meetings rather than one broad “latest research” presentation.
-
-**Meeting 1: mechanism.** Select an interfacial or materials paper. Students identify what was measured directly and what was inferred. Each proposes a competing explanation and one independent observable.
-
-**Meeting 2: instrument.** Select a sampling, electronics, or array paper. Students construct a requirements-to-test table and list conditions needed for the headline result.
-
-**Meeting 3: generalization.** Select a drift or external-validation study. Students reconstruct the unit of independence, data partitions, and uncertainty. They propose the next evaluation matching a new intended use.
-
-Use the [reading maps](references/index.md) to choose accessible sources. If full methods are unavailable, narrow the assignment explicitly. Do not ask students to make a reproducibility judgment from an abstract alone.
-
-> **Pause and predict** Ask each group to choose the observation most likely to overturn its current explanation. A useful discussion ends with a discriminating test, not only agreement about which story sounds plausible.
-{: .learning-break}
-
-<a id="section-a-design-review-midway-through-the-course"></a>
-
-## A design review midway through the course
-
-By the end of sampling and electronics, every group should have a measurement contract, mechanism diagram, transport budget, sample-path sketch, and signal/noise allocation. The mid-course review asks whether these artifacts agree.
-
-A useful review catches mismatched timescales: a model that expects rapid pulses while a thick film takes tens of seconds to equilibrate; a high-gain readout that saturates during charging; a storage plan that changes the quantity being calibrated; or a classifier trained on labels unavailable at inference time.
-
-Require each group to remove or redesign at least one unjustified feature. The purpose is to demonstrate that understanding can simplify a system.
-
-<a id="section-managing-different-resource-levels"></a>
-
-## Managing different resource levels
-
-A computer-only cohort can complete the model, data, and validation portions of the capstone. A teaching electronics laboratory can add the dummy-cell stage. A chemistry laboratory can extend the course using institutionally approved procedures, appropriate reference materials, and trained supervision. No core objective requires custom ionic-liquid synthesis, hazardous gas preparation, human sampling, or disease inference.
-
-For software-focused students, insist on a physical source model and a clear data dictionary. For hardware-focused students, insist on independent validation and reproducibility. For materials-focused students, insist on a complete sample and electrical measurement chain.
-
-<a id="section-assessing-independent-innovation"></a>
-
-## Assessing independent innovation
-
-The derivative proposal should begin with a useful result and two possible architectures. Students must identify which public principles they use, what they independently created, and what they copied or imported under specific terms. They should present a bounded acceptance test, not a promise of commercial superiority.
-
-The [responsible-innovation guide](responsible-innovation.md) is a documentation workflow. Students are not expected to provide a legal opinion. Their responsibility is to preserve provenance, exclude confidential information, and accurately state the scope of any review.
-
-[![Conceptual close-up of a dog's nose approaching a dew-covered fern, inviting observation of natural chemical sensing.](assets/editorial/unique/u040-docs-teaching-guide.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u040-docs-teaching-guide.png)
-
-*Conceptual artwork · An accessible entry point can lead to a rigorous question. Invite students to describe what they notice, then separate biological inspiration from the engineering evidence still required.*
-
-<a id="section-adaptation-and-accessibility"></a>
-
-## Adaptation and accessibility
-
-Use the glossary actively when words have multiple meanings, especially sensitivity, bias, reference, and concentration. Ask students to explain an equation in ordinary language before deriving it. Provide the same information in text and tables; do not make color or a complex interactive visualization the only route to understanding.
-
-The equations and diagrams remain readable as plain Markdown. Learners can reproduce the numerical examples with a calculator. Assessment should allow an equally rigorous non-programming derivation for early labs, while the final computational work should still be reproducible.
-
-<a id="section-end-of-course-reflection"></a>
-
-## End-of-course reflection
-
-Ask students to revisit their first device sketch. For every changed component, record which physical insight or evidence caused the change. Then ask them to explain a second useful system using the same principles but a different architecture. That comparison demonstrates transferable engineering understanding.
-
-[Use the semester schedule](curriculum.md) · [Open assessment rubrics](assessments/index.md)
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](navigation.md) · [Course home](index.md)
-<!-- course-footer:end -->
+> **Safety**
+>
+> Gloves and eye protection for ionic liquids, over a tray. Compressed nitrogen only in a ventilated room. Never heat a tetrafluoroborate film. Ethanol and acetone are flammable. No stage, lab or kit recording is done on a person; breath work uses simulated breath.
+{: .safety-box}

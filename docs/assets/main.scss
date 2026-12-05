@@ -128,8 +128,101 @@ pre code { padding: 0; background: none; color: inherit; white-space: pre; overf
 @media (max-width: 600px) {
   .page-content .learning-break { padding: 1rem; }
 }
+
+// Generated page furniture (layout: course).
+.crumbs { margin-bottom: 1.4rem; color: #999; font-size: .88rem; }
+.crumbs a, .crumbs a:visited { color: #9bb; text-decoration: none; }
+.crumbs a:hover { color: orange; }
+.crumbs span[aria-hidden] { margin: 0 .35rem; color: #555; }
+.page-head { margin-bottom: 1.6rem; }
+.page-head h1 { margin: 0 0 .5rem; }
+.kicker { margin: 0 0 .35rem; color: #56d9c9; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.page-meta { margin: 0; color: #aebec7; font-size: .95rem; }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2.6rem 0 1rem; }
+.pager a, .pager a:visited { display: block; padding: .8rem 1rem; border: 1px solid #33454e; border-radius: 8px; color: #e5edf0; text-decoration: none; }
+.pager a:hover { border-color: orange; color: orange; }
+.pager a span { display: block; margin-bottom: .2rem; color: #aebec7; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
+.pager-next { text-align: right; }
+.page-foot { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid #333; font-size: .9rem; }
+
+// Figures with captions written as a following emphasised paragraph.
+.page-content img + em, .page-content p > a:only-child + em { color: #aebec7; }
+.figure-note { margin-top: -.2rem; color: #aebec7; font-size: .93rem; }
+
+// Boxed asides. The first bold run is the label.
+.page-content .build-box, .page-content .variants-box, .page-content .claim-box, .page-content .key-papers, .page-content .safety-box, .page-content .odk-box {
+  margin: 1.8rem 0; padding: 1.05rem 1.3rem; border: 1px solid #33454e; border-left-width: 3px; border-radius: 0 8px 8px 0; background: #0c1419; color: #d4dfe0; font-size: 1rem; font-style: normal;
+}
+.page-content .build-box { border-left-color: #56d9c9; }
+.page-content .variants-box { border-left-color: #c1a5ff; }
+.page-content .claim-box { border-left-color: #8dbdff; }
+.page-content .key-papers { border-left-color: #ffbe78; }
+.page-content .safety-box { border-left-color: #ff8f8f; }
+.page-content .odk-box { border-left-color: #a6e36e; }
+.build-box p, .variants-box p, .claim-box p, .key-papers p, .safety-box p, .odk-box p { margin-bottom: .6rem; }
+.build-box > :last-child, .variants-box > :last-child, .claim-box > :last-child, .key-papers > :last-child, .safety-box > :last-child, .odk-box > :last-child { margin-bottom: 0; }
+.build-box > p:first-child > strong:first-child, .variants-box > p:first-child > strong:first-child, .claim-box > p:first-child > strong:first-child, .key-papers > p:first-child > strong:first-child, .safety-box > p:first-child > strong:first-child, .odk-box > p:first-child > strong:first-child {
+  display: block; margin-bottom: .35rem; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase;
+}
+.build-box > p:first-child > strong:first-child { color: #56d9c9; }
+.variants-box > p:first-child > strong:first-child { color: #c1a5ff; }
+.claim-box > p:first-child > strong:first-child { color: #8dbdff; }
+.key-papers > p:first-child > strong:first-child { color: #ffbe78; }
+.safety-box > p:first-child > strong:first-child { color: #ff8f8f; }
+.odk-box > p:first-child > strong:first-child { color: #a6e36e; }
+.key-papers ul, .build-box ul, .variants-box ul, .claim-box ul, .safety-box ul, .odk-box ul { margin-bottom: 0; }
+
+// Display mathematics scrolls inside its own region on narrow screens.
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: .25rem 0; }
+mjx-container { color: #e5edf0; }
+
+// Stage cards on the build track.
+.stage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .9rem; margin: 1.4rem 0; padding: 0; list-style: none; }
+.stage-grid li { margin: 0; padding: .9rem 1rem; border: 1px solid #33454e; border-radius: 8px; background: #0c1419; }
+.stage-grid strong { display: block; color: #fff; }
+.stage-grid .stage-id { color: #56d9c9; font-size: .8rem; letter-spacing: .08em; }
+.stage-grid p { margin: .35rem 0 0; font-size: .93rem; }
+@media print {
+  .crumbs, .pager, .page-foot { display: none; }
+  .page-content .build-box, .page-content .variants-box, .page-content .claim-box, .page-content .key-papers, .page-content .safety-box, .page-content .odk-box { background: #fff; color: #000; border-color: #555; break-inside: avoid; }
+}
 @media print {
   .page-content .learning-break { background: #fff; color: #000; border-color: #555; break-inside: avoid; }
   .learning-break > p:first-child > strong:first-child { color: #000; }
   .page-content img { break-inside: avoid; }
+}
+
+// Search page.
+.site-search label { display: block; margin-bottom: .4rem; color: #aebec7; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.site-search input { width: 100%; box-sizing: border-box; padding: .7rem .9rem; border: 1px solid #33454e; border-radius: 8px; background: #0c1419; color: #e5edf0; font: inherit; }
+.site-search input:focus { outline: 2px solid #56d9c9; outline-offset: 1px; }
+#search-status { margin: .8rem 0 0; color: #aebec7; font-size: .9rem; min-height: 1.2em; }
+#search-results { margin: 1rem 0 0; padding: 0; list-style: none; }
+#search-results li { margin: 0 0 1.1rem; padding: 0 0 1.1rem; border-bottom: 1px solid #1f2c33; }
+#search-results p { margin: .3rem 0 0; color: #c8d4da; font-size: .93rem; }
+#search-results mark { background: #3a2c12; color: #ffbe78; padding: 0 .1em; border-radius: 2px; }
+.search-kicker { margin-left: .5rem; color: #7f949e; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; }
+
+// Jump strip: direct links to every page in the current track (B0–B9, modules 01–20, labs).
+.track-strip { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0 0 1.5rem; }
+.track-strip a, .track-strip span { min-width: 2.1rem; padding: .22rem .45rem; border: 1px solid #33454e; border-radius: 6px; font-size: .8rem; line-height: 1.3; text-align: center; text-decoration: none; }
+.track-strip a, .track-strip a:visited { color: #c8d4da; }
+.track-strip a:hover { border-color: orange; color: orange; }
+.track-strip .track-here { border-color: #56d9c9; background: #0f2a2a; color: #56d9c9; font-weight: 600; }
+.track-strip .track-missing { border-style: dashed; color: #5f737d; }
+@media print { .track-strip { display: none; } }
+
+/* Part-opener banners on the modules index: one wide crop per part. */
+img.part-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 5;
+  object-fit: cover;
+  object-position: center 55%;
+  border-radius: 10px;
+  margin: 0.4rem 0 1rem;
+}
+@media (max-width: 600px) {
+  img.part-banner { aspect-ratio: 16 / 7; }
 }

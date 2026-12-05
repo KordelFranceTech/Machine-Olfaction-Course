@@ -1,251 +1,198 @@
 ---
-layout: default
-title: '08 · Humidity, filtration, and conditioning'
+layout: course
+title: "Humidity, filtration and conditioning"
+section: modules
+kicker: "Module 08 · Part 3: the instrument"
+meta: "Entry-level graduate · about 4 hours · needs Modules 05 and 07"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** turn a humidity reading into water content and dew point, predict where a humid sample will condense, place a filter and a dryer, and design the test that shows what a dryer removes besides water.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / 08 · Humidity, filtration, and conditioning
-
-**Module 08 of 18**
-
-<!-- course-navigation:end -->
-
-# 08 · Humidity, filtration, and conditioning
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [1. Relative humidity is not water concentration](#section-1-relative-humidity-is-not-water-concentration)
-- [2. Worked example: cooling a humid gas](#section-2-worked-example-cooling-a-humid-gas)
-- [3. How water changes an electrochemical measurement](#section-3-how-water-changes-an-electrochemical-measurement)
-- [4. Filtration and drying solve different problems](#section-4-filtration-and-drying-solve-different-problems)
-- [5. Worked example: dilution and a misleading recovery value](#section-5-worked-example-dilution-and-a-misleading-recovery-value)
-- [6. Recovery, blanks, capacity, and history](#section-6-recovery-blanks-capacity-and-history)
-- [7. Environmental confounding can imitate selectivity](#section-7-environmental-confounding-can-imitate-selectivity)
-- [8. Research reading and evidence discipline](#section-8-research-reading-and-evidence-discipline)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [9. Exercises and worked answers](#section-9-exercises-and-worked-answers)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-Water is often one of the largest chemical components entering a sensing system and one of the strongest influences on its response. Removing it can simplify one problem while creating another: a dryer may also remove the molecules of interest. Good conditioning design asks what transformation the sample can tolerate, not merely whether the electronics look more stable afterward.
+## Water content and dew point
 
-**Level and time:** upper-division undergraduate; 5–7 hours. **Prerequisites:** [sampling and fluidics](07-sampling-and-fluidics.md), gas mixtures, elementary phase equilibrium, and [ionic liquids and materials](05-ionic-liquids-and-materials.md).
+Water is usually the most abundant vapour in a sample and the one the film responds to most ([Module 05](05-ionic-liquids-and-materials.md)). Three numbers describe it.
 
-<a id="section-learning-outcomes"></a>
+*Relative humidity* compares the partial pressure of water, $$p_w$$, with the saturation pressure at the same temperature. The mole fraction $$y_w$$ compares it with the total pressure $$P$$:
 
-## Learning outcomes
+$$ \mathrm{RH} = \frac{p_w}{p_\mathrm{sat}(T)}, \qquad y_w = \frac{p_w}{P} $$
 
-- Convert among water partial pressure, relative humidity, and mole fraction.
-- Determine whether a proposed temperature change risks condensation.
-- Distinguish particle filtration, gas adsorption, water removal, and dilution.
-- Design recovery and blank tests for a conditioning stage.
-- Identify confounding when humidity correlates with the target label.
+The saturation pressure rises steeply with temperature. With $$T$$ in °C, the Magnus form ([Alduchov & Eskridge 1996](https://doi.org/10.1175/1520-0450%281996%29035%3C0601:IMFAOS%3E2.0.CO;2)) gives
 
-<a id="section-1-relative-humidity-is-not-water-concentration"></a>
+$$ p_\mathrm{sat}(T) = 610.94\,\exp\!\left(\frac{17.625\,T}{T + 243.04}\right)\ \mathrm{Pa} $$
 
-## 1. Relative humidity is not water concentration
+The *dew point* $$T_d$$ is the temperature at which the water already in the gas would saturate it. Invert the same formula:
 
-Relative humidity, RH, compares actual water partial pressure with saturation vapor pressure at the same temperature:
+$$ T_d = \frac{243.04\,x}{17.625 - x}, \qquad x = \ln\frac{p_w}{610.94\ \mathrm{Pa}} $$
 
-```text
-RH_fraction = p_water / p_sat(T)
-y_water = p_water / P_total
-```
+[![Left: water content against temperature for four relative humidities, with simulated breath and the saturation level of a 22 °C surface marked. Right: water carried in, kept as vapour and condensed when breath-like gas cools in the line.](../assets/figures/m08-dew-point-map.svg)](../assets/figures/m08-dew-point-map.svg)
 
-The same amount of water vapor can have different RH values at different temperatures. The same RH can correspond to different water concentrations. Consequently, an RH value without temperature is insufficient for reconstructing gas composition. Water activity at an equilibrium surface may be related to RH under appropriate conditions, but the interior of an electrolyte can lag the surrounding gas and exhibit composition-dependent behavior.
+So a relative humidity without a temperature says nothing about how much water there is. The build's test atmospheres at one atmosphere:
 
-The [NIST Chemistry WebBook water entry](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185&Mask=4&Type=ANTOINE&Plot=on) gives vapor-pressure correlations and their temperature intervals. Use a correlation only in its stated range and match the pressure units; different Antoine coefficient sets do not all use the same units.
+| Atmosphere | $$p_w$$ (kPa) | Water (% by mole) | Dew point (°C) |
+| --- | --- | --- | --- |
+| Room air, 22 °C, 50 % | 1.32 | 1.3 | 11.1 |
+| Salt jar, 25 °C, 75 % ([Greenspan 1977](https://doi.org/10.6028/jres.081A.011)) | 2.38 | 2.3 | 20.3 |
+| Simulated breath, 31 °C, 42 % | 1.88 | 1.9 | 16.6 |
+| Simulated breath, 34 °C, 90 % | 4.78 | 4.7 | 32.1 |
+| Simulated breath, 35 °C, 91 % | 5.11 | 5.0 | 33.3 |
 
-The dew point is the temperature at which the current water partial pressure equals the saturation vapor pressure. Cooling below that point creates a liquid phase if nucleation and surfaces permit. Once droplets form, the sample is no longer a simple gas mixture: soluble analytes can partition into the liquid, particles can be captured, and wetted surfaces acquire new memory effects.
+At 4.7 % water outnumbers a 100 ppm vapour by 470 to 1.
 
-> **Pause and predict** Keep water partial pressure fixed and cool the gas. Relative humidity rises because saturation vapor pressure falls; after condensation begins, a single gas-phase composition no longer describes all the material present.
-{: .learning-break}
+## Where it condenses
 
-<a id="section-2-worked-example-cooling-a-humid-gas"></a>
+Water condenses on any surface colder than the dew point of the gas touching it.
 
-## 2. Worked example: cooling a humid gas
+**Worked example.** Gas at 34 °C and 90 % enters a tube at 22 °C. To stay as vapour it would need $$4.78/2.64 = 181$$ % relative humidity at 22 °C, which cannot be. It leaves saturated, with 2.6 % water. Count per mole of *dry* gas, because the total changes as water drops out:
 
-Consider a hypothetical inlet at `34 °C`, `90% RH`, and `101.3 kPa`. Use approximate saturation pressures `p_sat(34 °C) = 5.32 kPa` and `p_sat(22 °C) = 2.64 kPa`.
-
-```text
-p_water,in = 0.90 × 5.32 = 4.79 kPa
-y_water,in = 4.79/101.3 = 0.0473 = 4.73%
-
-If cooled to 22 °C without removing water:
-RH_required = 4.79/2.64 = 1.81, or 181%
-```
-
-The hypothetical 181% is a warning that a single equilibrium gas phase cannot retain that water loading at 22 °C. At equilibrium near the same total pressure, the saturated outlet gas contains approximately `2.61%` water by mole. For an exact condensate mass balance, conserve dry-gas moles rather than subtracting two wet mole fractions as though total gas moles stayed constant.
-
-On a basis of one mole of dry gas:
-
-```text
-n_water,in / n_dry = 0.0473/(1 - 0.0473) = 0.04965
-n_water,out / n_dry = 0.0261/(1 - 0.0261) = 0.02680
-condensed water ≈ 0.02285 mol per mol dry gas
-```
-
-The result establishes a condensation risk; it does not predict where droplets appear, how fast they grow, or how an analyte partitions into them. Those require heat-transfer, surface, and solubility information. In particular, a sensor inside a housing may be colder than the temperature probe installed at the inlet.
-
-<!-- teaching-visual:f08-condensation-balance -->
-[![A dry-gas water balance follows a hypothetical sample cooled from 34 degrees Celsius and 90 percent RH to equilibrium at 22 degrees Celsius. Per mole of dry gas, 0.04965 mole of inlet water divides into 0.02680 mole in outlet gas and 0.02285 mole of liquid.](../assets/figures/f08-condensation-balance.svg)](../assets/figures/f08-condensation-balance.svg)
-
-**Conserve the dry gas while water changes phase.** Original balance diagram using the rounded values in the worked example at approximately `101.3 kPa`. The arrows represent an equilibrium accounting exercise, not a prescribed apparatus. The picture does not model droplet nucleation, heat-transfer rate, or analyte partitioning into condensate. Select the figure to open it at full size.
-
-**Pause and predict:** Why does subtracting the inlet and outlet *wet mole fractions* fail to give the condensate amount on this conserved dry-gas basis?
-
-<a id="section-3-how-water-changes-an-electrochemical-measurement"></a>
-
-## 3. How water changes an electrochemical measurement
-
-Several mechanisms can occur together:
-
-- Water uptake changes electrolyte composition, viscosity, conductivity, and diffusion.
-- Interfacial adsorption changes capacitance and the apparent impedance spectrum.
-- Water participates in chemical or electrochemical reactions for some material systems.
-- Condensation changes active area, contacts, and local transport.
-- Humidity changes gas partitioning into the sensing film and surrounding polymers.
-
-These mechanisms predict different time scales and signatures. An immediate resistance change followed by a slow baseline drift suggests more than one process. Measuring only RH at the inlet cannot identify which one dominates. Pair environmental data with electrical observables and repeat controlled changes in both directions.
-
-Avoid a universal correction such as “subtract `a × RH`.” A more defensible local model is:
-
-```text
-response = b + s_c c + s_h h + s_ch c h + error
-```
-
-Here `h` is a clearly defined humidity variable, ideally with temperature and pressure recorded. The interaction term means humidity changes the analyte sensitivity itself. Calibrating humidity at zero analyte and then applying the correction everywhere misses that interaction.
-
-[![Droplets on glass illuminated against a dark background.](../assets/editorial/water-and-surfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/water-and-surfaces.png)
-
-*Conceptual artwork · Water can create a new liquid phase and a new surface history. A clearer electrical trace does not by itself establish unchanged analyte delivery.*
-
-<a id="section-4-filtration-and-drying-solve-different-problems"></a>
-
-## 4. Filtration and drying solve different problems
-
-A particulate filter separates particles according to mechanisms such as interception, diffusion, and impaction. It is not generally a molecular sieve for all VOCs. Conversely, an adsorbent that removes certain vapors may have little value for removing fine particles. A droplet can carry dissolved compounds; removing the droplet changes the sampled chemical inventory even when the filter passes the corresponding vapor.
-
-A specification should therefore distinguish gas-phase concentration, particle-associated material, and total material. If the measurand is gas-phase analyte, the filter must preserve gas recovery while reducing particles. If the intended measurand includes particle-associated material, removing particles changes the question being answered.
-
-Humidity treatment can involve several strategies:
-
-| Strategy | Useful effect | Main question to test |
+| | Water per mole of dry gas | At 100 mL/min |
 | --- | --- | --- |
-| Temperature control | Avoids cold spots or stabilizes RH | Does heating change partitioning or chemistry? |
-| Membrane drying | Transfers water across a membrane | Which target compounds also transfer? |
-| Desiccant stage | Takes up water | Is uptake capacity stable, and are analytes retained? |
-| Cooling/condensation | Removes water as liquid | Which compounds dissolve in condensate? |
-| Dry-gas dilution | Reduces water and analyte concentrations | Is the dilution ratio measured accurately? |
-| Computational compensation | Retains the original sample path | Is the model valid across environmental conditions? |
+| In | $$0.0472/(1-0.0472) = 0.0495$$ mol | 3.37 mg/min |
+| Out as vapour | $$0.0260/(1-0.0260) = 0.0267$$ mol | 1.82 mg/min |
+| Condensed | 0.0228 mol | 1.55 mg/min |
 
-The original comparison by [Sang-Woo Lee and colleagues](https://doi.org/10.3390/chemosensors11030188) found that VOC recovery depended on both the moisture-removal device and the compounds tested. Its results justify testing analyte recovery; they do not establish a universally best dryer for every sensor, concentration, or mixture.
+That is about 1.6 µL of liquid every minute, more than the whole 1 µL film.
 
-> **Notice this** Removing particles and removing vapor are different operations. Decide which chemical inventory belongs to the measurand before choosing a treatment that changes the sample.
-{: .learning-break}
+Liquid water in the path does damage in three ways. It blocks the filter, so pressure drop rises and flow falls ([Module 07](07-sampling-and-fluidics.md)). It bridges contacts if it reaches the cartridge ([Module 09](09-sample-storage-and-modularity.md)). And it holds polar vapours: at equilibrium, water holds $$K = H R T$$ times the gas-phase concentration, where $$H$$ is the Henry's law solubility ([Sander 2023](https://doi.org/10.5194/acp-23-10901-2023)). At 25 °C:
 
-<a id="section-5-worked-example-dilution-and-a-misleading-recovery-value"></a>
+| Vapour | $$H$$ (mol m⁻³ Pa⁻¹) | $$K$$, water over gas |
+| --- | --- | --- |
+| Ethanol | 1.9 | 4,700 |
+| Isopropanol | 1.2 | 3,000 |
+| Acetone | 0.27 | 670 |
+| Carbon dioxide | 3.3 × 10⁻⁴ | 0.8 |
 
-## 5. Worked example: dilution and a misleading recovery value
+A droplet of 50 µL holds as much ethanol as $$4700 \times 0.05 = 235$$ mL of gas. At 100 mL/min it behaves as a mixing volume with $$\tau = 141$$ s, and it gives the ethanol back for minutes after the sample has gone. Carbon dioxide passes untouched.
 
-A humid sample flows at `60 mL/min` and mixes with `140 mL/min` of nominally analyte-free dry gas, with both flows expressed at the same conditions. The sample fraction is:
+There are three ways to keep a humid sample above its dew point:
 
-```text
-f = Q_sample / (Q_sample + Q_dry) = 60/200 = 0.30
-c_mixed = f c_sample
-```
+| Method | Effect on the 34 °C, 90 % sample | Cost |
+| --- | --- | --- |
+| Warm the path | Nothing condenses if every surface is above 32.1 °C | Heat; a warm film behaves differently |
+| Dilute with dry gas | 1:1 lowers the dew point to 20.4 °C; 1:2 to 14.0 °C | Signal falls by the same factor; two flows to measure |
+| Dry before it cools | Dew point far below room temperature | The subject of the next two sections |
 
-An original `200 ppb` analyte becomes `60 ppb` before any wall loss. If a downstream measurement gives `54 ppb`, the conditioning train's recovery relative to the expected diluted concentration is `54/60 = 90%`. Dividing by the undiluted `200 ppb` gives `27%`, which confounds intentional dilution and unintentional loss.
+## Filtering particles
 
-Now suppose both flow meters have independent relative standard uncertainties of `2%`. Propagate the uncertainty in `f = Q_s/(Q_s + Q_d)`:
+A membrane filter rated at about 1 µm stops dust and droplets, which strike or brush its fibres. Vapour molecules are under a nanometre across and pass through the pores. They are lost only if they stick to the membrane or dissolve in water it has collected.
 
-```text
-u(f)^2 = [Q_d/(Q_s+Q_d)^2]^2 u(Q_s)^2
-       + [Q_s/(Q_s+Q_d)^2]^2 u(Q_d)^2
+Two consequences follow.
 
-u(Q_s) = 1.2 mL/min
-u(Q_d) = 2.8 mL/min
-u(f) = 0.00594
-u(f)/f = 1.98%
-```
+- **Choose and place it for dryness.** Use a hydrophobic PTFE membrane and keep it above the dew point. A wet filter is the 50 µL droplet of the last section.
+- **It changes what is measured.** A droplet or particle can carry dissolved compounds. Behind a filter the instrument reports the gas phase only. For the build that is the intended quantity.
 
-This is already a meaningful uncertainty before accounting for reference concentration, mixing completeness, or detector calibration. Flow correlations can change the result; shared calibration errors should not be treated as independent merely because two meters are present.
+A filter is not a dryer and a dryer is not a filter. Each needs its own recovery test.
 
-[![Conceptual tracked robot at a threshold between a warm dry room and a wet greenhouse with condensation-covered glass.](../assets/editorial/unique/u051-modules-08-humidity-filtration-and-conditioning.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u051-modules-08-humidity-filtration-and-conditioning.png)
+## Drying, and what it costs
 
-*Conceptual robotics artwork · A robot may encounter changing environments during one mission. Humidity, dilution, and recovery belong in the interpretation before a response is attributed to a target; the scene is not a validated inspection system.*
+Drying steadies the film's baseline. Every method takes something else with the water.
 
-<a id="section-6-recovery-blanks-capacity-and-history"></a>
+| Method | How water leaves | What else leaves |
+| --- | --- | --- |
+| Desiccant such as silica gel | Bonds to hydroxyl groups on a porous surface | Alcohols, ketones and other polar vapours, held by the same bonds |
+| Membrane dryer | Permeates a water-loving polymer wall into a dry purge stream | Water-soluble vapours |
+| Cooler | Condenses on a cold surface | Whatever dissolves in the condensate |
+| Dilution with dry gas | Stays, at a lower fraction | Nothing, but all signals shrink |
+| No drying | Stays; humidity is measured and modelled | Nothing; the film and the model must cope ([Module 13](13-arrays-and-selectivity.md)) |
 
-## 6. Recovery, blanks, capacity, and history
+[Lee et al. (2023)](https://doi.org/10.3390/chemosensors11030188) put numbers on this for nine organic vapours. Through a Nafion membrane dryer, recovery by gas chromatography was at least 88 % for the poorly water-soluble compounds and at most 86 % for the more soluble ones; read with a sensor it was below 50 %. A cooler recovered more than 80 %.
 
-Define recovery against an independent reference and a stated basis:
+A desiccant bed behaves as a chromatography column. A vapour with *retention factor* $$k'$$, the ratio of the amount held on the solid to the amount in the gas, crosses a bed of gas volume $$V$$ with a mean delay
 
-```text
-recovery_j = measured amount of species j after stage
-             / expected amount entering stage
-```
+$$ t = (1 + k')\,\frac{V}{Q} $$
 
-For continuous flow, compare molar flux or correctly corrected concentration. For a stored sample, account for volume changes. A recovery greater than 100% can indicate desorption of a previous sample, background contamination, calibration bias, or uncertainty; it is not necessarily a beneficial concentration effect.
+[![Left: a step emerging from a dryer for retention factors of 0, 6, 25 and 40. Right: apparent recovery against exposure time for the same four cases.](../assets/figures/m08-dryer-retention.svg)](../assets/figures/m08-dryer-retention.svg)
 
-A useful conditioning study includes a blank before exposure, several input levels, repeated blanks afterward, and a humidity sequence in both increasing and decreasing directions. Include the age or cumulative exposure of a consumable stage. A desiccant that works when new can fail gradually as its capacity is consumed. A filter can change pressure drop as it loads, altering the sampling flow and time response.
+*Synthetic data. A retention model with invented retention factors: a 5 mL bed at 100 mL/min as four stirred volumes in series.*
 
-The [EPA TO-15A method collection](https://www.epa.gov/amtic/compendium-methods-determination-toxic-organic-compounds-ambient-air) is useful for studying how an established analytical workflow treats cleanliness, moisture, and validation together. Its acceptance criteria belong to its specified analytical method; do not copy them into another instrument without an intended-use justification.
+Three things follow from the model, and none depends on its numbers.
 
-Storage research also shows that water can change during the waiting period. [Beauchamp et al.](https://doi.org/10.1088/1752-7155/2/4/046001) measured both VOC and humidity changes in sampling bags. A humidity reading obtained only when a bag is filled may therefore fail to describe the sample reaching the detector later.
+- **Recovery is not one number.** It depends on how long the exposure lasts. Define it as the response through the element divided by the response on bypass, and state the exposure time, the concentration and the humidity.
+- **What is held comes back.** After the exposure the bed releases the vapour into the next sample. A recovery above 100 % is carry-over or background.
+- **The bed ages.** If the datasheet gives a capacity of 0.2 g of water per gram, 8 g of silica gel holds 1.6 g. Simulated breath delivers 3.37 mg/min, so the bed is spent in about 8 h. A half-wet bed does not treat vapours as a fresh one does.
 
-<a id="section-7-environmental-confounding-can-imitate-selectivity"></a>
+A dryer that removes water also removes polar vapours. Recovery is a measured number for each vapour, never an assumption.
 
-## 7. Environmental confounding can imitate selectivity
+## Simulated breath
 
-Imagine every positive-class sample is warm and humid, while every control is cool and dry. A classifier can achieve high apparent accuracy by recognizing water or temperature. That result does not establish recognition of the intended analyte. If the same environmental arrangement persists during random cross-validation, the error can survive sophisticated modeling.
+Exhaled breath is the hardest humid sample the build will meet, so the gas path is proved on an atmosphere made to resemble it. The build is never connected to a person.
 
-Build a factorial design: multiple target concentrations crossed with multiple humidities, temperatures, and realistic interferents. Use independent preparation days and randomized measurement order. Include environmental-only baselines. If RH alone performs as well as the full sensor array, investigate the experimental design before celebrating the model.
+| Property | Range | Source |
+| --- | --- | --- |
+| Carbon dioxide | 4–6 % | End-tidal range used in clinical capnography |
+| Relative humidity | 42–91 % | Measured at the mouth ([Mansour et al. 2020](https://doi.org/10.1016/j.snb.2019.127371)) |
+| Temperature | 31–35 °C | The same study |
 
-For a computational activity, generate data from the interaction model in Section 3. Train one regression with only concentration and humidity, and another with their interaction. Test both at humidity values held out from training. Interpret the result as a model-adequacy demonstration, not evidence that the synthetic coefficients describe a real material.
+[![Block diagram: a carbon dioxide blend passes a flow control, a bubbler in a water bath at the dew-point temperature and a warmed line to the inlet of the build; a vapour dose is added by syringe.](../assets/figures/m08-simulated-breath.svg)](../assets/figures/m08-simulated-breath.svg)
 
-> **Why it matters** Imagine a robot collects every positive sample in a humid area and every control in a dry area. A classifier could learn the environment instead of the target chemistry; crossing humidity with target concentration tests that alternative explanation.
-{: .learning-break}
+Gas that bubbles through water at $$T_d$$ leaves saturated at $$T_d$$. Warmed to $$T$$, its relative humidity is $$p_\mathrm{sat}(T_d)/p_\mathrm{sat}(T)$$. So the bath temperature *is* the dew point: 32.1 °C gives 90 % at 34 °C. Supply more than the build draws and vent the rest, so that the inlet never pulls on the bubbler.
 
-<a id="section-8-research-reading-and-evidence-discipline"></a>
+The European Respiratory Society's technical standard sets out how breath should be collected and what must be reported ([Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016)). The build borrows its discipline, not its subjects.
 
-## 8. Research reading and evidence discipline
+> **In the build**
+>
+> The order is inlet, 1 µm PTFE filter, silica-gel dryer with a bypass, flow cell. Nothing upstream of the dryer may be colder than the sample's dew point; on bypass that includes the cell. [Stage B5](../build/b5-sampling-path.md) measures the recovery of ethanol, acetone, isopropanol and carbon dioxide through filter and dryer, logs humidity before and after the dryer until it is spent, and runs one deliberate case of condensation.
+{: .build-box}
 
-Read the moisture-pretreatment paper as a comparison under specified test conditions. Identify the measurement method, tested compounds, recovery definition, and flow conditions before quoting any percentage. Then propose one experiment that could reverse the ranking of the devices, such as changing analyte polarity or the measurement time scale. This is a productive way to engage with state-of-the-art apparatus work: understand the boundary of demonstrated performance.
+> **With the ODK**
+>
+> Every kit record carries relative humidity and temperature. Compute your room's dew point from them. Then hold the kit over saturated-salt jars at two humidities, with no vapour, and record how far each gas channel moves. That is the water response you must separate later. See the [ODK route](../odk.md).
+{: .odk-box}
 
-The [ERS technical standard](https://doi.org/10.1183/13993003.00965-2016) offers additional context for breath collection and pretreatment. Use it to identify reporting variables, while recognizing that chemistry-specific recovery still requires measurement. Neither a named filter grade nor a familiar dryer brand substitutes for validation of the actual sample path.
+> **Variants**
+>
+> - **Membrane dryer.** No bed to replace, but it needs a dry purge and loses water-soluble vapours ([Lee et al. 2023](https://doi.org/10.3390/chemosensors11030188)).
+> - **Dilution.** One part sample to two of dry air needs no dryer at room temperature, at a third of the signal.
+> - **No dryer.** Leave the water in and let a four-element array separate it from the vapours, as [stage B8](../build/b8-four-element-array.md) does.
+{: .variants-box}
 
-<a id="section-design-decision-carried-forward"></a>
+> **How to read a claim**
+>
+> Where a paper dries or filters its sample, look for the recovery of each analyte, the concentration, exposure time and humidity at which it was measured, the age of the dryer, and a blank run after an exposure. Then ask whether humidity varied independently of the analyte. If every positive sample was humid and every control dry, a classifier may have learned water.
+{: .claim-box}
 
-## Design decision carried forward
+> **Safety**
+>
+> Use the carbon dioxide blend in a ventilated room and vent the excess away from the bench. Keep mains-powered water baths and heaters clear of the gas line and of spilled water. Never connect the inlet to a person.
+{: .safety-box}
 
-In the [design studio](../design-studio.md), choose whether the student project retains, controls, dilutes, or removes water, and whether particulate filtration is needed for its stated measurand. Compare an unconditioned path with a proposed conditioning path using the same hypothetical sample composition. The deliverable is a water balance, a condensation-risk calculation, a component-order diagram, and an analyte-recovery validation matrix. Specify capacity and pressure-drop changes over component life. Required evidence includes independent downstream analyte measurement, humidity and temperature at relevant locations, and blanks before and after exposure. Reject a conditioning choice if it improves electrical stability while destroying the information needed for the intended measurement. Pass the resulting flow, humidity, and recovery constraints to the storage and calibration stages.
+## Check yourself
 
-> **Pause and predict** Would you accept a conditioning stage that reduces baseline noise but removes most of the target? Revisit the measurand and recovery requirement: electrical stability is useful only if the remaining sample still supports the intended decision.
-{: .learning-break}
+1. Room air is at 25 °C and 50 % relative humidity. Find its water content and dew point.
 
-<a id="section-9-exercises-and-worked-answers"></a>
+   <details markdown="1"><summary>Answer</summary>
 
-## 9. Exercises and worked answers
+   $$p_\mathrm{sat}(25) = 3.16$$ kPa, so $$p_w = 1.58$$ kPa and $$y_w = 1.58/101.3 = 1.6$$ %. $$x = \ln(1581/610.94) = 0.951$$, so $$T_d = 243.04 \times 0.951/(17.625 - 0.951) = 13.9$$ °C.
+   </details>
 
-1. **RH versus concentration.** At `25 °C`, take `p_sat = 3.17 kPa`. What is the water mole fraction at `50% RH` and `101.3 kPa`? **Answer:** `0.5 × 3.17/101.3 = 0.0156`, or approximately 1.56%.
-2. **Wet and dry basis.** A wet mixture contains 100 ppb target and 4% water by mole. What is its dry-basis target fraction, assuming only water is removed? **Answer:** `100/(1 - 0.04) = 104.2 ppb`. This conversion does not account for target losses to a real dryer.
-3. **Capacity.** A hypothetical stage retains `0.30 g` of water before its specified endpoint and receives `0.010 g/min`. Estimate its ideal capacity time. **Answer:** 30 min. Real breakthrough is distributed and depends on kinetics and operating conditions; 30 min is not a validated replacement interval.
-4. **Interference.** A filter reduces the sensor signal by 20%, but an independent gas reference is unchanged. **Answer:** possibilities include removal of aerosols, altered humidity or flow, filter-generated interference, and detector baseline changes. The observation alone does not establish target loss.
-5. **Design critique.** “The dried samples classify better, so drying improves chemical selectivity.” **Answer:** improved classification may result from lower noise or altered confounding. Establish recovery and independently vary humidity and analyte before making the selectivity inference.
+2. You dilute the 34 °C, 90 % sample with twice its flow of dry air. Does it condense in a 22 °C tube? Each flow is known to 2 %. How well is the dilution factor known?
 
-<!-- course-footer:start -->
----
+   <details markdown="1"><summary>Answer</summary>
 
-[Previous: 07 · Sampling and fluidics](07-sampling-and-fluidics.md) · [All modules](index.md) · [Next: 09 · Sample storage and modularity](09-sample-storage-and-modularity.md)
+   $$p_w = 4.78/3 = 1.59$$ kPa, a dew point of 14.0 °C: no condensation. The sample fraction is $$f = Q_s/(Q_s + Q_d) = 1/3$$, and for independent errors $$u(f)/f = (1-f)\sqrt{0.02^2 + 0.02^2} = 1.9$$ %. Every concentration inherits that.
+   </details>
 
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+3. On the third exposure in a row, acetone through the dryer reads 104 % of its bypass value. Explain, and name the test.
+
+   <details markdown="1"><summary>Answer</summary>
+
+   The bed is releasing acetone it held from the earlier exposures while passing the new one. Run a blank through the dryer straight after an exposure: the response to the blank is the carry-over.
+   </details>
+
+> **Key papers**
+>
+> - Mansour, Vishinkin, Rihet, Saliba, Fish, Sarfati & Haick (2020), [Measurement of temperature and relative humidity in exhaled breath](https://doi.org/10.1016/j.snb.2019.127371), *Sens. Actuators B* 304, 127371.
+> - Horváth et al. (2017), [A European Respiratory Society technical standard: exhaled biomarkers in lung disease](https://doi.org/10.1183/13993003.00965-2016), *Eur. Respir. J.* 49, 1600965.
+> - Lee, Dinh, Park, Choi, Kim, Park, Baek, Park, Seo & Kim (2023), [Development of a moisture pretreatment device for the accurate quantitation of water-soluble volatile organic compounds in air](https://doi.org/10.3390/chemosensors11030188), *Chemosensors* 11, 188.
+> - Sander (2023), [Compilation of Henry's law constants (version 5.0.0) for water as solvent](https://doi.org/10.5194/acp-23-10901-2023), *Atmos. Chem. Phys.* 23, 10901–12440.
+> - Alduchov & Eskridge (1996), [Improved Magnus form approximation of saturation vapor pressure](https://doi.org/10.1175/1520-0450%281996%29035%3C0601:IMFAOS%3E2.0.CO;2), *J. Appl. Meteorol.* 35, 601–609.
+> - Greenspan (1977), [Humidity fixed points of binary saturated aqueous solutions](https://doi.org/10.6028/jres.081A.011), *J. Res. Natl. Bur. Stand.* 81A, 89–96.
+{: .key-papers}

@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="424.8pt" viewBox="0 0 756 424.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Block diagram of a potentiostat</title>
+<desc id="figure-description">Block diagram. The microcontroller sets a potential. A control amplifier drives the counter electrode of the cell until the reference electrode, which is sensed without drawing current, sits at the set value relative to the working electrode. The cell current leaves the working electrode into a transimpedance amplifier whose output is the mid-supply voltage minus current times the feedback resistor. A low-pass filter and a converter follow, and the microcontroller adds time, range and fault flags. On a two-terminal chip the reference and counter electrodes share one comb, so the set value spans both interfaces.</desc>
+ <title>Block diagram of a potentiostat</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Block diagram of a potentiostat</dc:title>
+    <dc:description>Block diagram. The microcontroller sets a potential. A control amplifier drives the counter electrode of the cell until the reference electrode, which is sensed without drawing current, sits at the set value relative to the working electrode. The cell current leaves the working electrode into a transimpedance amplifier whose output is the mid-supply voltage minus current times the feedback resistor. A low-pass filter and a converter follow, and the microcontroller adds time, range and fault flags. On a two-terminal chip the reference and counter electrodes share one comb, so the set value spans both interfaces.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.8 
+L 756 424.8 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.000227 137.894748 
+L 136.571583 137.894748 
+Q 143.714436 137.894748 143.714436 131.338051 
+L 143.714436 79.540139 
+Q 143.714436 72.983441 136.571583 72.983441 
+L 23.000227 72.983441 
+Q 15.857375 72.983441 15.857375 79.540139 
+L 15.857375 131.338051 
+Q 15.857375 137.894748 23.000227 137.894748 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 212.28582 137.894748 
+L 343.714308 137.894748 
+Q 350.85716 137.894748 350.85716 131.338051 
+L 350.85716 79.540139 
+Q 350.85716 72.983441 343.714308 72.983441 
+L 212.28582 72.983441 
+Q 205.142968 72.983441 205.142968 79.540139 
+L 205.142968 131.338051 
+Q 205.142968 137.894748 212.28582 137.894748 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 147.141383 105.766929 
+Q 174.428263 105.766929 199.702682 105.766929 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 193.702682 102.766929 
+L 199.702682 105.766929 
+L 193.702682 108.766929 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 474.42851 320.170945 
+L 692.285513 320.170945 
+L 692.285513 64.459734 
+L 474.42851 64.459734 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #13232b; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 474.42851 118.880325 
+L 510.142773 118.880325 
+L 510.142773 92.653534 
+L 474.42851 92.653534 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 474.42851 205.428735 
+L 510.142773 205.428735 
+L 510.142773 179.201944 
+L 474.42851 179.201944 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 474.42851 297.222503 
+L 510.142773 297.222503 
+L 510.142773 270.995712 
+L 474.42851 270.995712 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 354.28426 105.766929 
+Q 411.927395 105.766929 467.558068 105.766929 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 461.558068 102.766929 
+L 467.558068 105.766929 
+L 461.558068 108.766929 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 278.000064 190.315315 
+Q 278.000064 165.760488 278.000064 143.218123 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 275.000064 149.218123 
+L 278.000064 143.218123 
+L 281.000064 149.218123 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 443.857589 352.954434 
+Q 436.57299 352.954434 431.300852 352.954434 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 437.300852 355.954434 
+L 431.300852 352.954434 
+L 437.300852 349.954434 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 287.285772 387.049262 
+L 418.71426 387.049262 
+Q 425.857112 387.049262 425.857112 380.492564 
+L 425.857112 328.694652 
+Q 425.857112 322.137955 418.71426 322.137955 
+L 287.285772 322.137955 
+Q 280.14292 322.137955 280.14292 328.694652 
+L 280.14292 380.492564 
+Q 280.14292 387.049262 287.285772 387.049262 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 176.571557 387.049262 
+L 247.285798 387.049262 
+Q 254.428651 387.049262 254.428651 380.492564 
+L 254.428651 328.694652 
+Q 254.428651 322.137955 247.285798 322.137955 
+L 176.571557 322.137955 
+Q 169.428705 322.137955 169.428705 328.694652 
+L 169.428705 380.492564 
+Q 169.428705 387.049262 176.571557 387.049262 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 23.000227 387.049262 
+L 136.571583 387.049262 
+Q 143.714436 387.049262 143.714436 380.492564 
+L 143.714436 328.694652 
+Q 143.714436 322.137955 136.571583 322.137955 
+L 23.000227 322.137955 
+Q 15.857375 322.137955 15.857375 328.694652 
+L 15.857375 380.492564 
+Q 15.857375 387.049262 23.000227 387.049262 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 276.713793 354.921443 
+Q 267.284799 354.921443 259.868267 354.921443 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 265.868267 357.921443 
+L 259.868267 354.921443 
+L 265.868267 351.921443 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 165.999578 354.921443 
+Q 156.570584 354.921443 149.154052 354.921443 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 155.154052 357.921443 
+L 149.154052 354.921443 
+L 155.154052 351.921443 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 79.428763 318.828501 
+Q 79.428763 230.016323 79.428763 143.216607 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 76.428763 149.216607 
+L 79.428763 143.216607 
+L 82.428763 149.216607 
+z
+" clip-path="url(#p73c8b2865b)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 471.571369 192.315339 
+L 278.000064 192.315339 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 471.571369 284.109108 
+L 445.857099 284.109108 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 445.857099 284.109108 
+L 445.857099 352.954434 
+" clip-path="url(#p73c8b2865b)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(46.142429 96.578735)">Set potential</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(55.238874 108.336438)">(from the</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(37.9836 120.094141)">microcontroller)</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(232.403814 96.578735)">Control amplifier:</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(240.027798 108.336438)">drives CE until</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(223.02108 120.094141)">RE − WE = set value</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="582.999869" y="52.657678" transform="rotate(-0 582.999869 52.657678)">Cell: ionic-liquid film</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #0c1419; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="492.285641" y="108.664273" transform="rotate(-0 492.285641 108.664273)">CE</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(518.714196 102.927398)">counter electrode:</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(518.714196 114.125211)">carries the current</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #0c1419; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="492.285641" y="195.212683" transform="rotate(-0 492.285641 195.212683)">RE</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(518.714196 189.475808)">reference electrode:</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(518.714196 200.673621)">sensed, no current</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #0c1419; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="492.285641" y="287.006451" transform="rotate(-0 492.285641 287.006451)">WE</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(518.714196 281.269576)">working electrode:</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(518.714196 292.467389)">where the vapour reacts</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #56d9c9; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="411.92855" y="95.931883" transform="rotate(-0 411.92855 95.931883)">current</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #8dbdff; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="374.428574" y="183.135963" transform="rotate(-0 374.428574 183.135963)">sensed potential</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="374.428574" y="213.296772" transform="rotate(-0 374.428574 213.296772)">input draws picoamps or less</text>
+   </g>
+   <g id="text_13">
+    <!-- cell current $i$ -->
+    <g style="fill: #56d9c9" transform="translate(371.240676 315.581257)">
+     <text>
+      <tspan style="font: 10.5px 'DejaVu Sans', Arial, sans-serif" x="0 5.772949 12.23291 15.150146 18.067383 21.405029 27.177979 33.832764 38.149658 42.466553 48.926514 55.581299 59.698242" y="-0.640625">cell current </tspan>
+      <tspan style="font: oblique 10.5px 'DejaVu Sans', Arial, sans-serif" x="63.035889" y="-0.640625">i</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(310.000055 345.733249)">Transimpedance</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(328.04693 357.490952)">amplifier:</text>
+    <!-- $V = V_{mid} - i\,R_f$ -->
+    <g style="fill: #e5edf0" transform="translate(318.402516 369.248655)">
+     <text>
+      <tspan style="font: oblique 10.5px 'DejaVu Sans', Arial, sans-serif" x="0 20.072021 54.312207 58.934189" y="-0.640625">VViR</tspan>
+      <tspan style="font: 10.5px 'DejaVu Sans', Arial, sans-serif" x="9.228516 43.468701" y="-0.640625">=−</tspan>
+      <tspan style="font: oblique 7.35px 'DejaVu Sans', Arial, sans-serif" x="27.254883 34.414673 36.456738 66.229844" y="1.1640625">midf</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(187.675318 351.6121)">Low-pass</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(199.716686 363.369804)">filter</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(38.357663 345.733249)">Converter, then</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(38.355202 357.490952)">microcontroller:</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(33.393132 369.248655)">time, range, flags</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #c1a5ff; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(88.714471 228.815995)">sets potential</text>
+    <text style="fill: #c1a5ff; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(88.714471 240.013807)">and range</text>
+   </g>
+   <g id="text_18">
+    <!-- feedback resistor $R_f$ sets the range -->
+    <g style="fill: #aebec7" transform="translate(265.400016 408.686365)">
+     <text>
+      <tspan style="font: 10px 'DejaVu Sans', Arial, sans-serif" x="0 3.520508 9.672852 15.825195 22.172852 28.520508 34.648438 40.146484 45.9375 49.116211 53.227539 59.379883 64.589844 67.368164 72.578125 76.499023 82.617188 86.728516 99.593262 102.771973 107.981934 114.134277 118.055176 123.265137 126.443848 130.364746 136.702637 142.85498 146.033691 150.14502 156.272949 162.61084 168.958496" y="-0.40625">feedback resistor  sets the range</tspan>
+      <tspan style="font: oblique 10px 'DejaVu Sans', Arial, sans-serif" x="89.907227" y="-0.40625">R</tspan>
+      <tspan style="font: oblique 7px 'DejaVu Sans', Arial, sans-serif" x="96.855469" y="1.234375">f</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_19">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(215.340124 249.443879)">Two-terminal chip: RE and CE</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(205.407312 260.641692)">share one comb, so the set value</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(233.063562 271.839504)">spans both interfaces.</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="14.397896" transform="rotate(-0 378 14.397896)">A potentiostat is two amplifiers around a cell</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p73c8b2865b">
+   <rect x="3.00024" y="28.397896" width="749.99952" height="393.401864"/>
+  </clipPath>
+ </defs>
+</svg>

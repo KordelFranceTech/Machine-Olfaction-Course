@@ -1,118 +1,85 @@
 ---
-layout: default
-title: 'Assessments and evaluation rubrics'
+layout: course
+title: "Assessments"
+kicker: "Assessments · What is marked, and how"
+meta: "Four kinds of evidence · one standard on every route"
 ---
 
-<a id="page-top"></a>
+**After this page you can** see what is marked, how much each piece counts, and what earns the marks on the bench, with a kit or on data alone.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / Assessments and evaluation rubrics
-
-<!-- course-navigation:end -->
-
-# Assessments and evaluation rubrics
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Suggested course weighting](#section-suggested-course-weighting)
-- [Lab rubric: 20 points](#section-lab-rubric-20-points)
-- [Literature critique rubric: 20 points](#section-literature-critique-rubric-20-points)
-- [Capstone rubric: 100 points](#section-capstone-rubric-100-points)
-- [Oral defense prompts](#section-oral-defense-prompts)
-- [Passing the design objective](#section-passing-the-design-objective)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-Assessment should reward defensible reasoning, not just correct-looking numbers. Students must specify assumptions, units, evidence, and the limit of their conclusion. The course's north star is a coherent design and the ability to derive useful independent extensions from public science.
+## What is marked
 
-[Integrated problem set](problem-set.md) · [Worked solutions](solutions.md) · [Capstone studio](../labs/08-capstone-studio.md)
-
-<a id="section-suggested-course-weighting"></a>
-
-## Suggested course weighting
-
-| Component | Weight | Evidence expected |
+| Evidence | Weight | Where it comes from |
 | --- | --- | --- |
-| Problem sets | 20% | Correct models, derivations, units, and interpretation |
-| Computational/design labs | 25% | Reproducibility, numerical checks, failure analysis |
-| Literature critique | 15% | Accurate attribution, evidence boundaries, constructive next experiment |
-| Midterm | 15% | Independent integration of chemistry, sampling, and measurement |
-| Capstone | 25% | Requirements-to-test coherence and honest validation |
+| Acceptance tests | 30 % | The build log of stages [B0 to B9](../build-ladder.md) |
+| Labs 01 to 07 and 09 to 11 | 25 % | The items each [lab](../labs/index.md) asks you to hand in |
+| [Problem set](problem-set.md) | 20 % | Twenty-four problems across the five parts, with [solutions](solutions.md) |
+| [Design dossier](../design-studio.md) and its defence | 25 % | [Lab 08](../labs/08-capstone-studio.md), the capstone |
 
-<a id="section-lab-rubric-20-points"></a>
+The weights are a starting point; an instructor may move them. The [teaching guide](../teaching-guide.md) says how to run each piece.
 
-## Lab rubric: 20 points
+## Acceptance tests
 
-| Criterion | Points | Full-credit behavior |
+Each stage counts equally. A stage earns its marks when the log shows four things.
+
+- **The session record:** date, electrode and liquid lot numbers, room temperature and humidity.
+- **Every acceptance number,** with units, beside the stage's pass value.
+- **The data file,** so that someone else can repeat the analysis.
+- **For a failure,** the symptom, the cause from the stage's "When it fails" table, and the repeat.
+
+A failed test that is diagnosed and repeated earns full marks. A pass with no log earns none.
+
+## Labs
+
+Each lab counts equally and is marked on its hand-in items, against its own "What good work shows" section. Each coded result needs one hand calculation beside it. A figure needs axes with units, and a caption that says whether the data are measured or synthetic.
+
+## Problem set
+
+Each problem is marked out of four: two for the method, one for units and stated assumptions, one for the result. A correct number with no working earns one mark. Open questions, such as Problem 10, are marked on the alternatives considered and on whether each control could fail.
+
+## Design dossier and defence
+{: #dossier}
+
+The dossier is one page with seven sections. You defend it to two reviewers: ten minutes to present and ten of questions.
+
+| Marked on | Full marks when | Marks |
 | --- | --- | --- |
-| Question and assumptions | 4 | Defines a measurable question and states the domain of its model |
-| Calculation and units | 5 | Reproducible work with a correct independent check |
-| Interpretation | 5 | Connects outputs to the physical question without overclaiming |
-| Failure analysis | 3 | Identifies a plausible alternative explanation and discriminating test |
-| Design artifact | 3 | Converts learning into a justified decision for the final system |
+| Requirements | Each names a quantity, a limit, the conditions and a test that can fail; every limit is dated before the data | 5 |
+| Design values | Each has a source, or says "to confirm by measurement" | 4 |
+| Budgets | They add up in consistent units, and the binding requirement is named with its margin | 4 |
+| Evidence | Every result has a rung on the evidence ladder of [Module 20](../modules/20-system-design-and-evidence.md); predicted and measured values sit in separate columns; failures are kept | 5 |
+| Refusal | One fault has been shown to raise a flag instead of a number | 2 |
+| Open risks | Each names what would show it and the next test | 2 |
+| Defence | Answers stay within the evidence; the three strongest objections are recorded with what changed | 3 |
 
-A calculation that is numerically correct but dimensionally inconsistent cannot receive full calculation credit. A report that treats synthetic data as experimental evidence cannot receive full interpretation credit until corrected.
+A negative result from a sound test earns full marks. A dossier outside [Scope and safe use](../responsible-innovation.md) is returned unmarked: no recording on a person, no hazardous analyte, no diagnostic claim.
 
-<a id="section-literature-critique-rubric-20-points"></a>
+**Questions reviewers ask**
 
-## Literature critique rubric: 20 points
+- Which number, under which definition, over what averaging time?
+- How many independent devices and days?
+- What was held out, and when were the limits fixed?
+- Which blank or interferent could have given the same result?
+- Which requirement binds, and which input behind it is least certain?
+- What result would have made you drop the design?
+- What does the reading not mean?
 
-Award 4 points each for clear scientific question, accurate evidence summary, methods/control analysis, fair comparison with an alternative, and a falsifiable next experiment. A strong critique identifies what a paper contributes before identifying what it leaves unresolved. Distinguish an omission from an error; the authors may not have intended to address your application.
+## One standard on every route
 
-Require students to state whether they read the full article, supplementary methods, or only an abstract. Credit a careful abstract-level reading with appropriately narrow conclusions. Do not reward invented methodological detail.
+The tests, the labs and the rubric are the same on the bench, with a kit and on data alone. Only the label changes.
 
-[![Blank cards, a presentation folder, a binder clip, and a stone suggest assembling a reviewable evidence dossier.](../assets/editorial/unique/u015-assessments-index.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u015-assessments-index.png)
-
-*Conceptual artwork · A defense connects each decision to its test. The strongest dossier lets another engineer see both the result and the assumptions that could change it.*
-
-<a id="section-capstone-rubric-100-points"></a>
-
-## Capstone rubric: 100 points
-
-| Criterion | Points | Review question |
+| Route | Label | Highest rung it can reach |
 | --- | --- | --- |
-| Intended use and requirements | 10 | Is the primary quantity and decision clearly defined? |
-| Mechanistic reasoning | 15 | Does the design connect molecular interaction to an observable with competing explanations addressed? |
-| Sampling and interface design | 15 | Are transport, conditioning, storage, and module interactions quantified? |
-| Readout and instrumentation | 10 | Are gain, noise, bandwidth, reference, and saturation considered? |
-| Calibration and inference | 15 | Are independent validation, drift, unknown samples, and uncertainty handled? |
-| Build and verification | 15 | Is there an executable staged build plan and a requirements-to-test matrix? |
-| Independent extension | 10 | Is a useful derivative grounded in public sources with a distinct architecture and documented provenance? |
-| Communication and limitations | 10 | Can another engineer reproduce the reasoning and distinguish demonstrated results from proposals? |
+| Bench build | Bench | Rung 4 at best, at stage B9 |
+| [ODK](../odk.md) | Kit | Rung 4 at best, with held-out days and a second kit |
+| Data only | Synthetic | Rung 1, whatever the size of the effect |
 
-For a software-only derivative, apply the same principles to data provenance, model assumptions, interfaces, numerical correctness, and scope of validation. Do not penalize a justified choice to omit new sensing chemistry.
-
-<a id="section-oral-defense-prompts"></a>
-
-## Oral defense prompts
-
-1. Which unknown is most likely to invalidate your design, and what is the smallest experiment that addresses it?
-2. If humidity and target concentration change together, what breaks first?
-3. What evidence supports the proposed interfacial mechanism beyond a fitted electrical curve?
-4. Which module replacement would require recalibration, and why?
-5. How does the system behave when it receives an unfamiliar sample or a disconnected channel?
-6. What did your best validation result actually generalize across?
-7. Which alternative architecture would you choose if your preferred material failed?
-8. Which parts of the project have independent public provenance, and what review remains before commercialization?
-
-> **Pause and predict** Choose one component from your project and imagine removing it. State which requirement would fail, the observation that would reveal the failure, and an alternative that might restore the function.
-{: .learning-break}
-
-<a id="section-passing-the-design-objective"></a>
-
-## Passing the design objective
-
-A student demonstrates the central objective by deriving the architecture from requirements, not by reproducing a diagram. They must be able to explain why a component is present, what could replace it, what failure it introduces, and how its contribution is measured. They must also identify one useful adjacent project whose evidence and implementation can be developed independently.
-
-[Open the problem set](problem-set.md) · [Return to design studio](../design-studio.md)
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+A kit result describes the kit. It does not confirm the reference build's numbers, and a purchased sensor moves no claim up a rung. A report that presents synthetic data as a measurement is returned.

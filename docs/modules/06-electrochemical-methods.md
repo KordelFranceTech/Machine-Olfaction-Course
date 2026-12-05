@@ -1,272 +1,190 @@
 ---
-layout: default
-title: 'Electrochemical methods and model validation'
+layout: course
+title: "Electrochemical methods"
+section: modules
+kicker: "Module 06 · Part 2: the sensing element"
+meta: "Entry-level graduate · about 5 hours · needs Modules 02 to 05"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** read a current transient, a voltammogram and an impedance spectrum from the reference build, say what each cannot tell you, and choose an operating potential from a sequence of blanks.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / Electrochemical methods and model validation
-
-**Module 06 of 18**
-
-<!-- course-navigation:end -->
-
-# 06. Electrochemical methods and model validation
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [Choose a measurement to answer a question](#section-choose-a-measurement-to-answer-a-question)
-- [Open circuit is not absence of chemistry](#section-open-circuit-is-not-absence-of-chemistry)
-- [Cyclic voltammetry: a controlled perturbation](#section-cyclic-voltammetry-a-controlled-perturbation)
-- [Chronoamperometry: inspect the whole transient](#section-chronoamperometry-inspect-the-whole-transient)
-- [Impedance starts with small-signal linearization](#section-impedance-starts-with-small-signal-linearization)
-- [Derive an ideal semicircle](#section-derive-an-ideal-semicircle)
-- [Diffusion impedance and nonideal capacitance](#section-diffusion-impedance-and-nonideal-capacitance)
-- [Linearity, stationarity, and consistency tests](#section-linearity-stationarity-and-consistency-tests)
-- [Identifiability: can the experiment answer the question?](#section-identifiability-can-the-experiment-answer-the-question)
-- [A disciplined measurement sequence](#section-a-disciplined-measurement-sequence)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [Problems and worked answers](#section-problems-and-worked-answers)
-- [Further study](#section-further-study)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Level:** advanced undergraduate engineering. **Suggested effort:** 8–10 hours. **Prerequisites:** Modules 01–05; sinusoidal signals, complex numbers, least-squares fitting.
+## Three measurements
 
-<a id="section-learning-outcomes"></a>
+Each method controls one electrical quantity and records another ([IUPAC terminology](https://doi.org/10.1515/pac-2018-0109)).
 
-## Learning outcomes
+| Method | You control | You record | It tells you | It cannot tell you |
+| --- | --- | --- | --- | --- |
+| Chronoamperometry | Potential, stepped and held | Current against time | Concentration, from the plateau | Which species carries the current |
+| Cyclic voltammetry | Potential, swept there and back | Current against potential | Where each reaction starts, and where the liquid gives out | A continuous reading |
+| Impedance spectroscopy | A small sine wave on a steady potential | Voltage over current, against frequency | Film resistance and interfacial capacitance | Anything outside the measured band; which interface changed |
 
-You will choose between open-circuit, voltammetric, transient-current, and impedance measurements; calculate elementary responses; distinguish circuit fitting from mechanism identification; evaluate linearity and stationarity; and produce a measurement plan with blanks, controls, and stopping criteria.
+The build sweeps once a session to find its potential, then holds that potential and reads a current. Impedance checks the film and senses vapours that do not react.
 
-<a id="section-choose-a-measurement-to-answer-a-question"></a>
+## Chronoamperometry: step and hold
 
-## Choose a measurement to answer a question
+Step the potential onto the plateau and record the current. At first the electrode cannot tell the film from an endless liquid, and the current follows the [Cottrell](https://goldbook.iupac.org/terms/view/09069/html) decay:
 
-Each electrochemical method imposes one electrical condition and observes another. Changing the method changes which processes are emphasized. A single endpoint cannot reveal every kinetic, transport, and interfacial contribution.
+$$ i(t) = nFAc\,\sqrt{\frac{D}{\pi t}} $$
 
-| Method | Typical imposed condition | Observed quantity | Useful question |
+The depleted layer grows as $$\sqrt{\pi D t}$$. It reaches the film surface at
+
+$$ t^{*} = \frac{L^2}{\pi D} $$
+
+and from then on the gas holds the supply up. The current levels at the thin-film steady state $$i_\mathrm{ss} = nFADc/L$$ of [Module 03](03-transport-and-partitioning.md). For oxygen in [EMIM][NTf₂] ($$D = 7.3\times10^{-10}$$ m²/s) a 27 µm film gives $$t^{*} = 0.32$$ s, and a 135 µm film 8 s.
+
+- **Discard the first milliseconds.** They are charging current, which dies away as $$e^{-t/R_sC}$$ ([Module 04](04-electrode-interfaces.md)).
+- **A plot of $$i$$ against $$t^{-1/2}$$ is straight only before $$t^{*}$$.** Fit a line beyond it and $$D$$ comes out wrong.
+- **A step in potential is not a step in gas.** In use the potential is fixed and the gas changes. The current then reaches 90 % in $$0.30\,L^2/D$$, which is 0.30 s here. A slower response is the gas cell flushing, not the film.
+
+The plateau is the sum of everything that reacts at that potential. Chronoamperometry cannot say which species supplied it. Blanks do that.
+
+## Cyclic voltammetry: sweep and return
+
+Sweep the potential at a steady rate $$v$$ to a limit and back. Three things appear in the current ([Elgrishi et al. 2018](https://doi.org/10.1021/acs.jchemed.7b00361)).
+
+- **Charging current**, $$Cv$$, which changes sign when the sweep turns.
+- **The window.** At each end the liquid, or the water in it, starts to react and the current runs away ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)).
+- **A wave** for each dissolved species that reacts.
+
+The wave's shape shows how the species is supplied. In a deep liquid the depleted layer keeps growing, supply falls, and the wave is a peak, given for a fast couple by the Randles–Ševčík equation:
+
+$$ i_p = 0.4463\,nFAc\,\sqrt{\frac{nFvD}{RT}} $$
+
+In a thin film fed from the gas, the wave levels at $$i_\mathrm{ss}$$. The film counts as thin when it relaxes, in a time $$L^2/\pi^2 D$$, faster than the sweep crosses the wave, a time of order $$RT/Fv$$.
+
+| Current | Grows with sweep rate as |
+| --- | --- |
+| Charging | $$v$$ |
+| Peak in a deep liquid | $$\sqrt{v}$$ |
+| Plateau in a thin film | not at all |
+
+**Worked example.** At 0.1 V/s, $$RT/Fv = 0.26$$ s. A 27 µm film relaxes in 0.10 s and gives a plateau of 26.9 µA under air. A 135 µm film relaxes in 2.5 s and gives a peak near 24 µA that decays towards 5.4 µA.
+
+[![Left: current after a potential step for 27 and 135 micrometre films, following the Cottrell decay and then levelling. Right: forward sweeps at 0.1 volt per second, a plateau for the thin film and a peak for the thick one.](../assets/figures/m06-step-and-sweep.svg)](../assets/figures/m06-step-and-sweep.svg)
+
+*Synthetic data. Curves calculated from the models above with the stage B3 design values. The thin film overshoots its plateau by 3 %.*
+
+## Choosing the potential
+
+The operating potential is measured, not looked up ([Module 02](02-thermodynamics-and-redox.md)). [Stage B3](../build/b3-choose-the-potential.md) finds it with four runs on a three-electrode chip. Each run adds one thing.
+
+| Run | Atmosphere | Adds | You take from it |
 | --- | --- | --- | --- |
-| Open-circuit potential | Negligible external current | Potential versus reference | Does the equilibrium or mixed potential change? |
-| Cyclic voltammetry | Forward/reverse potential ramp | Current versus potential/time | Are there reaction features, hysteresis, or changing backgrounds? |
-| Chronoamperometry | Potential step or hold | Current versus time | What transient follows a change, and does a stable regime emerge? |
-| Amperometric monitoring | Fixed defined potential | Current during sample exposure | Can concentration-related changes be measured continuously? |
-| Impedance spectroscopy | Small periodic perturbation about an operating point | Complex voltage/current ratio | What timescales and linear response components are present? |
+| 1 | Dry nitrogen | Nothing: the liquid alone | Charging current; proof that the cell holds no oxygen |
+| 2 | Dry air | Oxygen | Half-wave potential and plateau height |
+| 3 | Humid air | Water | The shifted wave; where water starts to react |
+| 4 | Target in its working background | The target | A calibration at the chosen potential |
 
-These methods are standardized in terminology, but their interpretation depends on the cell and assumptions. [IUPAC's recommendations](https://doi.org/10.1515/pac-2018-0109) are useful for reporting the experiment precisely.
+[![Three stacked voltammograms, in nitrogen, dry air and humid air, with half-wave potentials, the point where water reduction begins, and a shaded band of allowed operating potentials.](../assets/figures/m06-choosing-the-potential.svg)](../assets/figures/m06-choosing-the-potential.svg)
 
-<a id="section-open-circuit-is-not-absence-of-chemistry"></a>
+*Synthetic data. The potentials are placeholders: your quasi-reference will put the wave somewhere else.*
 
-## Open circuit is not absence of chemistry
+Worked through on the B3 dataset:
 
-At open circuit, the external current is close to zero. Several internal reactions can still occur with balancing anodic and cathodic currents. The measured potential can be a mixed potential rather than the equilibrium potential of one isolated redox couple.
+1. **Nitrogen.** The trace stays inside ±1 µA down to −1.6 V. The two sweep directions lie 0.24 µA apart, so $$C = 1.2$$ µF. A small step near −1.0 V is oxygen left after the purge.
+2. **Dry air.** A wave appears with half-wave potential −1.00 V and a plateau of −27 µA, as $$nFADc/L$$ predicts. The peak on the return sweep is superoxide going back to oxygen ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834)).
+3. **Humid air.** The half-wave moves to −0.90 V, the plateau grows to −40 µA and the return peak vanishes, because water consumes superoxide. At −1.43 V the trace has fallen 1 µA below its plateau: water is being reduced.
+4. **Two rules.** At least 150 mV beyond both half-waves puts the potential at −1.15 V or more negative. At least 150 mV short of the water current puts it at −1.28 V or less negative. B3 takes −1.25 V.
+5. **Target.** Hold −1.25 V and step the gas. Oxygen from 0 to 21 % gives a straight line of 1.3 µA per percent. Humid air reads −40 µA where dry air reads −27 µA: uncompensated, the sensor would report half as much oxygen again.
 
-A slowly changing open-circuit potential may indicate equilibration, reference drift, temperature drift, surface change, or composition change. It is a useful diagnostic but not an automatic analyte concentration scale. Record how long the system was allowed to settle and what stability criterion was used.
+Ethanol, acetone and isopropanol give no wave inside the window on gold. For them the fourth run is an impedance spectrum.
 
-[![A tuning fork above a shallow bowl of rippling water suggests asking a controlled question through a perturbation.](../assets/editorial/unique/u008-modules-06-electrochemical-methods.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u008-modules-06-electrochemical-methods.png)
+## Impedance, and what a band cannot fix
 
-*Conceptual artwork · A method is a controlled question posed to a system. Changing the perturbation can expose processes hidden by a single endpoint.*
+Hold a steady potential, add a sine wave of about 10 mV, and record the complex ratio of voltage to current, $$Z(\omega)$$, at each frequency ([Lazanas & Prodromidis 2023](https://doi.org/10.1021/acsmeasuresciau.2c00070)). A resistor gives $$Z = R$$ and a capacitor $$Z = 1/(j\omega C)$$. A film on an interdigitated chip is nearly a resistor in series with a capacitor, and stage B2 fits
 
-<a id="section-cyclic-voltammetry-a-controlled-perturbation"></a>
+$$ Z = R_s + \frac{1}{Q\,(j\omega)^{\alpha}} $$
 
-## Cyclic voltammetry: a controlled perturbation
+The second term is a **constant-phase element**. With $$\alpha = 1$$ it is a capacitor. With $$\alpha < 1$$ it describes an interface that is not uniform, and $$Q$$, in S·s<sup>α</sup>, is not a capacitance.
 
-In cyclic voltammetry, potential is swept to a chosen limit and then reversed. The response can reveal the onset of reactions, return features, background charging, and changes over repeated cycles. The useful comparison is often not one trace but how traces change with scan rate, concentration, electrode area, and experimental history.
+[![Four panels: Nyquist view of the high-frequency end, Bode magnitude and phase with the measured band shaded and a leak that shows only below it, and the spread of fitted series resistance for four upper band limits.](../assets/figures/m06-impedance-band.svg)](../assets/figures/m06-impedance-band.svg)
 
-For an ideal reversible, diffusion-controlled dissolved redox couple at 298.15 K, the Randles–Ševčík peak-current expression in a common unit convention is:
+*Synthetic data. The good film of stage B2: $$R_s = 11.1$$ Ω including 2.1 Ω of contacts, $$\alpha = 0.90$$. Spreads are the central 90 % of 300 fits with 1 % noise.*
 
-```text
-i_p = 2.69 × 10^5 n^(3/2) A D^(1/2) c v^(1/2)
+A fit always returns a number. **Identifiability** asks whether the data could have fixed it. For this film, measured from 1 Hz to 100 kHz:
 
-i_p in A
-A in cm²
-D in cm²/s
-c in mol/cm³
-v in V/s
-```
+| Parameter | The band must reach | What 1 Hz to 100 kHz gives |
+| --- | --- | --- |
+| $$R_s$$ | Up to where the element has fallen to $$R_s$$: 124 kHz | Just enough. Read off at 100 kHz, $$\lvert Z\rvert$$ is 18.7 Ω; the fit returns 11.1 ± 0.1 Ω. Stop at 1 kHz and it returns ± 2.9 Ω, a quarter of the value |
+| $$\alpha$$, $$Q$$ | A decade or two of clean slope | Well fixed |
+| A leak across the interface | Down to where the element has risen to the leak | The element is 425 kΩ at 1 Hz. A 40 MΩ leak shifts $$Z$$ there by 1 %, the noise. Any larger leak is invisible |
+| Which comb changed | A third electrode | Never, on two terminals |
 
-The numerical coefficient belongs to those units and temperature. Surface-confined species, sluggish reactions, finite films, adsorption, uncompensated resistance, and coupled chemistry can break the simple scaling. [Elgrishi and colleagues' practical guide](https://doi.org/10.1021/acs.jchemed.7b00361) is a suitable first laboratory reading, with emphasis on measurement discipline rather than matching every trace to an ideal shape.
+Three checks come before any fit. Halve the amplitude: $$Z$$ must not change. Repeat the spectrum: one cycle at 0.01 Hz lasts 100 s, and the film must hold still for it. Test the data against the Kramers–Kronig relations ([Boukamp 1995](https://doi.org/10.1149/1.2044210)); the open [impedance.py](https://joss.theoj.org/papers/10.21105/joss.02349) package does this and the fitting.
 
-### Worked example 1: Predict a model peak current
+## How published sensors do it
 
-Take `n = 1`, `A = 0.010 cm²`, `D = 1.0 × 10^-5 cm²/s`, `c = 1.0 × 10^-6 mol/cm³` (1 mmol/L), and `v = 0.10 V/s`:
+| Source | Cell | Finding |
+| --- | --- | --- |
+| [Buzzeo, Hardacre & Compton 2004](https://doi.org/10.1021/ac040042w) | Microelectrode under a thin layer of ionic liquid | The liquid replaces both membrane and added electrolyte. The price is a slower response in a viscous medium |
+| [Wang et al. 2011](https://doi.org/10.1021/ac201235w) | Clark-type cell, platinum gauze working electrode | Oxygen: linear from 0 to 20 %, detection limit 0.05 % by volume, response in 2 min, stable over 90 days |
+| [Wan et al. 2018](https://doi.org/10.1016/j.snb.2017.08.109) | Planar platinum electrodes sputtered on porous PTFE | One miniature chip measured several gases, with an electrochemical method selected for the task |
+| [Wang et al. 2016](https://doi.org/10.1021/acs.analchem.5b04677) | Capacitance against potential in place of current | The change peaks at a potential particular to the gas; interferents gave under 1.8 % of the signal |
 
-```text
-i_p = (2.69 × 10^5)(0.010)(sqrt(10^-5))(10^-6)(sqrt(0.10))
-    = 2.69 × 10^-6 A = 2.69 µA
-```
+The first three hold a potential and read a current; the fourth reads the interface itself. Reviews by [Silvester (2011)](https://doi.org/10.1039/C1AN15699C), [Rehman & Zeng (2012)](https://doi.org/10.1021/ar200330v) and [Silvester (2019)](https://doi.org/10.1016/j.coelec.2019.03.001) cover the field. The last names what is still missing: long-term operation in real air, at varying temperature and humidity.
 
-At `0.40 V/s`, the ideal peak doubles to `5.38 µA`. Capacitive background for constant capacitance instead rises fourfold because it scales with `v`. Comparing these trends can help separate contributions, but a narrow scan-rate interval and changing surface state can make the distinction ambiguous.
+> **In the build**
+>
+> [Stage B1](../build/b1-potentiostat-check.md) proves the potentiostat on a dummy cell of known resistors and a capacitor, by chronoamperometry and impedance. [Stage B2](../build/b2-electrode-and-film.md) fits $$R_s$$ and a constant-phase element to the film. [Stage B3](../build/b3-choose-the-potential.md) runs the three blanks, applies the two 150 mV rules and calibrates on oxygen. [Lab 03](../labs/03-impedance-and-identifiability.md) lets you break a fit by narrowing the band.
+{: .build-box}
 
-<a id="section-chronoamperometry-inspect-the-whole-transient"></a>
+> **With the ODK**
+>
+> A kit runs its own measurement and reports the result. Work [Lab 03](../labs/03-impedance-and-identifiability.md) and the datasets of stages B1 to B3 to see what happens before a number leaves an instrument. On a kit, the nearest check is a repeat: ten identical exposures, and the scatter between them. See the [ODK route](../odk.md).
+{: .odk-box}
 
-## Chronoamperometry: inspect the whole transient
+> **Variants**
+>
+> - **Microdisc electrodes.** One chronoamperometric transient at a microdisc yields both $$D$$ and concentration ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834)).
+> - **Stepped potential.** Holding two or three potentials in turn gives several readings from one film.
+> - **Carbon dioxide through oxygen.** Superoxide reacts with CO₂, which reshapes the oxygen wave ([Buzzeo et al. 2004](https://doi.org/10.1021/jp031121z)).
+{: .variants-box}
 
-A potential step produces several overlapping processes. Instrument settling and double-layer charging dominate some early intervals. Charge-transfer kinetics and diffusion can become visible later. Finite-volume depletion, convection, and drift can dominate still later.
+> **How to read a claim**
+>
+> For a voltammogram: which reference, which sweep rate, which cycle, and a blank in the same atmosphere. For an amperometric sensor: proof that the potential sits on a plateau, and the reading in humid air beside the dry one. For impedance: the band, the amplitude, the model, the uncertainty of each parameter and the residuals. A circuit that fits is not a mechanism.
+{: .claim-box}
 
-The ideal Cottrell expression from Module 03 predicts `i ∝ t^-1/2` for a specific planar, semi-infinite diffusion problem. A straight line in `i` versus `t^-1/2` over a selected interval is compatible with that model. It is not proof that the entire trace follows it. The [IUPAC definition](https://goldbook.iupac.org/terms/view/09069/html) makes the necessary conditions explicit.
+## Check yourself
 
-For gas exposure at constant potential, the inlet concentration may itself have a transient. Distinguish a potential-step experiment from a concentration-step experiment. Their boundary conditions differ even if the resulting current traces look similar. Record synchronized flow and exposure timing when transport is part of the question.
+1. You hold the operating potential on a 27 µm film and switch the gas from nitrogen to air. The current takes 3 s to reach 90 %. Is the film the limit?
 
-> **Pause and predict** A current transient follows a valve command in one experiment and a potential step in another. Before fitting the same equation to both, identify what changed at the boundary: delivered concentration and electrode potential create different experiments.
-{: .learning-break}
+   <details markdown="1"><summary>Answer</summary>
 
-<a id="section-impedance-starts-with-small-signal-linearization"></a>
+   No. The film alone needs $$0.30\,L^2/D = 0.30 \times (27\times10^{-6})^2/(7.3\times10^{-10}) = 0.30$$ s. The other 2.7 s is the cell flushing. Shrink the dead volume or raise the flow.
+   </details>
 
-## Impedance starts with small-signal linearization
+2. At 0.1 V/s your oxygen wave is a peak, not a plateau. Give two causes and a test for each.
 
-At a defined operating point, apply a small sinusoidal perturbation:
+   <details markdown="1"><summary>Answer</summary>
 
-```text
-E(t) = E_dc + E_ac sin(omega t)
-omega = 2 pi f
-Z(omega) = E_tilde(omega)/I_tilde(omega)
-```
+   The film is thicker than intended: weigh the dose. Or the sweep is too fast for the film: repeat at 0.02 V/s. A thin film's peak flattens into a plateau of unchanged height; a deep liquid's peak only shrinks as $$\sqrt{v}$$.
+   </details>
 
-The tildes represent complex amplitudes; the ratio includes phase as well as magnitude. Impedance has units of ohms. The system should remain approximately linear and sufficiently unchanged during the measurement for the chosen interpretation.
+3. A spectrum runs down to 0.01 Hz while the film resistance drifts by 2 % a minute. What is wrong with its low end?
 
-An ideal resistor has `Z_R = R`. An ideal capacitor has `Z_C = 1/(j omega C)`, where `j² = -1`. Capacitor current leads voltage by 90 degrees under the usual convention. A **Bode plot** shows magnitude and phase against frequency, usually on a logarithmic frequency axis. A common **Nyquist plot** uses `Z'` on the horizontal axis and `-Z''` on the vertical axis. Always state the sign convention.
+   <details markdown="1"><summary>Answer</summary>
 
-[Lazanas and Prodromidis' 2023 tutorial](https://pmc.ncbi.nlm.nih.gov/articles/PMC10288619/) develops the phasor and circuit framework. Its [2025 correction](https://pubmed.ncbi.nlm.nih.gov/39995601/) should accompany the reading. The calculations below are independent worked examples of explicit ideal circuits.
+   One cycle at 0.01 Hz lasts 100 s, and a point needs several. The film changes by 10 % or more during that one point, so it does not describe any single state. Raise the lower limit, or wait for the film to settle.
+   </details>
 
-<a id="section-derive-an-ideal-semicircle"></a>
-
-## Derive an ideal semicircle
-
-For a series resistance and a parallel resistor-capacitor branch:
-
-```text
-Z = R_s + R_ct/(1 + j omega R_ct C_dl)
-tau = R_ct C_dl
-
-Z'  = R_s + R_ct/[1 + (omega tau)²]
--Z'' = R_ct omega tau/[1 + (omega tau)²]
-```
-
-At high frequency, impedance approaches `R_s`. At low frequency, it approaches `R_s + R_ct`. The maximum of `-Z''` occurs at `omega tau = 1`, so the characteristic frequency is `1/(2 pi R_ct C_dl)`. The apparent semicircle follows from this algebra; it does not require assuming that every semicircular experimental arc represents charge transfer.
-
-### Worked example 2: Read a synthetic circuit
-
-Let `R_s = 100 Ω`, `R_ct = 10 kΩ`, and `C_dl = 10 µF`. Then `tau = 0.10 s` and the characteristic frequency is `1.59 Hz`. At that frequency:
-
-```text
-Z' = 100 + 10000/2 = 5100 Ω
-Z'' = -10000/2 = -5000 Ω
-|Z| ≈ 7142 Ω
-phase ≈ -44.4 degrees
-```
-
-The high-frequency intercept is 100 Ω and the low-frequency intercept is 10100 Ω. If the measured frequency range never reaches either side of the arc, resistance estimates can be poorly constrained even when the fitted curve appears smooth.
-
-[![An ideal Nyquist semicircle has high-frequency intercept 0.1 kiloohms, low-frequency intercept 10.1 kiloohms, and apex at 5.1 minus j5.0 kiloohms. A highlighted one-to-ten-hertz segment misses both intercepts.](../assets/figures/f06-nyquist-bandwidth.svg)](../assets/figures/f06-nyquist-bandwidth.svg)
-
-**Read the arc and its missing information.** Original analytical plot of the worked-example circuit: `Rₛ = 100 Ω`, `Rct = 10 kΩ`, `Cdl = 10 µF`. The vertical coordinate is **negative** imaginary impedance. The highlighted 1–10 Hz interval demonstrates incomplete frequency coverage; no measurement noise is included. Select the image for its full-size version.
-
-**Predict:** doubling `Cdl` leaves this ideal arc’s intercepts unchanged. What happens to the frequency at its apex?
-
-<a id="section-diffusion-impedance-and-nonideal-capacitance"></a>
-
-## Diffusion impedance and nonideal capacitance
-
-Semi-infinite diffusion can contribute a Warburg-type impedance proportional to `(1 - j)/sqrt(omega)` under a common convention. It produces a 45-degree line in a conventional Nyquist plot over the appropriate regime. Finite-length diffusion, convection, and reaction boundaries change low-frequency behavior. A diagonal segment is therefore a clue to investigate, not an automatic diffusion coefficient.
-
-A constant-phase element, or CPE, is often written:
-
-```text
-Z_CPE = 1/[Q (j omega)^alpha]
-```
-
-`alpha = 1` gives an ideal capacitor, with `Q` in farads. Otherwise `Q` has units of `S s^alpha` and should not casually be called a capacitance. A CPE can describe a distributed response phenomenologically; it does not uniquely identify surface roughness or one particular physical cause.
-
-Equivalent circuits should be selected from plausible physics and experimental resolution. Adding elements almost always improves an unconstrained fit, but can make parameter estimates meaningless. Report why the model is identifiable over the measured range.
-
-> **Notice this** An excellent circuit fit can still leave its physical interpretation ambiguous. Ask which parameters the measured frequency range constrains and which independent observation would distinguish competing explanations.
-{: .learning-break}
-
-<a id="section-linearity-stationarity-and-consistency-tests"></a>
-
-## Linearity, stationarity, and consistency tests
-
-Linearity can be examined by repeating a spectrum at more than one sufficiently small perturbation amplitude. If the normalized impedance changes systematically, the small-signal approximation may be failing, or noise and drift may dominate. A single customary amplitude is not universal proof of linearity.
-
-Stationarity means that the system does not change appreciably over the acquisition interval relevant to the analysis. Low-frequency measurements are especially exposed to slow drift because they take longer. Compare repeated spectra, reverse frequency order when useful, and record baseline evolution. A system responding to a changing gas concentration can violate the stationary-spectrum assumption.
-
-[Boukamp's 1995 linear Kramers–Kronig validation method](https://doi.org/10.1149/1.2044210) tests whether measured real and imaginary components are consistent with a suitable causal linear response representation. A favorable test supports consistency; finite bandwidth, noise, and model choices limit what it proves. It does not establish a unique circuit, a specific molecule, or a complete mechanism.
-
-The open-source [impedance.py paper and implementation](https://joss.theoj.org/papers/10.21105/joss.02349) provide a reproducible entry point for fitting and validation. Software output should be accompanied by model equations, residuals, parameter bounds, uncertainty, and the data processing choices used.
-
-<a id="section-identifiability-can-the-experiment-answer-the-question"></a>
-
-## Identifiability: can the experiment answer the question?
-
-Suppose a circuit has two relaxation processes with nearly equal time constants. Their arcs overlap. Many parameter combinations may reproduce the measured data. This is a practical identifiability problem, not necessarily a failure of optimization.
-
-Look for parameter correlation, broad confidence intervals, dependence on starting values, and large changes when a few frequencies are removed. Compare predictions outside the fitted conditions, such as another temperature or concentration, when justified. Independent measurements of film thickness, conductivity, or area can constrain the model and reduce ambiguity.
-
-Weighting also matters. Minimizing unweighted absolute error can let large low-frequency impedances dominate. Relative weighting can overemphasize noisy small values. Choose a weighting model that reflects measurement uncertainty, and state it. Inspect real and imaginary residuals as functions of frequency rather than reporting only one goodness-of-fit number.
-
-[![A blank sketchbook, pencil, and tilted mirror invite the reader to examine an assumption from another viewpoint.](../assets/editorial/unique/u019-modules-06-electrochemical-methods.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u019-modules-06-electrochemical-methods.png)
-
-*Conceptual artwork · Record the assumptions alongside the fitted curve. A useful measurement plan includes observations that could show the model is inadequate.*
-
-<a id="section-a-disciplined-measurement-sequence"></a>
-
-## A disciplined measurement sequence
-
-For an educational investigation, begin with a passive electrical dummy circuit whose response is known. Confirm wiring, polarity, range, and phase behavior. Next examine the blank electrochemical cell, then an independently characterized educational reference system, and only then the sensing film and controlled gas exposures under an approved laboratory plan.
-
-This progression separates electronics errors from electrochemical errors and sampling errors. It is not a device-specific operating waveform. Exact excitation limits must come from the material stability evidence and the instrument's validated capabilities.
-
-Include a negative control, matrix-matched blanks, repeat exposures, independent devices, and recovery periods. Define rejection criteria before seeing the target data: clipping, unstable reference, failed baseline criterion, significant dummy-circuit mismatch, or unresolved drift. Rejected data should remain documented rather than silently disappearing.
-
-<a id="section-design-decision-carried-forward"></a>
-
-## Design decision carried forward
-
-**Decision:** choose the measurement modality and operating-point verification strategy for the hypothetical sensor. **Criteria:** signal size, response timescale, selectivity evidence, perturbation stability, acquisition duration, and electronic feasibility. **Evidence:** a predicted response from a simple model, a blank measurement plan, and at least one competing explanation for the signal.
-
-**Artifact:** a measurement specification containing the controlled and observed variables, reference convention, units, frequency or time requirements, validation checks, and pass/fail criteria. Add an identifiability statement explaining what the experiment cannot determine. Integrate it with the material memo in the [design studio](../design-studio.md).
-
-> **Why it matters** A known dummy circuit lets you examine the instrument before adding uncertain chemistry and transport. Each later control should isolate another source of ambiguity, so a failure has an interpretable location in the measurement chain.
-{: .learning-break}
-
-<a id="section-problems-and-worked-answers"></a>
-
-## Problems and worked answers
-
-1. **Characteristic frequency.** If capacitance doubles while `R_ct` remains constant, what happens to the ideal arc diameter and peak frequency?
-
-   **Answer:** diameter remains `R_ct`; peak frequency halves. A changed arc diameter would require another parameter change in this simple model.
-
-2. **Frequency versus duration.** How long is one cycle at 0.01 Hz? What concern follows if baseline drifts substantially over 20 s?
-
-   **Answer:** 100 s. The system can change materially within one cycle, undermining a stationary impedance interpretation.
-
-3. **CPE interpretation.** A fit returns `alpha = 0.8` and `Q = 10^-5`. Can the result be reported as 10 µF?
-
-   **Answer:** no. The units differ from farads unless `alpha = 1`. Any conversion to an effective capacitance requires a stated model and convention.
-
-4. **Model evidence.** Two circuits fit within the measurement noise but predict different changes with film thickness. What experiment is useful?
-
-   **Answer:** fabricate or obtain independently characterized thickness variants and test the preregistered predictions while controlling composition, area, and conditioning. Additional data should distinguish predictions rather than merely add more points under the same ambiguous conditions.
-
-<a id="section-further-study"></a>
-
-## Further study
-
-The [foundations bibliography](../references/fundamentals.md) gives source access and limitations. Complete the dummy-circuit exercise before interpreting a fitted molecular mechanism. The next stage connects these measurements to practical sampling, device construction, and system validation.
-
-<!-- course-footer:start -->
----
-
-[Previous: Ionic liquids and sensing-material selection](05-ionic-liquids-and-materials.md) · [All modules](index.md) · [Next: 07 · Sampling and fluidics](07-sampling-and-fluidics.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Buzzeo, Hardacre & Compton (2004), [Use of room temperature ionic liquids in gas sensor design](https://doi.org/10.1021/ac040042w), *Anal. Chem.* 76, 4583–4588.
+> - Buzzeo, Klymenko, Wadhawan, Hardacre, Seddon & Compton (2003), [Voltammetry of oxygen in the room-temperature ionic liquids \[EMIM\]\[NTf₂\] and \[N₆₂₂₂\]\[NTf₂\]: one-electron reduction to form superoxide](https://doi.org/10.1021/jp0304834), *J. Phys. Chem. A* 107, 8872–8878.
+> - Silvester (2011), [Recent advances in the use of ionic liquids for electrochemical sensing](https://doi.org/10.1039/C1AN15699C), *Analyst* 136, 4871–4882.
+> - Silvester (2019), [New innovations in ionic liquid–based miniaturised amperometric gas sensors](https://doi.org/10.1016/j.coelec.2019.03.001), *Curr. Opin. Electrochem.* 15, 7–17.
+> - Rehman & Zeng (2012), [Ionic liquids as green solvents and electrolytes for robust chemical sensor development](https://doi.org/10.1021/ar200330v), *Acc. Chem. Res.* 45, 1667–1677.
+> - Wang, Lin, Baker, Stetter & Zeng (2011), [Ionic liquids as electrolytes for the development of a robust amperometric oxygen sensor](https://doi.org/10.1021/ac201235w), *Anal. Chem.* 83, 7066–7073.
+> - Wan, Yin, Lin, Zeng & Mason (2018), [Miniaturized planar room temperature ionic liquid electrochemical gas sensor for rapid multiple gas pollutants monitoring](https://doi.org/10.1016/j.snb.2017.08.109), *Sens. Actuators B* 255, 638–646.
+> - Wang et al. (2016), [Highly sensitive capacitive gas sensing at ionic liquid–electrode interfaces](https://doi.org/10.1021/acs.analchem.5b04677), *Anal. Chem.* 88, 1959–1964.
+{: .key-papers}

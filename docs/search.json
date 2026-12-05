@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /search.json
+---
+[
+{%- assign first = true -%}
+{%- for p in site.pages -%}
+  {%- unless p.title -%}{%- continue -%}{%- endunless -%}
+  {%- if p.layout == 'redirect' -%}{%- continue -%}{%- endif -%}
+  {%- assign ext = p.name | split: '.' | last -%}
+  {%- if ext != 'md' -%}{%- continue -%}{%- endif -%}
+  {%- if p.url == '/search.html' -%}{%- continue -%}{%- endif -%}
+  {%- unless first -%},{%- endunless -%}
+  {%- assign first = false -%}
+  {%- assign text = p.content | markdownify | strip_html | normalize_whitespace | truncatewords: 3500, '' -%}
+  {"title": {{ p.title | jsonify }}, "url": {{ p.url | relative_url | jsonify }}, "kicker": {{ p.kicker | default: '' | jsonify }}, "text": {{ text | jsonify }}}
+{%- endfor -%}
+]

@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="432pt" viewBox="0 0 720 432" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Cartridge and flow cell, exploded side view</title>
+<desc id="figure-description">Exploded side view, not to scale. From top to bottom: a flow lid with one straight channel, gas entering at one end and leaving at the other; a gasket; a removable cartridge that carries the electrode chip and ionic-liquid film on top and contact pads underneath; spring contacts; and a base holding the potentiostat, microcontroller and radio.</desc>
+ <title>Cartridge and flow cell, exploded side view</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Cartridge and flow cell, exploded side view</dc:title>
+    <dc:description>Exploded side view, not to scale. From top to bottom: a flow lid with one straight channel, gas entering at one end and leaving at the other; a gasket; a removable cartridge that carries the electrode chip and ionic-liquid film on top and contact pads underneath; spring contacts; and a base holding the potentiostat, microcontroller and radio.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 720 432 
+L 720 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 121.52416 117.281435 
+L 512.795897 117.281435 
+Q 518.507893 117.281435 518.507893 112.273911 
+L 518.507893 72.839666 
+Q 518.507893 67.832142 512.795897 67.832142 
+L 121.52416 67.832142 
+Q 115.812164 67.832142 115.812164 72.839666 
+L 115.812164 112.273911 
+Q 115.812164 117.281435 121.52416 117.281435 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 145.800144 116.029554 
+L 488.519914 116.029554 
+L 488.519914 98.503222 
+L 145.800144 98.503222 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #56d9c9; opacity: 0.22"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 40.700169 107.266388 
+Q 90.465908 107.266388 138.442792 107.266388 
+" clip-path="url(#p48c393e73f)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 132.442792 104.266388 
+L 138.442792 107.266388 
+L 132.442792 110.266388 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 494.089864 107.266388 
+Q 543.855603 107.266388 591.832488 107.266388 
+" clip-path="url(#p48c393e73f)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 585.832488 104.266388 
+L 591.832488 107.266388 
+L 585.832488 110.266388 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 138.660149 162.975085 
+L 495.659909 162.975085 
+L 495.659909 152.960038 
+L 138.660149 152.960038 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #c1a5ff; opacity: 0.7"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 121.52416 258.118027 
+L 512.795897 258.118027 
+Q 518.507893 258.118027 518.507893 253.110504 
+L 518.507893 213.676258 
+Q 518.507893 208.668735 512.795897 208.668735 
+L 121.52416 208.668735 
+Q 115.812164 208.668735 115.812164 213.676258 
+L 115.812164 253.110504 
+Q 115.812164 258.118027 121.52416 258.118027 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 188.640115 209.920616 
+L 374.27999 209.920616 
+L 374.27999 202.409331 
+L 188.640115 202.409331 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #1b2a32; stroke: #33454e; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 215.772097 203.035271 
+L 347.148009 203.035271 
+Q 353.574004 203.035271 353.574004 197.401808 
+L 353.574004 194.898046 
+Q 353.574004 189.264582 347.148009 189.264582 
+L 215.772097 189.264582 
+Q 209.346101 189.264582 209.346101 194.898046 
+L 209.346101 197.401808 
+Q 209.346101 203.035271 215.772097 203.035271 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #56d9c9; opacity: 0.45; stroke: #56d9c9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 409.979966 256.866147 
+L 425.687956 256.866147 
+L 425.687956 250.606743 
+L 409.979966 250.606743 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 438.539947 256.866147 
+L 454.247937 256.866147 
+L 454.247937 250.606743 
+L 438.539947 250.606743 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 467.099928 256.866147 
+L 482.807917 256.866147 
+L 482.807917 250.606743 
+L 467.099928 250.606743 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 121.52416 398.95462 
+L 512.795897 398.95462 
+Q 518.507893 398.95462 518.507893 393.947097 
+L 518.507893 351.383149 
+Q 518.507893 346.375626 512.795897 346.375626 
+L 121.52416 346.375626 
+Q 115.812164 346.375626 115.812164 351.383149 
+L 115.812164 393.947097 
+Q 115.812164 398.95462 121.52416 398.95462 
+z
+" clip-path="url(#p48c393e73f)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 417.833961 344.497804 
+L 424.259957 337.847187 
+L 411.407965 331.196571 
+L 424.259957 324.545954 
+L 411.407965 317.895337 
+L 424.259957 311.24472 
+L 411.407965 304.594103 
+L 424.259957 297.943486 
+L 417.833961 291.292869 
+" clip-path="url(#p48c393e73f)" style="fill: none; stroke: #8dbdff; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 446.393942 344.497804 
+L 452.819938 337.847187 
+L 439.967946 331.196571 
+L 452.819938 324.545954 
+L 439.967946 317.895337 
+L 452.819938 311.24472 
+L 439.967946 304.594103 
+L 452.819938 297.943486 
+L 446.393942 291.292869 
+" clip-path="url(#p48c393e73f)" style="fill: none; stroke: #8dbdff; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 474.953923 344.497804 
+L 481.379918 337.847187 
+L 468.527927 331.196571 
+L 481.379918 324.545954 
+L 468.527927 317.895337 
+L 481.379918 311.24472 
+L 468.527927 304.594103 
+L 481.379918 297.943486 
+L 474.953923 291.292869 
+" clip-path="url(#p48c393e73f)" style="fill: none; stroke: #8dbdff; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 160.080134 344.497804 
+L 160.080134 119.159256 
+" clip-path="url(#p48c393e73f)" style="fill: none; stroke-dasharray: 4,4; stroke-dashoffset: 0; stroke: #33454e"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 381.419986 344.497804 
+L 381.419986 119.159256 
+" clip-path="url(#p48c393e73f)" style="fill: none; stroke-dasharray: 4,4; stroke-dashoffset: 0; stroke: #33454e"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="35.130218" y="89.740057" transform="rotate(-0 35.130218 89.740057)">in</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="595.619842" y="89.740057" transform="rotate(-0 595.619842 89.740057)">out</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="317.160029" y="87.767846" transform="rotate(-0 317.160029 87.767846)">flow lid with one straight channel</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="534.929882" y="161.002874" transform="rotate(-0 534.929882 161.002874)">gasket</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="317.160029" y="236.741664" transform="rotate(-0 317.160029 236.741664)">removable cartridge</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(534.929882 193.026442)">electrode chip</text>
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(534.929882 205.344036)">and film</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(534.929882 251.864841)">contact pads</text>
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(534.929882 264.182435)">(underside)</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="534.929882" y="319.365798" transform="rotate(-0 534.929882 319.365798)">spring contacts</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="317.160029" y="375.700435" transform="rotate(-0 317.160029 375.700435)">base: potentiostat, microcontroller, radio</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">Cartridge and flow cell, exploded side view (not to scale)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p48c393e73f">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="400.601864"/>
+  </clipPath>
+ </defs>
+</svg>
