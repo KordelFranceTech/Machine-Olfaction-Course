@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 02 · Part 1: foundations"
 meta: "Graduate · about 4 hours · needs Module 01"
 math: true
+description: "Learn to read an electrode potential as an energy for electrons, apply the Nernst equation with its reference stated, tell a kinetic limit from a transport limit, and explain how stage B3…"
 ---
 
 **After this module you can** read an electrode potential as an energy for electrons, apply the Nernst equation with its reference stated, tell a kinetic limit from a transport limit, and explain how stage B3 chooses an operating potential.

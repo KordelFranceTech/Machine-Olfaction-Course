@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="388.8pt" viewBox="0 0 828 388.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The ten-week plan on data: parts, reading, stage datasets and labs by week</title>
+<desc id="figure-description">A ten-week timeline for the data-only access mode. Part 1 fills week 1, Part 2 week 2, Part 3 weeks 3 and 4, Part 4 weeks 5 and 6 and Part 5 weeks 7 to 10. Week 1: read 01, 02, 03; B0; lab 01. Week 2: read 04, 05, 06; B1, B2, B3; lab 03. Week 3: read 07, 08, 09; B4, B5; lab 02. Week 4: read 10, 11; B6, B7; lab 04. Week 5: read 12, 13; B8: response matrix and rank; lab 05. Week 6: read 14, 15; B8: the unseen day; lab 06. Week 7: read 16, 17; B9; lab 07, 09. Week 8: read 18, 20; no stage dataset; lab 10; 08 begins. Week 9: read 19; no stage dataset; lab 11. Week 10: read nothing new; Dossier defence; lab 08 ends. Weeks 2 and 3 are the heaviest. Lab 08, the capstone, runs from week 8 to week 10 and ends with the dossier defence.</desc>
+ <title>The ten-week plan on data: parts, reading, stage datasets and labs by week</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The ten-week plan on data: parts, reading, stage datasets and labs by week</dc:title>
+    <dc:description>A ten-week timeline for the data-only access mode. Part 1 fills week 1, Part 2 week 2, Part 3 weeks 3 and 4, Part 4 weeks 5 and 6 and Part 5 weeks 7 to 10. Week 1: read 01, 02, 03; B0; lab 01. Week 2: read 04, 05, 06; B1, B2, B3; lab 03. Week 3: read 07, 08, 09; B4, B5; lab 02. Week 4: read 10, 11; B6, B7; lab 04. Week 5: read 12, 13; B8: response matrix and rank; lab 05. Week 6: read 14, 15; B8: the unseen day; lab 06. Week 7: read 16, 17; B9; lab 07, 09. Week 8: read 18, 20; no stage dataset; lab 10; 08 begins. Week 9: read 19; no stage dataset; lab 11. Week 10: read nothing new; Dossier defence; lab 08 ends. Weeks 2 and 3 are the heaviest. Lab 08, the capstone, runs from week 8 to week 10 and ends with the dossier defence.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 388.8
+L 828 388.8
+L 828 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 208.741885 337.648877
+L 344.61357 337.648877
+L 344.61357 70.411476
+L 208.741885 70.411476
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #33454e; opacity: 0.3"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 147.091921 68.96695
+L 202.456006 68.96695
+Q 207.291297 68.96695 207.291297 64.151861
+L 207.291297 42.002455
+Q 207.291297 37.187367 202.456006 37.187367
+L 147.091921 37.187367
+Q 142.256629 37.187367 142.256629 42.002455
+L 142.256629 64.151861
+Q 142.256629 68.96695 147.091921 68.96695
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 215.027763 68.96695
+L 270.391849 68.96695
+Q 275.22714 68.96695 275.22714 64.151861
+L 275.22714 42.002455
+Q 275.22714 37.187367 270.391849 37.187367
+L 215.027763 37.187367
+Q 210.192472 37.187367 210.192472 42.002455
+L 210.192472 64.151861
+Q 210.192472 68.96695 215.027763 68.96695
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 282.963606 68.96695
+L 406.263534 68.96695
+Q 411.098825 68.96695 411.098825 64.151861
+L 411.098825 42.002455
+Q 411.098825 37.187367 406.263534 37.187367
+L 282.963606 37.187367
+Q 278.128315 37.187367 278.128315 42.002455
+L 278.128315 64.151861
+Q 278.128315 68.96695 282.963606 68.96695
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 418.835291 68.96695
+L 542.135219 68.96695
+Q 546.970511 68.96695 546.970511 64.151861
+L 546.970511 42.002455
+Q 546.970511 37.187367 542.135219 37.187367
+L 418.835291 37.187367
+Q 414 37.187367 414 42.002455
+L 414 64.151861
+Q 414 68.96695 418.835291 68.96695
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 554.706977 68.96695
+L 813.87859 68.96695
+Q 818.713881 68.96695 818.713881 64.151861
+L 818.713881 42.002455
+Q 818.713881 37.187367 813.87859 37.187367
+L 554.706977 37.187367
+Q 549.871685 37.187367 549.871685 42.002455
+L 549.871685 64.151861
+Q 549.871685 68.96695 554.706977 68.96695
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 147.57545 196.56679
+L 201.972477 196.56679
+Q 206.807768 196.56679 206.807768 191.751701
+L 206.807768 172.491348
+Q 206.807768 167.67626 201.972477 167.67626
+L 147.57545 167.67626
+Q 142.740158 167.67626 142.740158 172.491348
+L 142.740158 191.751701
+Q 142.740158 196.56679 147.57545 196.56679
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 215.511292 196.56679
+L 269.908319 196.56679
+Q 274.743611 196.56679 274.743611 191.751701
+L 274.743611 172.491348
+Q 274.743611 167.67626 269.908319 167.67626
+L 215.511292 167.67626
+Q 210.676001 167.67626 210.676001 172.491348
+L 210.676001 191.751701
+Q 210.676001 196.56679 215.511292 196.56679
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 283.447135 196.56679
+L 337.844162 196.56679
+Q 342.679453 196.56679 342.679453 191.751701
+L 342.679453 172.491348
+Q 342.679453 167.67626 337.844162 167.67626
+L 283.447135 167.67626
+Q 278.611844 167.67626 278.611844 172.491348
+L 278.611844 191.751701
+Q 278.611844 196.56679 283.447135 196.56679
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 351.382978 196.56679
+L 405.780005 196.56679
+Q 410.615296 196.56679 410.615296 191.751701
+L 410.615296 172.491348
+Q 410.615296 167.67626 405.780005 167.67626
+L 351.382978 167.67626
+Q 346.547686 167.67626 346.547686 172.491348
+L 346.547686 191.751701
+Q 346.547686 196.56679 351.382978 196.56679
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 419.31882 196.56679
+L 473.715847 196.56679
+Q 478.551139 196.56679 478.551139 191.751701
+L 478.551139 172.491348
+Q 478.551139 167.67626 473.715847 167.67626
+L 419.31882 167.67626
+Q 414.483529 167.67626 414.483529 172.491348
+L 414.483529 191.751701
+Q 414.483529 196.56679 419.31882 196.56679
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 487.254663 196.56679
+L 541.65169 196.56679
+Q 546.486981 196.56679 546.486981 191.751701
+L 546.486981 172.491348
+Q 546.486981 167.67626 541.65169 167.67626
+L 487.254663 167.67626
+Q 482.419372 167.67626 482.419372 172.491348
+L 482.419372 191.751701
+Q 482.419372 196.56679 487.254663 196.56679
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 555.190506 196.56679
+L 609.587533 196.56679
+Q 614.422824 196.56679 614.422824 191.751701
+L 614.422824 172.491348
+Q 614.422824 167.67626 609.587533 167.67626
+L 555.190506 167.67626
+Q 550.355214 167.67626 550.355214 172.491348
+L 550.355214 191.751701
+Q 550.355214 196.56679 555.190506 196.56679
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 758.998034 196.56679
+L 813.395061 196.56679
+Q 818.230352 196.56679 818.230352 191.751701
+L 818.230352 172.491348
+Q 818.230352 167.67626 813.395061 167.67626
+L 758.998034 167.67626
+Q 754.162743 167.67626 754.162743 172.491348
+L 754.162743 191.751701
+Q 754.162743 196.56679 758.998034 196.56679
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 622.642819 303.943259
+L 813.87859 303.943259
+Q 818.713881 303.943259 818.713881 299.128171
+L 818.713881 282.75687
+Q 818.713881 277.941782 813.87859 277.941782
+L 622.642819 277.941782
+Q 617.807528 277.941782 617.807528 282.75687
+L 617.807528 299.128171
+Q 617.807528 303.943259 622.642819 303.943259
+z
+" clip-path="url(#pa4ea0e8756)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.835531" y="20.756755" transform="rotate(-0 7.835531 20.756755)">TEN WEEKS ON DATA: THE SAME FIVE PARTS, WITH STAGE DATASETS IN PLACE OF THE BENCH</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="276.677727" y="328.646469" transform="rotate(-0 276.677727 328.646469)">the heaviest weeks</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="174.773963" y="56.112471" transform="rotate(-0 174.773963 56.112471)">Part 1</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="242.709806" y="56.112471" transform="rotate(-0 242.709806 56.112471)">Part 2</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="344.61357" y="56.112471" transform="rotate(-0 344.61357 56.112471)">Part 3</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="480.485255" y="56.112471" transform="rotate(-0 480.485255 56.112471)">Part 4</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="684.292783" y="56.112471" transform="rotate(-0 684.292783 56.112471)">Part 5</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.835531" y="56.112471" transform="rotate(-0 7.835531 56.112471)">part</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.835531" y="97.52223" transform="rotate(-0 7.835531 97.52223)">week</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.835531" y="138.450481" transform="rotate(-0 7.835531 138.450481)">read modules</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.835531" y="185.156837" transform="rotate(-0 7.835531 185.156837)">stage datasets</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.835531" y="266.050321" transform="rotate(-0 7.835531 266.050321)">labs</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="174.773963" y="97.798168" transform="rotate(-0 174.773963 97.798168)">1</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="174.773963" y="138.450481" transform="rotate(-0 174.773963 138.450481)">01, 02, 03</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="174.773963" y="185.156837" transform="rotate(-0 174.773963 185.156837)">B0</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="174.773963" y="266.326258" transform="rotate(-0 174.773963 266.326258)">01</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="242.709806" y="97.798168" transform="rotate(-0 242.709806 97.798168)">2</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="242.709806" y="138.450481" transform="rotate(-0 242.709806 138.450481)">04, 05, 06</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="242.709806" y="185.156837" transform="rotate(-0 242.709806 185.156837)">B1, B2, B3</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="242.709806" y="266.326258" transform="rotate(-0 242.709806 266.326258)">03</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="310.645649" y="97.798168" transform="rotate(-0 310.645649 97.798168)">3</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="310.645649" y="138.450481" transform="rotate(-0 310.645649 138.450481)">07, 08, 09</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="310.645649" y="185.156837" transform="rotate(-0 310.645649 185.156837)">B4, B5</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="310.645649" y="266.326258" transform="rotate(-0 310.645649 266.326258)">02</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378.581491" y="97.798168" transform="rotate(-0 378.581491 97.798168)">4</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378.581491" y="138.450481" transform="rotate(-0 378.581491 138.450481)">10, 11</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378.581491" y="185.156837" transform="rotate(-0 378.581491 185.156837)">B6, B7</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378.581491" y="266.326258" transform="rotate(-0 378.581491 266.326258)">04</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="446.517334" y="97.798168" transform="rotate(-0 446.517334 97.798168)">5</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="446.517334" y="138.450481" transform="rotate(-0 446.517334 138.450481)">12, 13</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="446.517334" y="185.156837" transform="rotate(-0 446.517334 185.156837)">B8</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(421.53874 210.221668)">response</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(416.49335 221.28552)">matrix and</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(434.215381 232.349371)">rank</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="446.517334" y="266.326258" transform="rotate(-0 446.517334 266.326258)">05</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="514.453177" y="97.798168" transform="rotate(-0 514.453177 97.798168)">6</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="514.453177" y="138.450481" transform="rotate(-0 514.453177 138.450481)">14, 15</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="514.453177" y="185.156837" transform="rotate(-0 514.453177 185.156837)">B8</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(483.588724 210.221668)">the unseen</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(504.335755 221.28552)">day</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="514.453177" y="266.326258" transform="rotate(-0 514.453177 266.326258)">06</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="582.389019" y="97.798168" transform="rotate(-0 582.389019 97.798168)">7</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="582.389019" y="138.450481" transform="rotate(-0 582.389019 138.450481)">16, 17</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="582.389019" y="185.156837" transform="rotate(-0 582.389019 185.156837)">B9</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="582.389019" y="266.326258" transform="rotate(-0 582.389019 266.326258)">07, 09</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="650.324862" y="97.798168" transform="rotate(-0 650.324862 97.798168)">8</text>
+   </g>
+   <g id="text_44">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="650.324862" y="138.450481" transform="rotate(-0 650.324862 138.450481)">18, 20</text>
+   </g>
+   <g id="text_45">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="650.324862" y="266.326258" transform="rotate(-0 650.324862 266.326258)">10</text>
+   </g>
+   <g id="text_46">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="718.260705" y="97.798168" transform="rotate(-0 718.260705 97.798168)">9</text>
+   </g>
+   <g id="text_47">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="718.260705" y="138.450481" transform="rotate(-0 718.260705 138.450481)">19</text>
+   </g>
+   <g id="text_48">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="718.260705" y="266.326258" transform="rotate(-0 718.260705 266.326258)">11</text>
+   </g>
+   <g id="text_49">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="786.196547" y="97.798168" transform="rotate(-0 786.196547 97.798168)">10</text>
+   </g>
+   <g id="text_50">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="786.196547" y="185.156837" transform="rotate(-0 786.196547 185.156837)">defence</text>
+   </g>
+   <g id="text_51">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="718.260705" y="293.977833" transform="rotate(-0 718.260705 293.977833)">Lab 08 · capstone</text>
+   </g>
+   <g id="text_52">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.835531" y="369.574719" transform="rotate(-0 7.835531 369.574719)">Part 5 takes four of the ten weeks: search, alignment and fusion need no bench.  Plan on 13 hours a week.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa4ea0e8756">
+   <rect x="3.00024" y="3.00024" width="821.99952" height="382.79952"/>
+  </clipPath>
+ </defs>
+</svg>

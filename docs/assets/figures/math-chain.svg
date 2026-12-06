@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="360pt" viewBox="0 0 828 360" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The chain from an amount in the gas to a reported number, with the equation that makes each step</title>
+<desc id="figure-description">Six quantities in a row joined by arrows: amount fraction, gas concentration, concentration in the film, current, voltage and the reported value with its uncertainty. Each arrow carries the name of the row that makes the step: Gas amounts (Part 1), Henry&#x27;s law (Part 1), Steady current (Part 1), Transimpedance (Part 3), Calibration (Part 3). Brackets below name the rows that limit a step: response time and Fick&#x27;s laws for the film, thermal and shot noise and the averaging window for the readout, and uncertainty of the estimate, detection and propagation for the calibration. The error budget and the Allan deviation, from the Part 5 table, apply to the whole chain. For oxygen in air on the reference build the page gives a partition coefficient of 0.095, a 27 micrometre film and a steady current of 27 microamperes.</desc>
+ <title>The chain from an amount in the gas to a reported number, with the equation that makes each step</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The chain from an amount in the gas to a reported number, with the equation that makes each step</dc:title>
+    <dc:description>Six quantities in a row joined by arrows: amount fraction, gas concentration, concentration in the film, current, voltage and the reported value with its uncertainty. Each arrow carries the name of the row that makes the step: Gas amounts (Part 1), Henry's law (Part 1), Steady current (Part 1), Transimpedance (Part 3), Calibration (Part 3). Brackets below name the rows that limit a step: response time and Fick's laws for the film, thermal and shot noise and the averaging window for the readout, and uncertainty of the estimate, detection and propagation for the calibration. The error budget and the Allan deviation, from the Part 5 table, apply to the whole chain. For oxygen in air on the reference build the page gives a partition coefficient of 0.095, a 27 micrometre film and a steady current of 27 microamperes.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360
+L 828 360
+L 828 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.670823 162.902064
+L 107.442532 162.902064
+Q 112.277823 162.902064 112.277823 158.085744
+L 112.277823 93.547056
+Q 112.277823 88.730736 107.442532 88.730736
+L 12.670823 88.730736
+Q 7.835531 88.730736 7.835531 93.547056
+L 7.835531 158.085744
+Q 7.835531 162.902064 12.670823 162.902064
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 154.828387 162.902064
+L 249.600096 162.902064
+Q 254.435387 162.902064 254.435387 158.085744
+L 254.435387 93.547056
+Q 254.435387 88.730736 249.600096 88.730736
+L 154.828387 88.730736
+Q 149.993095 88.730736 149.993095 93.547056
+L 149.993095 158.085744
+Q 149.993095 162.902064 154.828387 162.902064
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 296.985951 162.902064
+L 391.75766 162.902064
+Q 396.592951 162.902064 396.592951 158.085744
+L 396.592951 93.547056
+Q 396.592951 88.730736 391.75766 88.730736
+L 296.985951 88.730736
+Q 292.150659 88.730736 292.150659 93.547056
+L 292.150659 158.085744
+Q 292.150659 162.902064 296.985951 162.902064
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 439.143515 162.902064
+L 533.915224 162.902064
+Q 538.750515 162.902064 538.750515 158.085744
+L 538.750515 93.547056
+Q 538.750515 88.730736 533.915224 88.730736
+L 439.143515 88.730736
+Q 434.308223 88.730736 434.308223 93.547056
+L 434.308223 158.085744
+Q 434.308223 162.902064 439.143515 162.902064
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 581.301079 162.902064
+L 676.072788 162.902064
+Q 680.908079 162.902064 680.908079 158.085744
+L 680.908079 93.547056
+Q 680.908079 88.730736 676.072788 88.730736
+L 581.301079 88.730736
+Q 576.465787 88.730736 576.465787 93.547056
+L 576.465787 158.085744
+Q 576.465787 162.902064 581.301079 162.902064
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 723.458643 162.902064
+L 818.230352 162.902064
+Q 823.065643 162.902064 823.065643 158.085744
+L 823.065643 93.547056
+Q 823.065643 88.730736 818.230352 88.730736
+L 723.458643 88.730736
+Q 718.623352 88.730736 718.623352 93.547056
+L 718.623352 158.085744
+Q 718.623352 162.902064 723.458643 162.902064
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 115.240974 125.8164
+Q 131.133398 125.8164 144.789755 125.8164
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #56d9c9; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 138.789755 122.8164
+L 144.789755 125.8164
+L 138.789755 128.8164
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 257.398538 125.8164
+Q 273.290962 125.8164 286.947319 125.8164
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #56d9c9; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 280.947319 122.8164
+L 286.947319 125.8164
+L 280.947319 128.8164
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 399.556102 125.8164
+Q 415.448526 125.8164 429.104883 125.8164
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #56d9c9; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 423.104883 122.8164
+L 429.104883 125.8164
+L 423.104883 128.8164
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 541.713666 125.8164
+Q 557.60609 125.8164 571.262447 125.8164
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #ffbe78; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 565.262447 122.8164
+L 571.262447 125.8164
+L 565.262447 128.8164
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 683.87123 125.8164
+Q 699.763654 125.8164 713.420011 125.8164
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #ffbe78; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 707.420011 122.8164
+L 713.420011 125.8164
+L 707.420011 128.8164
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 8.80259 343.514064
+L 25.24258 343.514064
+L 25.24258 330.991632
+L 8.80259 330.991632
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 122.431935 343.514064
+L 138.871925 343.514064
+L 138.871925 330.991632
+L 122.431935 330.991632
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 236.06128 343.514064
+L 252.501271 343.514064
+L 252.501271 330.991632
+L 236.06128 330.991632
+z
+" clip-path="url(#p032b2a7f57)" style="fill: #c1a5ff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 131.135459 116.18376
+L 131.135459 71.391984
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #56d9c9; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 273.293023 116.18376
+L 273.293023 71.391984
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #56d9c9; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 415.450587 116.18376
+L 415.450587 71.391984
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #56d9c9; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 557.608151 116.18376
+L 557.608151 71.391984
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #ffbe78; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 699.765715 116.18376
+L 699.765715 71.391984
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #ffbe78; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 351.141213 176.38776
+L 351.141213 186.0204
+L 479.759962 186.0204
+L 479.759962 176.38776
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #56d9c9; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 493.298777 176.38776
+L 493.298777 186.0204
+L 621.917526 186.0204
+L 621.917526 176.38776
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #ffbe78; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 635.456341 176.38776
+L 635.456341 186.0204
+L 764.07509 186.0204
+L 764.07509 176.38776
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #ffbe78; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 8.80259 274.159056
+L 8.80259 283.791696
+L 822.098585 283.791696
+L 822.098585 274.159056
+" clip-path="url(#p032b2a7f57)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.835531" y="20.76045" transform="rotate(-0 7.835531 20.76045)">FROM AN AMOUNT IN THE GAS TO A REPORTED NUMBER: WHICH ROW DOES WHICH STEP</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(38.444255 109.625134)">Amount</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(38.929802 121.106899)">fraction</text>
+   </g>
+   <g id="text_3">
+    <!-- $x$ -->
+    <g style="fill: #e5edf0" transform="translate(56.156677 148.187235)">
+     <text>
+      <tspan style="font: oblique 13px 'DejaVu Sans', Arial, sans-serif" x="0" y="-0.890625">x</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(191.716976 109.625134)">Gas</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(164.122444 121.106899)">concentration</text>
+   </g>
+   <g id="text_5">
+    <!-- $c_g$ -->
+    <g style="fill: #e5edf0" transform="translate(195.519241 146.860829)">
+     <text>
+      <tspan style="font: oblique 13px 'DejaVu Sans', Arial, sans-serif" x="0" y="-0.71875">c</tspan>
+      <tspan style="font: oblique 9.1px 'DejaVu Sans', Arial, sans-serif" x="7.147461" y="1.4140625">g</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(305.463602 109.625134)">Concentration</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(316.486805 121.106899)">in the film</text>
+   </g>
+   <g id="text_7">
+    <!-- $Kc_g$ -->
+    <g style="fill: #e5edf0" transform="translate(333.451805 147.330048)">
+     <text>
+      <tspan style="font: oblique 13px 'DejaVu Sans', Arial, sans-serif" x="0 8.524902" y="-0.515625">Kc</tspan>
+      <tspan style="font: oblique 9.1px 'DejaVu Sans', Arial, sans-serif" x="15.672363" y="1.6171875">g</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="486.529369" y="115.366017" transform="rotate(-0 486.529369 115.366017)">Current</text>
+   </g>
+   <g id="text_9">
+    <!-- $i$ -->
+    <g style="fill: #e5edf0" transform="translate(484.709369 148.187235)">
+     <text>
+      <tspan style="font: oblique 13px 'DejaVu Sans', Arial, sans-serif" x="0" y="-0.125">i</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="628.686933" y="115.366017" transform="rotate(-0 628.686933 115.366017)">Voltage</text>
+   </g>
+   <g id="text_11">
+    <!-- $V_\mathrm{out}$ -->
+    <g style="fill: #e5edf0" transform="translate(616.596933 148.187235)">
+     <text>
+      <tspan style="font: oblique 13px 'DejaVu Sans', Arial, sans-serif" x="0" y="-0.515625">V</tspan>
+      <tspan style="font: 9.1px 'DejaVu Sans', Arial, sans-serif" x="8.893066 14.460596 20.228076" y="1.6171875">out</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(745.736138 109.625134)">Reported</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(755.820904 121.106899)">value</text>
+   </g>
+   <g id="text_13">
+    <!-- $\hat c \pm u$ -->
+    <g style="fill: #e5edf0" transform="translate(755.114498 148.187235)">
+     <text>
+      <tspan style="font: 13px 'DejaVu Sans', Arial, sans-serif" x="6.871094 9.680176" y="-2.609375 -0.984375">̂±</tspan>
+      <tspan style="font: oblique 13px 'DejaVu Sans', Arial, sans-serif" x="0 23.105469" y="-0.984375">cu</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="fill: #56d9c9; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="131.135459" y="62.868128" transform="rotate(-0 131.135459 62.868128)">Gas amounts</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #56d9c9; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="273.293023" y="62.82516" transform="rotate(-0 273.293023 62.82516)">Henry's law</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #56d9c9; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="415.450587" y="62.82516" transform="rotate(-0 415.450587 62.82516)">Steady current</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #ffbe78; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="557.608151" y="62.868128" transform="rotate(-0 557.608151 62.868128)">Transimpedance</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #ffbe78; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="699.765715" y="62.868128" transform="rotate(-0 699.765715 62.868128)">Calibration</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(8.80259 212.21275)">What limits</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(8.80259 223.694515)">the step</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(374.861447 204.011321)">Response time</text>
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(386.562697 216.328915)">Fick's laws</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(492.866276 204.011321)">Thermal and shot noise</text>
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(507.286589 216.328915)">Averaging window</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(655.812122 204.451321)">Uncertainty of ĉ</text>
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(673.046887 216.768915)">Detection</text>
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(666.783762 229.086509)">Propagation</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="415.450587" y="302.239233" transform="rotate(-0 415.450587 302.239233)">The whole chain:  Error budget  ·  Allan deviation</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="32.011988" y="340.288161" transform="rotate(-0 32.011988 340.288161)">Part 1 table</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="145.641333" y="340.288161" transform="rotate(-0 145.641333 340.288161)">Part 3 table</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="259.270679" y="340.288161" transform="rotate(-0 259.270679 340.288161)">Part 5 table</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="820.164469" y="340.288161" transform="rotate(-0 820.164469 340.288161)">Oxygen in air on the reference build: K = 0.095, a 27 µm film, 27 µA.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p032b2a7f57">
+   <rect x="3.00024" y="3.00024" width="821.99952" height="353.99952"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 02 · goes with stages B0 and B5"
 meta: "About 3 hours · needs Modules 03, 07 and 09"
 math: true
+description: "Lab 2: find how fast a sensing film can answer a change in the gas, what can hide that speed, and how long a test atmosphere keeps in a sample bag."
 ---
 
 **Question.** How fast can a film of thickness $$L$$ answer a change in the gas, what can hide that speed, and how long can a test atmosphere wait in a bag before it stops being the sample you made?
 
-> **ODK application · O3 · response and recovery**
+> **Path A · ODK application · O3 · response and recovery**
 >
 > Use a repeated recording from [O3](../odk-track.md#o3) to compare response and recovery between sessions, alongside temperature and humidity. Keep the storage-loss tasks below on their synthetic data unless a supervised experiment also measures the inlet concentration and has controls for leaks, adsorption and instrument drift. A declining ODK output in a box alone cannot identify sample loss. **Hand in:** the observed time course, repeatability and at least two competing explanations.
 {: .odk-box}
+
+[![Left: the response of a film to a step in the gas, read as the current into the electrode and as the concentration at the electrode, against time in units of thickness squared over diffusion coefficient. Right: ethanol recovered from single-wall and double-wall bags over 24 hours, with fitted decay rates.](../assets/figures/lab02-film-and-bag.svg)](../assets/figures/lab02-film-and-bag.svg)
+
+*Synthetic data on the right; the left panel is calculated. The same film reaches 90 % at 0.30 or 1.03 L²/D depending on how it is read, and a single-wall bag keeps 95 % of its ethanol for 3.4 h.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -45,6 +50,16 @@ Permeation is the passage of molecules through the wall material itself. Take it
 4. **Fit a holding time.** Fit the decay rate to the synthetic ethanol readings from the single-wall bag, with its standard error. *Hand in* the rate, the longest wait that keeps 95 % of the ethanol, and the new figure if the bag is filled to 1 L instead of 3 L.
 5. **Split the loss, then decide.** One decay gives only $$k_\mathrm{wall} + k_\mathrm{perm}$$. Use the bag with twice the wall thickness to separate them. Then find when a bag of dry air in a room at 50 % relative humidity passes 5 %. *Hand in* both rates with uncertainties, that time, the holding time you would write into the procedure, and the one change to the bag that lengthens it most.
 
+> **Did you know?**
+>
+> [![A single hump of airflow labelled one sniff, under 200 ms long, leading to a choice between two odours, A and B.](../assets/figures/fact-one-sniff.svg){: .fact-art}](../assets/figures/fact-one-sniff.svg)
+>
+> A rat needs one sniff, under 200 ms, to tell two similar odours apart at its best accuracy. This lab asks the same of a film: how fast can it answer, and what hides that speed?
+>
+> Source: [Uchida & Mainen 2003](https://doi.org/10.1038/nn1142), *Nature Neuroscience*.
+> {: .fact-source}
+{: .fact-box}
+
 ## What good work shows
 
 <details markdown="1">
@@ -60,7 +75,11 @@ Permeation is the passage of molecules through the wall material itself. Take it
 | --- | --- | --- | --- | --- |
 | Slope | 2.00 | 1.92 | 1.70 | 1.28 |
 
-The slope passes up to about 0.6 s. Behind the 5 mL dryer (3 s) the thinnest film seems to take 8.3 s instead of 2.5 s, and the test fails although the film is sound. The thin films are hidden first. Fitting only the 2, 3 and 5 µL films brings the slope back to 1.92 at 0.8 s, but not at 3 s. A slope below 2 accuses the plumbing, not the diffusion equation.
+The slope passes up to about 0.7 s. Behind the 5 mL dryer (3 s) the thinnest film seems to take 8.3 s instead of 2.5 s, and the test fails although the film is sound. The thin films are hidden first. Fitting only the 2, 3 and 5 µL films brings the slope back to 1.92 at 0.8 s, but not at 3 s. A slope below 2 accuses the plumbing, not the diffusion equation.
+
+[![Left: time to 90 % against film thickness on logarithmic axes, for an ideal step and for inlet time constants of 0.3, 1 and 3 seconds. Right: the fitted slope against the inlet time constant, with the band of 1.8 to 2.2 that stage B2 accepts.](../assets/figures/lab02-inlet-hides-slope.svg)](../assets/figures/lab02-inlet-hides-slope.svg)
+
+*Calculated with the lab's solver, not measured. A slow volume ahead of the film hides the thin films first, and a sound film then fails the slope test: 1.70 at 1 s and 1.28 at 3 s.*
 
 **Task 4.** $$k = 0.015 \pm 0.0004$$ per hour. Ninety-five percent survives 3.4 h, or 3.3 h if the rate is taken two standard errors high; 89 % is left after 8 h. Both rates scale as wall area over gas volume, so a bag one-third full holds for 1.1 h.
 

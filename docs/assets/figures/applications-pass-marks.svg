@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="352.8pt" viewBox="0 0 720 352.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The pass marks of three capstone ideas with their 95 percent Wilson intervals</title>
+<desc id="figure-description">Six rows, each a count shown as a dot with its 95 percent Wilson interval as a bar. Case 2, 9 of 10: 60 to 98 percent. Case 6, 8 of 10 low samples: 49 to 94 percent. Case 6, 2 of 10 blanks: 6 to 51 percent. Case 7, 17 of 20 samples: 64 to 95 percent. Case 7, 1 of 20 blanks: 1 to 24 percent. For scale, 90 of 100: 83 to 94 percent.</desc>
+ <title>The pass marks of three capstone ideas with their 95 percent Wilson intervals</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The pass marks of three capstone ideas with their 95 percent Wilson intervals</dc:title>
+    <dc:description>Six rows, each a count shown as a dot with its 95 percent Wilson interval as a bar. Case 2, 9 of 10: 60 to 98 percent. Case 6, 8 of 10 low samples: 49 to 94 percent. Case 6, 2 of 10 blanks: 6 to 51 percent. Case 7, 17 of 20 samples: 64 to 95 percent. Case 7, 1 of 20 blanks: 1 to 24 percent. For scale, 90 of 100: 83 to 94 percent.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 352.8
+L 720 352.8
+L 720 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 3.00024 303.111608
+L 716.99976 303.111608
+L 716.99976 20.397896
+L 3.00024 20.397896
+z
+" style="fill: #0c1419"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 3.00024 70.556781
+L 716.99976 70.556781
+L 716.99976 24.957795
+L 3.00024 24.957795
+z
+" clip-path="url(#p38b2096622)" style="fill: #33454e; opacity: 0.22"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 3.00024 161.754752
+L 716.99976 161.754752
+L 716.99976 116.155766
+L 3.00024 116.155766
+z
+" clip-path="url(#p38b2096622)" style="fill: #33454e; opacity: 0.22"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 3.00024 252.952723
+L 716.99976 252.952723
+L 716.99976 207.353738
+L 3.00024 207.353738
+z
+" clip-path="url(#p38b2096622)" style="fill: #33454e; opacity: 0.22"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m36fdcaa6cf" d="M 0 0
+L 0 3.5
+" style="stroke: #aebec7; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="357.049589" y="303.111608" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="357.049589" y="319.989576" transform="rotate(-0 357.049589 319.989576)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="430.80987" y="303.111608" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="430.80987" y="319.989576" transform="rotate(-0 430.80987 319.989576)">25</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="504.570151" y="303.111608" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="504.570151" y="319.989576" transform="rotate(-0 504.570151 319.989576)">50</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="578.330432" y="303.111608" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="578.330432" y="319.989576" transform="rotate(-0 578.330432 319.989576)">75</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="652.090713" y="303.111608" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="652.090713" y="319.989576" transform="rotate(-0 652.090713 319.989576)">100</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="504.227903" y="346.915222" transform="rotate(-0 504.227903 346.915222)">share of trials (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_6">
+    <path d="M 532.847958 47.757288
+L 646.816631 47.757288
+" clip-path="url(#p38b2096622)" style="fill: none; stroke: #56d9c9; stroke-opacity: 0.45; stroke-width: 7"/>
+   </g>
+   <g id="line2d_7">
+    <defs>
+     <path id="m040c1b8584" d="M 0 5.5
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087
+C 4.920485 2.857689 5.5 1.458617 5.5 0
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087
+C -2.857689 4.920485 -1.458617 5.5 0 5.5
+z
+" style="stroke: #0c1419; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p38b2096622)">
+     <use xlink:href="#m040c1b8584" x="622.5866" y="47.757288" style="fill: #56d9c9; stroke: #0c1419; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <path d="M 501.666016 93.356273
+L 635.367502 93.356273
+" clip-path="url(#p38b2096622)" style="fill: none; stroke: #56d9c9; stroke-opacity: 0.45; stroke-width: 7"/>
+   </g>
+   <g id="line2d_9">
+    <g clip-path="url(#p38b2096622)">
+     <use xlink:href="#m040c1b8584" x="593.082488" y="93.356273" style="fill: #56d9c9; stroke: #0c1419; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 373.772799 138.955259
+L 507.474286 138.955259
+" clip-path="url(#p38b2096622)" style="fill: none; stroke: #ffbe78; stroke-opacity: 0.45; stroke-width: 7"/>
+   </g>
+   <g id="line2d_11">
+    <defs>
+     <path id="mb52589fe34" d="M 0 5.5
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087
+C 4.920485 2.857689 5.5 1.458617 5.5 0
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087
+C -2.857689 4.920485 -1.458617 5.5 0 5.5
+z
+" style="stroke: #0c1419; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p38b2096622)">
+     <use xlink:href="#mb52589fe34" x="416.057814" y="138.955259" style="fill: #ffbe78; stroke: #0c1419; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <path d="M 545.751018 184.554245
+L 636.640061 184.554245
+" clip-path="url(#p38b2096622)" style="fill: none; stroke: #56d9c9; stroke-opacity: 0.45; stroke-width: 7"/>
+   </g>
+   <g id="line2d_13">
+    <g clip-path="url(#p38b2096622)">
+     <use xlink:href="#m040c1b8584" x="607.834544" y="184.554245" style="fill: #56d9c9; stroke: #0c1419; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 359.669914 230.153231
+L 426.719388 230.153231
+" clip-path="url(#p38b2096622)" style="fill: none; stroke: #ffbe78; stroke-opacity: 0.45; stroke-width: 7"/>
+   </g>
+   <g id="line2d_15">
+    <g clip-path="url(#p38b2096622)">
+     <use xlink:href="#mb52589fe34" x="371.801645" y="230.153231" style="fill: #ffbe78; stroke: #0c1419; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 600.645187 275.752216
+L 635.796022 275.752216
+" clip-path="url(#p38b2096622)" style="fill: none; stroke: #aebec7; stroke-opacity: 0.45; stroke-width: 7"/>
+   </g>
+   <g id="line2d_17">
+    <defs>
+     <path id="m1cc3a6a93a" d="M 0 5.5
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087
+C 4.920485 2.857689 5.5 1.458617 5.5 0
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087
+C -2.857689 4.920485 -1.458617 5.5 0 5.5
+z
+" style="stroke: #0c1419; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p38b2096622)">
+     <use xlink:href="#m1cc3a6a93a" x="622.5866" y="275.752216" style="fill: #aebec7; stroke: #0c1419; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <path d="M 357.049589 303.111608
+L 357.049589 20.397896
+" clip-path="url(#p38b2096622)" style="fill: none; stroke: #33454e; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 652.090713 303.111608
+L 652.090713 20.397896
+" clip-path="url(#p38b2096622)" style="fill: none; stroke: #33454e; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 3.00024 303.111608
+L 716.99976 303.111608
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.901062" y="51.068538" transform="rotate(-0 8.901062 51.068538)">Case 2</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="73.81011" y="51.068538" transform="rotate(-0 73.81011 51.068538)">the stranger is flagged in 9 of 10 trials</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #56d9c9; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="663.892358" y="51.068538" transform="rotate(-0 663.892358 51.068538)">60–98 %</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.901062" y="96.667523" transform="rotate(-0 8.901062 96.667523)">Case 6</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="73.81011" y="96.667523" transform="rotate(-0 73.81011 96.667523)">8 of 10 low samples exceed the critical value</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #56d9c9; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="663.892358" y="96.667523" transform="rotate(-0 663.892358 96.667523)">49–94 %</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.901062" y="142.266509" transform="rotate(-0 8.901062 142.266509)">Case 6</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="73.81011" y="142.266509" transform="rotate(-0 73.81011 142.266509)">2 of 10 blanks exceed it</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ffbe78; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="663.892358" y="142.266509" transform="rotate(-0 663.892358 142.266509)">6–51 %</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.901062" y="187.865495" transform="rotate(-0 8.901062 187.865495)">Case 7</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="73.81011" y="187.865495" transform="rotate(-0 73.81011 187.865495)">17 of 20 surrogate samples are found</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #56d9c9; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="663.892358" y="187.865495" transform="rotate(-0 663.892358 187.865495)">64–95 %</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.901062" y="233.464481" transform="rotate(-0 8.901062 233.464481)">Case 7</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="73.81011" y="233.464481" transform="rotate(-0 73.81011 233.464481)">1 of 20 blanks raises an alarm</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #ffbe78; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="663.892358" y="233.464481" transform="rotate(-0 663.892358 233.464481)">1–24 %</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #aebec7; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.901062" y="279.063466" transform="rotate(-0 8.901062 279.063466)">For scale</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="73.81011" y="279.063466" transform="rotate(-0 73.81011 279.063466)">90 correct of 100 (Module 12)</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="663.892358" y="279.063466" transform="rotate(-0 663.892358 279.063466)">83–94 %</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.712236" y="340.072566" transform="rotate(-0 8.712236 340.072566)">dot: the count  ·  bar: its 95 % Wilson interval</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">A pass mark is a count, and a count has an interval</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p38b2096622">
+   <rect x="3.00024" y="20.397896" width="713.99952" height="282.713711"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 11 · Part 3: the instrument"
 meta: "Graduate · about 4 hours · needs Modules 06 and 10"
 math: true
+description: "Learn to prepare standards whose values you can defend, fit and invert a calibration with its uncertainty, compute a critical value and a detection limit from blanks, and explain why a…"
 ---
 
 **After this module you can** prepare standards whose values you can defend, fit and invert a calibration with its uncertainty, compute a critical value and a detection limit from blanks, and explain why a t-test between two concentrations gives neither.
@@ -112,6 +113,21 @@ If decisions in use will rest on the mean of $$m$$ readings, say so and use $$\s
 
 **Calibration on a moving platform.** [France, Daescu, Paul & Prasad (2025)](https://arxiv.org/abs/2506.04539) study olfactory/inertial calibration and drift compensation with a robot-arm setup. Separate chemical calibration, coordinate registration and timing: evidence for one does not establish the other two. Use the paper to audit the assumptions behind a moving-sensor experiment.
 
+> **Case study · Fixed sensor networks**
+>
+> Nodes at surveyed positions must warn of a release and show where it is heading. One unit that has drifted since calibration spoils both answers, so the nodes have to check each other. [Read the case](../applications.md#industrial-networks): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
+
+> **Did you know?**
+>
+> [![One point with an error bar on an axis of methane in parts per billion by volume: 0.69, with a 95 percent interval from 0.44 to 0.94.](../assets/figures/fact-mars-methane.svg){: .fact-art}](../assets/figures/fact-mars-methane.svg)
+>
+> The Curiosity rover's tunable laser spectrometer measured the background methane on Mars at 0.69 ± 0.25 parts per billion by volume (95 % confidence interval). The interval is part of the result, and the next section builds one for a single oxygen reading.
+>
+> Source: [Webster et al. 2015](https://doi.org/10.1126/science.1261713), *Science*.
+> {: .fact-source}
+{: .fact-box}
+
 ## An uncertainty budget
 
 List every input. Give each a standard uncertainty, convert it to concentration, combine in quadrature, and multiply by $$k = 2$$ for the expanded uncertainty $$U$$ ([JCGM 100:2008](https://doi.org/10.59161/JCGM100-2008E)). For one oxygen reading near 10 % in the stage B7 data:
@@ -127,6 +143,10 @@ List every input. Give each a standard uncertainty, convert it to concentration,
 Report 10.0 ± 0.8 % oxygen ($$k = 2$$), in dry gas.
 
 Averaging shrinks only the first row. The largest term was invisible on day 1 and appeared only because the calibration was checked on another day. Humidity is absent: stage B3 showed that the current changes in humid air, so the result holds for dry gas and says so.
+
+[![Left: bars of the four standard uncertainties in the budget, 0.048, 0.012, 0.148 and 0.36 percent oxygen, and the combined 0.39. Right: their shares of the combined variance, 84 percent of it from the day-to-day term.](../assets/figures/m11-uncertainty-budget.svg)](../assets/figures/m11-uncertainty-budget.svg)
+
+*Calculated from the table. Squares add, so the day-to-day term supplies 84 % of the variance and the repeatability of one reading 1.5 %.*
 
 Drift over weeks and months is well documented in gas-sensor arrays ([Vergara et al. 2012](https://doi.org/10.1016/j.snb.2012.01.074); [Dennler et al. 2022](https://doi.org/10.1016/j.snb.2022.131668)). A blank tests the offset. Only a standard away from zero tests the slope.
 

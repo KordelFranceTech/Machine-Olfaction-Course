@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="849.6pt" height="432pt" viewBox="0 0 849.6 432" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">A side-stream breath inlet</title>
+<desc id="figure-description">Side view. Exhaled breath at about 50 millilitres per second enters a wide single-use mouthpiece carrying a printed code or NFC tag, then passes a one-way valve, a droplet trap of offset perforated discs and a pressure tap before venting. A side-stream port draws 100 millilitres per minute, about 3 percent, through a filter of about one micrometre, a dryer or bypass, the flow cell with its film, and a flow meter and pump. The person sets the flow in the wide tube; the pump sets the flow at the film.</desc>
+ <title>A side-stream breath inlet</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>A side-stream breath inlet</dc:title>
+    <dc:description>Side view. Exhaled breath at about 50 millilitres per second enters a wide single-use mouthpiece carrying a printed code or NFC tag, then passes a one-way valve, a droplet trap of offset perforated discs and a pressure tap before venting. A side-stream port draws 100 millilitres per minute, about 3 percent, through a filter of about one micrometre, a dryer or bypass, the flow cell with its film, and a flow meter and pump. The person sets the flow in the wide tube; the pump sets the flow at the film.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432
+L 849.6 432
+L 849.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 8.24422 155.862126
+Q 32.200658 155.862126 53.473814 155.862126
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #ffbe78; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 47.473814 152.862126
+L 53.473814 155.862126
+L 47.473814 158.862126
+z
+" clip-path="url(#ped743585a6)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 61.403284 186.210752
+L 142.518622 186.210752
+L 142.518622 125.5135
+L 61.403284 125.5135
+z
+" clip-path="url(#ped743585a6)" style="fill: #16323a; stroke: #56d9c9; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 71.137124 120.657719
+L 132.784782 120.657719
+L 132.784782 101.234599
+L 71.137124 101.234599
+z
+" clip-path="url(#ped743585a6)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 274.249932 93.343956
+L 361.205575 93.343956
+Q 367.694802 93.343956 367.694802 87.274231
+L 367.694802 63.602302
+Q 367.694802 57.532577 361.205575 57.532577
+L 274.249932 57.532577
+Q 267.760705 57.532577 267.760705 63.602302
+L 267.760705 87.274231
+Q 267.760705 93.343956 274.249932 93.343956
+z
+" clip-path="url(#ped743585a6)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 546.850265 155.862126
+Q 582.163949 155.862126 615.017957 155.862126
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #aebec7; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 609.017957 152.862126
+L 615.017957 155.862126
+L 609.017957 158.862126
+z
+" clip-path="url(#ped743585a6)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 359.907729 194.278589
+Q 359.907729 227.181026 359.907729 258.518217
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #56d9c9; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 362.907729 252.518217
+L 359.907729 258.518217
+L 356.907729 252.518217
+z
+" clip-path="url(#ped743585a6)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 407.279087 323.993514
+L 490.990116 323.993514
+Q 497.479343 323.993514 497.479343 317.923789
+L 497.479343 260.868372
+Q 497.479343 254.798647 490.990116 254.798647
+L 407.279087 254.798647
+Q 400.78986 254.798647 400.78986 260.868372
+L 400.78986 317.923789
+Q 400.78986 323.993514 407.279087 323.993514
+z
+" clip-path="url(#ped743585a6)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 500.130009 289.39608
+Q 504.294155 289.39608 506.669447 289.39608
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 500.669447 286.39608
+L 506.669447 289.39608
+L 500.669447 292.39608
+z
+" clip-path="url(#ped743585a6)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 517.595947 323.993514
+L 601.306976 323.993514
+Q 607.796204 323.993514 607.796204 317.923789
+L 607.796204 260.868372
+Q 607.796204 254.798647 601.306976 254.798647
+L 517.595947 254.798647
+Q 511.10672 254.798647 511.10672 260.868372
+L 511.10672 317.923789
+Q 511.10672 323.993514 517.595947 323.993514
+z
+" clip-path="url(#ped743585a6)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 610.446869 289.39608
+Q 614.611015 289.39608 616.986307 289.39608
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 610.986307 286.39608
+L 616.986307 289.39608
+L 610.986307 292.39608
+z
+" clip-path="url(#ped743585a6)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 627.912808 323.993514
+L 711.623837 323.993514
+Q 718.113064 323.993514 718.113064 317.923789
+L 718.113064 260.868372
+Q 718.113064 254.798647 711.623837 254.798647
+L 627.912808 254.798647
+Q 621.42358 254.798647 621.42358 260.868372
+L 621.42358 317.923789
+Q 621.42358 323.993514 627.912808 323.993514
+z
+" clip-path="url(#ped743585a6)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 720.763729 289.39608
+Q 724.927876 289.39608 727.303167 289.39608
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 721.303167 286.39608
+L 727.303167 289.39608
+L 721.303167 292.39608
+z
+" clip-path="url(#ped743585a6)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 738.229668 323.993514
+L 821.940697 323.993514
+Q 828.429924 323.993514 828.429924 317.923789
+L 828.429924 260.868372
+Q 828.429924 254.798647 821.940697 254.798647
+L 738.229668 254.798647
+Q 731.740441 254.798647 731.740441 260.868372
+L 731.740441 317.923789
+Q 731.740441 323.993514 738.229668 323.993514
+z
+" clip-path="url(#ped743585a6)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 61.403284 125.5135
+L 541.606087 125.5135
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #e5edf0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 61.403284 186.210752
+L 343.684662 186.210752
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #e5edf0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 376.130797 186.210752
+L 541.606087 186.210752
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #e5edf0; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 178.209371 186.210752
+L 178.209371 163.145796
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #56d9c9; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 178.209371 125.5135
+L 200.921666 158.896988
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #56d9c9; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 246.346255 186.210752
+L 246.346255 148.578455
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #8dbdff; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 262.569323 163.145796
+L 262.569323 125.5135
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #8dbdff; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 278.792391 186.210752
+L 278.792391 148.578455
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #8dbdff; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 317.727753 125.5135
+L 317.727753 92.130011
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 343.684662 186.210752
+L 343.684662 304.570393
+L 400.140937 304.570393
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #56d9c9; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 376.130797 186.210752
+L 376.130797 274.221767
+L 400.140937 274.221767
+" clip-path="url(#ped743585a6)" style="fill: none; stroke: #56d9c9; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="6.244854" y="67.85156" transform="rotate(-0 6.244854 67.85156)">Exhaled breath, about 50 mL/s</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(72.499773 153.022594)">Mouthpiece</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(76.180242 164.220407)">single-use</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #c1a5ff; font: 8.6px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="101.636492" y="113.319222" transform="rotate(-0 101.636492 113.319222)">code / NFC</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #56d9c9; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(165.845555 206.436176)">One-way</text>
+    <text style="fill: #56d9c9; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(174.494774 217.633989)">valve</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #8dbdff; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(244.116979 206.436176)">Droplet</text>
+    <text style="fill: #8dbdff; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(252.315417 217.633989)">trap</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 9.6px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="317.727753" y="78.087267" transform="rotate(-0 317.727753 78.087267)">Pressure sensor</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(625.966039 152.880618)">Vent: about 97 %</text>
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(625.966039 164.638321)">of the breath</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: italic 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="450.756908" y="158.621501" transform="rotate(-0 450.756908 158.621501)">wide bore, low resistance</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #56d9c9; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(267.87027 240.891633)">Side stream</text>
+    <text style="fill: #56d9c9; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(267.912926 252.649336)">100 mL/min</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(436.751008 286.556549)">Filter</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(420.297102 297.754361)">about 1 µm</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(545.454587 286.556549)">Dryer</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(535.166306 297.754361)">or bypass</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(648.162072 286.556549)">Flow cell</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(649.363635 297.754361)">and film</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(752.043776 286.556549)">Flow meter</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(754.701589 297.754361)">and pump</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="424.8" y="386.650102" transform="rotate(-0 424.8 386.650102)">The person sets the flow in the wide tube. The pump sets the flow at the film.</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="424.8" y="414.901873" transform="rotate(-0 424.8 414.901873)">Validated with a breath simulator, never a person.</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="424.8" y="14.397896" transform="rotate(-0 424.8 14.397896)">A side-stream breath inlet</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="ped743585a6">
+   <rect x="3.00024" y="28.397896" width="843.59952" height="400.601864"/>
+  </clipPath>
+ </defs>
+</svg>

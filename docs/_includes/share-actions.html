@@ -1,0 +1,25 @@
+{%- comment -%}
+  Share actions for one milestone. Pass it as the `milestone` parameter of the include.
+  Plain links to each service's own compose page; no third-party script, font or tracker is loaded.
+  The links carry the address of the milestone's own page, whose card image unfurls with the badge.
+{%- endcomment -%}
+{%- assign m = include.milestone -%}
+{%- assign share_url = '/milestones/' | append: m.id | append: '.html' | absolute_url -%}
+{%- capture share_text -%}I just completed {{ m.share_as }} in Foundations of Machine Olfaction, the open graduate course on machine olfaction by Kordel Kade France and Scentience. #MachineOlfaction #Robotics{%- endcapture -%}
+{%- capture share_post -%}{{ share_text }} {{ share_url }}{%- endcapture -%}
+{%- assign q_text = share_text | url_encode | replace: '+', '%20' -%}
+{%- assign q_url = share_url | url_encode -%}
+{%- assign q_post = share_post | url_encode | replace: '+', '%20' -%}
+<div class="share-actions" data-share-title="{{ m.title | escape }}" data-share-text="{{ share_text | escape }}" data-share-url="{{ share_url | escape }}">
+  <p class="share-preview"><span class="share-preview-label">Post text</span> {{ share_text | escape }} <span class="share-preview-url">{{ share_url | escape }}</span></p>
+  <ul class="share-list">
+    <li><button type="button" class="share-native" hidden>Share…</button></li>
+    <li><a data-share="x" href="https://twitter.com/intent/tweet?text={{ q_text }}&amp;url={{ q_url }}" target="_blank" rel="noopener noreferrer">X<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+    <li><a data-share="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url={{ q_url }}" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+    <li><a data-share="bluesky" href="https://bsky.app/intent/compose?text={{ q_post }}" target="_blank" rel="noopener noreferrer">Bluesky<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+    <li><a data-share="threads" href="https://www.threads.net/intent/post?text={{ q_post }}" target="_blank" rel="noopener noreferrer">Threads<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+    <li><button type="button" class="share-copy">Copy post text</button></li>
+    <li><a class="share-download" href="{{ '/assets/badges/' | append: m.id | append: '.svg' | relative_url }}" download="machine-olfaction-{{ m.id }}.svg">Download badge</a></li>
+    <li><a class="share-download" href="{{ '/assets/badges/' | append: m.id | append: '-card.png' | relative_url }}" download="machine-olfaction-{{ m.id }}-card.png">Download card</a></li>
+  </ul>
+</div>

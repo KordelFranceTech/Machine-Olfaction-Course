@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 08 · goes with all ten stages"
 meta: "Three to five weeks · needs Module 20 and your earlier labs"
 math: true
+description: "Lab 8, the capstone studio: change one thing in a sensing system, name the requirements the change puts at risk, and build the evidence that it worked."
 ---
 
 **Question.** You change one thing in a sensing system or its application. Which requirements does the change put at risk, what evidence would show that it worked, and can you defend that evidence in front of reviewers?
 
-> **Path A · Scentience ODK (recommended)**
+> **Path A · ODK application · O7 · an application you can defend**
 >
 > Build the capstone around a local recording workflow, a held-out condition classifier, a robot integration, or a comparison with the app's edge OVLM. Use the [design dossier](../design-studio.md) and [O7](../odk-track.md#o7). **Hand in:** versioned inputs, a simple baseline, held-out results, one tested failure path and your limits of interpretation. The calculator below models the reference build; its film dimensions, microamp values and detection limits are not ODK parameters. Use a separate budget in your actual units. A measured concentration detection limit remains unestablished without reference standards.
 {: .odk-box}
+
+[![Stacked bars of the time to 90 % of a step for the reference build and three variants, split into film, gas path, filter and processing, against the 6 s requirement.](../assets/figures/lab08-response-budget.svg)](../assets/figures/lab08-response-budget.svg)
+
+*Model output, not a measurement. The budget shows where each design spends its response time: routing the sample through the dryer adds 3 s to the gas path and breaks the 6 s limit.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -38,6 +43,10 @@ The calculator reads a design as a table of values with sources. Every result it
 Choose Path A to evaluate an ODK application, or Path B to evaluate the independent reference build or one of its design variants. Both paths must compare a declared change with a baseline under the same conditions. The evidence can be measured, replayed or simulated; state which, and do not claim that replay verifies physical hardware. Complete one capstone, not both.
 
 Use the [benchmark card](../benchmark-card.md) to distinguish the task from the sensor. Detecting an event, quantifying a calibrated concentration, classifying a recorded condition, localising a source and describing a scene require different references and metrics. A successful result for one is not automatically evidence for the others.
+
+[![Diagram: one declared change goes down Path A, an ODK application, or Path B, the reference build or a variant, and is compared with a baseline under the same conditions. Five tasks follow in order, each with what it hands in: choose and scope, write requirements, budget the variant, collect evidence, defend.](../assets/figures/lab08-capstone-path.svg)](../assets/figures/lab08-capstone-path.svg)
+
+*The capstone at a glance. Both paths meet at the same comparison, and each of the tasks below hands in what is named under its box.*
 
 ## Tasks
 
@@ -66,6 +75,10 @@ Use the [benchmark card](../benchmark-card.md) to distinguish the task from the 
 The dryer path breaks the 6 s limit, so that requirement decides the path. The gel film is faster and more sensitive, and then overloads the 100 µA input in air: on that range a film may be no thinner than 7.7 µm. Stages that pass alone can fail together. The warm film passes every check with four inputs unconfirmed, and one of them, the solubility, can only move against it. A pass that rests on unknowns is a list of tests.
 
 For the reference build, the 6 s limit leaves 4.2 s for the film. That allows a film of at most 35 µm, a dose of 1.29 µL, or a vapour diffusivity of at least $$1.8\times10^{-10}$$ m²/s. Eight hours of running allows an average load of 370 mW.
+
+[![A grid of five requirements against four designs, each cell giving the computed value and its margin; two cells fail. A last row counts the inputs each design still has to confirm by measurement.](../assets/figures/lab08-verdicts.svg)](../assets/figures/lab08-verdicts.svg)
+
+*Model output, not a measurement. The dryer route fails on response time and the gel film on input range. The warm film passes every check but rests on four values still to confirm.*
 
 **Task 2.** "The gel film is stable" is a wish. "The calibration slope after an hour of vibration is within 5 % of the slope before, from five oxygen levels measured on the same day with the same gas blend" is a requirement. Fix the 5 % before the test.
 

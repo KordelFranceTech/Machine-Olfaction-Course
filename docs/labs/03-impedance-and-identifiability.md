@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 03 · goes with stage B2"
 meta: "About 3 hours · needs Modules 04 to 06"
 math: true
+description: "Lab 3: fit an impedance spectrum and decide which parameters the measured band fixed, which it only seemed to fix, and which films pass on numbers you can trust."
 ---
 
 **Question.** A fit to an impedance spectrum always returns numbers. Which of them did the measured band fix, which did it only seem to fix, and which films of stage B2 pass on numbers you can trust?
 
-> **ODK application · What a fit can identify**
+> **Path A · ODK application · O2 · what a fit can identify**
 >
 > Complete the synthetic impedance tasks below. The ODK course route uses documented exported readings; it does not require access to impedance spectra or internal electrode parameters. **Hand in:** the existing fit results and one example of a claim an ODK output alone cannot establish. Apply that distinction to [O2](../odk-track.md#o2).
 {: .odk-box}
+
+[![Magnitude and phase of the impedance of five films from 1 Hz to 100 kHz: three good films, one left in room air and one dewetted, with the fitted series resistance of film 1 and the phase limit of stage B2.](../assets/figures/lab03-five-spectra.svg)](../assets/figures/lab03-five-spectra.svg)
+
+*Synthetic data. The magnitude is still 18.6 Ω at 100 kHz, well above the fitted 11.0 Ω. No point on the curve is the resistance, so it has to come from a fit.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -57,7 +62,7 @@ A parameter is *identifiable* when the data could have fixed it. That depends on
 | Left in room air | 9.11 ± 0.21 | 0.800 |
 | Dewetted | 25.55 ± 0.23 | 0.880 |
 
-Residuals are about 0.7 % of $$\lvert Z\rvert$$ and show no pattern. For film 1 the element is 425 kΩ at 1 Hz and falls to $$R_s$$ only near 124 kHz.
+Residuals are about 0.7 % of $$\lvert Z\rvert$$ and show no pattern. For film 1 the element is 425 kΩ at 1 Hz and falls to $$R_s$$ only near 125 kHz.
 
 **Task 2.** Contacts are 2.0 Ω. Films 1 to 3 give 9.0, 8.8 and 9.4 Ω with phases of −81° to −82°: pass. The film left in room air gives 7.1 Ω, 21 % low, at −72°: it fails both checks, as a film that has taken up water does. The dewetted film gives 23.6 Ω at −79°: it fails on resistance alone, because liquid has pulled back from some fingers. With $$\lvert Z\rvert$$ at 100 kHz the three good films read 59 to 94 % high and all fail.
 
@@ -73,6 +78,10 @@ Residuals are about 0.7 % of $$\lvert Z\rvert$$ and show no pattern. For film 1 
 The Jacobian assumes independent, equal noise on the two parts, and matches the simulation that has it. Noise in the magnitude alone leaves the phase exact, and far from its floor the phase is what locates $$R_s$$. A band that stops at 10 kHz is comfortable if the phase is clean and uses two-thirds of the tolerance if it is not. One that stops at 1 kHz fails either way. Measure the noise of both parts on the dummy cell of stage B1 before you trust either column. Module 06 quotes ± 2.9 Ω at 1 kHz for magnitude noise with a little added noise on the real part. The estimator matters too: a fit that only scans $$\alpha$$ in steps of 0.002 returns ± 4.8 Ω from the same simulation, because one step in $$\alpha$$ moves $$R_s$$ by ohms.
 
 **Task 4.** The smallest leak not excluded is 56 MΩ from 1 Hz, 7.5 MΩ from 10 Hz and 0.75 MΩ from 100 Hz: about a hundred times the element's impedance at the bottom of the band, the reciprocal of the noise. A 1 GΩ leak would need 0.03 Hz, 33 s a cycle. The film with a 2.2 MΩ leak, fitted from 100 Hz, leaves residuals like a sound film's and extrapolates to −81° at 1 Hz. Measured there it reads −70.5° and fails. Rule: a check stated at 1 Hz is passed only by a measurement at 1 Hz.
+
+[![Left: film resistance against phase at 1 Hz for the five films, with the pass region of stage B2; open circles show the three good films when the magnitude at 100 kHz is used in place of the fit. Right: the phase of a film with a 2.2 MΩ leak, measured down to 1 Hz and extrapolated from a fit that starts at 100 Hz.](../assets/figures/lab03-pass-or-fail.svg)](../assets/figures/lab03-pass-or-fail.svg)
+
+*Synthetic data. Three films pass both checks; reading the magnitude at 100 kHz would fail all three. A leak that a band from 100 Hz cannot see shows at 1 Hz: −70.5° measured against −81° extrapolated.*
 
 **Task 5.** Four parameters, rank three: only the sum of contacts and film is identifiable, at any band and any noise. The shorting chip supplies the missing number. For the film left in room air, the wet-film model leaves 0.7 % residuals and the dry-film-with-leak model 22 %: a leak bends the phase only at the bottom of the band, while $$\alpha = 0.80$$ tilts all five decades. Drying the film and repeating the spectrum would confirm it.
 

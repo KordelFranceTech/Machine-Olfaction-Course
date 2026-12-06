@@ -4,6 +4,7 @@ title: "Library: machine olfaction and robotics"
 section: library
 kicker: "Library · Parts 4 and 5"
 meta: "Reading for Modules 13–19 and stages B8–B9, by theme and by research group"
+description: "Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within each theme the entries are grouped by the people whose work the course leans on."
 ---
 
 Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within each theme the entries are grouped by the people whose work the course leans on. Tags are explained on the [Library page](index.md#four-lists).
@@ -16,9 +17,9 @@ Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within 
 
 </details>
 
-[![Grid of twelve research groups against five course themes, each filled cell naming the work the library lists: for example Schmuker and Dennler under plumes and fast sensing, Lilienthal's group under navigation, Mainland, Keller and Vosshall under human–machine alignment.](../assets/figures/lib-research-map.svg)](../assets/figures/lib-research-map.svg)
+[![Grid of fourteen research groups against five course themes, each filled cell naming the work the library lists: for example Kordel K. France and Daescu under all five themes, Schmuker and Dennler under plumes and fast sensing, Lilienthal's group under navigation, Mainland, Keller and Vosshall, and Parma, under human–machine alignment.](../assets/figures/lib-research-map.svg)](../assets/figures/lib-research-map.svg)
 
-*Each filled cell names work listed below. An empty cell means only that this page lists nothing from that group there.*
+*Each filled cell names work listed below. An empty cell means only that this page lists nothing from that group there. This list is by no means comprehensive, but meant to be a starting point to acquaint the student with the current state of the art. This list will be updated frequently to accommodate growing research in the field.*
 
 ## Arrays, features and drift
 
@@ -29,6 +30,10 @@ Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within 
 - Marco & Gutierrez-Galvez (2012), [Signal and data processing for machine olfaction and chemical sensing: a review](https://doi.org/10.1109/JSEN.2012.2192920), *IEEE Sens. J.* 12, 3189–3214. The processing chain, from baseline to validation. *Used in [13](../modules/13-arrays-and-selectivity.md), [14](../modules/14-signal-processing-and-features.md).*
 - Vergara, Vembu, Ayhan, Ryan, Homer & Huerta (2012), [Chemical gas sensor drift compensation using classifier ensembles](https://doi.org/10.1016/j.snb.2012.01.074), *Sens. Actuators B* 166–167, 320–329. The three-year drift benchmark and an ensemble baseline. *Used in [01](../modules/01-molecules-and-measurement.md), [11](../modules/11-calibration-and-uncertainty.md), [13](../modules/13-arrays-and-selectivity.md), [15](../modules/15-machine-learning-and-domain-shift.md), [B8](../build/b8-four-element-array.md), [Lab 06](../labs/06-drift-and-validation.md).*
 - Vergara, Fonollosa, Mahiques, Trincavelli, Rulkov & Huerta (2013), [On the performance of gas sensor arrays in open sampling systems using inhibitory support vector machines](https://doi.org/10.1016/j.snb.2013.05.027), *Sens. Actuators B* 185, 462–477. An array in a wind tunnel, with no measurement chamber. *Used in [07](../modules/07-sampling-and-fluidics.md), [15](../modules/15-machine-learning-and-domain-shift.md), [Lab 07](../labs/07-plume-and-timing.md).*
+
+[![Left: four odorants against eight receptors; each odorant excites several receptors and most receptors answer to several odorants. Right: three broadly tuned sensors give a different bar pattern for ethanol, acetone and isopropanol.](../assets/figures/lib-combinatorial-code.svg)](../assets/figures/lib-combinatorial-code.svg)
+
+*Schematic: the patterns are invented. Malnic and colleagues found this kind of code in receptors; Persaud and Dodd built one from sensors.*
 
 ## Fast and neuromorphic sensing
 
@@ -47,6 +52,10 @@ Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within 
 
 - Imam & Cleland (2020), [Rapid online learning and robust recall in a neuromorphic olfactory circuit](https://doi.org/10.1038/s42256-020-0159-4), *Nat. Mach. Intell.* 2, 181–191. The claim: odours learned online by a spiking circuit. *Used in [15](../modules/15-machine-learning-and-domain-shift.md), [16](../modules/16-olfaction-and-active-sampling.md), [20](../modules/20-system-design-and-evidence.md).*
 - Martinez, Burgués & Marco (2019), [Fast measurements with MOX sensors: a least-squares approach to blind deconvolution](https://doi.org/10.3390/s19184029), *Sensors* 19, 4029. Undoing a slow sensor’s response in software. *Used in [14](../modules/14-signal-processing-and-features.md).*
+
+[![Two rows of boxes. Top: a benchmark, Vergara and colleagues 2012, leads to its audit, Dennler and colleagues 2022. Bottom: a claim, Imam and Cleland 2020, leads to the critique by Dennler, van Schaik and Schmuker 2024 and then to the reply by Moyal, Imam and Cleland 2024.](../assets/figures/lib-claim-and-check.svg)](../assets/figures/lib-claim-and-check.svg)
+
+*Two places on this page where a result is listed with its check. Read each set as one item.*
 
 ## Plume physics and search theory
 
@@ -69,6 +78,10 @@ Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within 
 
 - Murlis, Elkinton & Cardé (1992), [Odor plumes and how insects use them](https://doi.org/10.1146/annurev.en.37.010192.002445), *Annu. Rev. Entomol.* 37, 505–532. The classic account from the insect’s side. *Used in [17](../modules/17-navigation-by-scent.md).*
 - Singh, van Breugel, Rao & Brunton (2023), [Emergent behaviour and neural dynamics in artificial agents tracking odour plumes](https://doi.org/10.1038/s42256-022-00599-w), *Nat. Mach. Intell.* 5, 58–70. Trained agents rediscover surging and casting. *Used in [17](../modules/17-navigation-by-scent.md).*
+
+[![Four small panels: thin filaments wandering downwind of a source; the same structure as an image; a record at one point made of whiffs and blanks; a search path that sweeps from side to side and closes on the source.](../assets/figures/lib-plume-four-views.svg)](../assets/figures/lib-plume-four-views.svg)
+
+*Synthetic data. The route of this section in one row: the picture, the measurement, the statistics and the searcher. The search path is a sketch, not a simulation.*
 
 ## Navigation by scent
 
@@ -96,6 +109,10 @@ Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within 
 
 Their detection-limit paper is under [calibration](systems-and-validation.md#calibration-and-uncertainty).
 
+[![Three tiles with small four-rotor craft: one of 27 grams that maps an ethanol source in three dimensions in under 3 minutes; three of 37.5 grams each that seek a gas source together; and one that carries a moth antenna as its sensor.](../assets/figures/lib-small-searchers.svg)](../assets/figures/lib-small-searchers.svg)
+
+*Three small craft from this section, with the figures their entries give: Burgués above, Duisterhof and Anderson below.*
+
 ### Shigaki and colleagues
 
 - Shigaki, Sakurai, Ando, Kurabayashi & Kanzaki (2018), [Time-varying moth-inspired algorithm for chemical plume tracing in turbulent environment](https://doi.org/10.1109/LRA.2017.2730361), *IEEE Robot. Autom. Lett.* 3, 76–83. A moth-inspired surge-and-cast rule with time-varying parameters. *Used in [17](../modules/17-navigation-by-scent.md).*
@@ -118,6 +135,16 @@ Their detection-limit paper is under [calibration](systems-and-validation.md#cal
 
 **Route.** Keller & Vosshall for what a rating dataset is. Keller (2017) and Lee (2023) for predicting ratings from structure. Mainland for why people disagree. Snitz and Ravia for a distance between smells.
 
+> **Did you know?**
+>
+> [![One molecule with three arrows to three reports of its smell: sweaty and urinous, sweet and floral, and no smell at all.](../assets/figures/fact-androstenone.svg){: .fact-art}](../assets/figures/fact-androstenone.svg)
+>
+> Androstenone smells offensive ("sweaty, urinous") to some people, pleasant ("sweet, floral") to others and of nothing to the rest; a common variant of one receptor gene, OR7D4, accounts for part of the difference. The entries below treat a rating as a property of the rater as well as of the molecule.
+>
+> Source: [Keller et al. 2007](https://doi.org/10.1038/nature06162), *Nature*.
+> {: .fact-source}
+{: .fact-box}
+
 ### Mainland, Keller, Vosshall and colleagues
 
 - Keller & Vosshall (2016), [Olfactory perception of chemically diverse molecules](https://doi.org/10.1186/s12868-016-0287-2), *BMC Neurosci.* 17, 55. 55 people rate 480 molecules on intensity, pleasantness and 20 descriptors. *Used in [18](../modules/18-human-machine-alignment.md), [Lab 10](../labs/10-aligning-with-human-ratings.md).*
@@ -135,6 +162,10 @@ Their detection-limit paper is under [calibration](systems-and-validation.md#cal
 
 - Lee, Brian K.; Mayhew, Emily J.; Sanchez-Lengeling, Benjamin; et al., including Joel D. Mainland (2023), [A principal odor map unifies diverse tasks in olfactory perception](https://doi.org/10.1126/science.ade4401), *Science* 381, 999–1006. A learned odour map, tested prospectively on 400 new molecules. *Used in [18](../modules/18-human-machine-alignment.md).*
 - Tom, Ser, Rajaonson, Lo, Park, Lee & Sanchez-Lengeling (2025), [Does this smell the same? Learning representations of olfactory mixtures using inductive biases](https://doi.org/10.1088/2632-2153/adfffc), *Mach. Learn.: Sci. Technol.* 6, 035063. The odour map extended to mixtures. *Used in [18](../modules/18-human-machine-alignment.md).*
+
+[![Three tiles of numbers from this section: 55 people, 480 molecules and 20 descriptors in Keller and Vosshall 2016; 332 people in Trimmer and colleagues 2019; 400 new molecules in Lee and colleagues 2023.](../assets/figures/lib-ratings-in-numbers.svg)](../assets/figures/lib-ratings-in-numbers.svg)
+
+*The sizes of three studies listed above. Read the size of the panel before the result.*
 
 ### Mershin and colleagues: machine and biological noses
 
@@ -159,6 +190,10 @@ Their detection-limit paper is under [calibration](systems-and-validation.md#cal
 - Hassan, Wang & Mahmud (2024), [Robotic odor source localization via vision and olfaction fusion navigation algorithm](https://doi.org/10.3390/s24072309), *Sensors* 24, 2309. One navigation rule that uses camera and plume. *Used in [19](../modules/19-multimodal-fusion.md).*
 - Park, Jang, Kim, Lee, Kim & Oh (2026), [Semantic-GSL: vision-language semantics for information-theoretic gas source localization](https://doi.org/10.1109/LRA.2026.3746162), *IEEE Robot. Autom. Lett.* 11, 14180–14187. Vision-language semantics inside an information-driven search. *Used in [19](../modules/19-multimodal-fusion.md), [Lab 11](../labs/11-fusing-vision-gas-and-wind.md).*
 
+[![A dot for each of the 75 entries on this page, in eight rows by section, against year of publication from 1982 to 2026. Dots are sparse before 2005 and dense after 2015.](../assets/figures/lib-readings-by-year.svg)](../assets/figures/lib-readings-by-year.svg)
+
+*All 75 entries on this page by section and year, the two sections below included. The earliest is from 1982; 56 date from 2016 or later.*
+
 ## Kordel Kade France and collaborators: from sensing to embodied systems
 
 **Route.** Start with the transient-inference and calibration studies, then compare navigation and multimodal evaluation. The [clinical studies with Shalini Prasad and collaborators](systems-and-validation.md#breath-and-clinical-evidence) provide a separate route through analytical and clinical evidence. Status labels distinguish conference contributions, preprints and model cards; they are not interchangeable evidence.
@@ -176,6 +211,16 @@ Their detection-limit paper is under [calibration](systems-and-validation.md#cal
 ## Valentina Parma, Joel Mainland and human measurement
 
 **Route.** Operational definitions before model fitting: distinguish detection, intensity, identification and the kind of reference each supplies.
+
+> **Did you know?**
+>
+> [![The number minus 79.7 above a bar that fills 79.7 percent of a 100-point scale.](../assets/figures/fact-smell-loss-survey.svg){: .fact-art}](../assets/figures/fact-smell-loss-survey.svg)
+>
+> In the first 11 days of a 2020 international survey, 4,039 people with COVID-19 reported that their sense of smell had fallen by a mean of 79.7 points on a 100-point scale. The number is a self-report, which is why the entries below ask what kind of reference each measurement supplies.
+>
+> Source: [Parma et al. 2020](https://doi.org/10.1093/chemse/bjaa041), *Chemical Senses*.
+> {: .fact-source}
+{: .fact-box}
 
 - Parma, Valentina; Hannum, M. E.; O’Leary, M.; Pellegrino, R.; Rawson, N. E.; Reed, D. R.; & Dalton, P. H. (2021), [SCENTinel 1.0: Development of a Rapid Test to Screen for Smell Loss](https://doi.org/10.1093/chemse/bjab012), *Chemical Senses* 46, bjab012. Peer-reviewed development of a human smell test; separate detection, intensity and identification. This is unrelated to the Scentience ODK. *Used in [18](../modules/18-human-machine-alignment.md).*
 - Parma, Valentina; Ohla, Kathrin; Veldhuizen, Maria G.; et al. (2020), [More Than Smell—COVID-19 Is Associated With Severe Impairment of Smell, Taste, and Chemesthesis](https://doi.org/10.1093/chemse/bjaa041), *Chemical Senses* 45(7), 609–622. Peer-reviewed study; distinguish sensory modalities and self-reported evidence. *Extends [18](../modules/18-human-machine-alignment.md).*

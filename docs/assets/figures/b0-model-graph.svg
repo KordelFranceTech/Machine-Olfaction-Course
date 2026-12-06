@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="410.4pt" viewBox="0 0 792 410.4" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The stage B0 response model as a calculation graph</title>
+<desc id="figure-description">Eight inputs in blue feed two predictions. Film volume 1.0 microlitre over a well area of 37 square millimetres gives a film thickness of 27 micrometres. Thickness squared over the diffusion coefficient, 7.3 times ten to the minus ten square metres per second, gives a diffusion time of 1.0 second. Solubility 3.9 moles per cubic metre, oxygen fraction 0.21 and pressure 101.3 kilopascals give 0.82 moles per cubic metre of oxygen at the top of the film. One electron per molecule, the Faraday constant, an electrode area of 12.6 square millimetres, the diffusion coefficient and that concentration, divided by the thickness, give a steady current of 27 microamperes.</desc>
+ <title>The stage B0 response model as a calculation graph</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The stage B0 response model as a calculation graph</dc:title>
+    <dc:description>Eight inputs in blue feed two predictions. Film volume 1.0 microlitre over a well area of 37 square millimetres gives a film thickness of 27 micrometres. Thickness squared over the diffusion coefficient, 7.3 times ten to the minus ten square metres per second, gives a diffusion time of 1.0 second. Solubility 3.9 moles per cubic metre, oxygen fraction 0.21 and pressure 101.3 kilopascals give 0.82 moles per cubic metre of oxygen at the top of the film. One electron per molecule, the Faraday constant, an electrode area of 12.6 square millimetres, the diffusion coefficient and that concentration, divided by the thickness, give a steady current of 27 microamperes.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 410.4
+L 792 410.4
+L 792 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.695686 99.533631
+L 111.372901 99.533631
+Q 117.327443 99.533631 117.327443 93.702833
+L 117.327443 47.639529
+Q 117.327443 41.808731 111.372901 41.808731
+L 16.695686 41.808731
+Q 10.741144 41.808731 10.741144 47.639529
+L 10.741144 93.702833
+Q 10.741144 99.533631 16.695686 99.533631
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 129.831981 99.533631
+L 215.577383 99.533631
+Q 221.531925 99.533631 221.531925 93.702833
+L 221.531925 47.639529
+Q 221.531925 41.808731 215.577383 41.808731
+L 129.831981 41.808731
+Q 123.877439 41.808731 123.877439 47.639529
+L 123.877439 93.702833
+Q 123.877439 99.533631 129.831981 99.533631
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 254.877359 99.533631
+L 385.281825 99.533631
+Q 391.236367 99.533631 391.236367 93.702833
+L 391.236367 47.639529
+Q 391.236367 41.808731 385.281825 41.808731
+L 254.877359 41.808731
+Q 248.922817 41.808731 248.922817 47.639529
+L 248.922817 93.702833
+Q 248.922817 99.533631 254.877359 99.533631
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 403.740904 99.533631
+L 492.463577 99.533631
+Q 498.418119 99.533631 498.418119 93.702833
+L 498.418119 47.639529
+Q 498.418119 41.808731 492.463577 41.808731
+L 403.740904 41.808731
+Q 397.786363 41.808731 397.786363 47.639529
+L 397.786363 93.702833
+Q 397.786363 99.533631 403.740904 99.533631
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 510.922657 99.533631
+L 605.599872 99.533631
+Q 611.554414 99.533631 611.554414 93.702833
+L 611.554414 47.639529
+Q 611.554414 41.808731 605.599872 41.808731
+L 510.922657 41.808731
+Q 504.968115 41.808731 504.968115 47.639529
+L 504.968115 93.702833
+Q 504.968115 99.533631 510.922657 99.533631
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 635.968035 99.533631
+L 775.304314 99.533631
+Q 781.258856 99.533631 781.258856 93.702833
+L 781.258856 47.639529
+Q 781.258856 41.808731 775.304314 41.808731
+L 635.968035 41.808731
+Q 630.013493 41.808731 630.013493 47.639529
+L 630.013493 93.702833
+Q 630.013493 99.533631 635.968035 99.533631
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 635.968035 172.418604
+L 694.917999 172.418604
+Q 700.872541 172.418604 700.872541 166.587807
+L 700.872541 120.524503
+Q 700.872541 114.693705 694.917999 114.693705
+L 635.968035 114.693705
+Q 630.013493 114.693705 630.013493 120.524503
+L 630.013493 166.587807
+Q 630.013493 172.418604 635.968035 172.418604
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 713.377079 172.418604
+L 775.304314 172.418604
+Q 781.258856 172.418604 781.258856 166.587807
+L 781.258856 120.524503
+Q 781.258856 114.693705 775.304314 114.693705
+L 713.377079 114.693705
+Q 707.422537 114.693705 707.422537 120.524503
+L 707.422537 166.587807
+Q 707.422537 172.418604 713.377079 172.418604
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 16.695686 236.557381
+L 215.577383 236.557381
+Q 221.531925 236.557381 221.531925 230.726584
+L 221.531925 175.917083
+Q 221.531925 170.086285 215.577383 170.086285
+L 16.695686 170.086285
+Q 10.741144 170.086285 10.741144 175.917083
+L 10.741144 230.726584
+Q 10.741144 236.557381 16.695686 236.557381
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 254.877359 236.557381
+L 379.327283 236.557381
+Q 385.281825 236.557381 385.281825 230.726584
+L 385.281825 175.917083
+Q 385.281825 170.086285 379.327283 170.086285
+L 254.877359 170.086285
+Q 248.922817 170.086285 248.922817 175.917083
+L 248.922817 230.726584
+Q 248.922817 236.557381 254.877359 236.557381
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 579.399888 280.288366
+L 775.304314 280.288366
+Q 781.258856 280.288366 781.258856 274.457568
+L 781.258856 219.648067
+Q 781.258856 213.81727 775.304314 213.81727
+L 579.399888 213.81727
+Q 573.445346 213.81727 573.445346 219.648067
+L 573.445346 274.457568
+Q 573.445346 280.288366 579.399888 280.288366
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 281.672797 388.158127
+L 605.599872 388.158127
+Q 611.554414 388.158127 611.554414 382.327329
+L 611.554414 324.60243
+Q 611.554414 318.771632 605.599872 318.771632
+L 281.672797 318.771632
+Q 275.718255 318.771632 275.718255 324.60243
+L 275.718255 382.327329
+Q 275.718255 388.158127 281.672797 388.158127
+z
+" clip-path="url(#p740571d6b5)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 2.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 64.034294 102.119873
+Q 64.034294 134.810084 64.034294 165.823244
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 67.034294 159.823244
+L 64.034294 165.823244
+L 61.034294 159.823244
+z
+" clip-path="url(#p740571d6b5)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 172.704682 102.119873
+Q 172.704682 134.810084 172.704682 165.823244
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 175.704682 159.823244
+L 172.704682 165.823244
+L 169.704682 159.823244
+z
+" clip-path="url(#p740571d6b5)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 224.126279 203.321833
+Q 235.226813 203.321833 244.426689 203.321833
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #ffbe78; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 238.426689 200.321833
+L 244.426689 203.321833
+L 238.426689 206.321833
+z
+" clip-path="url(#p740571d6b5)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 294.772789 102.119873
+Q 294.772789 134.810084 294.772789 165.599637
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #ffbe78; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 297.772789 159.599637
+L 294.772789 165.599637
+L 291.772789 159.599637
+z
+" clip-path="url(#p740571d6b5)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 159.55628 238.126108
+Q 229.273703 277.665003 297.337842 316.266268
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #56d9c9; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 293.598702 310.696813
+L 297.337842 316.266268
+L 290.638793 315.915907
+z
+" clip-path="url(#p740571d6b5)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 383.207121 102.089925
+Q 399.870302 209.151666 416.275571 314.556307
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 418.317146 308.166317
+L 416.275571 314.556307
+L 412.388524 309.089053
+z
+" clip-path="url(#p740571d6b5)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 448.170499 102.116545
+Q 451.823805 209.15191 455.419904 314.5112
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 458.213486 308.412356
+L 455.419904 314.5112
+L 452.216978 308.617027
+z
+" clip-path="url(#p740571d6b5)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 557.722039 102.04334
+Q 527.743702 209.154546 498.217369 314.650762
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 502.72349 309.681368
+L 498.217369 314.650762
+L 496.945527 308.064229
+z
+" clip-path="url(#p740571d6b5)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 705.636175 102.115353
+Q 705.636175 107.112895 705.636175 110.433386
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 708.636175 104.433386
+L 705.636175 110.433386
+L 702.636175 104.433386
+z
+" clip-path="url(#p740571d6b5)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 665.14529 175.00054
+Q 665.14529 193.116252 665.14529 209.554913
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 668.14529 203.554913
+L 665.14529 209.554913
+L 662.14529 203.554913
+z
+" clip-path="url(#p740571d6b5)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 744.340696 175.00054
+Q 744.340696 193.116252 744.340696 209.554913
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 747.340696 203.554913
+L 744.340696 209.554913
+L 741.340696 203.554913
+z
+" clip-path="url(#p740571d6b5)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 608.724771 282.012551
+Q 583.568379 299.529781 559.97175 315.960898
+" clip-path="url(#p740571d6b5)" style="fill: none; stroke: #56d9c9; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 566.609932 314.994181
+L 559.97175 315.960898
+L 563.181285 310.070322
+z
+" clip-path="url(#p740571d6b5)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(30.732653 67.547697)">Film volume</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(46.9757 79.86529)">1.0 µL</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(147.139135 67.547697)">Well area</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(151.038119 79.86529)">37 mm²</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(287.983654 67.547697)">Diffusion, D</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(274.887639 79.86529)">7.3 × 10⁻¹⁰ m²/s</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(415.699507 67.547697)">Electrons, n</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(444.602866 79.86529)">1</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(525.056733 67.547697)">Electrode, A</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(531.347358 79.86529)">12.6 mm²</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(673.291018 67.547697)">Solubility, S</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(675.47555 79.86529)">3.9 mol/m³</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(662.187705 140.43267)">x</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(653.196924 152.750264)">0.21</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(741.024368 140.43267)">P</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(717.223118 152.750264)">101.3 kPa</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(77.231769 200.198349)">Film thickness</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(42.44341 212.515943)">L = V ÷ well area = 27 µm</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(275.060133 199.914396)">Diffusion time</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(263.282321 213.351771)">t ≈ L² ÷ D = 1.0 s</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(626.517492 243.929333)">Oxygen in the film</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(596.728117 256.246927)">c = S x P ÷ P° = 0.82 mol/m³</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(397.346295 349.915465)">Steady current</text>
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(364.570905 363.912731)">i = n F A D c ÷ L = 27 µA</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(11.932053 348.047867)">F = 96,485 C/mol</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(11.932053 362.037117)">P° = 101.325 kPa</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="11.932053" y="296.734513" transform="rotate(-0 11.932053 296.734513)">Blue: an input with a source and a range</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="14.397896" transform="rotate(-0 396 14.397896)">The stage B0 model: eight inputs, two predictions</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p740571d6b5">
+   <rect x="3.00024" y="28.397896" width="785.99952" height="379.001864"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -4,6 +4,7 @@ title: "Labs"
 section: labs
 kicker: "Eleven questions, each answered in a notebook"
 meta: "Every lab runs offline on labelled synthetic data; a bench log or a kit recording can take its place"
+description: "Eleven computational labs in machine olfaction. Each asks one question about a sensing system and answers it with a notebook you can run again."
 ---
 
 A lab asks one question about the device and answers it with a calculation you can run again. Each has a short page that sets the tasks and a notebook with a working baseline. The data are synthetic and say so. Each notebook generates its own from fixed seeds or reads a stage's synthetic dataset, so the numbers on the page are the numbers you get.
@@ -25,6 +26,10 @@ A lab asks one question about the device and answers it with a calculation you c
 | [11 · Fusing vision, gas and wind](11-fusing-vision-gas-and-wind.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 17, 19 | [lab11](../assets/notebooks/lab11-fusing-vision-gas-and-wind.ipynb) |
 
 Do a lab when you reach its stage on the [build track](../build-ladder.md). Lab 08 comes last: it defends the whole [design dossier](../design-studio.md).
+
+[![A grid of the eleven labs against the twenty modules, the ten build stages B0 to B9 and the eight ODK checkpoints O0 to O7, with a filled cell where a lab needs a module, goes with a stage or applies at a checkpoint.](../assets/figures/labs-map.svg)](../assets/figures/labs-map.svg)
+
+*Each lab draws on a few modules and meets one or two practical checkpoints on either path. Lab 08 is the exception: it goes with all ten stages.*
 
 ## ODK integration
 
@@ -61,6 +66,12 @@ You need Python 3 with numpy, scipy, pandas and matplotlib, and a copy of the re
 1. Open the notebook from `docs/assets/notebooks/` in Jupyter and run every cell from the top. Each finishes in under a minute.
 2. Read the output of the baseline before you change anything. It already works.
 3. Find the lines marked `# TASK`. Each is one task from the lab's page.
+
+Each baseline ends in a plot of its own.
+
+[![Eleven thumbnail sketches, one for each lab, from bars of four rates in Lab 01 to a belief on a grid in Lab 11.](../assets/figures/labs-plot-gallery.svg)](../assets/figures/labs-plot-gallery.svg)
+
+*Sketches, not data: the shape of the main plot in each lab. The plots themselves, with their numbers, are on the lab pages.*
 
 No Jupyter? The same code is a plain script in `tools/labs/`. From the top folder of the repository:
 

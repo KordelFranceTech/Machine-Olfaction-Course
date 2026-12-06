@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 15 · Part 4: signals to meaning"
 meta: "Graduate · about 4 hours · needs Modules 11, 13 and 14"
 math: true
+description: "Learn to split sensor data so that the test matches the claim, recognise drift as a change in the input distribution, restore a model with a few transfer standards, and decide when a…"
 ---
 
 **After this module you can** split sensor data so that the test matches the claim, recognise drift as a change in the input distribution, restore a model with a few transfer standards, and decide when a classifier should answer "unknown".
@@ -103,6 +104,13 @@ The distance rule catches the unknown vapour: 96 % rejected. It does not catch d
 Always report coverage with accuracy ([Chow 1970](https://doi.org/10.1109/TIT.1970.1054406)). On days 4 to 10 the frozen model is 78 % right when it answers everything and 90 % right when the gap rule lets it answer 60 %.
 
 Robots meet unknowns routinely. For emergency response, where the gases cannot be listed in advance, the Lilienthal group learns classes online without labels ([Fan et al. 2019](https://doi.org/10.3390/s19030685)) and detects "something new" with one-class models trained on clean air alone ([Fan et al. 2022](https://doi.org/10.3389/fchem.2022.863838)).
+
+> **Case study · Emergency response**
+>
+> After a fire or spill nobody can list the gases in advance. A classifier trained on known gases will name a stranger as a friend unless it is allowed to say "unknown". [Read the case](../applications.md#emergency-response): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
+
+**Two kinds of label.** A chemical label, such as ethanol at 40 ppm, can be checked against a reference instrument. A perceptual label, such as "fruity", can be checked only against people and carries their disagreement. Pretrained olfaction–vision–language embeddings such as [COLIP](https://huggingface.co/kordelfrance/Olfaction-Vision-Language-Embeddings) are useful features for both kinds. They are also one more thing that shifts between domains, so score them on held-out sessions like any other feature ([Module 18](18-human-machine-alignment.md#models-built-to-bridge-the-two)).
 
 ## Benchmark hygiene
 

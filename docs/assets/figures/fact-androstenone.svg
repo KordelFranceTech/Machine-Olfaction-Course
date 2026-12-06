@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">One molecule, three reports</title>
+<desc id="figure-description">A single dot, one molecule, with three arrows to three reports of its smell: sweaty and urinous; sweet and floral; no smell at all.</desc>
+ <title>One molecule, three reports</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>One molecule, three reports</dc:title>
+    <dc:description>A single dot, one molecule, with three arrows to three reports of its smell: sweaty and urinous; sweet and floral; no smell at all.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 45.370164 112.331966
+C 50.33794 112.331966 55.102917 110.358248 58.615664 106.8455
+C 62.128412 103.332753 64.10213 98.567776 64.10213 93.6
+C 64.10213 88.632224 62.128412 83.867247 58.615664 80.3545
+C 55.102917 76.841752 50.33794 74.868034 45.370164 74.868034
+C 40.402388 74.868034 35.637411 76.841752 32.124664 80.3545
+C 28.611916 83.867247 26.638198 88.632224 26.638198 93.6
+C 26.638198 98.567776 28.611916 103.332753 32.124664 106.8455
+C 35.637411 110.358248 40.402388 112.331966 45.370164 112.331966
+z
+" clip-path="url(#p92c50b946a)" style="fill: #ff9ecf; stroke: #ff9ecf; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ff9ecf; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="45.370164" y="134.959151" transform="rotate(-0 45.370164 134.959151)">one</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ff9ecf; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="45.370164" y="154.137116" transform="rotate(-0 45.370164 154.137116)">molecule</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 73.681749 77.844324
+Q 98.890357 57.36233 122.363521 38.290384
+" style="fill: none; stroke: #ff8f8f; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 115.815059 39.745598
+L 122.363521 38.290384
+L 119.598615 44.402282
+z
+" style="fill: #ff8f8f; stroke: #ff8f8f; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ff8f8f; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="134.570004" y="39.207292" transform="rotate(-0 134.570004 39.207292)">“sweaty, urinous”</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 74.132539 93.6
+Q 98.889795 93.6 121.410984 93.6
+" style="fill: none; stroke: #a6e36e; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 115.410984 90.6
+L 121.410984 93.6
+L 115.410984 96.6
+z
+" style="fill: #a6e36e; stroke: #a6e36e; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="fill: #a6e36e; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="134.570004" y="97.187188" transform="rotate(-0 134.570004 97.187188)">“sweet, floral”</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 73.681749 109.355676
+Q 98.890357 129.83767 122.363521 148.909616
+" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 119.598615 142.797718
+L 122.363521 148.909616
+L 115.815059 147.454402
+z
+" style="fill: #aebec7; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="134.570004" y="155.167083" transform="rotate(-0 134.570004 155.167083)">no smell at all</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p92c50b946a">
+   <rect x="3.00024" y="4.40016" width="267.59952" height="178.39968"/>
+  </clipPath>
+ </defs>
+</svg>

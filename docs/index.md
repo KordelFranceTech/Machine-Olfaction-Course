@@ -9,21 +9,36 @@ title: 'Foundations of Machine Olfaction'
 
 **Build a chemical sensor from first principles, then teach a robot to use it.**
 
+By [Kordel K. France](about.md) · [Scentience](https://scentience.ai) · a graduate course in twenty modules · [how to cite](references/citing-the-course.md)
+{: .byline}
+
 ![A ripple across a liquid surface becomes an electrical signal.](assets/scenes/hero.webp){: width="1600" height="901"}
 
-A camera receives light and a microphone receives pressure. A chemical sensor has to bring molecules to a material, let them react, and measure the change. This course follows that chain by building one instrument, an ionic-liquid electrochemical vapour sensor, and then putting it on a robot. The Scentience ODK route adds ready-to-use hardware for the same questions about sampling, measurement, inference and robotics. It is written for first-year graduate students in mathematics, computer science, engineering and the physical sciences.
+A camera receives light and a microphone receives pressure. A chemical sensor has to bring molecules to a material, let them react, and measure the change. Smell is the sense that robots and physical AI systems still lack. This course follows that chain from molecule to measurement to robot, and ends with machines that find a smell, describe it in terms people share, and combine it with sight. There are two ways through. **Path A**, recommended, uses the Scentience ODK: a ready-to-use kit, an app and APIs that let you run every experiment without building hardware. **Path B** builds an independent instrument, an ionic-liquid electrochemical vapour sensor, from purchased parts. The course is written for first-year graduate students in mathematics, computer science, engineering and the physical sciences.
 
 | Start here | What you will find |
 | --- | --- |
-| [What you will build](the-device.md) | The instrument, its design values and its parts |
-| [Build track](build-ladder.md) | Ten stages, each with an acceptance test and a synthetic dataset |
-| [ODK route](odk.md) | App setup, capabilities and interfaces; [eight experiment stages](odk-track.md) alongside the course |
+| [Path A · Start with the ODK](odk.md) | App setup, the API map and a first model; then [eight experiment stages](odk-track.md) alongside the course |
 | [Your first ODK dataset](odk-data.md) | A local export-inspection notebook and labelled practice data |
+| [Path B · What you will build](the-device.md) | The independent instrument, its design values and its parts; [ten build stages](build-ladder.md), each with an acceptance test |
+| [Applications](applications.md) | Ten case studies, from leak localisation to embodied AI, each mapped to both paths |
 | [Modules](modules/index.md) | The reasoning behind every stage, in five parts |
 | [Labs](labs/index.md) | Eleven notebooks, one for each stage and theme |
+| [Milestones](milestones.md) | Track your progress and share each part you finish |
 | [Prerequisite check](getting-started.md) | A short diagnostic and a bridge for your background |
 
-## The instrument
+## Two practical paths
+
+[![Two practical paths share one scientific foundation: Path A runs eight ODK stages from a first recording to a capstone; Path B builds an independent teaching instrument in ten stages.](assets/figures/odk-routes.svg)](assets/figures/odk-routes.svg)
+
+| You have | Route |
+| --- | --- |
+| A Scentience Olfactory Development Kit, or the intention to get one | **Path A (recommended):** start with the [app](odk.md), then use [O0–O7](odk-track.md) for repeatable experiments, integration and robotics. No kit yet? The same stages run on replay and labelled practice data |
+| A bench, a potentiostat and about a semester | **Path B:** follow the [independent reference build](build-ladder.md), reading each module before its stage |
+
+Both paths share twenty modules and eleven labs. Public data, replay and labelled synthetic datasets support laptop-only study. For a seminar, use the [teaching guide](teaching-guide.md) and [course plan](curriculum.md). Undergraduate mathematics, chemistry, physics and computer science are assumed.
+
+## The Path B instrument
 
 [![Block diagram of the reference build from sample inlet to calibrated reading, each block labelled with its build stage.](assets/figures/device-signal-chain.svg)](assets/figures/device-signal-chain.svg)
 
@@ -33,24 +48,15 @@ The reference build illustrates public electrochemical methods. Its materials an
 
 ## Five parts
 
-| Part | Question it answers | Modules | Build stages |
-| --- | --- | --- | --- |
-| 1 · Foundations | What is being measured, and how fast can it arrive? | [01](modules/01-molecules-and-measurement.md)–[03](modules/03-transport-and-partitioning.md) | [B0](build/b0-model-and-parts.md)–[B1](build/b1-potentiostat-check.md) |
-| 2 · The sensing element | What happens in the film and at the electrode? | [04](modules/04-electrode-interfaces.md)–[06](modules/06-electrochemical-methods.md) | [B2](build/b2-electrode-and-film.md)–[B3](build/b3-choose-the-potential.md) |
-| 3 · The instrument | How does a sample reach the film unchanged? | [07](modules/07-sampling-and-fluidics.md)–[11](modules/11-calibration-and-uncertainty.md) | [B4](build/b4-cartridge-and-contacts.md)–[B7](build/b7-calibration.md) |
-| 4 · Signals to meaning | What can an array and a model legitimately claim? | [12](modules/12-breath-sensing-and-clinical-evidence.md)–[15](modules/15-machine-learning-and-domain-shift.md) | [B8](build/b8-four-element-array.md) |
-| 5 · Olfaction for robots | How does a machine find a smell, agree with people about it, and combine it with other senses? | [16](modules/16-olfaction-and-active-sampling.md)–[20](modules/20-system-design-and-evidence.md) | [B9](build/b9-two-units-on-a-mobile-base.md) |
+| Part | Question it answers | Modules | Path A | Path B |
+| --- | --- | --- | --- | --- |
+| 1 · Foundations | What is being measured, and how fast can it arrive? | [01](modules/01-molecules-and-measurement.md)–[03](modules/03-transport-and-partitioning.md) | [O0](odk-track.md#o0)–[O1](odk-track.md#o1) | [B0](build/b0-model-and-parts.md)–[B1](build/b1-potentiostat-check.md) |
+| 2 · The sensing element | What happens in the film and at the electrode? | [04](modules/04-electrode-interfaces.md)–[06](modules/06-electrochemical-methods.md) | [O2](odk-track.md#o2)–[O3](odk-track.md#o3) | [B2](build/b2-electrode-and-film.md)–[B3](build/b3-choose-the-potential.md) |
+| 3 · The instrument | How does a sample reach the sensor unchanged? | [07](modules/07-sampling-and-fluidics.md)–[11](modules/11-calibration-and-uncertainty.md) | [O3](odk-track.md#o3), [O5](odk-track.md#o5) | [B4](build/b4-cartridge-and-contacts.md)–[B7](build/b7-calibration.md) |
+| 4 · Signals to meaning | What can an array and a model legitimately claim? | [12](modules/12-breath-sensing-and-clinical-evidence.md)–[15](modules/15-machine-learning-and-domain-shift.md) | [O4](odk-track.md#o4) | [B8](build/b8-four-element-array.md) |
+| 5 · Olfaction for robots | How does a machine find a smell, agree with people about it, and combine it with other senses? | [16](modules/16-olfaction-and-active-sampling.md)–[20](modules/20-system-design-and-evidence.md) | [O6](odk-track.md#o6)–[O7](odk-track.md#o7) | [B9](build/b9-two-units-on-a-mobile-base.md) |
 
 ![A walking robot follows a trail of vapour across a forest floor.](assets/scenes/robot-field-explorer.webp){: loading="lazy" decoding="async" width="1600" height="901"}
-
-## Two practical paths
-
-| You have | Route |
-| --- | --- |
-| A Scentience Olfactory Development Kit | **Path A (recommended):** start with the [app](odk.md), then use [O0–O7](odk-track.md) for repeatable experiments, integration and robotics |
-| A bench, a potentiostat and about a semester | **Path B:** follow the [independent reference build](build-ladder.md), reading each module before its stage |
-
-Both paths share twenty modules and eleven labs. Public data, replay and labelled synthetic datasets support laptop-only study. For a seminar, use the [teaching guide](teaching-guide.md) and [course plan](curriculum.md). Undergraduate mathematics, chemistry, physics and computer science are assumed.
 
 ## How the course treats evidence
 
@@ -61,6 +67,11 @@ Every module identifies both paths. Each stage, module and lab carries a green O
 The ODK is a general olfactory sensor rather than a laboratory analytical instrument. Its route uses documented interfaces and student measurements; Scentience-specific materials recipes, internal design, manufacturing methods and proprietary calibration data remain outside the course.
 
 Use the [benchmark card](benchmark-card.md) to make an experiment reproducible and the [citation guide](references/citing-the-course.md) to credit the course and its scientific sources.
+
+> **In a hurry?**
+>
+> Skip the course and get started with the Scentience olfactory development kit (ODK) here: [ODK: Getting Started](odk-getting-started.md).
+{: .odk-box}
 
 Scientific references updated: 5 December 2026. ODK integration updated from Scentience onboarding information: 5 December 2026.
 

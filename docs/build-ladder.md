@@ -5,6 +5,7 @@ section: build
 kicker: "Ten stages from a model to two sensors on a robot"
 meta: "Path B · Independent reference build · synthetic data support every stage"
 math: true
+description: "The Path B build track: ten stages from a model to two sensors on a robot, each adding one part to the reference build and ending with an acceptance test."
 ---
 
 **Path B** teaches the independent reference instrument. For the recommended **Path A**, follow the [Scentience ODK experiments](odk-track.md) alongside the same modules.
@@ -49,6 +50,10 @@ Keep a build log. For each session record the date, electrode and liquid lot num
 | [B7](build/b7-calibration.md) | A calibrated instrument | Detection limit from blanks, confirmed on a different day | [11](modules/11-calibration-and-uncertainty.md) |
 | [B8](build/b8-four-element-array.md) | A four-element array | Two vapours separated from humidity on a day the model has not seen | [13](modules/13-arrays-and-selectivity.md)–[15](modules/15-machine-learning-and-domain-shift.md) |
 | [B9](build/b9-two-units-on-a-mobile-base.md) | Two units on a mobile base | Source reached in a fan-driven plume in repeated trials | [16](modules/16-olfaction-and-active-sampling.md)–[19](modules/19-multimodal-fusion.md) |
+
+[![The ten build stages B0 to B9 in order, each with what is made and its acceptance test, joined by arrows; dashed links show that the B3 result checks the B0 prediction and that the B1 noise floor bounds the detection limit at B7.](assets/figures/build-dependency.svg)](assets/figures/build-dependency.svg)
+
+*Each stage must pass before the next starts. Two results reach across the ladder: B3 checks the prediction made at B0, and the noise floor recorded at B1 bounds the detection limit at B7.*
 
 ## B0 · Model and parts
 {: #b0}
@@ -99,6 +104,10 @@ Run four films in one flow cell: two identical and two different. Show which vap
 {: #b9}
 
 Mount two calibrated units on a slow ground robot in a fan-driven plume of a benign vapour. Compare arrival times, then run the surge-and-cast search from [Module 17](modules/17-navigation-by-scent.md). [Full stage page](build/b9-two-units-on-a-mobile-base.md).
+
+[![Ten cards, one for each build stage, each with one number from its acceptance test: a factor of two at B0, 2 percent at B1, 15 percent at B2, three blanks at B3, twenty insertions at B4, two paths at B5, eight hours at B6, two days at B7, four films at B8 and two units at B9.](assets/figures/build-pass-marks.svg)](assets/figures/build-pass-marks.svg)
+
+*One number from each stage's test, taken from the summaries above. The stage pages give the full tests.*
 
 ## ODK route
 

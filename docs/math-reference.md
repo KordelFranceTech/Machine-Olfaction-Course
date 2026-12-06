@@ -4,6 +4,7 @@ title: "Mathematics reference"
 kicker: "Study tools · Every equation the course relies on"
 meta: "Grouped by part · each with its symbols, its assumptions and the module that derives it"
 math: true
+description: "Look an equation up here; learn it in the module named beside it. Numbers in the notes belong to the reference build."
 ---
 
 Look an equation up here; learn it in the module named beside it. Numbers in the notes belong to the [reference build](the-device.md). Results used in one place only, such as contact resistance and film creep, stay in [Module 09](modules/09-sample-storage-and-modularity.md).
@@ -53,6 +54,10 @@ Constants: $$R = 8.314$$ J/(mol·K), $$F = 96\,485$$ C/mol, $$k_B = 1.381\times1
 | Cottrell | $$i(t) = nFAc\sqrt{\dfrac{D}{\pi t}}$$ | Potential step; valid until $$t^{*} = L^2/\pi D$$ | [03](modules/03-transport-and-partitioning.md), [06](modules/06-electrochemical-methods.md) |
 | Steady current | $$i_\mathrm{ss} = \dfrac{nFADKc_g}{L}$$ | On the plateau; gas supply keeps up. 27 µA for oxygen in air | [03](modules/03-transport-and-partitioning.md) |
 
+[![Six small charts of curves from this page: the wave shape, the Cottrell decay, the step response of a mixing volume, the chance of being on the wrong side of a cut point, the Gaussian kernel weight and the Allan deviation.](assets/figures/math-curve-gallery.svg)](assets/figures/math-curve-gallery.svg)
+
+*Calculated from the equations in the tables; the Allan deviation uses the values of [Problem 24](assessments/problem-set.md#part-5). Six shapes to recognise on sight: a wave, a square-root decay, a rise to a plateau, a tail probability, a bell and a valley.*
+
 ## Part 2 · The sensing element
 {: #part-2}
 
@@ -87,6 +92,10 @@ Constants: $$R = 8.314$$ J/(mol·K), $$F = 96\,485$$ C/mol, $$k_B = 1.381\times1
 | Detection from $$n$$ blanks | $$y_C = \bar y_B + t_{0.95,\,n-1}\,s_B\sqrt{1 + \tfrac{1}{n}},\quad c_D \approx \dfrac{2(y_C - \bar y_B)}{s}$$ | With 20 blanks $$t = 1.729$$ and $$c_D = 3.5\,s_B/s$$ | [11](modules/11-calibration-and-uncertainty.md) |
 | Propagation | $$u_f^2 = \sum_i \left(\dfrac{\partial f}{\partial x_i}\right)^2 u_i^2$$ | Independent inputs, small errors. For a product, relative uncertainties add in quadrature ([JCGM 100](https://doi.org/10.59161/JCGM100-2008E)) | [11](modules/11-calibration-and-uncertainty.md), [20](modules/20-system-design-and-evidence.md) |
 
+[![A chain of six quantities from amount fraction to reported value, with the name of the equation that makes each step: gas amounts, Henry's law, steady current, transimpedance and calibration, and beneath them the rows that limit each step.](assets/figures/math-chain.svg)](assets/figures/math-chain.svg)
+
+*Where the rows of Parts 1 and 3 sit along the instrument. Five equations carry an amount in the gas to a reported number; the rows beneath say how fast, how noisy and how uncertain each step is.*
+
 ## Part 4 · Signals to meaning
 {: #part-4}
 
@@ -102,6 +111,16 @@ Constants: $$R = 8.314$$ J/(mol·K), $$F = 96\,485$$ C/mol, $$k_B = 1.381\times1
 | Undoing the lag | $$\hat c = \dfrac{1}{G}\left(y + \tau\dfrac{dy}{dt}\right)$$ | Needs the true $$\tau$$; multiplies noise by about $$\tau/\tau_f$$ | [14](modules/14-signal-processing-and-features.md) |
 | Calibration transfer | $$x_j' = x_j\,\dfrac{s_j(\mathrm{ref})}{s_j(d)}$$ | One standard on day $$d$$; response still linear | [15](modules/15-machine-learning-and-domain-shift.md) |
 | Distance to a class | $$D_k^2 = (\mathbf x - \boldsymbol\mu_k)^{\top}\Sigma^{-1}(\mathbf x - \boldsymbol\mu_k)$$ | Gaussian classes, pooled covariance. Abstain above 13.3 for four features | [15](modules/15-machine-learning-and-domain-shift.md) |
+
+> **Did you know?**
+>
+> [![Two circles of thirty dots each, drawn in different colours and joined by an approximately-equals sign: two mixtures with no shared component that smell alike.](assets/figures/fact-olfactory-white.svg){: .fact-art}](assets/figures/fact-olfactory-white.svg)
+>
+> Mixtures of about 30 odorants of equal intensity that span odour space smell alike, even when they share no component: an "olfactory white", by analogy with white light and white noise. The array model above has a similar blind spot: when its columns are not independent, different mixtures give the same readings.
+>
+> Source: [Weiss et al. 2012](https://doi.org/10.1073/pnas.1208110109), *PNAS*.
+> {: .fact-source}
+{: .fact-box}
 
 ## Part 5 · Olfaction for robots
 {: #part-5}

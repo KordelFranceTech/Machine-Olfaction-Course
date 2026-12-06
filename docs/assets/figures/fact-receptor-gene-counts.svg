@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Intact olfactory receptor genes in four kinds of mammal</title>
+<desc id="figure-description">Horizontal bars: African elephant 1,948 intact olfactory receptor genes; mouse and rat 1,000 to 1,200; dog about 800; person 396.</desc>
+ <title>Intact olfactory receptor genes in four kinds of mammal</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Intact olfactory receptor genes in four kinds of mammal</dc:title>
+    <dc:description>Horizontal bars: African elephant 1,948 intact olfactory receptor genes; mouse and rat 1,000 to 1,200; dog about 800; person 396.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 74.09399 168.58601
+L 270.59976 168.58601
+L 270.59976 3.00024
+L 74.09399 3.00024
+z
+" style="fill: #0c1419"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 74.09399 158.893184
+L 99.607526 158.893184
+L 99.607526 133.853385
+L 74.09399 133.853385
+z
+" clip-path="url(#p228c40425c)" style="fill: #ff9ecf"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 74.09399 118.506411
+L 125.636487 118.506411
+L 125.636487 93.466612
+L 74.09399 93.466612
+z
+" clip-path="url(#p228c40425c)" style="fill: #8dbdff"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 74.09399 78.119638
+L 138.522111 78.119638
+L 138.522111 53.079839
+L 74.09399 53.079839
+z
+" clip-path="url(#p228c40425c)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 138.522111 78.119638
+L 151.407736 78.119638
+L 151.407736 53.079839
+L 138.522111 53.079839
+z
+" clip-path="url(#p228c40425c)" style="fill: #ffbe78; opacity: 0.45"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 74.09399 37.732865
+L 199.59997 37.732865
+L 199.59997 12.693066
+L 74.09399 12.693066
+z
+" clip-path="url(#p228c40425c)" style="fill: #56d9c9"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="text_1">
+     <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="172.346875" y="181.704135" transform="rotate(-0 172.346875 181.704135)">intact smell-receptor genes</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_2">
+      <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="70.59399" y="151.122308" transform="rotate(-0 70.59399 151.122308)">person</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_3">
+      <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="70.59399" y="110.735535" transform="rotate(-0 70.59399 110.735535)">dog</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_4">
+      <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="70.59399" y="70.348762" transform="rotate(-0 70.59399 70.348762)">mouse, rat</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_5">
+      <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="70.59399" y="29.961989" transform="rotate(-0 70.59399 29.961989)">elephant</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 74.09399 168.58601
+L 74.09399 3.00024
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="fill: #ff9ecf; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="103.473213" y="149.822504" transform="rotate(-0 103.473213 149.822504)">396</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #8dbdff; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="129.502174" y="109.43573" transform="rotate(-0 129.502174 109.43573)">about 800</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="155.273423" y="69.048957" transform="rotate(-0 155.273423 69.048957)">1,000–1,200</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #56d9c9; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="203.465658" y="28.662184" transform="rotate(-0 203.465658 28.662184)">1,948</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p228c40425c">
+   <rect x="74.09399" y="3.00024" width="196.50577" height="165.58577"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -14,6 +14,9 @@ THEMES = [('Arrays, features,\ndrift', 'Modules 13–15', TEAL),
 
 # (group, one phrase per theme; None leaves the cell empty)
 GROUPS = [
+    ('Kordel K. France · Daescu',
+     ['continual\nlearning', 'sub-second\ninference', 'scent odometry,\nsim-to-real',
+      'shared space,\nmolecule dataset', 'olfaction–vision–\nlanguage model']),
     ('Schmuker · Dennler',
      ['drift benchmark\naudit', 'whiff timing,\nfast nose', None, None, None]),
     ('Crimaldi',
@@ -32,6 +35,8 @@ GROUPS = [
      [None, None, 'simulator, wind\nin the belief', None, 'vision and\nsemantics']),
     ('Mainland · Keller · Vosshall',
      [None, None, None, 'ratings, receptor\nvariation', None]),
+    ('Parma',
+     [None, None, None, 'rapid smell test,\nsmell-loss survey', None]),
     ('Sobel group',
      [None, None, None, 'a distance\nbetween smells', None]),
     ('Lee · Wiltschko',
@@ -46,7 +51,7 @@ LEFT, COLW, ROWH, HEADH = 3.2, 1.76, 0.74, 1.0
 def research_map():
     n = len(GROUPS)
     height = HEADH + n * ROWH
-    fig, ax = diagram('Whose work to read for which theme', size=(10, 8.8),
+    fig, ax = diagram('Whose work to read for which theme', size=(10, 0.9 + 0.66 * height),
                       xlim=(0, LEFT + 5 * COLW + 0.05), ylim=(-0.1, height))
     for j, (name, modules, color) in enumerate(THEMES):
         x = LEFT + j * COLW
@@ -71,7 +76,7 @@ def research_map():
                  for j, t in enumerate(cells) if t]
         parts.append(group.replace('\n', ' ') + ' (' + '; '.join(named) + ')')
     save(fig, 'lib-research-map', 'Research groups against the themes of the machine-olfaction reading list',
-         'Grid. Twelve rows are research groups; five columns are themes with their modules: arrays, '
+         'Grid. Fourteen rows are research groups; five columns are themes with their modules: arrays, '
          'features and drift (Modules 13 to 15), plumes and fast sensing (16), navigation by scent (17), '
          'human–machine alignment (18) and multimodal fusion (19). A filled cell names work the reading '
          'list gives for that group under that theme. ' + '. '.join(parts) + '. Empty cells mean only '

@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 16 · Part 5: olfaction for robots"
 meta: "Graduate · about 4 hours · needs Modules 03 and 14"
 math: true
+description: "Learn to describe what a turbulent plume delivers to one point in time, compute how much of it a sensor of given response time keeps, detect bouts in a slow record, and say what the…"
 ---
 
 **After this module you can** describe what a turbulent plume delivers to one point in time, compute how much of it a sensor of given response time keeps, detect bouts in a slow record, and say what the reference build can and cannot learn from a plume.
@@ -99,6 +100,10 @@ There are two ways to buy bandwidth.
 
 **Undo the filter in software.** Dividing by $$H$$ restores the waveform and multiplies the noise by $$1/\lvert H(f)\rvert$$: 8 at 1 Hz, 25 at 2 Hz, about 3,000 at 10 Hz for the 27 µm film. Deconvolution therefore buys a factor of a few, not a hundred. The practical route gives up the waveform and keeps *events*: bouts, or onset times. [Dennler et al. (2025)](https://doi.org/10.1088/2634-4386/add0dc) argue that such event-driven processing suits odour signals, which are sparse in time and not band-limited by turbulence.
 
+[![Noise gain against frequency on logarithmic axes: for the 27 µm film it is 8 at 1 Hz, 25 at 2 Hz and about 3,000 at 10 Hz; for a film one third as thick it is 9 at 10 Hz.](../assets/figures/m16-deconvolution-cost.svg)](../assets/figures/m16-deconvolution-cost.svg)
+
+*Calculated from $$H(f)$$ above with $$D = 3\times10^{-10}$$ m²/s. Software pays steeply for each hertz beyond the corner. The film one third as thick reaches 10 Hz for about the price the 27 µm film pays at 1 Hz.*
+
 ## What animals do
 
 Animals sample actively. Mammals sniff, insects sweep their antennae, and both move through the plume, so the stimulus is partly of their own making ([Crimaldi et al. 2022](https://doi.org/10.1007/s10827-021-00798-1)).
@@ -122,6 +127,10 @@ Fast, event-based olfaction attracts neuromorphic hardware, chips that compute w
 >
 > Four questions for any recognition result on gas-sensor data. What does a trivial baseline score: nearest neighbour, or a lookup table? Can the label be predicted from something other than the stimulus, such as the time of recording or the baseline before exposure? Were the test presentations recorded on a different day from the training ones ([Module 15](15-machine-learning-and-domain-shift.md))? Does "identify" mean recognising a new presentation, or restoring a stored one from a corrupted copy?
 {: .claim-box}
+
+[![Two panels of a drifting sensor baseline against day of recording. With three gases recorded in batches, the baseline alone names the gas in 27 of 30 recordings; with the gases in random order, in 10 of 30, which is chance.](../assets/figures/m16-batch-confound.svg)](../assets/figures/m16-batch-confound.svg)
+
+*Synthetic data. An invented sensor whose baseline drifts over 30 days, and three gases with ten recordings each. This is an illustration of the mechanism, not the benchmark's data: when gases are recorded in batches, the calendar carries the label.*
 
 ## The reference build on this axis
 

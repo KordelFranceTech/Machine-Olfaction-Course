@@ -1,0 +1,221 @@
+# Progress items and milestones for the Milestones page (milestones.md) and assets/progress.js.
+#
+# items       one entry for every module, lab, build stage and ODK checkpoint a reader can tick.
+#             Titles follow _data/order.yml. An item whose `url` is a whole page gets a
+#             "Mark complete" box on that page; O0–O7 are sections of one page, so they are
+#             ticked on the Milestones page only.
+# milestones  a badge unlocks when every id in `all` is ticked and, if `any_of` is present,
+#             when at least one of its lists is ticked in full.
+#             `share_as` completes the sentence "I just completed … in Foundations of Machine Olfaction".
+#
+# After changing a milestone, run `python3 tools/figures/badges.py` from the repository root.
+# It redraws the badges and cards and rewrites the pages in docs/milestones/.
+
+tracks:
+  - { id: odk, title: "Path A · Scentience ODK (recommended)", short: "Path A", url: /odk-track.html, note: "Checkpoints O0–O7 on the ODK experiment track" }
+  - { id: build, title: "Path B · Independent reference build", short: "Path B", url: /build-ladder.html, note: "Stages B0–B9" }
+  - { id: modules, title: "Modules", short: "Modules", url: /modules/, note: "Twenty modules in five parts" }
+  - { id: labs, title: "Labs", short: "Labs", url: /labs/, note: "Eleven computational labs" }
+
+parts:
+  - { id: 1, title: "Part 1 · Foundations" }
+  - { id: 2, title: "Part 2 · The sensing element" }
+  - { id: 3, title: "Part 3 · The instrument" }
+  - { id: 4, title: "Part 4 · Signals to meaning" }
+  - { id: 5, title: "Part 5 · Olfaction for robots" }
+
+items:
+  # Path A · Scentience ODK
+  - { id: o0, track: odk, url: "/odk-track.html#o0", title: "O0 · First app recording" }
+  - { id: o1, track: odk, url: "/odk-track.html#o1", title: "O1 · A trustworthy dataset" }
+  - { id: o2, track: odk, url: "/odk-track.html#o2", title: "O2 · Baseline and environment" }
+  - { id: o3, track: odk, url: "/odk-track.html#o3", title: "O3 · Repeated response and recovery" }
+  - { id: o4, track: odk, url: "/odk-track.html#o4", title: "O4 · A model that survives a new session" }
+  - { id: o5, track: odk, url: "/odk-track.html#o5", title: "O5 · Program an application" }
+  - { id: o6, track: odk, url: "/odk-track.html#o6", title: "O6 · Put olfaction on a robot" }
+  - { id: o7, track: odk, url: "/odk-track.html#o7", title: "O7 · Evaluate OVLM and defend the result" }
+
+  # Path B · Independent reference build
+  - { id: b0, track: build, url: /build/b0-model-and-parts.html, title: "B0 · Model and parts" }
+  - { id: b1, track: build, url: /build/b1-potentiostat-check.html, title: "B1 · Potentiostat on a dummy cell" }
+  - { id: b2, track: build, url: /build/b2-electrode-and-film.html, title: "B2 · Electrode and film" }
+  - { id: b3, track: build, url: /build/b3-choose-the-potential.html, title: "B3 · Choose the potential" }
+  - { id: b4, track: build, url: /build/b4-cartridge-and-contacts.html, title: "B4 · Cartridge and contacts" }
+  - { id: b5, track: build, url: /build/b5-sampling-path.html, title: "B5 · Sampling path" }
+  - { id: b6, track: build, url: /build/b6-base-electronics.html, title: "B6 · Base electronics" }
+  - { id: b7, track: build, url: /build/b7-calibration.html, title: "B7 · Calibration" }
+  - { id: b8, track: build, url: /build/b8-four-element-array.html, title: "B8 · Four-element array" }
+  - { id: b9, track: build, url: /build/b9-two-units-on-a-mobile-base.html, title: "B9 · Two units on a mobile base" }
+
+  # Modules
+  - { id: m01, track: modules, part: 1, url: /modules/01-molecules-and-measurement.html, title: "01 · Molecules and measurement" }
+  - { id: m02, track: modules, part: 1, url: /modules/02-thermodynamics-and-redox.html, title: "02 · Thermodynamics and redox" }
+  - { id: m03, track: modules, part: 1, url: /modules/03-transport-and-partitioning.html, title: "03 · Transport and partitioning" }
+  - { id: m04, track: modules, part: 2, url: /modules/04-electrode-interfaces.html, title: "04 · Electrode interfaces" }
+  - { id: m05, track: modules, part: 2, url: /modules/05-ionic-liquids-and-materials.html, title: "05 · Ionic liquids for the sensing film" }
+  - { id: m06, track: modules, part: 2, url: /modules/06-electrochemical-methods.html, title: "06 · Electrochemical methods" }
+  - { id: m07, track: modules, part: 3, url: /modules/07-sampling-and-fluidics.html, title: "07 · Sampling and fluidics" }
+  - { id: m08, track: modules, part: 3, url: /modules/08-humidity-filtration-and-conditioning.html, title: "08 · Humidity, filtration and conditioning" }
+  - { id: m09, track: modules, part: 3, url: /modules/09-sample-storage-and-modularity.html, title: "09 · Sample storage and the cartridge" }
+  - { id: m10, track: modules, part: 3, url: /modules/10-electronics-and-embedded-systems.html, title: "10 · Electronics and embedded systems" }
+  - { id: m11, track: modules, part: 3, url: /modules/11-calibration-and-uncertainty.html, title: "11 · Calibration and uncertainty" }
+  - { id: m12, track: modules, part: 4, url: /modules/12-breath-sensing-and-clinical-evidence.html, title: "12 · Breath sensing and clinical evidence" }
+  - { id: m13, track: modules, part: 4, url: /modules/13-arrays-and-selectivity.html, title: "13 · Arrays and selectivity" }
+  - { id: m14, track: modules, part: 4, url: /modules/14-signal-processing-and-features.html, title: "14 · Signal processing and features" }
+  - { id: m15, track: modules, part: 4, url: /modules/15-machine-learning-and-domain-shift.html, title: "15 · Machine learning and domain shift" }
+  - { id: m16, track: modules, part: 5, url: /modules/16-olfaction-and-active-sampling.html, title: "16 · Plumes and fast sensing" }
+  - { id: m17, track: modules, part: 5, url: /modules/17-navigation-by-scent.html, title: "17 · Navigation by scent" }
+  - { id: m18, track: modules, part: 5, url: /modules/18-human-machine-alignment.html, title: "18 · Human–machine alignment in scent" }
+  - { id: m19, track: modules, part: 5, url: /modules/19-multimodal-fusion.html, title: "19 · Multimodal fusion" }
+  - { id: m20, track: modules, part: 5, url: /modules/20-system-design-and-evidence.html, title: "20 · System design and evidence" }
+
+  # Labs
+  - { id: l01, track: labs, url: /labs/01-units-and-measurement.html, title: "Lab 01 · Units and measurement" }
+  - { id: l02, track: labs, url: /labs/02-transport-and-storage.html, title: "Lab 02 · Transport and storage" }
+  - { id: l03, track: labs, url: /labs/03-impedance-and-identifiability.html, title: "Lab 03 · Impedance and identifiability" }
+  - { id: l04, track: labs, url: /labs/04-calibration-and-uncertainty.html, title: "Lab 04 · Calibration and uncertainty" }
+  - { id: l05, track: labs, url: /labs/05-array-design.html, title: "Lab 05 · Array design" }
+  - { id: l06, track: labs, url: /labs/06-drift-and-validation.html, title: "Lab 06 · Drift and validation" }
+  - { id: l07, track: labs, url: /labs/07-plume-and-timing.html, title: "Lab 07 · Plume and timing" }
+  - { id: l08, track: labs, url: /labs/08-capstone-studio.html, title: "Lab 08 · Capstone studio" }
+  - { id: l09, track: labs, url: /labs/09-search-strategies.html, title: "Lab 09 · Search strategies" }
+  - { id: l10, track: labs, url: /labs/10-aligning-with-human-ratings.html, title: "Lab 10 · Aligning with human ratings" }
+  - { id: l11, track: labs, url: /labs/11-fusing-vision-gas-and-wind.html, title: "Lab 11 · Fusing vision, gas and wind" }
+
+milestones:
+  - id: first-recording
+    title: "First recording"
+    track: odk
+    glyph: trace
+    summary: "A first ODK recording of ordinary room air, exported and reopened on your own machine."
+    requires: "Checkpoint O0 on the ODK experiment track."
+    share_as: "my first ODK recording (checkpoint O0)"
+    all: [o0]
+
+  - id: trustworthy-dataset
+    title: "Trustworthy dataset"
+    track: odk
+    glyph: table
+    summary: "An ODK export mapped to an explicit data dictionary, with a quality report another student can reproduce."
+    requires: "Checkpoint O1 on the ODK experiment track."
+    share_as: "a trustworthy ODK dataset (checkpoint O1)"
+    all: [o1]
+
+  - id: path-a-complete
+    title: "Path A complete"
+    track: odk
+    glyph: path
+    summary: "All eight ODK checkpoints, from a first recording to a robot and a defended evaluation."
+    requires: "Checkpoints O0 to O7 on the ODK experiment track."
+    share_as: "Path A, the Scentience ODK route (O0–O7),"
+    all: [o0, o1, o2, o3, o4, o5, o6, o7]
+
+  - id: part-1-complete
+    title: "Part 1 complete"
+    track: modules
+    glyph: part
+    part: 1
+    summary: "Foundations: what is being measured, and how fast it can arrive."
+    requires: "Modules 01 to 03."
+    share_as: "Part 1 (foundations)"
+    all: [m01, m02, m03]
+
+  - id: part-2-complete
+    title: "Part 2 complete"
+    track: modules
+    glyph: part
+    part: 2
+    summary: "The sensing element: what happens in the film and at the electrode."
+    requires: "Modules 04 to 06."
+    share_as: "Part 2 (the sensing element)"
+    all: [m04, m05, m06]
+
+  - id: part-3-complete
+    title: "Part 3 complete"
+    track: modules
+    glyph: part
+    part: 3
+    summary: "The instrument: how a sample reaches the film unchanged."
+    requires: "Modules 07 to 11."
+    share_as: "Part 3 (the instrument)"
+    all: [m07, m08, m09, m10, m11]
+
+  - id: part-4-complete
+    title: "Part 4 complete"
+    track: modules
+    glyph: part
+    part: 4
+    summary: "Signals to meaning: what an array and a model can legitimately claim."
+    requires: "Modules 12 to 15."
+    share_as: "Part 4 (signals to meaning)"
+    all: [m12, m13, m14, m15]
+
+  - id: part-5-complete
+    title: "Part 5 complete"
+    track: modules
+    glyph: part
+    part: 5
+    summary: "Olfaction for robots: finding a smell, agreeing with people about it and combining it with other senses."
+    requires: "Modules 16 to 20."
+    share_as: "Part 5 (olfaction for robots)"
+    all: [m16, m17, m18, m19, m20]
+
+  - id: all-eleven-labs
+    title: "All eleven labs"
+    track: labs
+    glyph: labs
+    summary: "Eleven questions, each answered in a notebook you can run again."
+    requires: "Labs 01 to 11."
+    share_as: "all eleven labs"
+    all: [l01, l02, l03, l04, l05, l06, l07, l08, l09, l10, l11]
+
+  - id: first-film-on-an-electrode
+    title: "First film on an electrode"
+    track: build
+    glyph: film
+    summary: "Stage B2 of the reference build: an electrode carrying a film of known thickness."
+    requires: "Stage B2 of the build track."
+    share_as: "stage B2, my first film on an electrode,"
+    all: [b2]
+
+  - id: calibrated-instrument
+    title: "Calibrated instrument"
+    track: build
+    glyph: calibration
+    summary: "Stage B7 of the reference build: a calibration with a detection limit that holds on a different day."
+    requires: "Stage B7 of the build track."
+    share_as: "stage B7, the calibration of my instrument,"
+    all: [b7]
+
+  - id: reference-build-complete
+    title: "Reference build complete"
+    track: build
+    glyph: ladder
+    summary: "All ten stages of the independent reference build, each with its acceptance test."
+    requires: "Stages B0 to B9 of the build track."
+    share_as: "the reference build (stages B0–B9)"
+    all: [b0, b1, b2, b3, b4, b5, b6, b7, b8, b9]
+
+  - id: olfaction-on-a-robot
+    title: "Olfaction on a robot"
+    track: robot
+    glyph: robot
+    summary: "A chemical sensor on a moving platform, by either practical path."
+    requires: "Checkpoint O6 on the ODK experiment track, or stage B9 of the build track."
+    share_as: "the olfaction-on-a-robot stage"
+    all: []
+    any_of:
+      - [o6]
+      - [b9]
+
+  - id: course-complete
+    title: "Course complete"
+    track: course
+    glyph: course
+    summary: "All twenty modules, all eleven labs and one practical path from start to finish."
+    requires: "Modules 01 to 20, Labs 01 to 11, and either checkpoints O0 to O7 or stages B0 to B9."
+    share_as: "every module, every lab and a full practical path"
+    all: [m01, m02, m03, m04, m05, m06, m07, m08, m09, m10, m11, m12, m13, m14, m15, m16, m17, m18, m19, m20, l01, l02, l03, l04, l05, l06, l07, l08, l09, l10, l11]
+    any_of:
+      - [o0, o1, o2, o3, o4, o5, o6, o7]
+      - [b0, b1, b2, b3, b4, b5, b6, b7, b8, b9]

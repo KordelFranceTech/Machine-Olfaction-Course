@@ -4,6 +4,7 @@ title: "Library: datasets and reproducibility"
 section: library
 kicker: "Library · data for the labs"
 meta: "Public records and simulators that extend the labs, and a checklist"
+description: "The labs run on synthetic data, labelled as synthetic. The public records here let you repeat a lab's method on real measurements. They teach method."
 ---
 
 The labs run on synthetic data, labelled as synthetic. The public records here let you repeat a lab's method on real measurements. They teach method. None describes the build's films or its numbers.
@@ -28,6 +29,10 @@ Each row gives creators, year, the persistent link, what the record holds, the l
 
 Read [Dennler et al. (2022)](olfaction-and-data.md#fast-and-neuromorphic-sensing) before you report a score on any of the three.
 
+[![A strip of 36 months with the ten batches of the drift record marked. The batches are uneven: batch 2 covers months 3, 4 and 8 to 10, batch 9 covers months 24 and 30, batch 10 is month 36 alone, and thirteen months have no recordings.](../assets/figures/lib-drift-batches.svg)](../assets/figures/lib-drift-batches.svg)
+
+*The first record above, month by month, from the batch table on its UCI page. The batches are uneven and in time order. Each one is a group: keep it whole on one side of a split.*
+
 ## Plumes and fast sensing
 
 | Record | Holds | Licence | Extends |
@@ -50,6 +55,16 @@ A simulator's output is synthetic data. Label it so.
 
 ## Human ratings and paired images
 
+> **Did you know?**
+>
+> [![A number line with the 2014 estimate of at least a trillion smells marked, and an arrow in both directions for the 2015 reanalysis: the same data could give almost any number.](../assets/figures/fact-how-many-smells.svg){: .fact-art}](../assets/figures/fact-how-many-smells.svg)
+>
+> In 2014 a paper calculated that people can tell apart at least a trillion smells. A reanalysis a year later showed that the same data could give almost any number, and concluded that the figure is still unknown. A headline number rests on the analysis behind it, so publish the data and the code with yours.
+>
+> Source: [Bushdid et al. 2014](https://doi.org/10.1126/science.1249168), *Science*; [Gerkin & Castro 2015](https://doi.org/10.7554/eLife.08127), *eLife*.
+> {: .fact-source}
+{: .fact-box}
+
 | Record | Holds | Licence | Extends |
 | --- | --- | --- | --- |
 | Keller & Vosshall (2016), [Olfactory perception of chemically diverse molecules](https://doi.org/10.1186/s12868-016-0287-2), *BMC Neurosci.* 17, 55 | 55 people rate 480 molecules at two concentrations: intensity, pleasantness, familiarity and 20 descriptors | Open access | [Lab 10](../labs/10-aligning-with-human-ratings.md) |
@@ -61,7 +76,7 @@ A simulator's output is synthetic data. Label it so.
 
 [Start with the ODK](../odk.md) collects the mobile and desktop apps, Python, Rust, C++, Web and Isaac Sim / Isaac Lab entry points supplied by Scentience. It also distinguishes local recording, edge inference and optional cloud inference. Record the interface and firmware versions used in each experiment.
 
-- [Scentience API documentation](https://scentience.ai/api-docs) and [documentation site](https://scentience.github.io/docs-api/): interface and access requirements.
+- [Scentience API documentation](https://scentience.github.io/docs-api/): interfaces, model cards, environments and access requirements.
 - [Python package](https://pypi.org/project/scentience/): documented sampling, streaming and export; check the installed version's field contract.
 - [Scentience Isaac Sim / Isaac Lab](https://github.com/Scentience/scentience-isaacsim): simulation and robotic integration; simulation results remain synthetic evidence.
 - [Your first ODK dataset](../odk-data.md): a local inspection workflow with a labelled synthetic practice export. It is not a captured ODK session or a native export-format specification.
@@ -81,3 +96,7 @@ Before you report a result, on a record above or on your own recording:
 7. Report a baseline, an interval and the cases that failed.
 8. Label synthetic data as synthetic, in the file and on every figure.
 9. Share no personal data: no names and no health details in any file.
+
+[![Five boxes joined by arrows, each tied to items of the checklist: source (items 1 and 2), data dictionary (3), split (4 and 5), code (6) and result (7). A bar beneath them carries items 8 and 9: synthetic data labelled as synthetic, and no personal data.](../assets/figures/lib-reproducible-record.svg)](../assets/figures/lib-reproducible-record.svg)
+
+*The checklist as one picture. A result can be reused when all five boxes travel with it.*

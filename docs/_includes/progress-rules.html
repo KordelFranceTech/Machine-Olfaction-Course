@@ -1,0 +1,6 @@
+{%- comment -%} Milestone rules for assets/progress.js: which ticked items unlock which badge. {%- endcomment -%}
+<script type="application/json" id="progress-rules">[
+{%- for m in site.data.milestones.milestones -%}
+{"id": {{ m.id | jsonify }}, "title": {{ m.title | jsonify }}, "all": {{ m.all | jsonify }}, "any_of": {{ m.any_of | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor -%}
+]</script>

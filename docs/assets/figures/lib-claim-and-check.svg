@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="324pt" viewBox="0 0 720 324" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Two claims on this page and the papers that check them</title>
+<desc id="figure-description">Diagram in two rows. Top: a benchmark, the three-year drift record of Vergara and colleagues (2012), leads to its audit by Dennler and colleagues (2022), to read before trusting a score on it. Bottom: a claim, Imam and Cleland (2020), that a spiking circuit learns odours online, leads to the critique by Dennler, van Schaik and Schmuker (2024) on the limits of what it recognises, and then to the reply by Moyal, Imam and Cleland (2024).</desc>
+ <title>Two claims on this page and the papers that check them</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Two claims on this page and the papers that check them</dc:title>
+    <dc:description>Diagram in two rows. Top: a benchmark, the three-year drift record of Vergara and colleagues (2012), leads to its audit by Dennler and colleagues (2022), to read before trusting a score on it. Bottom: a claim, Imam and Cleland (2020), that a spiking circuit learns odours online, leads to the critique by Dennler, van Schaik and Schmuker (2024) on the limits of what it recognises, and then to the reply by Moyal, Imam and Cleland (2024).</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324
+L 720 324
+L 720 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.422229 156.49249
+L 315.01803 156.49249
+Q 322.158025 156.49249 322.158025 149.990226
+L 322.158025 56.35763
+Q 322.158025 49.855366 315.01803 49.855366
+L 19.422229 49.855366
+Q 12.282234 49.855366 12.282234 56.35763
+L 12.282234 149.990226
+Q 12.282234 156.49249 19.422229 156.49249
+z
+" clip-path="url(#p89dd40a03c)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 404.98197 156.49249
+L 700.577771 156.49249
+Q 707.717766 156.49249 707.717766 149.990226
+L 707.717766 56.35763
+Q 707.717766 49.855366 700.577771 49.855366
+L 404.98197 49.855366
+Q 397.841975 49.855366 397.841975 56.35763
+L 397.841975 149.990226
+Q 397.841975 156.49249 404.98197 156.49249
+z
+" clip-path="url(#p89dd40a03c)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 327.731963 103.173928
+Q 360.000864 103.173928 390.257305 103.173928
+" clip-path="url(#p89dd40a03c)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 384.257305 100.173928
+L 390.257305 103.173928
+L 384.257305 106.173928
+z
+" clip-path="url(#p89dd40a03c)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 19.422229 299.54229
+L 218.628095 299.54229
+Q 225.76809 299.54229 225.76809 293.040026
+L 225.76809 199.40743
+Q 225.76809 192.905166 218.628095 192.905166
+L 19.422229 192.905166
+Q 12.282234 192.905166 12.282234 199.40743
+L 12.282234 293.040026
+Q 12.282234 299.54229 19.422229 299.54229
+z
+" clip-path="url(#p89dd40a03c)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 260.040067 299.54229
+L 459.245933 299.54229
+Q 466.385928 299.54229 466.385928 293.040026
+L 466.385928 199.40743
+Q 466.385928 192.905166 459.245933 192.905166
+L 260.040067 192.905166
+Q 252.900072 192.905166 252.900072 199.40743
+L 252.900072 293.040026
+Q 252.900072 299.54229 260.040067 299.54229
+z
+" clip-path="url(#p89dd40a03c)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 500.657905 299.54229
+L 699.863772 299.54229
+Q 707.003767 299.54229 707.003767 293.040026
+L 707.003767 199.40743
+Q 707.003767 192.905166 699.863772 192.905166
+L 500.657905 192.905166
+Q 493.51791 192.905166 493.51791 199.40743
+L 493.51791 293.040026
+Q 493.51791 299.54229 500.657905 299.54229
+z
+" clip-path="url(#p89dd40a03c)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 229.909845 246.223728
+Q 239.335067 246.223728 246.747827 246.223728
+" clip-path="url(#p89dd40a03c)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 240.747827 243.223728
+L 246.747827 246.223728
+L 240.747827 249.223728
+z
+" clip-path="url(#p89dd40a03c)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 470.527684 246.223728
+Q 479.952905 246.223728 487.365665 246.223728
+" clip-path="url(#p89dd40a03c)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 481.365665 243.223728
+L 487.365665 246.223728
+L 481.365665 249.223728
+z
+" clip-path="url(#p89dd40a03c)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #8dbdff; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="167.22013" y="74.111829" transform="rotate(-0 167.22013 74.111829)">A benchmark</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="167.22013" y="103.746304" transform="rotate(-0 167.22013 103.746304)">Vergara et al. 2012</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="167.22013" y="138.720559" transform="rotate(-0 167.22013 138.720559)">three years of drift, one baseline</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="552.77987" y="74.111829" transform="rotate(-0 552.77987 74.111829)">Its audit</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="552.77987" y="103.746304" transform="rotate(-0 552.77987 103.746304)">Dennler et al. 2022</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="552.77987" y="138.720559" transform="rotate(-0 552.77987 138.720559)">read before you trust a score on it</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #8dbdff; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="119.025162" y="217.161629" transform="rotate(-0 119.025162 217.161629)">A claim</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="119.025162" y="246.796104" transform="rotate(-0 119.025162 246.796104)">Imam &amp; Cleland 2020</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="119.025162" y="281.770359" transform="rotate(-0 119.025162 281.770359)">a circuit learns odours online</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="359.643" y="217.161629" transform="rotate(-0 359.643 217.161629)">The critique</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(301.930071 240.138907)">Dennler, van Schaik</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(308.14636 253.453301)">&amp; Schmuker 2024</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #c1a5ff; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="600.260838" y="217.112801" transform="rotate(-0 600.260838 217.112801)">The reply</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(563.180526 240.138907)">Moyal, Imam</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(555.922049 253.453301)">&amp; Cleland 2024</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="359.643" y="286.321943" transform="rotate(-0 359.643 286.321943)">limits of what it recognises</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="600.260838" y="286.321943" transform="rotate(-0 600.260838 286.321943)">read beside the critique</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">Read a claim with its check</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p89dd40a03c">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="292.601864"/>
+  </clipPath>
+ </defs>
+</svg>

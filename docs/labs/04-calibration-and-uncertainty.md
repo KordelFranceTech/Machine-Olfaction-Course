@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 04 · goes with stage B7"
 meta: "About 3 hours · needs Module 11"
 math: true
+description: "Lab 4: take a calibration line that looks finished and work out the detection limit, the uncertainty of a reported value, and whether either still holds tomorrow."
 ---
 
 **Question.** A calibration line with $$R^2 = 0.99996$$ looks finished. What does it establish, and what does it leave open: the smallest level you can detect, the uncertainty of a reported value, and whether either holds tomorrow?
 
-> **ODK application · O2–O3 · repeatability before calibration**
+> **Path A · ODK application · O2–O3 · repeatability before calibration**
 >
 > First estimate baseline scatter and repeatability in the original ODK output units, using [O2](../odk-track.md#o2) and [O3](../odk-track.md#o3). Complete the calibration tasks below on the labelled synthetic data. A measured ODK concentration calibration additionally needs independently known reference levels, blanks, interferent checks and a held-out day. Nominal liquid additions to a box are not verified gas standards. **Hand in:** separate tables for the measured repeatability and synthetic calibration; leave the measured detection limit unestablished when no reference exists. Do not put ODK readings into columns labelled oxygen percent or microamps.
 {: .odk-box}
+
+[![Left: twenty blank readings against run order on day 1, with the band of one standard deviation and the critical value. Right: the detection limit with its 90 % interval against the number of blanks.](../assets/figures/lab04-blanks-and-limit.svg)](../assets/figures/lab04-blanks-and-limit.svg)
+
+*Synthetic data. Twenty blanks give a detection limit of 0.12 % oxygen, known only to between 0.10 and 0.17 %. It takes 51 blanks to bring the upper end within 20 %.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -67,6 +72,10 @@ $$ y_C = \bar y_B + t_{0.95,\,n-1}\; s_B \sqrt{1 + \tfrac{1}{n}}, \qquad c_D = \
 All in percent oxygen. At 10 % the sensitivity shift dominates, and nine readings instead of one still give 0.39. A span standard each session is the remedy. At 1 % repeatability is one of the two largest terms, and nine readings lower the total to 0.051. Use $$s_B$$ for the reading at 1 % and $$s_y$$ at 10 %: scatter grows with level.
 
 **Task 6.** Low level, day 1: 19 of 20, pass. Blanks, day 2: 1 of 10 above $$y_C$$, pass. Low level, day 2: 10 of 10, pass. Check standard: 9.4 % for 10 %, an error of 0.64 % against a day-1 $$U$$ of 0.31 %: fail. Sensitivity fell by 6 %, and blanks cannot see a change of slope. A sound instrument fails each count by chance less than 2 % of the time, but one that detects only 80 % still passes "17 of 20" with probability 0.41. The count catches gross failures only. To pass a sound instrument 95 % of the time and an 80 % one no more than 10 % of the time takes 38 readings with a pass mark of 34.
+
+[![Left: the share of the combined variance from repeatability, the calibration line, the standards and day-to-day change, for readings near 10 % and near 1 % oxygen. Right: the chance of passing a count of 17 of 20, and of 34 of 38, against the true detection rate.](../assets/figures/lab04-budget-and-count.svg)](../assets/figures/lab04-budget-and-count.svg)
+
+*Synthetic data. Near 10 % oxygen the day-to-day term is 84 % of the variance; near 1 % no term dominates. An instrument that detects only 80 % of low-level standards still passes 17 of 20 four times in ten.*
 
 </details>
 

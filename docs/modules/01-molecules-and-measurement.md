@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 01 · Part 1: foundations"
 meta: "Graduate · about 3 hours · undergraduate STEM foundations"
 math: true
+description: "Learn to state exactly what a gas sensor is asked to measure, convert between amount fraction, partial pressure and concentration, and place any sensing technology, including the reference…"
 ---
 
 **After this module you can** state exactly what a gas sensor is asked to measure, convert between amount fraction, partial pressure and concentration, and place any sensing technology, including the reference build, on a map of what it responds to, how fast, and at what cost in power.
@@ -103,6 +104,8 @@ Six families cover almost every gas sensor you will meet ([Röck et al. 2008](ht
 
 Do not call every electrical gas sensor electrochemical. The resistance of a hot oxide and a current across an electrode–electrolyte interface obey different physics.
 
+**Alignment.** Every row of this table reports a physical quantity. None reports a smell. People describe odours in words, and the map between a sensor's numbers and those words is a model that has to be tested: [Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule).
+
 [![Response time and sensing-element power of six sensor families and the reference build.](../assets/figures/m01-technology-ranges.svg)](../assets/figures/m01-technology-ranges.svg)
 
 *Indicative ranges for packaged parts in each class, from vendor datasheets and the reviews cited. Check the datasheet of the part you buy.*
@@ -121,6 +124,16 @@ The reference build is electrochemical: a film of ionic liquid, a salt that is l
 | Main weakness | Humidity changes the film and narrows its stable potential window ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)) | Water uptake | [05](05-ionic-liquids-and-materials.md), [08](08-humidity-filtration-and-conditioning.md) |
 
 It is faster than a commercial electrochemical cell, because an ionic-liquid film needs no membrane over it ([Buzzeo et al. 2004](https://doi.org/10.1021/ac040042w)), and it draws less than a thousandth of the power of a heated oxide. It is slower than a photoionisation detector or a well-driven metal-oxide sensor, which matters once it rides on a robot ([Module 16](16-olfaction-and-active-sampling.md)). Impedance responds to everything that enters the film, so selectivity has to come from the film chemistry, an array or timing ([Module 13](13-arrays-and-selectivity.md)).
+
+> **Did you know?**
+>
+> [![Two groups of three bars: the same three sensors respond to odour A and to odour B with different relative heights.](../assets/figures/fact-first-electronic-nose.svg){: .fact-art}](../assets/figures/fact-first-electronic-nose.svg)
+>
+> The first electronic nose tested an idea about biology. In 1982 Persaud and Dodd built a nose from a few broadly tuned semiconductor sensors and showed it could tell a wide variety of odours apart, evidence that discrimination does not need highly specific receptors. An array of unselective films rests on the same idea.
+>
+> Source: [Persaud & Dodd 1982](https://doi.org/10.1038/299352a0), *Nature*.
+> {: .fact-source}
+{: .fact-box}
 
 
 > **Variants**

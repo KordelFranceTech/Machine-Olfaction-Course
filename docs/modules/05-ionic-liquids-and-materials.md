@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 05 · Part 2: the sensing element"
 meta: "Graduate · about 4 hours · needs Modules 03 and 04"
 math: true
+description: "Learn to choose an ionic liquid for a vapour-sensing film from property data, size the film, predict its response time, and say what water will do to it."
 ---
 
 **After this module you can** choose an ionic liquid for a vapour-sensing film from property data, size the film, predict its response time, and say what water will do to it.
@@ -105,6 +106,25 @@ So "thicker is more sensitive" holds only for a readout that integrates what the
 **Worked example.** The instrument must respond within 5 s to a vapour with $$D = 3\times10^{-10}$$ m²/s. Then $$L \le \sqrt{D t} = \sqrt{3\times10^{-10}\times5} = 39$$ µm, which on 37 mm² is at most 1.4 µL. The build uses 1 µL.
 
 Diffusion slows roughly in proportion to viscosity, so expect [BMIM][BF₄] to be about three times slower than the [EMIM] liquids at equal thickness. That is an estimate to test, not a law.
+
+### Ways to lay the film down
+
+| Method | What sets the thickness | Typical film | Suits |
+| --- | --- | --- | --- |
+| Drop-casting into a rimmed well | Volume over area | 20–150 µm | The build: no equipment, and the dose is checked by mass |
+| Spin-coating | Speed, time and viscosity | About a micrometre | Fast films on a surface the liquid wets |
+| Casting from a volatile solvent | Dissolved amount over area, once the solvent has gone | Sub-micrometre upward | Thin, even films; show that no solvent remains |
+| Automated dispensing or printing | Drop count | As drop-casting | Arrays and batches, where chip-to-chip repeatability matters |
+
+A non-volatile liquid spun at angular speed $$\omega$$ thins as ([Emslie, Bonner & Peck 1958](https://doi.org/10.1063/1.1723300))
+
+$$ L(t) \approx \sqrt{\frac{3\,\eta}{4\,\rho\,\omega^2\,t}} $$
+
+once it is much thinner than it started. For [EMIM][NTf₂] at 3,000 rpm for 60 s, with $$\eta = 32.5$$ mPa·s and $$\rho = 1520$$ kg/m³, that is 1.6 µm: sixteen times thinner than the 1 µL drop-cast film, so about 270 times faster by $$L^2/D$$. Such a film has no rim and little reserve, so check that it has not broken into droplets before trusting it.
+
+[![Left: spin-coated film thickness against spin time at three speeds, with the drop-cast thickness for comparison. Right: diffusion time against film thickness, marking spin-coated and drop-cast films.](../assets/figures/m05-spin-coating.svg)](../assets/figures/m05-spin-coating.svg)
+
+*Calculated from the two formulas above with the property values in this module. No film was measured.*
 
 ## Choosing for the build
 

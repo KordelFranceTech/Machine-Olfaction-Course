@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="424.8pt" viewBox="0 0 720 424.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Five links between a vapour and a claim</title>
+<desc id="figure-description">Diagram. Five boxes in a chain, one for each section of the page, each with the question its readings answer and the reading the page says to start with. Sampling, humidity and storage: Did the vapour reach the sensor unchanged? Start with Pagonis et al. 2017. Electronics: Was the current recorded faithfully? Start with Dryden &amp; Wheeler 2015. Calibration and uncertainty: What level does the reading mean, and how sure is that? Start with Burgués et al. 2018, then JCGM 2008. Breath and clinical evidence: Was the claim tested on the right group and reported in full? Start with Horváth et al. 2017. System design and evidence: Was the whole system verified against its requirements? Start with NASA 2016.</desc>
+ <title>Five links between a vapour and a claim</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Five links between a vapour and a claim</dc:title>
+    <dc:description>Diagram. Five boxes in a chain, one for each section of the page, each with the question its readings answer and the reading the page says to start with. Sampling, humidity and storage: Did the vapour reach the sensor unchanged? Start with Pagonis et al. 2017. Electronics: Was the current recorded faithfully? Start with Dryden &amp; Wheeler 2015. Calibration and uncertainty: What level does the reading mean, and how sure is that? Start with Burgués et al. 2018, then JCGM 2008. Breath and clinical evidence: Was the claim tested on the right group and reported in full? Start with Horváth et al. 2017. System design and evidence: Was the whole system verified against its requirements? Start with NASA 2016.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.8
+L 720 424.8
+L 720 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.992227 120.191664
+L 211.4881 120.191664
+Q 218.628095 120.191664 218.628095 113.94719
+L 218.628095 72.733662
+Q 218.628095 66.489188 211.4881 66.489188
+L 22.992227 66.489188
+Q 15.852231 66.489188 15.852231 72.733662
+L 15.852231 113.94719
+Q 15.852231 120.191664 22.992227 120.191664
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 117.240163 122.817515
+Q 117.240163 128.309969 117.240163 131.789962
+" clip-path="url(#pbad463a2c5)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 120.240163 125.789962
+L 117.240163 131.789962
+L 114.240163 125.789962
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 22.992227 191.378668
+L 211.4881 191.378668
+Q 218.628095 191.378668 218.628095 185.134194
+L 218.628095 143.920666
+Q 218.628095 137.676192 211.4881 137.676192
+L 22.992227 137.676192
+Q 15.852231 137.676192 15.852231 143.920666
+L 15.852231 185.134194
+Q 15.852231 191.378668 22.992227 191.378668
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 117.240163 194.004518
+Q 117.240163 199.496973 117.240163 202.976966
+" clip-path="url(#pbad463a2c5)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 120.240163 196.976966
+L 117.240163 202.976966
+L 114.240163 196.976966
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 22.992227 262.565672
+L 211.4881 262.565672
+Q 218.628095 262.565672 218.628095 256.321198
+L 218.628095 215.10767
+Q 218.628095 208.863196 211.4881 208.863196
+L 22.992227 208.863196
+Q 15.852231 208.863196 15.852231 215.10767
+L 15.852231 256.321198
+Q 15.852231 262.565672 22.992227 262.565672
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 117.240163 265.191522
+Q 117.240163 270.683977 117.240163 274.16397
+" clip-path="url(#pbad463a2c5)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 120.240163 268.16397
+L 117.240163 274.16397
+L 114.240163 268.16397
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 22.992227 333.752676
+L 211.4881 333.752676
+Q 218.628095 333.752676 218.628095 327.508202
+L 218.628095 286.294674
+Q 218.628095 280.0502 211.4881 280.0502
+L 22.992227 280.0502
+Q 15.852231 280.0502 15.852231 286.294674
+L 15.852231 327.508202
+Q 15.852231 333.752676 22.992227 333.752676
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 117.240163 336.378526
+Q 117.240163 341.870981 117.240163 345.350974
+" clip-path="url(#pbad463a2c5)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 120.240163 339.350974
+L 117.240163 345.350974
+L 114.240163 339.350974
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 22.992227 404.93968
+L 211.4881 404.93968
+Q 218.628095 404.93968 218.628095 398.695206
+L 218.628095 357.481678
+Q 218.628095 351.237203 211.4881 351.237203
+L 22.992227 351.237203
+Q 15.852231 351.237203 15.852231 357.481678
+L 15.852231 398.695206
+Q 15.852231 404.93968 22.992227 404.93968
+z
+" clip-path="url(#pbad463a2c5)" style="fill: #0c1419; stroke: #ff8f8f; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #aebec7; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="117.240163" y="53.426837" transform="rotate(-0 117.240163 53.426837)">Link</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="370.709993" y="53.381915" transform="rotate(-0 370.709993 53.381915)">The question its readings answer</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="617.039827" y="53.426837" transform="rotate(-0 617.039827 53.426837)">Start with</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(51.293601 89.839239)">Sampling, humidity</text>
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(76.603288 103.370364)">and storage</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="370.709993" y="96.651676" transform="rotate(-0 370.709993 96.651676)">Did the vapour reach the sensor unchanged?</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #56d9c9; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="617.039827" y="96.513707" transform="rotate(-0 617.039827 96.513707)">Pagonis et al. 2017</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="117.240163" y="167.83868" transform="rotate(-0 117.240163 167.83868)">Electronics</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="370.709993" y="167.83868" transform="rotate(-0 370.709993 167.83868)">Was the current recorded faithfully?</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #8dbdff; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="617.039827" y="167.700711" transform="rotate(-0 617.039827 167.700711)">Dryden &amp; Wheeler 2015</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(65.349538 232.260121)">Calibration and</text>
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(78.088288 245.697496)">uncertainty</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(265.288118 231.85109)">What level does the reading mean,</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(306.30093 246.200278)">and how sure is that?</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ffbe78; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(558.67553 232.242063)">Burgués et al. 2018,</text>
+    <text style="fill: #ffbe78; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(570.542991 245.993368)">then JCGM 2008</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(79.746726 303.494)">Breath and</text>
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(61.189851 316.931375)">clinical evidence</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(251.144993 303.038094)">Was the claim tested on the right group</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(309.974993 317.387282)">and reported in full?</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #c1a5ff; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="617.039827" y="310.074719" transform="rotate(-0 617.039827 310.074719)">Horváth et al. 2017</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(67.600476 374.634129)">System design</text>
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(72.236413 388.165254)">and evidence</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(278.796555 374.225098)">Was the whole system verified</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(294.314993 388.574286)">against its requirements?</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #ff8f8f; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="617.039827" y="381.261723" transform="rotate(-0 617.039827 381.261723)">NASA 2016</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">Five links between a vapour and a claim</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbad463a2c5">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="393.401864"/>
+  </clipPath>
+ </defs>
+</svg>

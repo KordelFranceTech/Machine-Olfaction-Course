@@ -4,6 +4,7 @@ title: "Scope and safe use"
 section: projects
 kicker: "Projects · Read before you order anything"
 meta: "Five minutes · applies to every stage and every variant"
+description: "The reference build is a teaching instrument for benign vapours. Your institution's safety rules and each supplier's safety data sheet come before anything on this page."
 ---
 
 The reference build is a teaching instrument for benign vapours. Your institution's safety rules and each supplier's safety data sheet come before anything on this page.
@@ -13,6 +14,16 @@ The reference build is a teaching instrument for benign vapours. Your institutio
 - **Not a medical device.** It is never tested on people. Breath work uses simulated breath: 4–6 % CO₂, 42–91 % relative humidity, 31–35 °C. No reading is a diagnosis.
 - **Not safety equipment.** Do not rely on it to warn of low oxygen, a leak or a fire.
 - **Benign analytes only.** Oxygen, carbon dioxide, water vapour, ethanol, acetone and isopropanol. Do not prepare or test toxic, explosive or narcotic vapours.
+
+> **Did you know?**
+>
+> [![A concentration scale for hydrogen sulfide: the smell is first noticed between 0.01 and 1.5 parts per million and is lost within minutes at 100.](assets/figures/fact-smell-switch-off.svg){: .fact-art}](assets/figures/fact-smell-switch-off.svg)
+>
+> A nose is not safety equipment either. Hydrogen sulfide smells of rotten eggs from about 0.01 ppm, yet at 100 ppm the sense of smell is lost within 2 to 15 minutes. The warning stops at the level where it matters most, which is why industry uses certified gas detectors and why this course never asks you to make the gas.
+>
+> Source: [OSHA, Hydrogen sulfide: hazards](https://www.osha.gov/hydrogen-sulfide/hazards).
+> {: .fact-source}
+{: .fact-box}
 
 ## If you use a kit
 

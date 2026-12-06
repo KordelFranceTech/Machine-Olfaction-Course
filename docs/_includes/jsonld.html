@@ -1,0 +1,146 @@
+{%- comment -%}
+  Structured data (schema.org JSON-LD), in addition to the block jekyll-seo-tag writes.
+
+    home page                  Course
+    pages with layout: course  LearningResource, part of the course, and a BreadcrumbList
+    schema_type: WebPage       utility pages (search, site map, milestones): a WebPage instead
+    schema_type: AboutPage     the About page: also the author and the organisation
+
+  Every string goes through `jsonify`. URLs go through `absolute_url`, so they are complete on
+  GitHub Pages and site-relative in a local build with no `url` set.
+{%- endcomment -%}
+{%- assign course = site.course -%}
+{%- assign home_url = '/' | absolute_url -%}
+{%- assign course_id = home_url | append: '#course' -%}
+{%- assign page_url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign lang = site.lang | default: 'en' -%}
+{%- capture ld_author -%}{"@type": "Person", "name": {{ site.author.name | jsonify }}, "affiliation": {"@type": "Organization", "name": {{ course.publisher | jsonify }}, "url": {{ course.publisher_url | jsonify }}}}{%- endcapture -%}
+{%- capture ld_org -%}{"@type": "Organization", "name": {{ course.publisher | jsonify }}, "url": {{ course.publisher_url | jsonify }}}{%- endcapture -%}
+
+{%- if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "@id": {{ course_id | jsonify }},
+  "name": {{ site.title | jsonify }},
+  "description": {{ course.abstract | jsonify }},
+  "url": {{ home_url | jsonify }},
+  "image": {{ '/assets/social-card.png' | absolute_url | jsonify }},
+  "version": {{ course.version | jsonify }},
+  "inLanguage": {{ lang | jsonify }},
+  "educationalLevel": {{ course.level | jsonify }},
+  "isAccessibleForFree": true,
+  "license": {{ course.licence_url | jsonify }},
+  "keywords": {{ course.keywords | jsonify }},
+  "teaches": {{ course.teaches | jsonify }},
+  "coursePrerequisites": {{ course.prerequisites | jsonify }},
+  "author": {{ ld_author }},
+  "provider": {{ ld_org }},
+  "offers": {"@type": "Offer", "category": "Free"},
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": ["online", "self-paced"],
+    "inLanguage": {{ lang | jsonify }}
+  }
+}
+</script>
+{%- elsif page.layout == 'course' -%}
+  {%- assign ld_type = page.schema_type | default: 'LearningResource' -%}
+  {%- if page.url == '/search.html' or page.url == '/navigation.html' -%}{%- assign ld_type = 'WebPage' -%}{%- endif -%}
+
+  {%- comment -%} A description: the page's own, or else its opening paragraph. {%- endcomment -%}
+  {%- assign ld_description = page.description -%}
+  {%- unless ld_description -%}
+    {%- capture newline %}
+{% endcapture -%}
+    {%- assign blank_line = newline | append: newline -%}
+    {%- assign opening = page.content | strip | split: blank_line | first | markdownify | strip_html | normalize_whitespace -%}
+    {%- if opening.size > 60 -%}{%- assign ld_description = opening | truncatewords: 55, '…' -%}{%- endif -%}
+  {%- endunless -%}
+
+  {%- comment -%} Modules, labs and build stages are named as such; other pages carry no resource type. {%- endcomment -%}
+  {%- assign ld_item = site.data.milestones.items | where: "url", page.url | first -%}
+  {%- assign ld_kind = nil -%}
+  {%- if ld_item.track == 'modules' -%}{%- assign ld_kind = 'Module' -%}
+  {%- elsif ld_item.track == 'labs' -%}{%- assign ld_kind = 'Lab' -%}
+  {%- elsif ld_item.track == 'build' -%}{%- assign ld_kind = 'Build stage' -%}
+  {%- endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": {{ ld_type | jsonify }},
+  "@id": {{ page_url | append: '#page' | jsonify }},
+  "name": {{ page.title | jsonify }},
+  {%- if ld_description %}
+  "description": {{ ld_description | jsonify }},
+  {%- endif %}
+  "url": {{ page_url | jsonify }},
+  "inLanguage": {{ lang | jsonify }},
+  {%- if page.image %}
+  "image": {{ page.image | absolute_url | jsonify }},
+  {%- endif %}
+  {%- if ld_type == 'LearningResource' %}
+  "educationalLevel": {{ course.level | jsonify }},
+  {%- if ld_kind %}
+  "learningResourceType": {{ ld_kind | jsonify }},
+  {%- endif %}
+  "isAccessibleForFree": true,
+  "license": {{ course.licence_url | jsonify }},
+  "author": {{ ld_author }},
+  "publisher": {{ ld_org }},
+  "isPartOf": {"@type": "Course", "@id": {{ course_id | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ home_url | jsonify }}}
+  {%- else %}
+  "isPartOf": {"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": {{ home_url | jsonify }}}
+  {%- endif %}
+}
+</script>
+
+  {%- comment -%} Breadcrumb: home, the section (as in _layouts/course.html), this page. {%- endcomment -%}
+  {%- assign sections = "odk|ODK experiments|/odk-track.html,modules|Modules|/modules/,build|Build track|/build-ladder.html,labs|Labs|/labs/,projects|Projects|/projects/,library|Library|/references/,milestones|Milestones|/milestones.html" | split: "," -%}
+  {%- assign crumb_position = 1 %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Course home", "item": {{ home_url | jsonify }}}
+    {%- for entry in sections -%}
+      {%- assign parts = entry | split: "|" -%}
+      {%- if parts[0] == page.section -%}
+        {%- unless page.url == parts[2] or page.section_root -%}
+          {%- assign crumb_position = crumb_position | plus: 1 -%},
+    {"@type": "ListItem", "position": {{ crumb_position }}, "name": {{ parts[1] | jsonify }}, "item": {{ parts[2] | absolute_url | jsonify }}}
+        {%- endunless -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- assign crumb_position = crumb_position | plus: 1 -%},
+    {"@type": "ListItem", "position": {{ crumb_position }}, "name": {{ page.short_title | default: page.title | jsonify }}, "item": {{ page_url | jsonify }}}
+  ]
+}
+</script>
+
+  {%- if page.schema_type == 'AboutPage' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ page_url | append: '#author' | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "givenName": {{ course.author_given | jsonify }},
+      "familyName": {{ course.author_family | jsonify }},
+      "affiliation": {"@id": {{ page_url | append: '#organisation' | jsonify }}}
+    },
+    {
+      "@type": "Organization",
+      "@id": {{ page_url | append: '#organisation' | jsonify }},
+      "name": {{ course.publisher | jsonify }},
+      "url": {{ course.publisher_url | jsonify }}
+    }
+  ]
+}
+</script>
+  {%- endif -%}
+{%- endif %}

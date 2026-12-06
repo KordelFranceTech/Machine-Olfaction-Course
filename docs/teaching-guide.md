@@ -3,6 +3,7 @@ layout: course
 title: "Teaching guide"
 kicker: "For instructors · Running the build, marking it, and doing without a lab"
 meta: "Two practical paths · shared outcomes · hardware or dataset access"
+description: "Teach Foundations of Machine Olfaction: staff and stock the build for a class, mark against evidence, anticipate failures, and run it with kits or no hardware."
 ---
 
 **After this page you can** staff and stock the build for a class, mark it against evidence, anticipate where each part goes wrong, and run the course with kits or with no hardware at all.
@@ -51,6 +52,10 @@ Agree the practical checkpoints before teaching begins. Dataset, replay and simu
 
 Do not let a group start a stage until the one before it passes. A fault left at B2 becomes a mystery at B8.
 
+[![Left: a group of three with rotating roles around one potentiostat, the chips and films to order first, and the equipment a class shares. Right: the number of three-hour sessions each build stage needs, from none for B0 to six for B8.](assets/figures/teaching-build-lab.svg)](assets/figures/teaching-build-lab.svg)
+
+*Staffing, stock and time for Path B at a glance. Stage B8 alone takes six of the eighteen or nineteen sessions.*
+
 ## The ODK in a teaching lab
 
 **Path A · Scentience ODK, recommended.**
@@ -73,6 +78,10 @@ Before the first session, check that each group can power its ODK, install the a
 Use these integrations where they serve the [course plan](curriculum.md). Select the relevant activities for each group; do not require all ODK activities in addition to the complete bench route. Begin the dossier before collecting the validation sessions. A cohort can complete its practical work using ordinary ambient recordings and computation; none of the eleven compound labels is a request to generate that gas. Any deliberately introduced vapour belongs to a supervised, approved protocol. A group without reference standards reports response and repeatability, not an independently established concentration calibration or detection limit.
 
 For model work, keep the app's edge OVLM and an optional keyed cloud request distinct in the session record. The normal recording workflow stores data locally; a cloud request transmits its selected inputs. Students can complete the model comparison with the edge model, or document why a model interface was unavailable and evaluate the supplied simulation instead.
+
+[![Three bands for Path A: four checks before the first session, three rotating roles in a session, and the eight ODK checkpoints O0 to O7 with the teaching activity at each.](assets/figures/teaching-odk-session.svg)](assets/figures/teaching-odk-session.svg)
+
+*Path A in a teaching lab: prepare once, keep the same three roles in every session, and collect evidence one checkpoint at a time.*
 
 ## Mixing routes
 
@@ -103,6 +112,10 @@ In the capstone, swap cards between groups. Ask the second group to reproduce on
 - **Fix limits first.** The dossier's requirements are dated before any data are taken ([Module 20](modules/20-system-design-and-evidence.md)).
 - **Ask for one hand calculation** beside each coded result.
 - **Synthetic is not measured.** A report that presents synthetic data as a measurement is returned.
+
+[![Top: a benchmark card written before the validation recordings, the evidence a group collects in each of the five parts, and the capstone in which cards are swapped and one result is reproduced. Bottom: the split of marks: 30 % acceptance tests, 25 % labs, 20 % problem set, 25 % design dossier and defence.](assets/figures/teaching-evidence-and-marks.svg)](assets/figures/teaching-evidence-and-marks.svg)
+
+*Evidence accumulates part by part and is tested when another group reproduces a result. No single component carries more than 30 % of the marks.*
 
 ## Sticking points by part
 

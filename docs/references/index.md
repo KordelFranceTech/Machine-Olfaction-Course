@@ -4,6 +4,7 @@ title: "Library"
 section: library
 kicker: "Annotated reading lists"
 meta: "A reading route for each part of the course, and four lists behind them"
+description: "Read the explanation first; follow the nearby author–year links when you want the evidence. Every module ends with key papers, and the fuller entries here are optional reading."
 ---
 
 Read the explanation first; follow the nearby author–year links when you want the evidence. Every module ends with key papers, and the fuller entries here are optional reading. The library is the route across the modules: what to read first, what to read it for, and where the course uses it.
@@ -26,6 +27,28 @@ Read the explanation first; follow the nearby author–year links when you want 
 | [Datasets and reproducibility](data-and-reproducibility.md) | Public data and simulators that extend the labs; a checklist | Labs 04–11 |
 
 Each entry gives authors, year, title, venue and a persistent link, then one line on what to read it for. A tag closes the entry. *Used in* names the modules (by number), build stages (B0–B9) and labs that cite the source. *Extends* marks further reading for that module.
+
+[![A timeline of twelve publications from 1961 to 2026, coloured by strand: instruments, biology, robots and search, and models of smell. It runs from an instrument for classifying odours in 1961, through an electronic nose of broadly tuned sensors in 1982 and infotaxis in 2007, to a fast miniature electronic nose in 2024 and an olfaction-vision-language model in 2026.](../assets/figures/lib-timeline.svg)](../assets/figures/lib-timeline.svg)
+
+*Twelve dates that mark the strands these lists follow. It is a sample, not a ranking; the 2026 entry is a preprint.*
+
+<details markdown="1">
+<summary>Sources for the timeline</summary>
+
+- 1961: Moncrieff, [An instrument for measuring and classifying odors](https://doi.org/10.1152/jappl.1961.16.4.742), *J. Appl. Physiol.* 16, 742–749.
+- 1964: Wilkens & Hartman, [An electronic analog for the olfactory processes](https://doi.org/10.1111/j.1749-6632.1964.tb45092.x), *Ann. N.Y. Acad. Sci.* 116, 608–612.
+- 1982: Persaud & Dodd, [Analysis of discrimination mechanisms in the mammalian olfactory system using a model nose](https://doi.org/10.1038/299352a0), *Nature* 299, 352–355.
+- 1991: Buck & Axel, [A novel multigene family may encode odorant receptors: a molecular basis for odor recognition](https://doi.org/10.1016/0092-8674%2891%2990418-X), *Cell* 65, 175–187.
+- 2000: Rakow & Suslick, [A colorimetric sensor array for odour visualization](https://doi.org/10.1038/35021028), *Nature* 406, 710–713.
+- 2006: Lilienthal, Loutfi & Duckett, [Airborne chemical sensing with mobile robots](https://doi.org/10.3390/s6111616), *Sensors* 6, 1616–1678.
+- 2007: Vergassola, Villermaux & Shraiman, ['Infotaxis' as a strategy for searching without gradients](https://doi.org/10.1038/nature05464), *Nature* 445, 406–409.
+- 2017: Keller, Gerkin, Guan et al., [Predicting human olfactory perception from chemical features of odor molecules](https://doi.org/10.1126/science.aal2014), *Science* 355, 820–826.
+- 2021: Ackels, Erskine, Dasgupta et al., [Fast odour dynamics are encoded in the olfactory system and guide behaviour](https://doi.org/10.1038/s41586-021-03514-2), *Nature* 593, 558–563.
+- 2023: Lee, Mayhew, Sanchez-Lengeling et al., [A principal odor map unifies diverse tasks in olfactory perception](https://doi.org/10.1126/science.ade4401), *Science* 381, 999–1006.
+- 2024: Dennler, Drix, Warner et al., [High-speed odor sensing using miniaturized electronic nose](https://doi.org/10.1126/sciadv.adp1764), *Sci. Adv.* 10, eadp1764.
+- 2026: France, [COLIP-2: Olfaction-Vision-Language Embeddings](https://arxiv.org/abs/2607.17559). Preprint/model card.
+
+</details>
 
 ## Five routes
 

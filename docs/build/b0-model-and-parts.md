@@ -3,14 +3,15 @@ layout: course
 title: "B0 · Model and parts"
 short_title: "B0"
 section: build
-kicker: "Build track · Stage B0"
+kicker: "Path B · Build track · Stage B0"
 meta: "One afternoon at a desk · needs Modules 01 to 03"
 math: true
+description: "You make a response model in code and a parts list by class. You prove that the model predicts the oxygen current of stage B3 within a factor of two, and you know which input to blame if it…"
 ---
 
 **You make** a response model in code and a parts list by class. **You prove** that the model predicts the oxygen current of stage B3 within a factor of two, and you know which input to blame if it does not.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > For an ODK recording, begin with [O0 · Your first recording](../odk-track.md#o0), then document the exported fields at [O1](../odk-track.md#o1). The model below belongs to the ionic-liquid reference build; it is not an ODK model or a requirement to purchase fabrication parts. Work its datasets when you want to connect the foundational equations to a numerical prediction.
 {: .odk-box}
@@ -41,6 +42,10 @@ This stage needs a computer and datasheets. Its product is the list below: what 
 | Test gases | Dry nitrogen, dry air, a CO₂ blend, saturated-salt humidity jars; ethanol, acetone and isopropanol headspace | 0–21 % oxygen gives 0–27 µA | B3–B7 |
 | Array | Three more interdigitated chips, a four-way switch under 1 Ω, a carrier and lid with one straight channel over four wells | Four films: 9.0, 9.0, 5.3 and 9.0 Ω | B8 |
 | Mobile base | Slow wheeled robot that logs its position; two-axis wind sensor; a second complete unit | 0.05 m/s keeps the smear to 0.13 m | B9 |
+
+[![Calculation graph of the stage B0 model: eight inputs in blue feed a film thickness of 27 micrometres and an oxygen concentration in the film of 0.82 moles per cubic metre, which give a diffusion time of 1.0 second and a steady current of 27 microamperes.](../assets/figures/b0-model-graph.svg)](../assets/figures/b0-model-graph.svg)
+
+*Calculated from the reference inputs of step 2. Film thickness feeds both predictions, so the dose matters twice.*
 
 ## Steps
 

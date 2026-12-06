@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">A mosquito uses smell, then sight, then heat</title>
+<desc id="figure-description">Three circles in a row joined by arrows: smell, a carbon dioxide plume; sight, a visible shape; heat, close by. Smell switches on the search by sight, from far to near.</desc>
+ <title>A mosquito uses smell, then sight, then heat</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>A mosquito uses smell, then sight, then heat</dc:title>
+    <dc:description>Three circles in a row joined by arrows: smell, a carbon dioxide plume; sight, a visible shape; heat, close by. Smell switches on the search by sight, from far to near.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.60016 101.30098
+C 54.933543 101.30098 61.967557 98.341669 67.153042 93.074802
+C 72.338526 87.807936 75.25211 80.663529 75.25211 73.215054
+C 75.25211 65.766579 72.338526 58.622172 67.153042 53.355306
+C 61.967557 48.088439 54.933543 45.129128 47.60016 45.129128
+C 40.266777 45.129128 33.232763 48.088439 28.047278 53.355306
+C 22.861794 58.622172 19.94821 65.766579 19.94821 73.215054
+C 19.94821 80.663529 22.861794 87.807936 28.047278 93.074802
+C 33.232763 98.341669 40.266777 101.30098 47.60016 101.30098
+z
+" clip-path="url(#p7a3a284995)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 136.8 101.30098
+C 144.133383 101.30098 151.167397 98.341669 156.352882 93.074802
+C 161.538366 87.807936 164.45195 80.663529 164.45195 73.215054
+C 164.45195 65.766579 161.538366 58.622172 156.352882 53.355306
+C 151.167397 48.088439 144.133383 45.129128 136.8 45.129128
+C 129.466617 45.129128 122.432603 48.088439 117.247118 53.355306
+C 112.061634 58.622172 109.14805 65.766579 109.14805 73.215054
+C 109.14805 80.663529 112.061634 87.807936 117.247118 93.074802
+C 122.432603 98.341669 129.466617 101.30098 136.8 101.30098
+z
+" clip-path="url(#p7a3a284995)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 225.99984 101.30098
+C 233.333223 101.30098 240.367237 98.341669 245.552722 93.074802
+C 250.738206 87.807936 253.65179 80.663529 253.65179 73.215054
+C 253.65179 65.766579 250.738206 58.622172 245.552722 53.355306
+C 240.367237 48.088439 233.333223 45.129128 225.99984 45.129128
+C 218.666457 45.129128 211.632443 48.088439 206.446958 53.355306
+C 201.261474 58.622172 198.34789 65.766579 198.34789 73.215054
+C 198.34789 80.663529 201.261474 87.807936 206.446958 93.074802
+C 211.632443 98.341669 218.666457 101.30098 225.99984 101.30098
+z
+" clip-path="url(#p7a3a284995)" style="fill: #0c1419; stroke: #ff8f8f; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 81.709081 73.215054
+Q 92.198569 73.215054 100.451988 73.215054
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 94.051988 70.015054
+L 100.451988 73.215054
+L 94.051988 76.415054
+z
+" clip-path="url(#p7a3a284995)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 170.908921 73.215054
+Q 181.398409 73.215054 189.651828 73.215054
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 183.251828 70.015054
+L 189.651828 73.215054
+L 183.251828 76.415054
+z
+" clip-path="url(#p7a3a284995)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="47.60016" y="76.802241" transform="rotate(-0 47.60016 76.802241)">smell</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="47.60016" y="126.356172" transform="rotate(-0 47.60016 126.356172)">CO₂ plume</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffbe78; font: 700 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="76.75146" transform="rotate(-0 136.8 76.75146)">sight</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="126.356172" transform="rotate(-0 136.8 126.356172)">a visible shape</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ff8f8f; font: 700 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="225.99984" y="76.802241" transform="rotate(-0 225.99984 76.802241)">heat</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="225.99984" y="126.356172" transform="rotate(-0 225.99984 126.356172)">close by</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="23.385186" transform="rotate(-0 136.8 23.385186)">smell switches on the search by sight</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="161.54982" transform="rotate(-0 136.8 161.54982)">far  →  near</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a3a284995">
+   <rect x="3.00024" y="3.00024" width="267.59952" height="181.19952"/>
+  </clipPath>
+ </defs>
+</svg>

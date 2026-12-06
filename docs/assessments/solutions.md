@@ -4,6 +4,7 @@ title: "Solutions"
 kicker: "Assessments · Worked answers to the problem set"
 meta: "Every number here was recomputed in code · method and units count as much as the result"
 math: true
+description: "Answers to the problem set. Where a question is open, the answer lists what a good one contains."
 ---
 
 Answers to the [problem set](problem-set.md). Where a question is open, the answer lists what a good one contains.
@@ -51,6 +52,10 @@ $$ i_\mathrm{ss} = \frac{96\,485 \times 1.26\times10^{-5} \times 4.0\times10^{-1
 
 **8 · Constant-phase element.** (a) The element is $$1/(4.5\times10^{-7} \times (2\pi)^{0.9}) = 425$$ kΩ at $$-90° \times 0.9 = -81°$$. $$R_s$$ is negligible beside it, so $$\lvert Z\rvert = 425$$ kΩ at −81.0°: a pass. (b) $$\omega = (1/R_sQ)^{1/\alpha}$$ gives 124 kHz. (c) 18.7 Ω at −45°. At 100 kHz the element is still as large as $$R_s$$, so the curve has not reached its plateau. Fit the model; the fit returns 11.1 Ω.
 
+[![Magnitude and phase of the fitted circuit of Problem 8 from 0.1 Hz to 10 MHz, with the answers marked: 425 kΩ and −81.0° at 1 Hz, the element equal to the series resistance at 124 kHz, and 18.7 Ω at −45° at 100 kHz.](../assets/figures/sol-cpe-bode.svg)](../assets/figures/sol-cpe-bode.svg)
+
+*Calculated from the fitted values of Problem 8. The magnitude is still bending at 100 kHz and settles on the series resistance only above about 1 MHz, which is why the film resistance comes from the fit and not from the end of the curve.*
+
 **9 · Operating potential.** (a) Beyond both half-waves: −1.15 V or more negative. Short of the water current: −1.28 V or less negative. Any potential from −1.15 to −1.28 V passes; stage B3 takes −1.25 V. (b) $$L_C = 1.645 \times 0.10/1.28 = 0.13$$ % and $$L_D = 3.29 \times 0.10/1.28 = 0.26$$ % oxygen, for single samples. (c) $$40/1.28 = 31$$ % where the truth is 21 %: half as much again. Humidity is the largest error in the instrument.
 
 **10 · Mechanism versus fit.** Other explanations: ethanol dissolved in the film changed its conductivity and permittivity; the film spread or pulled back, changing the wetted area; the humidity or temperature of the gas changed with the valve; a leak across the carrier appeared; the interface was still relaxing from an earlier step. Controls: repeat the step with clean carrier gas through the same valve; step humidity alone; repeat at a second amplitude and after a longer dwell; check the insulation and the redundant twin; repeat on a three-electrode chip. A two-terminal spectrum cannot say which comb changed, and a good fit does not make a mechanism unique.
@@ -71,6 +76,10 @@ $$ i_\mathrm{ss} = \frac{96\,485 \times 1.26\times10^{-5} \times 4.0\times10^{-1
 
 **15 · Predictive value.** (a) $$0.95 \times 0.01/(0.95 \times 0.01 + 0.10 \times 0.99) = 8.8$$ %. At 20 %: $$0.19/(0.19 + 0.08) = 70$$ %. Both assume that sensitivity and specificity carry over to the population. (b) $$\Phi(-5/5) = 16$$ %. Under 5 % needs $$u \le 5/1.645 = 3.0$$ ppb.
 
+[![Left: positive predictive value against prevalence for a test with sensitivity 0.95 and specificity 0.90, marked at 8.8 % for a prevalence of 1 % and 70 % for 20 %. Right: readings of a true value of 30 ppb with standard uncertainties of 5 and 3.0 ppb, with the share that falls below the 25 ppb cut point shaded.](../assets/figures/sol-predictive-value.svg)](../assets/figures/sol-predictive-value.svg)
+
+*Calculated from the formulas of solution 15. The same test is right about one positive in eleven at 1 % prevalence and about seven in ten at 20 %. Narrowing the uncertainty from 5 to 3.0 ppb cuts the readings on the wrong side from 16 % to 5 %.*
+
 **16 · Array.** (a) Least squares returns 1.5, 0.5 and 0.3: 1,500 ppm of ethanol, 500 ppm of acetone and air 3 % RH wetter. Check E1: $$1.0 \times 1.5 + 1.3 \times 0.5 + 4.4 \times 0.3 = 3.47$$. (b) 14.9, 1.32 and 0.17, so $$\kappa = 90$$. (c) Rank 2: E1, E2 and E3 give two independent equations in three unknowns. A whole line of blends fits any reading, so ethanol can no longer be told from acetone plus a change in humidity. (d) $$2\sqrt{(1 + 3 \times 0.5)/4} = 1.6$$ units. Independent elements would give $$2/\sqrt{4} = 1.0$$.
 
 **17 · Leakage.** (a) Recall of days already seen: every day is on both sides of the split. (b) Hold out whole days; hold out whole cartridges, which needs more than one. (c) Any three of: scaling constants, the baseline rule, feature selection, the classifier's settings, the abstention threshold. The reference-step correction is allowed, because it uses only that day's standard. (d) $$0.05^{1/5} = 55$$ %. Report "5 of 5" and collect more.
@@ -81,6 +90,10 @@ $$ i_\mathrm{ss} = \frac{96\,485 \times 1.26\times10^{-5} \times 4.0\times10^{-1
 **18 · Smear and speed.** (a) $$d = 0.2 \times 2.5 = 0.5$$ m, wider than the plume. (b) $$0.15/2.5 = 0.06$$ m/s. (c) The response time must fall to $$0.15/0.2 = 0.75$$ s. Since $$t_{90} \propto L^2$$, $$L = 27\sqrt{0.75/2.5} = 14.8$$ µm, a dose of 0.55 µL. The steady current rises 1.8 times, as $$1/L$$. The gas path, 0.8 s on bypass, is then as slow as the film. (d) $$0.04/0.5 = 80$$ ms. $$L^2/D = 2.43$$ s, so the film reports $$0.080 \times 1.85/2.43 = 6$$ % of the height.
 
 **19 · A map by hand.** The overall mean is $$\bar r = 220$$ ppm. (a) Weights 0.325, 0.969 and 0.080. $$\Omega = 1.37$$ and $$\alpha = 1 - e^{-1.37^2} = 0.85$$. The kernel mean is 371 ppm, so $$\hat r = 0.85 \times 371 + 0.15 \times 220 = 348$$ ppm. (b) The only weight above $$10^{-8}$$ is 0.0009, so $$\Omega = 0.0009$$, $$\alpha \approx 10^{-6}$$ and $$\hat r = 220$$ ppm. (c) Near the readings the map follows them; far from any reading it falls back to the overall mean instead of extrapolating the nearest one, 60 ppm.
+
+[![Top: the three readings of Problem 19, the kernel mean and the Kernel DM+V map along the line, marked at 348 ppm at 0.6 m and 220 ppm at 3.0 m. Bottom: the confidence, 0.85 at 0.6 m and about zero at 3.0 m.](../assets/figures/sol-map-by-hand.svg)](../assets/figures/sol-map-by-hand.svg)
+
+*Calculated from the formulas of solution 19. Where the confidence is high the map follows the kernel mean; where it falls to zero the map returns to the overall mean and does not carry the last reading on for ever.*
 
 **20 · Panel ceiling.** (a) $$\sqrt{8 \times 0.25/(1 + 7 \times 0.25)} = 0.85$$ and $$\sqrt{5/5.75} = 0.93$$. (b) $$0.85^2 = 0.73$$. (c) $$n\rho/(1 + (n-1)\rho) = 0.9025$$ gives $$n = 27.8$$: 28 raters.
 

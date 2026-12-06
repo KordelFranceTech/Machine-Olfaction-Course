@@ -1,6 +1,7 @@
 title: "Foundations of Machine Olfaction"
-description: "Build a chemical sensor from first principles, then teach a robot to use it. A graduate course in machine olfaction."
+description: "A graduate course in machine olfaction for robotics and physical AI. Build a chemical sensor from first principles, or start with the Scentience ODK, then teach a robot to use it."
 lang: en
+locale: en_GB
 theme: minima
 markdown: kramdown
 highlighter: rouge
@@ -16,32 +17,103 @@ relative_links:
   enabled: true
   collections: false
 # GitHub Pages supplies the publishing URL. Set url/baseurl only for a custom host.
+
+# Author and course record. These mirror CITATION.cff; change both together.
+# The edition is unpublished: there is no DOI and no publication date to add here.
+author:
+  name: "Kordel Kade France"
+course:
+  version: "2.0.0"
+  year: 2026
+  author_given: "Kordel Kade"
+  author_family: "France"
+  publisher: "Scentience"
+  publisher_url: "https://scentience.ai"
+  repository: "https://github.com/KordelFranceTech/Machine-Olfaction-Course"
+  licence_name: "CC BY-NC-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  code_licence_url: "https://github.com/KordelFranceTech/Machine-Olfaction-Course/blob/HEAD/LICENSE.md"
+  level: "Graduate"
+  abstract: "A graduate course connecting chemical transport, electrochemical sensing, calibration, statistical learning and olfactory robotics. Twenty modules, eleven computational labs, original teaching visuals and labelled synthetic datasets support a recommended Scentience ODK path and an independent reference-build path."
+  prerequisites: "Undergraduate linear algebra, calculus, probability, basic chemistry, physics and computer science, including programming."
+  keywords:
+    - machine olfaction
+    - electronic nose
+    - electrochemical sensing
+    - gas sensors
+    - ionic liquids
+    - calibration and uncertainty
+    - olfactory robotics
+    - odour source localisation
+    - graduate education
+    - Scentience ODK
+  teaches:
+    - "Units, thermodynamics and transport of vapours to a sensing film"
+    - "Electrode interfaces, ionic-liquid films and electrochemical methods"
+    - "Sampling, humidity conditioning, electronics and embedded measurement"
+    - "Calibration, detection limits and measurement uncertainty"
+    - "Sensor arrays, signal processing and machine learning under domain shift"
+    - "Plume sensing, active sampling and navigation by scent"
+    - "Human–machine alignment in scent and multimodal fusion of vision, gas and wind"
+    - "System design, reproducible evaluation and responsible use"
+
+# Read by jekyll-seo-tag. `social.links` become sameAs on the home page.
+social:
+  name: "Scentience"
+  links:
+    - "https://scentience.ai"
+    - "https://github.com/KordelFranceTech/Machine-Olfaction-Course"
+
+# Every page shares the course card unless its front matter names another image.
+# The card type is set per page rather than under a site-level `twitter:` key,
+# because that key makes jekyll-seo-tag print a twitter:site tag with an empty handle.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/social-card.png
+      twitter:
+        card: summary_large_image
+  - scope:
+      path: "index.md"
+    values:
+      seo:
+        name: "Foundations of Machine Olfaction"
+
 navigation:
   - title: Home
     url: /
-  - title: The build
-    url: /the-device.html
-  - title: Build track
-    url: /build-ladder.html
-  - title: ODK route
+  - title: "Path A · ODK"
     url: /odk.html
   - title: ODK experiments
     url: /odk-track.html
   - title: ODK data
     url: /odk-data.html
-  - title: Prerequisites
-    url: /getting-started.html
+  - title: "Path B · The build"
+    url: /the-device.html
+  - title: Build track
+    url: /build-ladder.html
+  - title: Applications
+    url: /applications.html
   - title: Modules
     url: /modules/
   - title: Labs
     url: /labs/
   - title: Projects
     url: /projects/
+  - title: Milestones
+    url: /milestones.html
   - title: Library
     url: /references/
+  - title: Prerequisites
+    url: /getting-started.html
+  - title: About
+    url: /about.html
   - title: Search
     url: /search.html
   - title: Site map
     url: /navigation.html
+  - title: "ODK: Getting Started"
+    url: /odk-getting-started.html
 sass:
   style: compressed

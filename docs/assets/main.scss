@@ -31,7 +31,7 @@ a:active { color: #008b8b; }
 a:focus-visible, summary:focus-visible { outline: 2px solid orange; outline-offset: 5px; border-radius: 2px; }
 [id] { scroll-margin-top: 24px; }
 hr { margin: 2rem 0; border: 0; border-top: 1px solid #444; }
-blockquote { color: #c0c0c0; border-left-color: #666; font-size: 1rem; font-style: normal; }
+blockquote { color: #c0c0c0; border-left-color: #666; font-size: 1rem; font-style: normal; letter-spacing: normal; }
 img { max-width: 100%; height: auto; }
 
 .site-header { position: relative; z-index: 10; background: #000; border-top: 0; border-bottom: 1px solid #333; }
@@ -226,3 +226,106 @@ img.part-banner {
 @media (max-width: 600px) {
   img.part-banner { aspect-ratio: 16 / 7; }
 }
+
+// Footer: course line, then links.
+.site-footer .footer-links { margin-top: .35rem; color: #999; }
+
+// Progress, milestones and sharing (assets/progress.js; _includes/progress-*.html, milestones-board.html).
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+.progress-ui [hidden], .progress-mark[hidden], .progress-warning[hidden] { display: none; }
+.progress-ui button, .progress-ui .share-list a {
+  display: inline-block; min-height: 2.4rem; padding: .42rem .85rem; border: 1px solid #33454e; border-radius: 6px;
+  background: #0c1419; color: #e5edf0; font: inherit; font-size: .9rem; line-height: 1.4; text-decoration: none; cursor: pointer;
+}
+.progress-ui button:hover, .progress-ui .share-list a:hover { border-color: orange; color: orange; }
+.progress-ui button:focus-visible, .progress-ui a:focus-visible, .progress-ui input:focus-visible, .progress-mark input:focus-visible {
+  outline: 2px solid orange; outline-offset: 3px; border-radius: 3px;
+}
+.progress-ui input[type="checkbox"], .progress-mark input[type="checkbox"] { flex: 0 0 auto; width: 1.2rem; height: 1.2rem; margin: .2rem 0 0; accent-color: #56d9c9; cursor: pointer; }
+.progress-ui label, .progress-mark label { cursor: pointer; }
+.progress-live { min-height: 1.3em; margin: .5rem 0 0; color: #ffbe78; font-size: .93rem; }
+.progress-warning { margin: 0 0 1rem; padding: .7rem 1rem; border: 1px solid #5a4630; border-left: 3px solid #ffbe78; border-radius: 0 8px 8px 0; background: #17120b; color: #f1d9b8; font-size: .95rem; }
+
+// "Mark complete" box at the foot of a module, lab or build-stage page.
+.progress-mark { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .25rem .7rem; margin: 2.4rem 0 0; padding: .9rem 1.1rem; border: 1px solid #33454e; border-left: 3px solid #56d9c9; border-radius: 0 8px 8px 0; background: #0c1419; color: #d4dfe0; }
+.progress-mark label { flex: 1 1 14rem; }
+.progress-mark label strong { color: #fff; }
+.progress-mark label span { color: #aebec7; }
+.progress-mark.is-complete { border-color: #2f6f68; border-left-color: #56d9c9; background: #0d1f1f; }
+.progress-mark-note { flex: 0 0 auto; margin: 0; color: #aebec7; font-size: .85rem; }
+.progress-mark .progress-live { flex: 1 1 100%; margin: 0; min-height: 0; }
+.progress-pointer { margin: 2.4rem 0 0; padding: .8rem 1.1rem; border: 1px solid #33454e; border-left: 3px solid #56d9c9; border-radius: 0 8px 8px 0; background: #0c1419; color: #d4dfe0; font-size: .95rem; }
+
+// Milestones page: bars, checklist, badges, tools.
+.progress-bars { margin: 1.2rem 0; padding: 0; list-style: none; }
+.progress-bars li { display: grid; grid-template-columns: minmax(9rem, 19rem) 1fr 5.5rem; align-items: center; gap: .3rem 1rem; margin: 0 0 .7rem; }
+.progress-bars label { color: #e5edf0; font-size: .95rem; cursor: default; }
+.progress-bars progress { width: 100%; height: .7rem; border: 1px solid #33454e; border-radius: 999px; background: #0c1419; overflow: hidden; appearance: none; -webkit-appearance: none; accent-color: #56d9c9; }
+.progress-bars progress::-webkit-progress-bar { background: #0c1419; }
+.progress-bars progress::-webkit-progress-value { background: #56d9c9; }
+.progress-bars progress::-moz-progress-bar { background: #56d9c9; }
+.progress-count { color: #aebec7; font-size: .85rem; text-align: right; font-variant-numeric: tabular-nums; }
+.progress-track { min-width: 0; margin: 1.4rem 0; padding: .9rem 1.1rem 1rem; border: 1px solid #33454e; border-radius: 8px; background: #0c1419; }
+.progress-track legend { float: left; width: 100%; margin: 0 0 .3rem; padding: 0; color: #fff; font-weight: 600; }
+.progress-track legend + * { clear: both; }
+.progress-track h3 { margin: 1.1rem 0 .4rem; color: #56d9c9; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.progress-track-note { margin: 0 0 .6rem; color: #aebec7; font-size: .88rem; }
+.checklist { margin: 0; padding: 0; list-style: none; }
+.checklist li { display: flex; align-items: flex-start; gap: .65rem; margin: 0; padding: .32rem 0; border-top: 1px solid #1f2c33; }
+.checklist li:first-child { border-top: 0; }
+.checklist label { flex: 1 1 auto; color: #d4dfe0; }
+.checklist input:checked + label { color: #9fb0b8; text-decoration: line-through; text-decoration-color: #56d9c9; }
+.checklist a { flex: 0 0 auto; font-size: .85rem; }
+.badge-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1rem; margin: 1.4rem 0; padding: 0; list-style: none; }
+.badge-card { display: flex; flex-direction: column; min-width: 0; margin: 0; padding: 1rem 1.1rem 1.1rem; border: 1px solid #33454e; border-radius: 10px; background: #0c1419; }
+.page-content .badge-card img { width: 168px; max-width: 70%; height: auto; margin: 0 auto .8rem; border: 0; border-radius: 12px; filter: grayscale(1); opacity: .42; }
+.page-content .badge-card.is-unlocked img { filter: none; opacity: 1; }
+.badge-card.is-unlocked { border-color: #56d9c9; }
+.badge-card h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+.badge-card p { margin: 0 0 .5rem; font-size: .92rem; }
+.badge-requires { color: #aebec7; }
+.badge-requires strong { margin-right: .25rem; color: #aebec7; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.badge-state { color: #aebec7; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; }
+.badge-card.is-unlocked .badge-state { color: #56d9c9; }
+.badge-card .badge-more { margin: auto 0 0; padding-top: .4rem; font-size: .85rem; }
+.share-preview { margin: .2rem 0 .7rem; padding: .6rem .75rem; border-left: 2px solid #33454e; background: #0a1014; color: #c8d4da; font-size: .85rem; overflow-wrap: anywhere; }
+.share-preview-label { display: block; margin-bottom: .2rem; color: #7f949e; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+.share-preview-url { color: #9bb; }
+.share-list { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .7rem; padding: 0; list-style: none; }
+.share-list li { margin: 0; }
+.progress-tools { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.2rem 0; }
+.progress-ui .progress-danger { border-color: #6b3a3a; color: #ffb4b4; }
+.page-content img.milestone-badge { width: 260px; max-width: 70%; margin: 0 0 1.2rem; border-radius: 14px; }
+@media (max-width: 600px) {
+  .progress-bars li { grid-template-columns: 1fr 5.5rem; }
+  .progress-bars label { grid-column: 1 / -1; }
+}
+@media print {
+  .progress-mark, .progress-pointer, .badge-share, .progress-tools, .progress-live { display: none; }
+  .progress-track, .badge-card { background: #fff; color: #000; border-color: #555; break-inside: avoid; }
+  .page-content .badge-card img { filter: none; opacity: 1; }
+}
+.byline { margin-top: -.4rem; color: #aebec7; font-size: .95rem; }
+// Case-study pointers inside modules. Same shape as the other boxed asides.
+.page-content .case-box { margin: 1.8rem 0; padding: 1.05rem 1.3rem; border: 1px solid #33454e; border-left: 3px solid #ffd166; border-radius: 0 8px 8px 0; background: #0c1419; color: #d4dfe0; font-size: 1rem; font-style: normal; }
+.case-box p { margin-bottom: .6rem; }
+.case-box > :last-child { margin-bottom: 0; }
+.case-box > p:first-child > strong:first-child { display: block; margin-bottom: .35rem; color: #ffd166; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+@media print { .page-content .case-box { background: #fff; color: #000; border-color: #555; break-inside: avoid; } }
+// "Did you know?" asides: a verified fact with a small illustration, placed to break up long text.
+.page-content .fact-box { margin: 1.8rem 0; padding: 1.05rem 1.3rem; border: 1px solid #33454e; border-left: 3px solid #ff9ecf; border-radius: 0 8px 8px 0; background: #0c1419; color: #d4dfe0; font-size: 1rem; font-style: normal; }
+.fact-box::after { content: ""; display: block; clear: both; }
+.fact-box p { margin-bottom: .6rem; }
+.fact-box > :last-child { margin-bottom: 0; }
+.fact-box > p:first-child > strong:first-child { display: block; margin-bottom: .35rem; color: #ff9ecf; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.page-content .fact-box img.fact-art { float: right; width: 44%; max-width: 320px; height: auto; margin: .1rem 0 .6rem 1.2rem; border: 1px solid #33454e; border-radius: 6px; }
+.fact-box .fact-source { color: #aebec7; font-size: .9rem; }
+@media (max-width: 560px) { .page-content .fact-box img.fact-art { float: none; display: block; width: 100%; max-width: 340px; margin: 0 auto .8rem; } }
+@media print { .page-content .fact-box { background: #fff; color: #000; border-color: #555; break-inside: avoid; } }
+
+// "ODK: Getting Started": the kit's photograph beside the opening text, and a line of facts under each application heading.
+.odk-lead::after { content: ""; display: block; clear: both; }
+.page-content img.odk-photo { float: right; width: 42%; max-width: 400px; height: auto; margin: 0 0 1rem 1.8rem; border: 0; border-radius: 14px; }
+.page-content .app-facts { margin: -.3rem 0 .9rem; color: #aebec7; font-size: .93rem; }
+.app-facts strong { color: #a6e36e; font-weight: 600; }
+@media (max-width: 640px) { .page-content img.odk-photo { float: none; display: block; width: 100%; max-width: 420px; margin: 0 auto 1.3rem; } }

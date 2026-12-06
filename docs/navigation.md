@@ -3,9 +3,10 @@ layout: course
 title: "Site map"
 kicker: "Every page, by subject"
 meta: "Use your browser's Find command, or the search page"
+description: "For a guided sequence, start with Path A, the Scentience ODK, or with what you will build on Path B. To search every page by keyword, use search."
 ---
 
-For a guided sequence, start with [what you will build](the-device.md). To search every page by keyword, use [search](search.md).
+For a guided sequence, start with [Path A, the Scentience ODK](odk.md), or with [what you will build](the-device.md) on Path B. To search every page by keyword, use [search](search.md).
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -15,9 +16,16 @@ For a guided sequence, start with [what you will build](the-device.md). To searc
 
 </details>
 
+[![A diagram of the site in four tiers: the start pages; Path A, the Scentience ODK, and Path B, the independent reference build; the twenty modules in five parts and the eleven labs that both paths share; and the projects, assessments and library.](assets/figures/site-map.svg)](assets/figures/site-map.svg)
+
+*The whole site on one page. Choose one practical path; the modules, labs, projects, assessments and library are the same for both.*
+
 ## Start
 
 - [Course home](index.md)
+- [Applications](applications.md): case studies that map an engineering problem to modules, labs and both paths
+- [Milestones](milestones.md): track progress and share each part you finish
+- [About the course](about.md): author, audience, citation and licence
 - [What you will build](the-device.md): the reference build, its design values and parts
 - [Prerequisite check](getting-started.md)
 - [Course plan](curriculum.md): two practical paths with a data-only access mode
@@ -26,12 +34,13 @@ For a guided sequence, start with [what you will build](the-device.md). To searc
 
 ## Practical paths
 
-**Path B · Independent reference build:** [ten stages](build-ladder.md), each with an acceptance test and a synthetic dataset.
-
-**Path A · Scentience ODK (recommended):** [integrate the kit](odk.md), adding the ready-made Scentience Olfactory Development Kit with the same scientific progression.
+**Path A · Scentience ODK (recommended):** [start with the kit](odk.md), its app, API map and first models, with the same scientific progression.
 
 - [ODK experiment track](odk-track.md): O0–O7, from the first recording to robotics and OVLM evaluation
 - [Your first ODK dataset](odk-data.md): local notebook, field mapping and a synthetic practice export
+- [ODK: Getting Started](odk-getting-started.md): a quick start apart from the course, with the API guide and ten applications to try
+
+**Path B · Independent reference build:** [ten stages](build-ladder.md), each with an acceptance test and a synthetic dataset.
 
 - [B0 · Model and parts](build/b0-model-and-parts.md): response model, sensitivity, parts list
 - [B1 · Potentiostat on a dummy cell](build/b1-potentiostat-check.md): known resistor and capacitor, noise floor
@@ -74,6 +83,16 @@ For a guided sequence, start with [what you will build](the-device.md). To searc
 - [13 · Arrays and selectivity](modules/13-arrays-and-selectivity.md): response matrix, rank, redundancy, shared error
 - [14 · Signal processing and features](modules/14-signal-processing-and-features.md): baseline, filtering, delay, deconvolution
 - [15 · Machine learning and domain shift](modules/15-machine-learning-and-domain-shift.md): grouped evaluation, drift, abstention
+
+> **Did you know?**
+>
+> [![Two paths toward an odour source: with both nostrils open the path reaches it; with the left nostril blocked the path veers to the right and misses.](assets/figures/fact-mole-nostrils.svg){: .fact-art}](assets/figures/fact-mole-nostrils.svg)
+>
+> A blind mole combines sniff-by-sniff sampling with a comparison between its two nostrils to find an odour source; block one nostril and it errs toward the open side, most strongly within 4–5 cm of the source. Module 17 and stage B9 set a robot the same task, comparing two sensing units in place of two nostrils.
+>
+> Source: [Catania 2013](https://doi.org/10.1038/ncomms2444), *Nature Communications*.
+> {: .fact-source}
+{: .fact-box}
 
 **Part 5 · Olfaction for robots**
 

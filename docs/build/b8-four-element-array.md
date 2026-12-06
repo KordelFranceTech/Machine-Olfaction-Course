@@ -3,14 +3,15 @@ layout: course
 title: "B8 · Four-element array"
 short_title: "B8"
 section: build
-kicker: "Build track · Stage B8"
+kicker: "Path B · Build track · Stage B8"
 meta: "Six sessions on six days · needs stage B7 and Modules 13 to 15"
 math: true
+description: "You make four films on one flat carrier and a six-day record of ethanol, acetone and humidity steps."
 ---
 
 **You make** four films on one flat carrier and a six-day record of ethanol, acetone and humidity steps. **You prove** that the array separates the two vapours from humidity on a day the model has not seen.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > Use the documented ODK channel vector at [O4](../odk-track.md#o4), retaining environmental channels and session labels. Repeat the same planned conditions across days, inspect correlations and matrix rank, and evaluate on whole held-out sessions. Compound labels do not establish independent sensing elements, so do not impose the reference array’s four-element redundancy test or treat its numerical acceptance targets as kit specifications.
 {: .odk-box}

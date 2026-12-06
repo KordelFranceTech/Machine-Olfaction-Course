@@ -3,14 +3,15 @@ layout: course
 title: "B4 · Cartridge and contacts"
 short_title: "B4"
 section: build
-kicker: "Build track · Stage B4"
+kicker: "Path B · Build track · Stage B4"
 meta: "One lab session · needs stages B1 and B2 and Module 09"
 math: true
+description: "You make a removable cartridge that seats on spring-loaded pins under a flow lid with one straight channel."
 ---
 
 **You make** a removable cartridge that seats on spring-loaded pins under a flow lid with one straight channel. **You prove** that twenty insertions change neither the contact resistance nor the insulation, and that the gasket does not leak.
 
-> **ODK route**
+> **Path A · Scentience ODK (recommended)**
 >
 > The ODK needs no cartridge construction. At [O2](../odk-track.md#o2), record a stationary baseline, handle and reposition the kit as planned for use, and record again. Log airflow and environmental changes so a handling effect is not mistaken for a chemical response. This check does not test the reference build’s contact resistance or seal.
 {: .odk-box}
@@ -46,6 +47,10 @@ math: true
 5. **Leak-down.** Cap the outlet. Connect the syringe and gauge to the inlet, push the plunger about 1.2 mL to reach 2 kPa, clamp it, and record the pressure for 90 s. Do this at insertions 1 and 20.
 6. **Film check.** Seat the film cartridge from stage B2 and repeat its impedance fit.
 7. **Label.** Give the cartridge an identifier and log its cell constant, chip lot, liquid lot and dates.
+
+[![Four panels, one for each check of stage B4: a shorting cartridge isolates the contacts, a blank cartridge isolates the insulation, the film cartridge checks the film, and a capped cell with a syringe and gauge isolates the gasket seal. Each panel gives its pass limit.](../assets/figures/b4-four-checks.svg)](../assets/figures/b4-four-checks.svg)
+
+*Each test piece leaves one fault in the circuit, so a failure names its cause. The limits are those of the acceptance test below.*
 
 ## Make replacement repeatable
 

@@ -1,0 +1,18 @@
+{%- comment -%}
+  "Mark complete" box for a page that _data/milestones.yml lists as an item (modules, labs,
+  build stages). It stays hidden until assets/progress.js runs, so a reader without JavaScript
+  never meets a control that does nothing. The tick is kept in this browser's localStorage.
+{%- endcomment -%}
+{%- assign progress_item = site.data.milestones.items | where: "url", page.url | first -%}
+{%- if progress_item %}
+<aside class="progress-mark" aria-label="Your progress on this page" hidden>
+  <input type="checkbox" id="progress-check" data-progress-item="{{ progress_item.id }}">
+  <label for="progress-check"><strong>Mark complete</strong> <span>{{ progress_item.title | escape }}</span></label>
+  <p class="progress-mark-note">Kept in this browser only · <a href="{{ '/milestones.html' | relative_url }}">Milestones</a></p>
+  <p class="progress-live" id="progress-live" role="status" aria-live="polite" data-milestones-url="{{ '/milestones.html' | relative_url }}"></p>
+</aside>
+{% include progress-rules.html %}
+<script src="{{ '/assets/progress.js' | relative_url }}" defer></script>
+{%- elsif page.url == '/odk-track.html' %}
+<p class="progress-pointer">Finished a checkpoint? Tick O0–O7 on the <a href="{{ '/milestones.html#track-odk' | relative_url }}">Milestones page</a>; the ticks stay in your browser.</p>
+{%- endif -%}

@@ -4,6 +4,7 @@ title: "Library: instrument, calibration and evidence"
 section: library
 kicker: "Library · Parts 3 and 4"
 meta: "Reading for Modules 07–12 and 20, and stages B4–B7"
+description: "Reading for the instrument around the sensing element, and for the evidence a reading needs. Tags are explained on the Library page."
 ---
 
 Reading for the instrument around the sensing element, and for the evidence a reading needs. Tags are explained on the [Library page](index.md#four-lists).
@@ -40,9 +41,23 @@ Vendor datasheets and application notes are sources too. Read the conditions att
 
 **Route.** Burgués for the method on a gas sensor, then the JCGM guide for the budget. [Module 11](../modules/11-calibration-and-uncertainty.md) lists the classic papers on detection as a decision.
 
+> **Did you know?**
+>
+> [![A bar of gas concentration in air divided into five parts up to the lower explosive limit; a line at one-fifth marks where a person must be able to smell the gas.](../assets/figures/fact-gas-odorant-fifth.svg){: .fact-art}](../assets/figures/fact-gas-odorant-fifth.svg)
+>
+> The human nose is written into safety rules as a gas detector. US pipeline rules require gas in distribution lines to carry enough odorant that a person with a normal sense of smell detects it at one-fifth of the lower explosive limit. The readings below show how to state such a limit for an instrument, with its uncertainty.
+>
+> Source: [49 CFR § 192.625(a)](https://www.ecfr.gov/current/title-49/section-192.625).
+> {: .fact-source}
+{: .fact-box}
+
 - Burgués, Jiménez-Soto & Marco (2018), [Estimation of the limit of detection in semiconductor gas sensors through linearized calibration models](https://doi.org/10.1016/j.aca.2018.01.062), *Anal. Chim. Acta* 1013, 13–25. A detection limit done properly on a gas sensor. *Used in [01](../modules/01-molecules-and-measurement.md), [11](../modules/11-calibration-and-uncertainty.md), [20](../modules/20-system-design-and-evidence.md), [B7](../build/b7-calibration.md), [Lab 04](../labs/04-calibration-and-uncertainty.md).*
 - JCGM (2008), [Evaluation of measurement data: guide to the expression of uncertainty in measurement](https://doi.org/10.59161/JCGM100-2008E), JCGM 100:2008. How to build and combine an uncertainty budget. *Used in [11](../modules/11-calibration-and-uncertainty.md).*
 - NIST/SEMATECH (2020), [e-Handbook of Statistical Methods](https://doi.org/10.18434/M32189), NIST Handbook 151. Calibration lines, residuals and check standards, with worked data. *Used in [11](../modules/11-calibration-and-uncertainty.md).*
+
+[![A chain of five links, one for each section of this page: sampling, humidity and storage; electronics; calibration and uncertainty; breath and clinical evidence; system design and evidence. Each link carries the question its readings answer and the reading to start with.](../assets/figures/lib-evidence-chain.svg)](../assets/figures/lib-evidence-chain.svg)
+
+*The five sections of this page as one chain. The first three links make a reading; the last two decide what it may claim.*
 
 ## Breath and clinical evidence
 

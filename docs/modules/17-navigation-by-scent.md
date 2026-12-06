@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 17 · Part 5: olfaction for robots"
 meta: "Graduate · about 5 hours · needs Modules 03, 14 and 16"
 math: true
+description: "Learn to split an odour-search problem into its sub-tasks, choose a strategy that the plume and the sensor allow, build a gas distribution map from point readings, and judge a published…"
 ---
 
 **After this module you can** split an odour-search problem into its sub-tasks, choose a strategy that the plume and the sensor allow, build a gas distribution map from point readings, and judge a published localisation result.
@@ -52,6 +53,8 @@ Odour-source localisation is three problems in sequence ([Kowadlo & Russell 2008
 | Find the plume | Never makes contact | Search pattern runs along the wind instead of across it |
 | Track it | Loses contact and wanders | Sensor too slow for the robot's speed |
 | Declare the source | Circles, or stops early | No stopping rule |
+
+**Alignment.** A person states the goal in words: find what smells of burning. The robot senses channels. Turning the first into a detection rule for the second is an alignment step, validated before the search is ([Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule)). A grounding model that returns image regions for a named smell ([Add a model](../odk.md#add-a-model)) gives a prior for where to look. It is not a detection.
 
 ## Strategies for tracking
 
@@ -117,6 +120,11 @@ Use these as research proposals to evaluate against the established search basel
 
 </details>
 
+> **Case study · Gas-leak localisation**
+>
+> A robot or drone must find a leak, or map the gas, before anyone walks in. The plume is intermittent, rotors stir the air, and a slow sensor smears the map by $$d = v\tau$$. [Read the case](../applications.md#leak-localisation): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
+
 ## The platform changes the problem
 
 | Platform | Gains | Costs | Example |
@@ -128,6 +136,16 @@ Use these as research proposals to evaluate against the established search basel
 
 A drone can also estimate the wind from its own attitude, without an anemometer ([Neumann et al. 2012](https://doi.org/10.1109/MRA.2012.2184671)).
 
+> **Did you know?**
+>
+> [![A wavy band marks a scent trail; two dots, one on each edge of it, mark the two nostrils, about 3.5 cm apart.](../assets/figures/fact-two-nostrils.svg){: .fact-art}](../assets/figures/fact-two-nostrils.svg)
+>
+> People can follow a scent trail, improve with practice, and track better with two nostrils than with one; the two nostrils sample air about 3.5 cm apart. Stage B9 asks the same of a robot: what does a second inlet add?
+>
+> Source: [Porter et al. 2007](https://doi.org/10.1038/nn1819), *Nature Neuroscience*.
+> {: .fact-source}
+{: .fact-box}
+
 ## The sensor sets the speed limit
 
 A sensor with response time $$\tau$$ on a robot moving at speed $$v$$ smears the plume over a distance
@@ -137,6 +155,10 @@ $$ d = v\,\tau $$
 **Worked example.** The reference build's 27 µm film has $$t_{90} \approx 2.5$$ s for a vapour with $$D = 3\times10^{-10}$$ m²/s (stage B2). At 0.3 m/s that is 0.75 m of smear, wider than a filament a few metres from the source. Two whiffs merge into one, and the robot believes it is still in contact after it has left.
 
 There are three ways out: drive slower; thin the film, since $$\tau \propto L^2$$; or recover the fast signal in software by detecting onsets in the derivative rather than levels ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098); [Drix & Schmuker 2021](https://doi.org/10.1021/acssensors.0c02006)).
+
+[![Top: two filaments of vapour, each 0.1 m wide, along a robot path. Bottom: the reading of a sensor that needs 2.5 s to reach 90 percent, at two speeds. At 0.05 m/s there are two separate peaks; at 0.3 m/s they run together and the reading lasts 0.75 m past the plume.](../assets/figures/m17-smear.svg)](../assets/figures/m17-smear.svg)
+
+*Synthetic data. Two invented filaments read through the first-order film model of [Module 14](14-signal-processing-and-features.md), with $$t_{90} = 2.5$$ s. Driving six times slower separates them, and the robot no longer reads contact after it has left.*
 
 
 > **Variants**

@@ -4,6 +4,7 @@ title: "Benchmark card"
 section: projects
 kicker: "One experiment, one comparison, a reproducible claim"
 meta: "Use with either practical path · complete the plan before opening the test results"
+description: "A benchmark card for machine olfaction: one experiment, one comparison and a plan dated before evaluation, so another group can repeat the claim."
 ---
 
 A benchmark card lets another group understand and repeat your comparison. Attach it to the [design dossier](design-studio.md); it supports the existing [capstone](labs/08-capstone-studio.md), rather than adding another project. Date the plan before evaluation and retain later amendments.
@@ -36,6 +37,10 @@ A classifier can report a confusion matrix and a declared summary such as balanc
 
 For a fixed test set, archive the predictions and exclusions before interpreting them. If a test result prompts a new model choice, mark that iteration as development and obtain a new held-out test before making a confirmatory claim. When there is too little independent data, report an exploratory comparison with that limitation.
 
+[![Left: a benchmark card drawn as one page with its thirteen fields, from question and decision to sources and reuse. Right: the order of work in five steps, with a dashed line between freezing every choice and running the sealed test.](assets/figures/benchmark-card-layout.svg)](assets/figures/benchmark-card-layout.svg)
+
+*The card and the order of work. Everything above the dashed line is done before the test results are opened; later amendments are retained.*
+
 ## Example: a comparison plan on synthetic data
 
 **This is an invented teaching design, not an experiment performed with either instrument. No performance is asserted.** The question is whether sensor features help distinguish two labelled conditions on a new day beyond environmental information alone.
@@ -59,6 +64,10 @@ Leave the result cells blank until you run the comparison:
 | Majority baseline | To compute | To count | To measure | Synthetic |
 | Environment only | To compute | To count | To measure | Synthetic |
 | Environment + sensor features | To compute | To count | To measure | Synthetic |
+
+[![Left: balanced accuracy on two sealed test days for a majority baseline, an environment-only classifier and a classifier with environment and sensor features, with intervals from resampling trials and the count of rejected trials. Right: for the last method, counts of trials called A, called B or rejected on each test day.](assets/figures/benchmark-example.svg)](assets/figures/benchmark-example.svg)
+
+*Synthetic data from an invented generator ([`benchmark-example-trials.csv`](assets/data/learning/benchmark-example-trials.csv)); no instrument was measured and no performance is asserted. A result in the form the card asks for: one score per test day, an interval over independent trials, rejected trials counted. Environment alone scores 81 % on day 5 and about chance on day 6, which a pooled score would hide.*
 
 For a physical version, replace the generator with independently documented trial conditions and actual device/session records. If the task is chemical quantification, it additionally needs reference concentrations; relabelling recorded settings does not provide them.
 

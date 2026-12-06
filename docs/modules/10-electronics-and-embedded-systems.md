@@ -5,9 +5,10 @@ section: modules
 kicker: "Module 10 · Part 3: the instrument"
 meta: "Graduate · about 4 hours · needs Modules 04 and 06"
 math: true
+description: "Learn to draw a potentiostat as two amplifiers, budget its noise from picoamps to microamps, choose a range, a sampling rate and a filter, specify the record, flags and heater limit that…"
 ---
 
-**After this module you can** draw a potentiostat as two amplifiers, budget its noise from picoamps to microamps, choose a range, a sampling rate and a filter, and specify the record, flags and heater limit that make an unattended log trustworthy.
+**After this module you can** draw a potentiostat as two amplifiers, budget its noise from picoamps to microamps, choose a range, a sampling rate and a filter, specify the record, flags and heater limit that make an unattended log trustworthy, and budget the radio, storage, power and operator interface around it.
 
 > **Path A · Scentience ODK (recommended)**
 >
@@ -157,6 +158,45 @@ With $$R_\mathrm{th}$$ = 100 K/W, a design value to confirm by measurement, 25 K
 - **Flag warm readings.** A calibration belongs to one temperature.
 
 Heater, pump and radio share one battery. Unless you stagger them their peaks coincide, and the supply sags.
+
+## The rest of the base unit
+
+A measuring circuit becomes an instrument when it can also say who it is, where and when it measured, whether it is working, and what the operator should do next. Each block below is a purchased module with a datasheet. The engineering is in the budget and in the failure cases.
+
+[![Block diagram of a base unit: analogue front end and cartridge at the centre, surrounded by power, radio, position and time, storage and security, operator interface, auxiliary sensors and self-check, all inside a shielded enclosure.](../assets/figures/m10-base-unit.svg)](../assets/figures/m10-base-unit.svg)
+
+| Block | Options | Rule that survives every option |
+| --- | --- | --- |
+| Radio | Bluetooth Low Energy to a phone; Wi-Fi to a network; cellular where there is neither; a mesh between fixed nodes | The radio sends a copy. Storage holds the record, and the link may drop for hours |
+| Position | Satellite fix outdoors, good to a few metres under open sky; a surveyed position for a fixed node; the robot's own pose estimate | Position goes in the record with its uncertainty, like time |
+| Storage and sync | Local flash first; upload when a link exists; counters make gaps visible | Never reorder or fill in. A missing record stays missing |
+| Security | Authenticated encryption of stored and transmitted records (AES-GCM, with hardware support on many microcontrollers); paired, encrypted radio links; signed firmware | The key lives in protected storage, never in source code or a log |
+| Operator interface | Status light, sounder, vibration motor, small display, companion app | One distinct signal for each of INVALID, READY and EVENT. INVALID never looks like "clear" |
+| Auxiliary sensors | Temperature, humidity and pressure at the cell; an inertial sensor for motion; a particle counter for filter loading | They explain the chemical channel. They do not replace a blank |
+| Self-check | Switch the [stage B1](../build/b1-potentiostat-check.md) dummy cell across the front end at power-up; check supply, clock, memory and each sensor's heartbeat | A failed check blocks measurement and is logged with its reason |
+| Power | Lithium cell; USB; a vehicle supply through a regulator; a small solar panel for a fixed node | Budget the average and the peak separately |
+| Enclosure | Shield over the analogue front end; a thermal path for the heater; a vented, splash-resistant case; mounts for bench, wall, vehicle or robot | Re-run the noise floor and the step response with the lid closed |
+| Tamper evidence | Lid switch, seal label, a counter that only goes up, a signed log | Evidence only. Nothing that can injure a person or destroy the unit |
+
+**A companion-app workflow** is the acquisition state machine with words on it: pair, scan the cartridge and inlet codes, run the self-check, prompt and count down, show quality live, then report the result with its validity and uncertainty and offer an export. If the app can show a number while the record says INVALID, the app is wrong.
+
+**A power budget.** Average current is each load's current times the fraction of time it is on.
+
+| Load | Current when on | Duty | Average |
+| --- | --- | --- | --- |
+| Microcontroller and front end | 5 mA | 100 % | 5.0 mA |
+| Pump | 30 mA | 20 % | 6.0 mA |
+| Heater, from the section above | 68 mA | 5 % | 3.4 mA |
+| Bluetooth Low Energy | 8 mA | 5 % | 0.4 mA |
+| **Total** | | | **14.8 mA** |
+
+A 1,000 mAh cell lasts $$1000/14.8 = 68$$ h. Swap the radio for Wi-Fi at 120 mA and the same 5 % duty, and the total becomes 20.4 mA: 49 h. A continuous satellite receiver at 25 mA would outdraw everything else together. These currents are illustrative; measure yours in [stage B6](../build/b6-base-electronics.md).
+
+[![Left: stacked average current for four configurations of the base unit. Right: battery life against average current for three cell capacities.](../assets/figures/m10-power-budget.svg)](../assets/figures/m10-power-budget.svg)
+
+*Illustrative currents, not measurements. The radio and the position fix, not the electrochemistry, decide battery life.*
+
+**Solar check.** A 1 W panel that averages 15 % of its rating outdoors supplies 150 mW. The unit above draws $$14.8\ \mathrm{mA} \times 3.7\ \mathrm{V} = 55$$ mW, so the panel carries it with a margin of 2.7 before charger losses and dull weeks.
 
 
 > **Variants**

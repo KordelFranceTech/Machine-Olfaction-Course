@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 06 · goes with stage B8"
 meta: "About 3 hours · needs Modules 13 and 15"
 math: true
+description: "Lab 6: test a gas classifier on a day it has not seen, measure what a daily reference step restores, and decide what it should say to an unknown vapour."
 ---
 
 **Question.** A classifier scores 99 % on six days of array data. What will it score on a day it has not seen, what does a daily reference step restore, and what should it say to a vapour it was never taught?
 
-> **ODK application · O4 · a session the model has not seen**
+> **Path A · ODK application · O4 · a session the model has not seen**
 >
 > Record the same permitted conditions on at least three days, retaining baseline periods, temperature, humidity and session labels. Use your own named features rather than relabelling them as the notebook's four film-conductance columns. Fit baseline correction, scaling and model choices on the training days, then test the held-out day. **Hand in:** random-split and leave-one-day-out scores, a temperature-and-humidity-only baseline and a record of rejected or missing samples. Treat performance as discrimination of these recorded conditions, not identification of arbitrary gases. See [O4](../odk-track.md#o4).
 {: .odk-box}
+
+[![Left: the gain of each array element against day 1 over six days. Right: the share of runs classified correctly when each day in turn is held out of training, with the score of a random split and the mean over held-out days.](../assets/figures/lab06-drift-by-day.svg)](../assets/figures/lab06-drift-by-day.svg)
+
+*Synthetic data. A random split scores 99 %. The same classifier scores 71 % on days it has not seen, and 33 % on day 3, when the elements drift in opposite directions.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -78,6 +83,10 @@ The runs still wrong are four of ethanol on day 3 and three of acetone on day 4.
 The rule refuses 25 of the 157 genuine runs: 16 %, where it promised 1 %. Coverage is 59 % on day 4 and 44 % on day 5, and at least 96 % on the other days. The promise holds only for a day like the training days. Without the correction the rule fails silently, because drift widens the classes until the stranger lies inside one. Give up coverage first: a refusal costs a repeat run.
 
 The 92 % belongs to one invented pattern and one seed. Seeds 1 to 8 give 69 to 94 %, and a stranger closer to a known class will pass.
+
+[![Left: accuracy under two tests, leaving one day out and training on days 1 to 3, when the classifier is given nothing, the opening reference step, or both reference steps from the test day. Right: runs plotted as two reference-corrected ratios with a limit around each known class; isopropanol runs fall outside.](../assets/figures/lab06-unknown-vapour.svg)](../assets/figures/lab06-unknown-vapour.svg)
+
+*Synthetic data. One reference step from the test day lifts held-out accuracy from 71 to 94 %. With a distance limit the classifier refuses 33 of 36 runs of a vapour it was never taught; without the correction it calls them all ethanol.*
 
 </details>
 

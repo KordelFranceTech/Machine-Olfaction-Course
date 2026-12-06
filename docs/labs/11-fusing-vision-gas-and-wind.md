@@ -5,14 +5,19 @@ section: labs
 kicker: "Lab 11 · goes with stage B9"
 meta: "About 3 hours · needs Modules 17 and 19"
 math: true
+description: "Lab 11: fuse a camera's candidate sources with gas readings and wind, and measure what each cue adds when another is missing, wrong or late."
 ---
 
 **Question.** A camera proposes where a source could be, a gas reading says that vapour was here, and the wind says where it came from. What does each add to a belief about the source, and what happens when one of them is missing, wrong or late?
 
-> **ODK application · O6–O7 · gas, vision and model comparison**
+> **Path A · ODK application · O6–O7 · gas, vision and model comparison**
 >
 > Use one ODK with separately logged camera, pose and wind data, if available. Document each clock and its uncertainty before joining records; keep unmatched observations missing. Compare gas-only, vision-only and combined decisions on held-out trials. For OVLM, record the interface, model version when available, inputs, prompt and output; use the app's edge model or an explicitly chosen cloud endpoint with a key. Cloud requests send their inputs off the device. Do not assume a response contains calibrated source probabilities or the grid fields used by this notebook. **Hand in:** the ablation, latency and failure cases. See [O6](../odk-track.md#o6) and [O7](../odk-track.md#o7).
 {: .odk-box}
+
+[![Top: four maps of the belief about the source position on a 5 m by 3 m lane: the prior from the camera, then after each of three crosswind passes. Bottom: the probability on the true cell against the number of readings, with the hits marked.](../assets/figures/lab11-belief-sweep.svg)](../assets/figures/lab11-belief-sweep.svg)
+
+*Synthetic data. The camera alone puts 0.27 on the true cell. Three passes of gas and wind raise it to 0.92, in jumps at the hits.*
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -45,6 +50,16 @@ The notebook uses the seed behind Module 19's figure, so its ablation prints the
 2. **Remove one sense at a time.** Run 400 trials with the source at one of the camera's objects. *Hand in* the share found, with its 95 % Wilson interval, for vision alone, gas alone, gas with wind, gas with vision and all three, and the last of these split by object.
 3. **A wrong camera.** Put the source where the camera saw nothing. Compare no camera, a prior with the floor and a prior without it. Then sweep the floor from 0 to 1. *Hand in* the table, with how often the belief ends more than 90 % sure of a wrong cell, the plot, and the floor you would use if the camera misses one source in ten.
 4. **A late reading.** Log each hit 0, 1, 2, 4 and 6 readings late, which is 0 to 0.75 m along the path, and pair it with the pose at which it was logged. Then repair the pairing. *Hand in* the share found before and after the repair, and the speed you would choose for stage B9 if the lag could not be corrected.
+
+> **Did you know?**
+>
+> [![Three circles joined by arrows: smell, a carbon dioxide plume; sight, a visible shape; heat, close by. Smell switches on the search by sight, from far to near.](../assets/figures/fact-smell-switches-on-sight.svg){: .fact-art}](../assets/figures/fact-smell-switches-on-sight.svg)
+>
+> A mosquito fuses the same three kinds of cue in sequence. Detecting carbon dioxide makes it strongly attracted to visual features: the smell starts a visual search that brings it close enough to sense heat. Task 2 asks what your searcher loses when one of its senses is taken away.
+>
+> Source: [van Breugel et al. 2015](https://doi.org/10.1016/j.cub.2015.06.046), *Current Biology*.
+> {: .fact-source}
+{: .fact-box}
 
 ## What good work shows
 
@@ -86,6 +101,10 @@ Without a floor the belief can only choose among the camera's objects, and in 73
 | 6 | 0.75 m | 59 % | 96 % |
 
 Half a cell costs one point; three cells cost 37. At 0.05 m/s the reference build's 2.5 s lag displaces a reading by 0.13 m, which the belief tolerates uncorrected. At 0.3 m/s it does not. Shifting the record back by the known lag restores every case, which is why stage B9 measures the lag.
+
+[![Left: the share of trials found against the floor of the camera prior, when the source is an object the camera saw and when it is something the camera missed. Right: the share found against how late each hit is logged, as logged and after the pairing is repaired.](../assets/figures/lab11-wrong-and-late.svg)](../assets/figures/lab11-wrong-and-late.svg)
+
+*Synthetic data. A floor of 0.10 costs one point when the camera is right and buys 16 when it is wrong. A hit logged 0.75 m late drops success from 96 to 59 %; pairing it with the right pose restores it.*
 
 </details>
 

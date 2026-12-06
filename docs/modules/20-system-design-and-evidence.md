@@ -5,6 +5,7 @@ section: modules
 kicker: "Module 20 · Part 5: olfaction for robots"
 meta: "Graduate · about 4 hours · needs Modules 10, 11 and 15"
 math: true
+description: "Learn to write a requirement that a test can fail, split an error, time or power limit across the signal chain, tie each share to a practical test, and say how far a result, yours or a…"
 ---
 
 **After this module you can** write a requirement that a test can fail, split an error, time or power limit across the signal chain, tie each share to a practical test, and say how far a result, yours or a published one, has climbed the evidence ladder.
@@ -30,6 +31,8 @@ math: true
 ## Requirements a test can fail
 
 Start from the decision the reading supports. Then write each requirement as a sentence that a measurement can prove false. A requirement names a quantity, a limit, the conditions and the test.
+
+A requirement often arrives in human terms: alert when it smells burnt. Translate it into a condition on sensor outputs, and record how that translation was validated against people's judgements ([Module 18](18-human-machine-alignment.md)). An untested translation is the first requirement to fail.
 
 For an ODK application, start with the following testable deliverables. Choose numerical thresholds for your intended task before the evaluation; these are course evidence requirements, not manufacturer specifications.
 
@@ -105,6 +108,11 @@ The sum assumes independence. If one temperature reading feeds both the recovery
 - **Test the refusals.** Lift the cartridge, clip the input, turn the supply down. Each must raise its flag ([Module 10](10-electronics-and-embedded-systems.md)).
 - **Test the joins.** Stages that pass alone can fail together. Repeat the B1 noise check with pump, heater and radio switched on.
 - **Fix the limit first.** A threshold chosen after seeing the data describes the data. It tests nothing.
+
+> **Case study · Environmental monitoring**
+>
+> Landfills, livestock houses and smouldering fires are large, outdoor and unattended. Weather moves the baseline more than the instrument does, so the requirement has to say which change counts. [Read the case](../applications.md#environment): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
 
 ## An evidence ladder for claims
 

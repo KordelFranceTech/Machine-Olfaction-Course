@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Two nostrils sample a scent trail about 3.5 centimetres apart</title>
+<desc id="figure-description">A wavy band marks a scent trail. Two dots, one on each edge of it, mark the two nostrils; an arrow between them shows that they are about 3.5 centimetres apart.</desc>
+ <title>Two nostrils sample a scent trail about 3.5 centimetres apart</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Two nostrils sample a scent trail about 3.5 centimetres apart</dc:title>
+    <dc:description>A wavy band marks a scent trail. Two dots, one on each edge of it, mark the two nostrils; an arrow between them shows that they are about 3.5 centimetres apart.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 171.141938 141.738579
+Q 171.141938 112.914313 171.141938 84.090048
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #e5edf0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 173.741938 136.538579
+L 171.141938 141.738579
+L 168.541938 136.538579
+z
+" clip-path="url(#p7a3a284995)" style="fill: #e5edf0; stroke: #e5edf0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 168.541938 89.290048
+L 171.141938 84.090048
+L 173.741938 89.290048
+z
+" clip-path="url(#p7a3a284995)" style="fill: #e5edf0; stroke: #e5edf0; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 11.920224 84.655956
+L 16.940517 82.765234
+L 21.960809 81.093714
+L 26.981102 79.669364
+L 32.001394 78.51602
+L 37.021687 77.652979
+L 40.786906 77.205087
+L 44.552125 76.932938
+L 48.317345 76.839095
+L 52.082564 76.924441
+L 55.847783 77.188172
+L 59.613003 77.627805
+L 63.378222 78.239199
+L 68.398515 79.311396
+L 73.418807 80.660588
+L 78.4391 82.264198
+L 83.459392 84.095393
+L 89.734758 86.657426
+L 96.010123 89.460007
+L 104.795635 93.647457
+L 123.621732 102.720379
+L 129.897098 105.490097
+L 136.172463 108.008358
+L 141.192756 109.797442
+L 146.213048 111.353392
+L 151.233341 112.650171
+L 156.253633 113.66608
+L 160.018853 114.23328
+L 163.784072 114.627484
+L 167.549292 114.844979
+L 171.314511 114.883718
+L 175.07973 114.743335
+L 178.84495 114.425152
+L 182.610169 113.932166
+L 187.630462 113.011194
+L 192.650754 111.80331
+L 197.671047 110.328727
+L 202.691339 108.61212
+L 207.711632 106.682212
+L 213.986997 104.019368
+L 221.517436 100.549286
+L 234.068167 94.442138
+L 244.108752 89.632325
+L 251.639191 86.280904
+L 257.914557 83.758243
+L 261.679776 82.392572
+L 261.679776 82.392572
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #56d9c9; stroke-opacity: 0.38; stroke-width: 13; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 11.920224 84.655956
+L 16.940517 82.765234
+L 21.960809 81.093714
+L 26.981102 79.669364
+L 32.001394 78.51602
+L 37.021687 77.652979
+L 40.786906 77.205087
+L 44.552125 76.932938
+L 48.317345 76.839095
+L 52.082564 76.924441
+L 55.847783 77.188172
+L 59.613003 77.627805
+L 63.378222 78.239199
+L 68.398515 79.311396
+L 73.418807 80.660588
+L 78.4391 82.264198
+L 83.459392 84.095393
+L 89.734758 86.657426
+L 96.010123 89.460007
+L 104.795635 93.647457
+L 123.621732 102.720379
+L 129.897098 105.490097
+L 136.172463 108.008358
+L 141.192756 109.797442
+L 146.213048 111.353392
+L 151.233341 112.650171
+L 156.253633 113.66608
+L 160.018853 114.23328
+L 163.784072 114.627484
+L 167.549292 114.844979
+L 171.314511 114.883718
+L 175.07973 114.743335
+L 178.84495 114.425152
+L 182.610169 113.932166
+L 187.630462 113.011194
+L 192.650754 111.80331
+L 197.671047 110.328727
+L 202.691339 108.61212
+L 207.711632 106.682212
+L 213.986997 104.019368
+L 221.517436 100.549286
+L 234.068167 94.442138
+L 244.108752 89.632325
+L 251.639191 86.280904
+L 257.914557 83.758243
+L 261.679776 82.392572
+L 261.679776 82.392572
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #56d9c9; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffbe78; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="161.329956" y="38.447606" transform="rotate(-0 161.329956 38.447606)">two nostrils</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 700 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="161.329956" y="60.467486" transform="rotate(-0 161.329956 60.467486)">about 3.5 cm apart</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #56d9c9; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="47.60016" y="155.033065" transform="rotate(-0 47.60016 155.033065)">scent trail</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 152.409972 89.358244
+C 154.775579 89.358244 157.044616 88.403627 158.717353 86.704638
+C 160.39009 85.005649 161.329956 82.701001 161.329956 80.298268
+C 161.329956 77.895534 160.39009 75.590887 158.717353 73.891897
+C 157.044616 72.192908 154.775579 71.238292 152.409972 71.238292
+C 150.044365 71.238292 147.775328 72.192908 146.102591 73.891897
+C 144.429854 75.590887 143.489988 77.895534 143.489988 80.298268
+C 143.489988 82.701001 144.429854 85.005649 146.102591 86.704638
+C 147.775328 88.403627 150.044365 89.358244 152.409972 89.358244
+z
+" clip-path="url(#p7a3a284995)" style="fill: #ffbe78; stroke: #0c1419; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 152.409972 154.590071
+C 154.775579 154.590071 157.044616 153.635455 158.717353 151.936465
+C 160.39009 150.237476 161.329956 147.932829 161.329956 145.530095
+C 161.329956 143.127361 160.39009 140.822714 158.717353 139.123724
+C 157.044616 137.424735 154.775579 136.470119 152.409972 136.470119
+C 150.044365 136.470119 147.775328 137.424735 146.102591 139.123724
+C 144.429854 140.822714 143.489988 143.127361 143.489988 145.530095
+C 143.489988 147.932829 144.429854 150.237476 146.102591 151.936465
+C 147.775328 153.635455 150.044365 154.590071 152.409972 154.590071
+z
+" clip-path="url(#p7a3a284995)" style="fill: #ffbe78; stroke: #0c1419; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a3a284995">
+   <rect x="3.00024" y="3.00024" width="267.59952" height="181.19952"/>
+  </clipPath>
+ </defs>
+</svg>

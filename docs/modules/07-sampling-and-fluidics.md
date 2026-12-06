@@ -5,9 +5,10 @@ section: modules
 kicker: "Module 07 · Part 3: the instrument"
 meta: "Graduate · about 4 hours · needs Modules 03 and 06"
 math: true
+description: "Learn to size a gas path for flow, delay and pressure drop, predict how a mixing volume blunts a step or a pulse, trace a slow tail to the part of the path that causes it, and lay out a…"
 ---
 
-**After this module you can** size a gas path for flow, delay and pressure drop, predict how a mixing volume blunts a step or a pulse, and trace a slow tail to the part of the path that causes it.
+**After this module you can** size a gas path for flow, delay and pressure drop, predict how a mixing volume blunts a step or a pulse, trace a slow tail to the part of the path that causes it, and lay out a side-stream breath inlet.
 
 > **Path A · Scentience ODK (recommended)**
 >
@@ -122,6 +123,11 @@ When a trace looks slow, find which element is responsible before blaming the fi
 | Tail unchanged when the cell is made smaller | Dead volume or sorption upstream | Change one element at a time |
 | Response changes with flow | Delivery limits the signal, or the filter is loading | Log the flow |
 
+> **Case study · Trace detection**
+>
+> Screening looks for parts per trillion in seconds, and most of the target never reaches the detector. The wall and mixing losses above decide the result before any sensor does. [Read the case](../applications.md#trace-detection): the requirement, the published evidence and a first experiment on either path.
+{: .case-box}
+
 ## Why the cell is straight-through
 
 The flow lid has one channel, 8 mm wide, 1 mm high and 20 mm long, that runs across the 6.9 mm well. Gas enters at one end and leaves at the other.
@@ -141,12 +147,50 @@ The gas above the film is renewed, and vapour crosses it, about twenty-five time
 
 The geometry is the reason. With inlet and outlet at opposite ends of one channel, every part of the volume lies on a path from one to the other and is swept by the flow. A pocket beside the stream is not. It exchanges by diffusion alone, in a time $$\ell^2/D$$: about 10 s for a pocket 10 mm deep, a hundred transit times. In the signal that is a slow tail, easily mistaken for sensor memory. Such dead volumes hide in tees, unused ports, oversized fittings and recessed sensor mounts.
 
+## A breath inlet is a sampling system
+
+Exhaled breath arrives warm, saturated and carrying droplets, at a flow the person sets. A breath inlet turns that into the conditioned stream the film was calibrated on. It is the gas path above with six more jobs in front of it.
+
+[![Side view of a breath inlet: mouthpiece tube, one-way valve, droplet trap, pressure tap and vent, with a side-stream port feeding a filter, a dryer, the flow cell and a pump.](../assets/figures/m07-breath-inlet.svg)](../assets/figures/m07-breath-inlet.svg)
+
+| Part | Job | Design rule |
+| --- | --- | --- |
+| Mouthpiece tube | Carry the whole exhalation at low resistance | 20–25 mm bore; a certified single-use part |
+| One-way valve | Stop air being drawn back through the device | Low opening pressure; flow direction marked on the part |
+| Droplet trap | Keep saliva and aerosol out of everything downstream | Perforated discs with offset holes, or a bacterial–viral filter made for spirometry |
+| Coarse filter, desiccant, fine filter | Keep droplets off the desiccant and desiccant dust off the film | Sized in [Module 08](08-humidity-filtration-and-conditioning.md); replaced on a schedule |
+| Pressure sensor | Show when an exhalation starts and whether it was steady and long enough | Reads across a known resistance; logged with the record |
+| Side-stream port | Feed the cell at its own fixed flow | Pump downstream; the rest of the breath vents |
+| Identifier | Tie the inlet's lot and its single use to the record | Printed code or NFC tag, read before sampling |
+
+**Why not blow straight through the cell?** The exhaled nitric oxide standard asks for a steady 50 mL/s against 5–20 cm H₂O, which closes the soft palate and keeps nasal air out ([ATS/ERS 2005](https://doi.org/10.1164/rccm.200406-710ST)). Send that flow two ways:
+
+| Path for 50 mL/s | Mean speed | Reynolds number | Consequence |
+| --- | --- | --- | --- |
+| 20 mm mouthpiece tube | 0.16 m/s | 200 | Laminar; almost no back-pressure |
+| The 8 × 1 mm cell channel | 6.3 m/s | 710 | Thirty times the calibrated flow, and the person sets it |
+
+So the inlet is *side-stream*. The person exhales through the wide tube, and the pump draws 100 mL/min, 3 % of the exhalation, from the tube's axis into the path of this module. The film sees its calibrated flow whatever the person does. The price is delay: the volume of the sampling line over 100 mL/min.
+
+**Was the breath valid?** Flow through a known resistance reads as pressure, and exhaled volume is the integral of flow. At 50 mL/s a 6 s exhalation delivers 300 mL, twice the roughly 150 mL of airway dead space that never exchanged gas with blood. Firmware accepts a breath only if the pressure stayed in its band for the required time. Otherwise the record is flagged, not averaged ([Module 10](10-electronics-and-embedded-systems.md#time-records-and-flags)).
+
+**Changes of section.** Narrow the bore gradually. A sudden step sheds a recirculating eddy, and an eddy is a mixing volume with its own $$\tau$$.
+
+**Feeding several elements.** Parallel branches share one pressure drop, so each takes flow in inverse proportion to its resistance. For round branches that is $$d^4$$: a bore 10 % wide carries 1.46 times the flow. Either make each branch's resistance large against the manifold that feeds it and measure every branch, or do what the [stage B8](../build/b8-four-element-array.md) array does and pass one straight channel over all the elements in turn.
+
+[![Left: flow in one of four parallel branches against its bore error, for round and slot branches. Right: sampling-line delay against line volume at three side-stream flows.](../assets/figures/m07-branch-balance.svg)](../assets/figures/m07-branch-balance.svg)
+
+*Calculated from the laminar-flow formulas above. A slot's flow goes as the cube of its height, a round bore's as the fourth power.*
+
+**Hygiene is part of the design.** Everything a mouth touches is single-use and bought certified for that purpose; spirometry practice adds an in-line filter and cleaning of whatever is downstream of it ([Graham et al. 2019](https://doi.org/10.1164/rccm.201908-1590ST)). A keyed fit that accepts the inlet only one way round, and a wipeable sleeve over the hand-held base, remove two ways to get it wrong. The course validates this inlet with simulated breath only ([stage B5](../build/b5-sampling-path.md#breath-inlet-extension)). Use with people needs an approved study protocol ([Module 12](12-breath-sensing-and-clinical-evidence.md)).
+
 
 > **Variants**
 >
 > - **PFA tubing.** The best of the polymers tested for delay ([Deming et al. 2019](https://doi.org/10.5194/amt-12-3453-2019)).
 > - **Higher flow.** A faster path, at the cost of pressure drop and more water delivered to the dryer each minute.
 > - **Open sampling.** No enclosure: the sensors sit in the moving air, as in wind-tunnel array studies ([Vergara et al. 2013](https://doi.org/10.1016/j.snb.2013.05.027)). Fast, but the flow over the sensor is then whatever the room provides.
+> - **Main-stream breath sensing.** The film sits in the full exhalation, so there is no sampling-line delay. Flow, water and droplets all reach the film, and the calibration must then cover every flow a person can produce.
 {: .variants-box}
 
 > **How to read a claim**
@@ -177,10 +221,18 @@ The geometry is the reason. With inlet and outlet at opposite ends of one channe
    Not shown. The cell was not the cause, but tubing, filter, dryer and any dead volume upstream remain. Bypass them one at a time, and compare a polar vapour with carbon dioxide: a tail on the polar vapour only points to sorption, a tail on both to dead volume.
    </details>
 
+4. A side-stream line of 2 mm bore and 0.30 m length feeds the cell at 100 mL/min. How late does breath reach the film, and how much of a 6 s exhalation at 50 mL/s does the pump take?
+
+   <details markdown="1"><summary>Answer</summary>
+
+   Line volume is $$\pi (1\ \mathrm{mm})^2 \times 0.30\ \mathrm{m} = 0.94$$ mL, so the delay is $$0.94/1.67 = 0.57$$ s. The pump takes $$1.67 \times 6 = 10$$ mL of the 300 mL exhaled: 3 %.
+   </details>
+
 > **Key papers**
 >
 > - Pagonis, Krechmer, de Gouw, Jimenez & Ziemann (2017), [Effects of gas–wall partitioning in Teflon tubing and instrumentation on time-resolved measurements of gas-phase organic compounds](https://doi.org/10.5194/amt-10-4687-2017), *Atmos. Meas. Tech.* 10, 4687–4696.
 > - Deming, Pagonis, Liu, Day, Talukdar, Krechmer, de Gouw, Jimenez & Ziemann (2019), [Measurements of delays of gas-phase compounds in a wide variety of tubing materials due to gas–wall interactions](https://doi.org/10.5194/amt-12-3453-2019), *Atmos. Meas. Tech.* 12, 3453–3461.
 > - Vergara, Fonollosa, Mahiques, Trincavelli, Rulkov & Huerta (2013), [On the performance of gas sensor arrays in open sampling systems using Inhibitory Support Vector Machines](https://doi.org/10.1016/j.snb.2013.05.027), *Sens. Actuators B* 185, 462–477.
 > - Schmuker, Bahr & Huerta (2016), [Exploiting plume structure to decode gas source distance using metal-oxide gas sensors](https://doi.org/10.1016/j.snb.2016.05.098), *Sens. Actuators B* 235, 636–646.
+> - American Thoracic Society & European Respiratory Society (2005), [ATS/ERS recommendations for standardized procedures for the online and offline measurement of exhaled lower respiratory nitric oxide and nasal nitric oxide](https://doi.org/10.1164/rccm.200406-710ST), *Am. J. Respir. Crit. Care Med.* 171, 912–930.
 {: .key-papers}
