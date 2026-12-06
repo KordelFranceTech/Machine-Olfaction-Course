@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="403.2pt" viewBox="0 0 756 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">How simulated breath is made</title>
+<desc id="figure-description">Block diagram. A carbon dioxide blend of 4 to 6 percent in air passes a flow control set above 100 millilitres per minute, a bubbler in a water bath held at the dew-point temperature, and a line warmed to between 31 and 35 degrees Celsius, to the inlet of the build, with the excess going to a vent. A vapour dose of headspace is added by syringe into the warmed line. The relative humidity at the inlet is the saturation pressure at the bath temperature divided by the saturation pressure at the line temperature. Bath temperatures: 16.6 degrees for 42 percent at 31 degrees, 32.1 degrees for 90 percent at 34 degrees, 33.3 degrees for 91 percent at 35 degrees. A note states that this is a test atmosphere and the build is never connected to a person.</desc>
+ <title>How simulated breath is made</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>How simulated breath is made</dc:title>
+    <dc:description>Block diagram. A carbon dioxide blend of 4 to 6 percent in air passes a flow control set above 100 millilitres per minute, a bubbler in a water bath held at the dew-point temperature, and a line warmed to between 31 and 35 degrees Celsius, to the inlet of the build, with the excess going to a vent. A vapour dose of headspace is added by syringe into the warmed line. The relative humidity at the inlet is the saturation pressure at the bath temperature divided by the saturation pressure at the line temperature. Bath temperatures: 16.6 degrees for 42 percent at 31 degrees, 32.1 degrees for 90 percent at 34 degrees, 33.3 degrees for 91 percent at 35 degrees. A note states that this is a test atmosphere and the build is never connected to a person.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 756 403.2 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.428801 152.553161 
+L 129.428731 152.553161 
+Q 136.571583 152.553161 136.571583 145.913842 
+L 136.571583 86.823903 
+Q 136.571583 80.184584 129.428731 80.184584 
+L 19.428801 80.184584 
+Q 12.285948 80.184584 12.285948 86.823903 
+L 12.285948 145.913842 
+Q 12.285948 152.553161 19.428801 152.553161 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 165.857279 152.553161 
+L 275.857208 152.553161 
+Q 283.000061 152.553161 283.000061 145.913842 
+L 283.000061 86.823903 
+Q 283.000061 80.184584 275.857208 80.184584 
+L 165.857279 80.184584 
+Q 158.714426 80.184584 158.714426 86.823903 
+L 158.714426 145.913842 
+Q 158.714426 152.553161 165.857279 152.553161 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 312.285756 152.553161 
+L 422.285686 152.553161 
+Q 429.428539 152.553161 429.428539 145.913842 
+L 429.428539 86.823903 
+Q 429.428539 80.184584 422.285686 80.184584 
+L 312.285756 80.184584 
+Q 305.142904 80.184584 305.142904 86.823903 
+L 305.142904 145.913842 
+Q 305.142904 152.553161 312.285756 152.553161 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 458.714234 152.553161 
+L 568.714164 152.553161 
+Q 575.857016 152.553161 575.857016 145.913842 
+L 575.857016 86.823903 
+Q 575.857016 80.184584 568.714164 80.184584 
+L 458.714234 80.184584 
+Q 451.571381 80.184584 451.571381 86.823903 
+L 451.571381 145.913842 
+Q 451.571381 152.553161 458.714234 152.553161 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 605.142712 152.553161 
+L 715.142641 152.553161 
+Q 722.285494 152.553161 722.285494 145.913842 
+L 722.285494 86.823903 
+Q 722.285494 80.184584 715.142641 80.184584 
+L 605.142712 80.184584 
+Q 597.999859 80.184584 597.999859 86.823903 
+L 597.999859 145.913842 
+Q 597.999859 152.553161 605.142712 152.553161 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 140.001234 116.368873 
+Q 147.645543 116.368873 153.277392 116.368873 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 147.277392 113.368873 
+L 153.277392 116.368873 
+L 147.277392 119.368873 
+z
+" clip-path="url(#p3784404602)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 286.429711 116.368873 
+Q 294.074021 116.368873 299.70587 116.368873 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 293.70587 113.368873 
+L 299.70587 116.368873 
+L 293.70587 119.368873 
+z
+" clip-path="url(#p3784404602)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 432.858189 116.368873 
+Q 440.502499 116.368873 446.134347 116.368873 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 440.134347 113.368873 
+L 446.134347 116.368873 
+L 440.134347 119.368873 
+z
+" clip-path="url(#p3784404602)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 579.286667 116.368873 
+Q 586.930976 116.368873 592.562825 116.368873 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 586.562825 113.368873 
+L 592.562825 116.368873 
+L 586.562825 119.368873 
+z
+" clip-path="url(#p3784404602)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 451.571381 262.101925 
+L 575.857016 262.101925 
+Q 582.999869 262.101925 582.999869 255.462606 
+L 582.999869 209.651305 
+Q 582.999869 203.011986 575.857016 203.011986 
+L 451.571381 203.011986 
+Q 444.428529 203.011986 444.428529 209.651305 
+L 444.428529 255.462606 
+Q 444.428529 262.101925 451.571381 262.101925 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 513.714199 199.685518 
+Q 513.714199 177.782729 513.714199 157.892401 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 510.714199 163.892401 
+L 513.714199 157.892401 
+L 516.714199 163.892401 
+z
+" clip-path="url(#p3784404602)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 660.142677 173.143479 
+Q 660.142677 184.422276 660.142677 194.247629 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #aebec7; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 663.142677 188.247629 
+L 660.142677 194.247629 
+L 657.142677 188.247629 
+z
+" clip-path="url(#p3784404602)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(48.174664 113.387365)">CO₂ blend</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(43.509547 125.145068)">4–6 % in air</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(189.009431 113.387365)">Flow control</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(171.691814 125.145068)">above 100 mL/min</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(335.503534 113.387365)">Bubbler in a</text>
+    <!-- water bath at T$_d$ -->
+    <g style="fill: #e5edf0" transform="translate(324.340721 125.145068)">
+     <text>
+      <tspan style="font: 10.5px 'DejaVu Sans', Arial, sans-serif" x="0 8.587646 15.021973 19.138916 25.598877 29.915771 33.253418 39.918457 46.352783 50.469727 57.124512 60.462158 66.896484 71.013428 74.351074" y="-0.640625">water bath at T</tspan>
+      <tspan style="font: oblique 7.35px 'DejaVu Sans', Arial, sans-serif" x="80.870166" y="1.1640625">d</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(480.754043 113.387365)">Warmed line</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(471.881543 125.145068)">at T = 31–35 °C</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(641.790645 113.387365)">Inlet of</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(636.948341 125.145068)">the build</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(479.334082 229.575448)">Vapour dose:</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(456.077402 241.333151)">headspace by syringe</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(643.246583 215.257947)">excess</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(642.369239 226.455759)">to vent</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="220.791769" transform="rotate(-0 17.285945 220.791769)">The bath temperature is the dew point:</text>
+   </g>
+   <g id="text_9">
+    <!-- relative humidity at the inlet = p$_{sat}$(T$_d$) / p$_{sat}$(T) -->
+    <g style="fill: #8dbdff" transform="translate(17.285945 250.657923)">
+     <text>
+      <tspan style="font: 11.5px 'DejaVu Sans', Arial, sans-serif" x="0 4.728027 11.803223 14.998291 22.04541 26.554443 29.749512 36.555176 43.630371 47.285889 54.574463 61.863037 73.06543 76.260498 83.560303 86.755371 91.264404 98.070068 101.725586 108.772705 113.281738 116.937256 121.446289 128.734863 135.810059 139.465576 142.660645 149.949219 153.144287 160.219482 164.728516 168.384033 178.019775 181.675293 201.701392 206.187964 218.765454 223.252026 226.907544 230.782056 234.437573 254.463672 258.950244 265.974902" y="-0.875">relative humidity at the inlet = p(T) / p(T)</tspan>
+      <tspan style="font: oblique 8.05px 'DejaVu Sans', Arial, sans-serif" x="189.089941 193.28396 198.216943 213.327466 241.852222 246.04624 250.979224" y="1.09375">satdsat</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="293.54834" transform="rotate(-0 17.285945 293.54834)">wanted at the inlet</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="217.285817" y="293.54834" transform="rotate(-0 217.285817 293.54834)">bath temperature</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="320.105616" transform="rotate(-0 17.285945 320.105616)">31 °C, 42 %</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="217.285817" y="320.105616" transform="rotate(-0 217.285817 320.105616)">16.6 °C</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="345.335028" transform="rotate(-0 17.285945 345.335028)">34 °C, 90 %</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="217.285817" y="345.335028" transform="rotate(-0 217.285817 345.335028)">32.1 °C</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="17.285945" y="370.564441" transform="rotate(-0 17.285945 370.564441)">35 °C, 91 %</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="217.285817" y="370.564441" transform="rotate(-0 217.285817 370.564441)">33.3 °C</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #ff8f8f; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(402.999984 327.363426)">A test atmosphere, not breath.</text>
+    <text style="fill: #ff8f8f; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(402.999984 339.68102)">The build is never connected to a person.</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="14.397896" transform="rotate(-0 378 14.397896)">Simulated breath: a test atmosphere made from gas, water and heat</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3784404602">
+   <rect x="3.00024" y="28.397896" width="749.99952" height="371.801864"/>
+  </clipPath>
+ </defs>
+</svg>

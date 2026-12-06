@@ -1,238 +1,178 @@
 ---
-layout: default
-title: '10 · Electronics and embedded systems'
+layout: course
+title: "Electronics and embedded systems"
+section: modules
+kicker: "Module 10 · Part 3: the instrument"
+meta: "Entry-level graduate · about 4 hours · needs Modules 04 and 06"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** draw a potentiostat as two amplifiers, budget its noise from picoamps to microamps, choose a range, a sampling rate and a filter, and specify the record, flags and heater limit that make an unattended log trustworthy.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / 10 · Electronics and embedded systems
-
-**Module 10 of 18**
-
-<!-- course-navigation:end -->
-
-# 10 · Electronics and embedded systems
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [1. Begin with a block diagram and a measurand](#section-1-begin-with-a-block-diagram-and-a-measurand)
-- [2. A potentiostat controls a potential difference](#section-2-a-potentiostat-controls-a-potential-difference)
-- [3. Current-to-voltage conversion and dynamic range](#section-3-current-to-voltage-conversion-and-dynamic-range)
-- [4. Worked example: ADC resolution is one term](#section-4-worked-example-adc-resolution-is-one-term)
-- [5. Worked example: thermal noise and bandwidth](#section-5-worked-example-thermal-noise-and-bandwidth)
-- [6. Sampling, anti-aliasing, and impedance measurements](#section-6-sampling-anti-aliasing-and-impedance-measurements)
-- [7. Embedded timing and a defensible data record](#section-7-embedded-timing-and-a-defensible-data-record)
-- [8. Operating conditions and alerts](#section-8-operating-conditions-and-alerts)
-- [9. Design decision carried forward](#section-9-design-decision-carried-forward)
-- [10. Exercises and worked answers](#section-10-exercises-and-worked-answers)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-An electrochemical measurement is a controlled interaction with a material followed by an electrical observation. The electronics must keep the intended conditions sufficiently stable, measure a small signal without changing it excessively, and preserve enough context to interpret the result. A high-resolution converter alone cannot achieve these goals.
+## Two amplifiers around a cell
 
-**Level and time:** upper-division undergraduate; 6–8 hours. **Prerequisites:** operational amplifiers, basic feedback, sampling theory, [electrode interfaces](04-electrode-interfaces.md), and [electrochemical methods](06-electrochemical-methods.md).
+A potentiostat holds an electrode at a chosen potential and measures the current that flows. It is built from two operational amplifiers, circuits that drive their output until their two inputs sit at the same voltage.
 
-<a id="section-learning-outcomes"></a>
+[![Block diagram of a potentiostat: set potential, control amplifier, three-electrode cell, transimpedance amplifier, filter and converter.](../assets/figures/m10-potentiostat-blocks.svg)](../assets/figures/m10-potentiostat-blocks.svg)
 
-## Learning outcomes
+- **Control amplifier.** Drives the counter electrode until the reference electrode sits at the set potential relative to the working electrode. The reference input draws almost no current. If its wire comes off, the loop regulates nothing, yet the trace can still look smooth.
+- **Transimpedance amplifier.** Holds the working electrode at $$V_\mathrm{mid}$$ and passes the cell current $$i$$ through a feedback resistor $$R_f$$:
 
-- Explain the distinct roles of a potentiostat, transimpedance amplifier, ADC, and processor.
-- Derive current-to-voltage conversion and a simple noise budget.
-- Identify saturation, reference instability, leakage, aliasing, and timing failures.
-- Specify a measurement instrument from range, noise, timing, and calibration requirements.
-- Separate analytical output, quality status, and user notification.
+$$ V_\mathrm{out} = V_\mathrm{mid} - i\,R_f $$
 
-<a id="section-1-begin-with-a-block-diagram-and-a-measurand"></a>
+Store the sign convention with the data: laboratories differ on which current is positive.
 
-## 1. Begin with a block diagram and a measurand
+On a two-terminal interdigitated chip the reference and counter leads share one comb, so the set voltage spans both interfaces. That is why stage B3 finds potentials on a three-electrode chip first.
 
-A generic instrument can be decomposed as:
+$$R_f$$ sets the range. Take 1 V of usable swing either side of $$V_\mathrm{mid}$$ and a 16-bit converter spanning 2.5 V, so that one code is 38 µV:
 
-```text
-command / waveform -> control loop -> electrochemical cell
-                            ^                  |
-                      reference sense         current
-                                               |
-                      analog filter <- current-to-voltage stage
-                            |
-                           ADC -> timestamped record -> estimation
-                                                        |
-                                             quality / result / alert
-```
+| $$R_f$$ | Full scale | One converter code | Thermal noise in 5 Hz |
+| --- | --- | --- | --- |
+| 10 kΩ | 100 µA | 3.8 nA | 2.9 pA |
+| 1 MΩ | 1 µA | 38 pA | 0.29 pA |
+| 100 MΩ | 10 nA | 0.38 pA | 0.029 pA |
 
-The current-to-voltage stage is normally called a transimpedance amplifier, or TIA. The analog front end, or AFE, may integrate several blocks. A processor schedules measurements and interprets data but cannot undo every error introduced before conversion.
+Oxygen in air gives about 27 µA on the B3 chip, more in humid air, so it belongs on the 100 µA range.
 
-The [Texas Instruments LMP91000 datasheet](https://www.ti.com/lit/ds/symlink/lmp91000.pdf) is a public example of a configurable electrochemical AFE. The [Analog Devices AD5940 product documentation](https://www.analog.com/en/products/ad5940.html) illustrates integration of excitation and measurement functions for several electrochemical techniques. Study these as examples of architecture and specification language, not as endorsements or as proof that a particular sensing material will work.
+Buy the potentiostat as a module or build an open design: [DStat](https://doi.org/10.1371/journal.pone.0140349); [CheapStat](https://doi.org/10.1371/journal.pone.0023783), made for teaching; [KickStat](https://doi.org/10.3390/s20082407), coin-sized, with a reported instrumental detection limit of 4.5 nA; or [ABE-Stat](https://doi.org/10.1149/2.0061909jes), which adds impedance spectroscopy and a radio.
 
-A design specification starts from expected current and impedance ranges, required bandwidth, acceptable uncertainty, electrode configuration, and allowable excitation. Those requirements determine circuit choices. Starting with a convenient converter and then asserting that its bit depth defines chemical sensitivity reverses the engineering logic.
+## A noise budget
 
-> **Notice this** The processor sees the signal only after the analog measurement has taken place. Before trusting a smooth trace, ask which physical quantity the control loop held steady and whether the readout remained within range.
-{: .learning-break}
+Refer every error to a current at the amplifier input. Random terms add in quadrature and grow with the measurement bandwidth $$B$$.
 
-<a id="section-2-a-potentiostat-controls-a-potential-difference"></a>
+| Source | Expression | 1 MΩ range, $$B$$ = 5 Hz |
+| --- | --- | --- |
+| Thermal noise of $$R_f$$ | $$\sqrt{4 k_B T B / R_f}$$ | 0.29 pA |
+| Shot noise of a 100 nA signal | $$\sqrt{2 q\, i\, B}$$ | 0.40 pA |
+| Amplifier voltage noise $$e_n$$ on a cell of capacitance $$C$$ | $$2\pi e_n C \sqrt{B^3/3}$$ | 0.41 pA |
+| Converter step | one code $$/\sqrt{12}$$ | 11 pA |
+| Leakage, 1 V across 10 GΩ | $$V/R$$ | 100 pA, steady |
+| Mains pickup, 0.1 pF to a 230 V conductor | $$2\pi f C V$$ | 7.2 nA at 50 Hz |
 
-## 2. A potentiostat controls a potential difference
+Values: 25 °C; $$e_n$$ = 20 nV/√Hz, a datasheet-class figure that real amplifiers exceed below a few hertz; $$C$$ = 0.5 µF, illustrative, to be replaced by your B2 fit. The amplifier's input (bias) current, under a picoamp for a suitable part, adds a steady offset.
 
-In a conventional three-electrode arrangement, a control amplifier drives the counter electrode so that the working-electrode potential relative to the reference electrode follows the commanded value. The reference input should draw little current. The counter electrode supplies the current needed by the working-electrode process.
+- **A larger $$R_f$$ is quieter.** Thermal current noise ([Johnson 1928](https://doi.org/10.1103/PhysRev.32.97); [Nyquist 1928](https://doi.org/10.1103/PhysRev.32.110)) falls as $$1/\sqrt{R_f}$$ while the signal voltage grows as $$R_f$$. Use the largest resistor that the biggest expected current will not saturate.
+- **The cell is part of the amplifier.** A capacitive cell turns voltage noise into current, more so at high frequency. Narrowing the bandwidth pays as $$B^{1.5}$$.
+- **Resolution is not noise.** The three analogue terms total 0.64 pA. The converter step is 17 times that, so here more bits would help and a quieter amplifier would not.
+- **The largest terms are not random.** No averaging removes a steady leak. A *guard* is a conductor around the input, driven to the input's own potential, so no voltage and no current crosses the insulation. A *shield* is a grounded enclosure that intercepts electric fields. Stage B4 accepts 1 GΩ between pins: at 1 V that leaks 1 nA, harmless beside 27 µA and ruinous on the 10 nA range.
 
-A real control loop has finite bandwidth, output swing, current capacity, and phase margin. A large solution resistance can force the counter-electrode driver toward a supply rail. A disconnected reference electrode can produce an apparently stable but meaningless voltage. Interfacial capacitance and cable capacitance add dynamics that matter for stability.
+[![Calculated rms current noise against bandwidth on the 100 microampere and 10 nanoampere ranges, split into thermal, shot, amplifier and converter terms.](../assets/figures/m10-noise-budget.svg)](../assets/figures/m10-noise-budget.svg)
 
-Two-electrode measurements can be appropriate in some systems, but the measured or controlled voltage includes both electrode interfaces and solution contributions. State what voltage is actually known. A programmed terminal voltage should not automatically be described as an absolute interfacial potential.
+*Calculated, not measured. On the oxygen range the converter sets the floor. On the most sensitive range the amplifier's voltage noise takes over above about 2 Hz.*
 
-The application note [AN-1563: Optimizing the AD5940 for Electrochemical Measurements](https://www.analog.com/en/resources/app-notes/an-1563.html) is useful for seeing how a real AFE implements measurement paths and calibration. Its device-specific capabilities do not remove the need to validate the complete cell and wiring arrangement.
+The budget is a floor. Stage B1 measures the real noise, and blanks add fluctuations of flow, temperature and film on top ([Module 11](11-calibration-and-uncertainty.md)).
 
-<!-- teaching-visual:f10-electrode-roles -->
-[![Functional diagram of a conventional three-electrode measurement. A controller drives the counter electrode, senses reference potential with little current, and regulates the working-electrode potential relative to the reference. A separate readout measures working-electrode current.](../assets/figures/f10-electrode-roles.svg)](../assets/figures/f10-electrode-roles.svg)
+## From volts to numbers
 
-**Separate the three electrode roles.** Original conceptual diagram of conventional electrochemical measurement. CE supplies current, RE provides a low-current potential reference, and WE hosts the measured process. Arrows identify control and measurement functions; they are not a wiring schematic, electron-flow convention, or physical layout. A complete implementation must establish the WE potential and close the electrical current path. Select the figure to open it at full size.
+**Resolution.** One code is the converter span divided by $$2^N$$, then by $$R_f$$: 3.8 nA on the 100 µA range, or 0.003 % oxygen. Rounding to a code acts as noise of one code$$/\sqrt{12}$$ only if the signal wanders across several codes ([Bennett 1948](https://doi.org/10.1002/j.1538-7305.1948.tb01340.x)). A signal quieter than one code returns the same number every time, and averaging gains nothing.
 
-**Pause and predict:** If the reference input began drawing appreciable current, which assumption in this separation of roles would become unreliable?
+**Sampling.** A converter sampling at rate $$f_s$$ cannot tell a frequency $$f$$ from $$\lvert f - k f_s \rvert$$ for any whole number $$k$$ ([Shannon 1949](https://doi.org/10.1109/JRPROC.1949.232969)). Content above $$f_s/2$$ must be removed before conversion; no digital filter can find it afterwards. Mains at 49.98 Hz, sampled instantaneously ten times a second, appears at 0.02 Hz: a 50 s swell that looks exactly like drift.
 
-<a id="section-3-current-to-voltage-conversion-and-dynamic-range"></a>
+**Filtering.** Averaging over a window $$T$$ multiplies a sine of frequency $$f$$ by
 
-## 3. Current-to-voltage conversion and dynamic range
+$$ \left\lvert \frac{\sin(\pi f T)}{\pi f T} \right\rvert $$
 
-For an ideal inverting TIA referenced to a midpoint voltage `V_mid`:
+which is zero at every multiple of $$1/T$$. A 0.1 s window removes both 50 Hz and 60 Hz and leaves a noise bandwidth of $$1/(2T) = 5$$ Hz. The build converts at 1 kHz behind an analogue low-pass filter and stores the mean of each 100 conversions.
 
-```text
-V_out = V_mid - I_in R_f
+[![Left: 49.98 hertz interference sampled ten times a second appears as a slow wave; 0.1 second averages stay at zero. Right: gain of a 0.1 second average, with nulls at 50 and 60 hertz.](../assets/figures/m10-aliasing.svg)](../assets/figures/m10-aliasing.svg)
 
-I_in: A
-R_f: ohm
-V_out and V_mid: V
-```
+*Calculated example.*
 
-The sign depends on the current convention. State it in the data schema so that an anodic current does not become “negative concentration” merely because another implementation uses the opposite sign.
+## Time, records and flags
 
-A larger feedback resistance produces a larger voltage for the same current. It also reduces the maximum current that fits within the output range and interacts with input capacitance and amplifier bandwidth. A feedback capacitor can help control bandwidth and stability, but its value must be justified by the complete circuit. The [Analog Devices discussion of TIA noise](https://www.analog.com/en/resources/technical-articles/transimpedance-amplifier-noise-considerations.html) explains why amplifier current noise, voltage noise, input capacitance, and feedback resistance all matter.
+A sample has three times: requested, acquired, and received by another device. Only the second belongs with the data, because radio arrival jitters by tens of milliseconds. Stamp each sample with a counter and with the unit's own clock. A 20 ppm crystal, a common datasheet figure, drifts 0.58 s in eight hours.
 
-Leakage is especially important at small currents. Moisture, contamination, insulation, connectors, and board surfaces can provide unintended current paths. Guarding and shielding serve different purposes: a guard reduces leakage-driving voltage across insulation; a shield reduces coupling from external electric fields. Neither substitutes for a clean, characterized measurement assembly.
+Keep both stamps. A counter that skips means records were lost. A clock that jumps while the counter does not means sampling stopped.
 
-[![A fine copper-wire spool, ceramic ring, and glass bead evoke conduction and insulation without depicting an instrument.](../assets/editorial/unique/u009-modules-10-electronics-and-embedded-systems.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u009-modules-10-electronics-and-embedded-systems.png)
+Each record carries counter, time, raw code, range, set potential, film temperature, supply voltage, cartridge identity, firmware and calibration versions, and flags. Write it to local storage first; the radio sends a copy.
 
-*Conceptual artwork · An electrical readout is one part of a controlled experiment. Gain, range, leakage, and reference stability determine which small changes can be interpreted.*
+| Flag | Raised when | Because |
+| --- | --- | --- |
+| Range | Reading at or above 95 % of full scale | A clipped value is a lower bound |
+| Supply | Battery below its limit | The converter's reference is suspect |
+| Gap | Counter or clock step is wrong | Missing data must not look like zeros |
+| Contact | Cartridge check fails | An open reference gives a smooth, meaningless trace |
+| Heater | Heater on, or film still warm | Sensitivity depends on temperature |
+| Reset | First record after a restart | The clock started again |
 
-<a id="section-4-worked-example-adc-resolution-is-one-term"></a>
+Keep the measurement, its validity and any decision drawn from it as three separate outputs. A fault is never a zero and never "no vapour".
 
-## 4. Worked example: ADC resolution is one term
+## Heat and power
 
-Use these invented classroom values: `R_f = 1.0 MΩ`, an ADC span of `2.5 V`, and `16 bits`. Ignore offset and headroom initially.
+Vapour leaves the film by the diffusion that brought it in, so recovery takes about $$L^2/D$$. Warming lowers the viscosity $$\eta$$: [EMIM][NTf₂] goes from 32.5 mPa·s at 25 °C to about 15 mPa·s at 50 °C (medians of the datasets in [NIST ILThermo](https://ilthermo.boulder.nist.gov)). If $$D$$ scales as $$T/\eta$$, recovery at 50 °C is about 2.3 times faster, an estimate to test at B6.
 
-```text
-voltage per code = 2.5 / 2^16 = 38.15 microvolt
-current per code = 38.15 microvolt / 1.0 megohm = 38.15 pA
+Raising the cartridge seat by $$\Delta T$$ through a thermal resistance $$R_\mathrm{th}$$ to the surroundings takes
 
-A 10 nA current change produces:
-Delta_V = 10 nA × 1.0 megohm = 10 mV
-code change ≈ 10 mV / 38.15 microvolt = 262 codes
-```
+$$ P = \frac{\Delta T}{R_\mathrm{th}} $$
 
-This is a nominal quantization increment, not the instrument's detection limit. Suppose the usable swing around the midpoint is only `±1.0 V`. Then the ideal current range is `±1.0 µA`, not whatever range is obtained by using the full supply voltage in the calculation. An offset or charging transient can consume that headroom before the target signal arrives.
+With $$R_\mathrm{th}$$ = 100 K/W, a design value to confirm by measurement, 25 K costs 0.25 W: 68 mA from a 3.7 V cell. Short pulses are cheap; continuous heating would dominate the battery.
 
-If gain is switched during a measurement, record the gain and settling interval. Concatenating raw ADC codes across gain settings can create false chemical transients. If saturation occurs, label the samples invalid or censored according to a predefined rule; clipping is not a reliable high-concentration measurement.
+- **50 °C at the film.** A design value, 10 K under the temperature at which B2 dries the same film. Check your cartridge material's softening point too.
+- **Never a tetrafluoroborate film.** Its hydrolysis speeds up when warm and releases hydrogen fluoride ([Freire et al. 2010](https://doi.org/10.1021/jp903292n)). The firmware heats only when the cartridge record names an [NTf₂]⁻ film.
+- **A cut-out that does not depend on the firmware.**
+- **Flag warm readings.** A calibration belongs to one temperature.
 
-<a id="section-5-worked-example-thermal-noise-and-bandwidth"></a>
+Heater, pump and radio share one battery. Unless you stagger them their peaks coincide, and the supply sags.
 
-## 5. Worked example: thermal noise and bandwidth
+> **In the build**
+>
+> [Stage B1](../build/b1-potentiostat-check.md) proves the potentiostat on a dummy cell and records its noise floor. [Stage B6](../build/b6-base-electronics.md) adds microcontroller, radio, storage, heater and battery, then runs eight hours unattended. Oxygen is read on the 100 µA range, each stored reading is the mean of 100 conversions, and the heater stops at 50 °C.
+{: .build-box}
 
-At temperature `T`, a feedback resistor has an equivalent input current-noise density:
+> **With the ODK**
+>
+> A kit is finished electronics: it samples, stamps, stores and transmits. Measure what this module designs. From an hour's log, find the sampling interval and its jitter, count the missing records, and plot the battery keys against time. See the [ODK route](../odk.md).
+{: .odk-box}
 
-```text
-i_R = sqrt(4 k_B T / R_f)  [A / sqrt(Hz)]
-i_R,rms = i_R sqrt(B_ENBW)
-```
+> **Variants**
+>
+> - **Single-chip front end.** One part holds both amplifiers and the range switch (datasheets: [LMP91000](https://www.ti.com/lit/ds/symlink/lmp91000.pdf), [AD5940](https://www.analog.com/en/products/ad5940.html)).
+> - **Auto-ranging.** Let the firmware switch $$R_f$$. Log every switch and discard the settling time.
+> - **Faster sampling.** For onset timing on a robot ([Module 16](16-olfaction-and-active-sampling.md)), store 100 readings a second and rely on the shield: a shorter average no longer nulls mains.
+{: .variants-box}
 
-`B_ENBW` is the equivalent noise bandwidth, not automatically the cutoff frequency. For a single-pole low-pass filter, `B_ENBW = (pi/2) f_c` when integrating a one-sided white-noise density from zero frequency.
+> **How to read a claim**
+>
+> A quoted current resolution or noise floor needs five facts beside it: the bandwidth or averaging time; the range; whether a cell, a dummy load or nothing was connected; the shielding; and whether the figure is one converter code or measured scatter.
+{: .claim-box}
 
-For `T = 300 K`, `R_f = 1 MΩ`, and an illustrative `B_ENBW = 10 Hz`:
+## Check yourself
 
-```text
-i_R = sqrt(4 × 1.380649e-23 × 300 / 1e6)
-    = 0.129 pA / sqrt(Hz)
-i_R,rms = 0.407 pA
-```
+1. Oxygen gives 27 µA in dry air and up to 1.5 times that in humid air. The output can swing 1 V. What is the largest usable $$R_f$$, and what is one code worth in oxygen at 10 kΩ?
 
-For comparison, if the previous ADC's quantization error could be modeled as independent uniform noise, its input-referred RMS value would be `38.15/sqrt(12) = 11.0 pA`. That assumption requires appropriate signal variation or dithering; static quantization error is not always independent random noise.
+   <details markdown="1"><summary>Answer</summary>
 
-A real budget adds amplifier noise, reference noise, electromagnetic interference, electrode fluctuations, and drift. Independent random terms combine in quadrature. Correlated errors require covariance terms. Averaging can reduce independent noise but does not remove a calibration bias or a slowly drifting reference. A calculation showing a low resistor noise floor cannot establish a low chemical detection limit.
+   $$R_f \le 1/(40.4\times10^{-6}) = 24.8$$ kΩ, so choose 10 kΩ. One code is 3.8 nA. At 1.28 µA per percent that is 0.003 % oxygen.
+   </details>
 
-> **Did you know?** A smaller digital increment does not automatically mean a smaller detectable chemical change. In the calculations above, converter resolution, resistor noise, and the complete instrument uncertainty answer different questions.
-{: .learning-break}
+2. Mains at 60 Hz reaches a converter that samples instantaneously 25 times a second. Where does it appear? What if each stored reading is a 0.1 s average?
 
-<a id="section-6-sampling-anti-aliasing-and-impedance-measurements"></a>
+   <details markdown="1"><summary>Answer</summary>
 
-## 6. Sampling, anti-aliasing, and impedance measurements
+   At $$\lvert 60 - 2\times25 \rvert = 10$$ Hz, inside the band. A 0.1 s window holds exactly six cycles of 60 Hz, so its mean is zero and nothing is left to alias.
+   </details>
 
-An ADC samples the analog waveform that reaches it. Frequencies above half the sample rate can alias into the recorded band unless sufficiently attenuated. A digital filter applied afterward cannot uniquely identify which analog frequency produced an aliased sample sequence.
+3. Two units on a robot must agree on arrival times within 0.1 s. Each has a 20 ppm crystal. How often must they be synchronised?
 
-For example, a `63 Hz` sinusoid sampled at `100 samples/s` can appear at `37 Hz`. If the chemical dynamics occupy only a few hertz, the analog front end should be designed to reject unwanted higher-frequency content while preserving the relevant response. Merely saving fewer points after a high-rate acquisition is not equivalent to antialias filtering.
+   <details markdown="1"><summary>Answer</summary>
 
-Impedance measurements additionally require amplitude and phase accuracy. Excitation, current conversion, filtering, and channel delays can all contribute frequency-dependent errors. A calibration using known electrical loads tests the electrical measurement path. It does not validate an equivalent-circuit interpretation of a changing chemical interface. Conversely, a plausible semicircle in a plot does not prove that the electronics measured phase correctly.
+   At worst they diverge at 40 ppm, so 0.1 s takes $$0.1/(40\times10^{-6}) = 2500$$ s. Synchronise at the start and at least every half hour.
+   </details>
 
-The AFE's maximum advertised frequency is not a promise of equal uncertainty across every load and frequency. Read the conditions attached to specifications and verify performance in the intended range.
-
-<a id="section-7-embedded-timing-and-a-defensible-data-record"></a>
-
-## 7. Embedded timing and a defensible data record
-
-Distinguish the time a measurement was requested, the time it was acquired, and the time it was received by another device. Wireless or USB arrival times may vary even when acquisition timing is stable. Use a monotonic acquisition clock for intervals and a documented mapping to wall-clock time when needed.
-
-Each data record should carry the channel identity, sample counter, acquisition timestamp, units, gain, excitation state, module identity, and relevant quality flags. Missing samples must remain distinguishable from measured zeros. Calibration coefficients and firmware revisions should be associated with the result they produced.
-
-For multiple channels, determine whether they are sampled simultaneously or multiplexed. A multiplexed sequence can create apparent timing differences between sensors that are actually acquisition offsets. Switching also creates settling requirements and possible cross-talk. If a model uses transient timing as a feature, these details are part of the scientific measurement.
-
-[![Conceptual four-wheel inspection robot sharply focused against softly streaked teal and amber lights in a long service tunnel.](../assets/editorial/unique/u052-modules-10-electronics-and-embedded-systems.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u052-modules-10-electronics-and-embedded-systems.png)
-
-*Conceptual artwork · This imagined inspection robot is not a validated sensing platform. Use the scene to ask when a measurement was acquired, when it reached the controller, and which operating conditions could invalidate it.*
-
-<a id="section-8-operating-conditions-and-alerts"></a>
-
-## 8. Operating conditions and alerts
-
-A portable enclosure constrains power, heat, size, and maintenance. It also changes the measurement environment: a warm battery, a processor burst, or a radio transmission can alter temperature or electrical noise. A replaceable module adds connector and calibration states. These are reasons to measure system behavior under realistic operating modes.
-
-Use separate states for **valid measurement**, **target decision**, and **instrument fault**. A low-battery or disconnected-reference condition must not silently produce a reassuring “target absent” display. Conversely, a transient ADC overflow is not sufficient evidence of a target.
-
-A conceptual state machine might be:
-
-```text
-INITIALIZING -> QUALITY_CHECK -> READY -> ACQUIRING -> EVALUATING
-                     |                        |             |
-                    FAULT                    FAULT      RESULT_READY
-```
-
-Alerts should communicate what the evidence supports: a measured threshold exceeded, a sample invalid, or maintenance required. A chemical measurement does not by itself justify a medical diagnosis. Threshold hysteresis can prevent rapid toggling near a boundary, but it changes timing and must be included in validation.
-
-<a id="section-9-design-decision-carried-forward"></a>
-
-## 9. Design decision carried forward
-
-In the [design studio](../design-studio.md), choose an instrument architecture from the required electrical range and sampling task. Compare an integrated AFE with a discrete implementation; compare fixed gain with carefully logged gain switching; compare continuous sensing with duty-cycled operation. Your deliverable is a block diagram, a one-page error budget, a channel-timing diagram, and a state table for normal and invalid measurements. Evidence required before progression includes electrical dummy-load checks, range and saturation checks, measured timing, and, where interchangeability is part of the selected public design, verification that replacement selects the correct calibration. These establish an instrument pathway, not analyte selectivity or clinical utility.
-
-> **Pause and predict** A robot keeps moving while a measurement channel becomes constant after a reference fault. What independent quality check would distinguish that failure from a steady sample before the controller treats the reading as valid?
-{: .learning-break}
-
-<a id="section-10-exercises-and-worked-answers"></a>
-
-## 10. Exercises and worked answers
-
-1. **Gain selection.** A maximum expected current is `2 µA`, and allowable output change is `0.8 V`. What is the largest ideal feedback resistance? **Answer:** `0.8/(2e-6) = 400 kΩ`; leave additional margin for transients and offsets.
-2. **Leakage.** An unintended `10 GΩ` path spans `1 V`. What current does it contribute? **Answer:** `100 pA`, larger than several ideal noise terms in the examples.
-3. **Aliasing.** What lower frequency can a `95 Hz` interference resemble when sampled at `100 samples/s`? **Answer:** `5 Hz`, directly inside many slow-sensing bands.
-4. **Averaging.** Independent white-noise RMS is `8 pA`. How many independent samples reduce the mean's RMS to `2 pA`? **Answer:** `N = (8/2)^2 = 16`. Correlated samples do not provide the same reduction.
-5. **Fault logic.** A reference wire disconnects and the ADC becomes constant. Should a flat trace be classified as a clean blank? **Answer:** no. Independent quality checks must establish valid electrical operation before chemical interpretation.
-
-<!-- course-footer:start -->
----
-
-[Previous: 09 · Sample storage and modularity](09-sample-storage-and-modularity.md) · [All modules](index.md) · [Next: 11 · Calibration and uncertainty](11-calibration-and-uncertainty.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Dryden & Wheeler (2015), [DStat: a versatile, open-source potentiostat for electroanalysis and integration](https://doi.org/10.1371/journal.pone.0140349), *PLoS ONE* 10, e0140349.
+> - Rowe et al. (2011), [CheapStat: an open-source, "do-it-yourself" potentiostat for analytical and educational applications](https://doi.org/10.1371/journal.pone.0023783), *PLoS ONE* 6, e23783.
+> - Hoilett et al. (2020), [KickStat: a coin-sized potentiostat for high-resolution electrochemical analysis](https://doi.org/10.3390/s20082407), *Sensors* 20, 2407.
+> - Jenkins et al. (2019), [ABE-Stat, a fully open-source and versatile wireless potentiostat project including electrochemical impedance spectroscopy](https://doi.org/10.1149/2.0061909jes), *J. Electrochem. Soc.* 166, B3056–B3065.
+> - Johnson (1928), [Thermal agitation of electricity in conductors](https://doi.org/10.1103/PhysRev.32.97), *Phys. Rev.* 32, 97–109.
+> - Bennett (1948), [Spectra of quantized signals](https://doi.org/10.1002/j.1538-7305.1948.tb01340.x), *Bell Syst. Tech. J.* 27, 446–472.
+{: .key-papers}

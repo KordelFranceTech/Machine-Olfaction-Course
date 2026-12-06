@@ -1,128 +1,89 @@
 ---
-layout: default
-title: 'Lab 03: impedance and identifiability'
+layout: course
+title: "Impedance and identifiability"
+section: labs
+kicker: "Lab 03 · goes with stage B2"
+meta: "About 3 hours · needs Modules 04 to 06"
+math: true
 ---
 
-<a id="page-top"></a>
+**Question.** A fit to an impedance spectrum always returns numbers. Which of them did the measured band fix, which did it only seem to fix, and which films of stage B2 pass on numbers you can trust?
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [**Labs**](index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Labs](index.md) / Lab 03: impedance and identifiability
-
-**Lab 03 of 8**
-
-<!-- course-navigation:end -->
-
-# Lab 03: impedance and identifiability
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Question](#section-question)
-- [Calculation](#section-calculation)
-- [Tasks](#section-tasks)
-- [Worked reasoning](#section-worked-reasoning)
-- [Optional extension](#section-optional-extension)
-- [Design decision carried forward](#section-design-decision-carried-forward)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Time:** 3 hours. **Preparation:** Modules 04–06 and complex numbers.
+## What you need
 
-<a id="section-question"></a>
+- The notebook [`lab03-impedance-and-identifiability.ipynb`](../assets/notebooks/lab03-impedance-and-identifiability.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab03_impedance_and_identifiability.py`.
+- [`b2-impedance.csv`](../assets/data/build/b2-impedance.csv): spectra of five films, 41 frequencies from 1 Hz to 100 kHz. Synthetic.
+- [`b1-impedance.csv`](../assets/data/build/b1-impedance.csv): its `shorting_chip` rows give the contact resistance. Synthetic.
 
-## Question
+The model is that of [stage B2](../build/b2-electrode-and-film.md) and [Module 06](../modules/06-electrochemical-methods.md): a series resistance and a constant-phase element,
 
-How much of an interface can you infer from a finite frequency range? You will generate a synthetic spectrum, inspect its limits, and show why a frequency range far above the characteristic frequency cannot reliably estimate charge-transfer resistance.
+$$ Z = R_s + \frac{1}{Q\,(j\omega)^{\alpha}} $$
 
-Use the simple model:
-
-```text
-Z(f) = R_s + R_ct / (1 + j*2*pi*f*R_ct*C)
-```
-
-The numerical choices `R_s=100 Ω`, `R_ct=10000 Ω`, and `C=1 µF` describe an educational electrical model. They are not a chemical device recipe. The model contains no diffusion element and cannot establish which species is present.
-
-[![A sphere and a cylinder cast similar round shadows, suggesting that an observation may have more than one explanation.](../assets/editorial/unique/u017-labs-03-impedance-and-identifiability.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u017-labs-03-impedance-and-identifiability.png)
-
-*Conceptual artwork · The useful question is what the observation can distinguish. A precise numerical fit cannot recover a parameter the measured range barely senses.*
-
-<a id="section-calculation"></a>
-
-## Calculation
-
-```python
-from math import pi, atan2, degrees
-Rs = 100.0
-Rct = 10000.0
-C = 1e-6
-def z(f, rct=Rct):
-    return Rs + rct/(1+1j*2*pi*f*rct*C)
-peak = 1/(2*pi*Rct*C)
-print(f"characteristic frequency: {peak:.6f} Hz")
-print("f_Hz Re_ohm minusIm_ohm magnitude_ohm phase_deg")
-for f in [0.1, 1, 10, peak, 100, 1000, 10000]:
-    value = z(f)
-    print(f"{f:.6g} {value.real:.4f} {-value.imag:.4f} "
-          f"{abs(value):.4f} {degrees(atan2(value.imag,value.real)):.4f}")
-for f in [0.1, 10000]:
-    difference = abs(z(f, 20000)-z(f, 10000))
-    print(f"effect of doubling Rct at {f:g} Hz: {difference:.6f} ohm")
-assert abs(z(peak).real-5100.0) < 1e-8
-assert abs(-z(peak).imag-5000.0) < 1e-8
-```
-
-The peak frequency is approximately 15.9155 Hz. At that frequency the point is `(5100,5000)` when plotted as real impedance versus negative imaginary impedance. At low frequency the real part approaches 10,100 Ω; at high frequency it approaches 100 Ω. Doubling `R_ct` produces a large low-frequency change but a very small change at 10 kHz.
-
-> **Pause and predict** Imagine doubling charge-transfer resistance while retaining only very high-frequency measurements. If the predicted change is smaller than measurement uncertainty, adding fitted decimal places cannot make that parameter well constrained.
-{: .learning-break}
-
-<a id="section-tasks"></a>
+A parameter is *identifiable* when the data could have fixed it. That depends on the model, the band and the noise.
 
 ## Tasks
 
-1. Derive the real and imaginary parts by multiplying by the complex conjugate.
-2. Verify the semicircle equation after subtracting `R_s`.
-3. Imagine that the absolute complex-impedance uncertainty is 1 Ω at 10 kHz. Compare it with the difference produced by doubling `R_ct`. What follows about estimating that parameter from only high-frequency points?
-4. Increase capacitance tenfold. Predict the frequency shift before running the code.
-5. Propose two physically different mechanisms that could change the observed capacitance.
-6. Explain why repeated spectra taken during ongoing uptake might violate the model's assumptions.
+1. **Look, then fit.** Plot magnitude and phase of the five spectra. Fit $$R_s$$, $$Q$$ and $$\alpha$$ to each by least squares, with every residual divided by $$\lvert Z\rvert$$. *Hand in* a table of parameters with standard errors, and the residuals of one fit against frequency.
+2. **Decide.** Take the contact resistance from the shorting chip, subtract it, and apply the two checks of stage B2: film resistance within 15 % of 9.0 Ω, and phase below −75° at 1 Hz. Repeat the first check with $$\lvert Z\rvert$$ at 100 kHz in place of the fitted $$R_s$$. *Hand in* pass or fail for each film, the likely cause of each failure, and what the shortcut does to the good films.
+3. **Cut the top.** Simulate the good film 200 times with fresh 1 % noise and fit each copy, with the band stopping at 100 kHz, 10 kHz, 1 kHz and 100 Hz. Do it once with noise in the magnitude only, as in the data file, and once with independent noise on the real and imaginary parts. *Hand in* the central 90 % of $$R_s$$ for each case, beside 1.645 standard errors from the Jacobian, and say how high the band must reach.
+4. **Cut the bottom.** Add a leak resistance in parallel with the element. For bands starting at 1, 10 and 100 Hz, find the smallest leak that the data cannot exclude. Then simulate a film with a 2.2 MΩ leak, measure it from 100 Hz up, fit the model without a leak and extrapolate the phase to 1 Hz. *Hand in* the three bounds, the frequency needed to see a 1 GΩ leak, and a one-sentence rule for the build log.
+5. **What no band can fix.** Split $$R_s$$ into contacts and film and compute the rank of the Jacobian. Then fit the film left in room air two ways: $$\alpha$$ free with no leak, and $$\alpha = 0.90$$ with a leak. *Hand in* the rank, the measurement that separates contacts from film, and which explanation the data support.
 
-<a id="section-worked-reasoning"></a>
+## What good work shows
 
-## Worked reasoning
+<details markdown="1">
+<summary>Show</summary>
 
-[![Real and negative imaginary impedance components are plotted against frequency for the lab circuit; a second panel shows that doubling charge-transfer resistance causes little change in the shaded high-frequency band.](../assets/figures/unique/u023-labs-03-impedance-and-identifiability.svg)](../assets/figures/unique/u023-labs-03-impedance-and-identifiability.svg)
+**Task 1.** At 100 kHz the phase of the good films is still near −45°, so the magnitude has not reached its floor and no point on the curve is $$R_s$$.
 
-*Original analytical Lab 03 figure using Rs = 100 ohms, Rct = 10000 ohms, and C = 1 microfarad. The lower panel compares two ideal circuits and an illustrative 1 ohm uncertainty; the shaded interval is 1–10 kHz. These are model outputs, not experimental spectra. Open the image for a larger view.*
+| Film | $$R_s$$ (Ω) | $$\alpha$$ |
+| --- | --- | --- |
+| 1 | 11.04 ± 0.08 | 0.900 |
+| 2 | 10.76 ± 0.06 | 0.911 |
+| 3 | 11.38 ± 0.07 | 0.900 |
+| Left in room air | 9.11 ± 0.21 | 0.800 |
+| Dewetted | 25.55 ± 0.23 | 0.880 |
 
-**Read the visual:** Which features would become difficult to estimate if you retained only the highlighted frequency interval?
+Residuals are about 0.7 % of $$\lvert Z\rvert$$ and show no pattern. For film 1 the element is 425 kΩ at 1 Hz and falls to $$R_s$$ only near 124 kHz.
 
-Writing `x=omega*R_ct*C` gives `Re(Z)=R_s+R_ct/(1+x^2)` and `-Im(Z)=R_ct*x/(1+x^2)`. The semicircle's center lies at `R_s+R_ct/2` and its radius is `R_ct/2`. Increasing capacitance by ten shifts the characteristic frequency downward by ten while retaining the ideal circle's diameter.
+**Task 2.** Contacts are 2.0 Ω. Films 1 to 3 give 9.0, 8.8 and 9.4 Ω with phases of −81° to −82°: pass. The film left in room air gives 7.1 Ω, 21 % low, at −72°: it fails both checks, as a film that has taken up water does. The dewetted film gives 23.6 Ω at −79°: it fails on resistance alone, because liquid has pulled back from some fingers. With $$\lvert Z\rvert$$ at 100 kHz the three good films read 59 to 94 % high and all fail.
 
-At high frequency, the parallel branch tends toward the capacitor impedance. A parameter that scarcely changes the predicted output relative to uncertainty is poorly constrained. More decimal places in a nonlinear fit do not solve that problem. Access to lower frequencies may help, provided the physical system remains stationary long enough to measure them.
+**Task 3.** The check needs $$R_s$$ to within 1.35 Ω.
 
-Changes in wetting, accessible area, interfacial composition, dielectric response, or electrode roughness can alter an effective capacitance. Electrical evidence alone does not distinguish all of them. A second measurement or a controlled perturbation is needed.
+| Band stops at | Magnitude noise only | Noise on both parts | Jacobian |
+| --- | --- | --- | --- |
+| 100 kHz | ± 0.09 Ω | ± 0.13 Ω | ± 0.13 Ω |
+| 10 kHz | ± 0.26 Ω | ± 0.9 Ω | ± 0.9 Ω |
+| 1 kHz | ± 2.5 Ω | ± 7 Ω | ± 7.5 Ω |
+| 100 Hz | ± 27 Ω | ± 58 Ω | ± 59 Ω |
 
-<a id="section-optional-extension"></a>
+The Jacobian assumes independent, equal noise on the two parts, and matches the simulation that has it. Noise in the magnitude alone leaves the phase exact, and far from its floor the phase is what locates $$R_s$$. A band that stops at 10 kHz is comfortable if the phase is clean and uses two-thirds of the tolerance if it is not. One that stops at 1 kHz fails either way. Measure the noise of both parts on the dummy cell of stage B1 before you trust either column. Module 06 quotes ± 2.9 Ω at 1 kHz for magnitude noise with a little added noise on the real part. The estimator matters too: a fit that only scans $$\alpha$$ in steps of 0.002 returns ± 4.8 Ω from the same simulation, because one step in $$\alpha$$ moves $$R_s$$ by ohms.
 
-## Optional extension
+**Task 4.** The smallest leak not excluded is 56 MΩ from 1 Hz, 7.5 MΩ from 10 Hz and 0.75 MΩ from 100 Hz: about a hundred times the element's impedance at the bottom of the band, the reciprocal of the noise. A 1 GΩ leak would need 0.03 Hz, 33 s a cycle. The film with a 2.2 MΩ leak, fitted from 100 Hz, leaves residuals like a sound film's and extrapolates to −81° at 1 Hz. Measured there it reads −70.5° and fails. Rule: a check stated at 1 Hz is passed only by a measurement at 1 Hz.
 
-Add a series lead resistance and compare it with changing `R_s`; they are indistinguishable in this ideal electrical response. Then ask what separate experiment could identify them. This demonstrates structural nonidentifiability: some ambiguities remain even with noise-free data.
+**Task 5.** Four parameters, rank three: only the sum of contacts and film is identifiable, at any band and any noise. The shorting chip supplies the missing number. For the film left in room air, the wet-film model leaves 0.7 % residuals and the dry-film-with-leak model 22 %: a leak bends the phase only at the bottom of the band, while $$\alpha = 0.80$$ tilts all five decades. Drying the film and repeating the spectrum would confirm it.
 
-<a id="section-design-decision-carried-forward"></a>
+</details>
 
-## Design decision carried forward
+> **In the build**
+>
+> [Stage B2](../build/b2-electrode-and-film.md) accepts a film on its fitted resistance and its phase at 1 Hz. This lab shows why the fit needs the whole band to 100 kHz, why the contact resistance must come from the shorting chip of [stage B1](../build/b1-potentiostat-check.md), and why [stage B4](../build/b4-cartridge-and-contacts.md) tests insulation with a direct current instead of a spectrum.
+{: .build-box}
 
-Specify the frequency window, perturbation size, equilibration checks, and independent controls needed for your intended inference. Include a rule that rejects model parameters when the spectrum does not constrain them. Connect this rule to the instrument's “invalid measurement” state.
+> **With the ODK**
+>
+> A kit exposes no impedance spectrum, so this lab stays on its synthetic data on every route. The lesson transfers: before you trust a number a kit reports, ask what the measurement behind it could and could not have fixed. See the [ODK route](../odk.md).
+{: .odk-box}
 
-<!-- course-footer:start -->
----
+## Going further
 
-[Previous: Lab 02: transport, recovery, and storage](02-transport-and-storage.md) · [All labs](index.md) · [Next: Lab 04: calibration and uncertainty](04-calibration-and-uncertainty.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+- **Is the spectrum valid at all?** Test the five spectra against the Kramers–Kronig relations ([Boukamp 1995](https://doi.org/10.1149/1.2044210)) with the open package [impedance.py](https://doi.org/10.21105/joss.02349), then compare its fit with yours.
+- **Model choice.** Replace the constant-phase element by an ideal capacitor and look at the residuals. [Lazanas & Prodromidis (2023)](https://doi.org/10.1021/acsmeasuresciau.2c00070) review what each circuit element can and cannot stand for.

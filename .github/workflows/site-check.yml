@@ -1,0 +1,27 @@
+name: Site check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+          working-directory: docs
+      - name: Build the site
+        working-directory: docs
+        run: bundle exec jekyll build --destination ../_site
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check internal links, anchors and images
+        run: python tools/check_links.py _site

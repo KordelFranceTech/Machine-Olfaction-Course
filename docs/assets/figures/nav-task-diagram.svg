@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="374.4pt" viewBox="0 0 720 374.4" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Odour-source localisation as three sub-tasks</title>
+<desc id="figure-description">Diagram. Three boxes in sequence: find the plume, when there is no signal yet, by sweeping, spiralling or casting across the wind; track it, when the signal comes and goes, with reactive surge-and-cast rules, probabilistic methods such as infotaxis and source-term estimation, or a learned policy; declare the source, deciding when to stop, from a peak in signal and variance, a collapsed belief, or camera confirmation. A fourth box shows the alternative of mapping the gas distribution from a planned sweep and reading the map, with no seeking.</desc>
+ <title>Odour-source localisation as three sub-tasks</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Odour-source localisation as three sub-tasks</dc:title>
+    <dc:description>Diagram. Three boxes in sequence: find the plume, when there is no signal yet, by sweeping, spiralling or casting across the wind; track it, when the signal comes and goes, with reactive surge-and-cast rules, probabilistic methods such as infotaxis and source-term estimation, or a learned policy; declare the source, deciding when to stop, from a peak in signal and variance, a collapsed belief, or camera confirmation. A fourth box shows the alternative of mapping the gas distribution from a planned sweep and reading the map, with no seeking.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 374.4 
+L 720 374.4 
+L 720 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 30.132222 131.958074 
+L 225.76809 131.958074 
+Q 232.908085 131.958074 232.908085 125.361885 
+L 232.908085 73.251986 
+Q 232.908085 66.655796 225.76809 66.655796 
+L 30.132222 66.655796 
+Q 22.992227 66.655796 22.992227 73.251986 
+L 22.992227 125.361885 
+Q 22.992227 131.958074 30.132222 131.958074 
+z
+" clip-path="url(#p1d3876892b)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 262.182066 131.958074 
+L 457.817934 131.958074 
+Q 464.957929 131.958074 464.957929 125.361885 
+L 464.957929 73.251986 
+Q 464.957929 66.655796 457.817934 66.655796 
+L 262.182066 66.655796 
+Q 255.042071 66.655796 255.042071 73.251986 
+L 255.042071 125.361885 
+Q 255.042071 131.958074 262.182066 131.958074 
+z
+" clip-path="url(#p1d3876892b)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 494.23191 131.958074 
+L 689.867778 131.958074 
+Q 697.007773 131.958074 697.007773 125.361885 
+L 697.007773 73.251986 
+Q 697.007773 66.655796 689.867778 66.655796 
+L 494.23191 66.655796 
+Q 487.091915 66.655796 487.091915 73.251986 
+L 487.091915 125.361885 
+Q 487.091915 131.958074 494.23191 131.958074 
+z
+" clip-path="url(#p1d3876892b)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 236.332355 99.636745 
+Q 244.330695 99.636745 250.316574 99.636745 
+" clip-path="url(#p1d3876892b)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 244.316574 96.636745 
+L 250.316574 99.636745 
+L 244.316574 102.636745 
+z
+" clip-path="url(#p1d3876892b)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 468.382199 99.636745 
+Q 476.380539 99.636745 482.366418 99.636745 
+" clip-path="url(#p1d3876892b)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 476.366418 96.636745 
+L 482.366418 99.636745 
+L 476.366418 102.636745 
+z
+" clip-path="url(#p1d3876892b)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 144.372145 343.036144 
+L 575.627855 343.036144 
+Q 582.76785 343.036144 582.76785 336.439955 
+L 582.76785 284.330056 
+Q 582.76785 277.733866 575.627855 277.733866 
+L 144.372145 277.733866 
+Q 137.23215 277.733866 137.23215 284.330056 
+L 137.23215 336.439955 
+Q 137.23215 343.036144 144.372145 343.036144 
+z
+" clip-path="url(#p1d3876892b)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(77.73289 96.041474)">1  Find the plume</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(90.92914 108.918959)">no signal yet</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(73.825937 193.619225)">sweep, spiral or cast</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(86.758984 205.376929)">across the wind</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(331.965156 96.041474)">2  Track it</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(294.175078 108.918959)">signal comes and goes</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(296.530781 181.861522)">reactive: surge and cast</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(300.489609 193.619225)">probabilistic: infotaxis,</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(298.667695 205.376929)">source-term estimation</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(300.792305 217.134632)">learned: trained policy</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(530.53293 96.041474)">3  Declare the source</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(554.675742 108.918959)">when to stop</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(516.625391 187.740374)">signal and its variance peak,</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(549.887422 199.498077)">belief collapses,</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(543.023867 211.25578)">a camera confirms</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(206.92332 307.119544)">Alternative with no seeking: map the gas distribution</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(238.568984 319.997029)">from a planned sweep, then read the map</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">Finding a source by smell: three sub-tasks and one alternative</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1d3876892b">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="343.001864"/>
+  </clipPath>
+ </defs>
+</svg>

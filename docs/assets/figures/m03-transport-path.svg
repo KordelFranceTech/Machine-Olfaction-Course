@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="417.6pt" viewBox="0 0 756 417.6" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Transport of oxygen from the gas stream to the electrode</title>
+<desc id="figure-description">Schematic, not to scale. Left: four stacked layers. A gas stream carried by the flow, which flushes the 0.16 millilitre channel at 100 millilitres per minute in 0.1 seconds; a still gas layer about 1 millimetre thick, crossed by diffusion in 0.05 seconds; an ionic-liquid film 27 micrometres thick, crossed by diffusion in 1.0 second; and a gold electrode where every arriving molecule reacts. Right: the oxygen concentration through the same layers. It is constant at the gas value down to the film surface, drops there to K times the gas value with K equal to 0.095, then falls in a straight line to zero at the electrode. The steady flux is D K c over L and the current is n F A times the flux.</desc>
+ <title>Transport of oxygen from the gas stream to the electrode</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Transport of oxygen from the gas stream to the electrode</dc:title>
+    <dc:description>Schematic, not to scale. Left: four stacked layers. A gas stream carried by the flow, which flushes the 0.16 millilitre channel at 100 millilitres per minute in 0.1 seconds; a still gas layer about 1 millimetre thick, crossed by diffusion in 0.05 seconds; an ionic-liquid film 27 micrometres thick, crossed by diffusion in 1.0 second; and a gold electrode where every arriving molecule reacts. Right: the oxygen concentration through the same layers. It is constant at the gas value down to the film surface, drops there to K times the gas value with K equal to 0.095, then falls in a straight line to zero at the electrode. The steady flux is D K c over L and the current is n F A times the flux.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 417.6 
+L 756 417.6 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.428798 157.131851 
+L 445.857099 157.131851 
+L 445.857099 70.236431 
+L 24.428798 70.236431 
+z
+" clip-path="url(#p9fd60f0086)" style="fill: #e5edf0; opacity: 0.05"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 24.428798 237.590572 
+L 445.857099 237.590572 
+L 445.857099 157.131851 
+L 24.428798 157.131851 
+z
+" clip-path="url(#p9fd60f0086)" style="fill: #8dbdff; opacity: 0.16"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 24.428798 334.141038 
+L 445.857099 334.141038 
+L 445.857099 237.590572 
+L 24.428798 237.590572 
+z
+" clip-path="url(#p9fd60f0086)" style="fill: #56d9c9; opacity: 0.16"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 304.997204 89.546525 
+Q 367.285782 89.546525 427.785504 89.546525 
+" clip-path="url(#p9fd60f0086)" style="fill: none; stroke: #e5edf0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 421.785504 86.546525 
+L 427.785504 89.546525 
+L 421.785504 92.546525 
+z
+" clip-path="url(#p9fd60f0086)" style="fill: #e5edf0; stroke: #e5edf0; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 24.428798 359.887829 
+L 445.857099 359.887829 
+L 445.857099 334.141038 
+L 24.428798 334.141038 
+z
+" clip-path="url(#p9fd60f0086)" style="fill: #ffbe78"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 24.428798 237.590572 
+L 445.857099 237.590572 
+" clip-path="url(#p9fd60f0086)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 24.428798 157.131851 
+L 445.857099 157.131851 
+" clip-path="url(#p9fd60f0086)" style="fill: none; stroke-dasharray: 4,4; stroke-dashoffset: 0; stroke: #33454e"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 502.99992 334.141038 
+L 502.99992 70.236431 
+" clip-path="url(#p9fd60f0086)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 502.99992 334.141038 
+L 727.999776 334.141038 
+" clip-path="url(#p9fd60f0086)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 717.285497 70.236431 
+L 717.285497 237.590572 
+" clip-path="url(#p9fd60f0086)" style="fill: none; stroke: #e5edf0; stroke-width: 2.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 717.285497 237.590572 
+L 523.445994 237.590572 
+" clip-path="url(#p9fd60f0086)" style="fill: none; stroke-dasharray: 2.4,2.4; stroke-dashoffset: 0; stroke: #e5edf0; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 523.445994 237.590572 
+L 502.99992 334.141038 
+" clip-path="url(#p9fd60f0086)" style="fill: none; stroke: #56d9c9; stroke-width: 2.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="35.143077" y="103.894183" transform="rotate(-0 35.143077 103.894183)">gas stream</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="35.143077" y="129.45488" transform="rotate(-0 35.143077 129.45488)">carried by the flow: channel flushed in V/Q = 0.1 s</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #8dbdff; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="35.143077" y="187.661097" transform="rotate(-0 35.143077 187.661097)">still gas layer, δ ≈ 1 mm</text>
+   </g>
+   <g id="text_4">
+    <!-- diffusion in gas: δ²/D$_g$ = 0.05 s -->
+    <g style="fill: #8dbdff" transform="translate(35.143077 212.597107)">
+     <text>
+      <tspan style="font: 10.5px 'DejaVu Sans', Arial, sans-serif" x="0 6.665039 9.582275 13.278809 16.975342 23.630127 29.100586 32.017822 38.441895 45.09668 48.434326 51.351562 58.006348 61.343994 68.009033 74.443359 79.913818 83.451416 86.789062 93.213135 97.422363 100.959961 114.116748 117.454395 126.252246 129.589893 136.270312 139.607959 146.288379 152.968799 156.306445" y="-0.640625">diffusion in gas: δ²/D = 0.05 s</tspan>
+      <tspan style="font: oblique 7.35px 'DejaVu Sans', Arial, sans-serif" x="109.150439" y="1.1640625">g</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="fill: #56d9c9; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="35.143077" y="276.159402" transform="rotate(-0 35.143077 276.159402)">film, L = 27 µm</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #56d9c9; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="35.143077" y="301.636545" transform="rotate(-0 35.143077 301.636545)">diffusion in the liquid: L²/D = 1.0 s</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #0c1419; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="235.142949" y="349.870762" transform="rotate(-0 235.142949 349.870762)">gold electrode: every arriving molecule reacts</text>
+   </g>
+   <g id="text_8">
+    <!-- $c_g$ -->
+    <g style="fill: #e5edf0" transform="translate(696.752645 114.335748)">
+     <text>
+      <tspan style="font: oblique 13px 'DejaVu Sans', Arial, sans-serif" x="0" y="-0.71875">c</tspan>
+      <tspan style="font: oblique 9.1px 'DejaVu Sans', Arial, sans-serif" x="7.147461" y="1.4140625">g</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- $Kc_g$, with $K = 0.095$ -->
+    <g style="fill: #56d9c9" transform="translate(536.303129 257.444656)">
+     <text>
+      <tspan style="font: oblique 11px 'DejaVu Sans', Arial, sans-serif" x="0 7.213379 52.276855" y="-0.640625">KcK</tspan>
+      <tspan style="font: oblique 7.7px 'DejaVu Sans', Arial, sans-serif" x="13.26123" y="1.1640625">g</tspan>
+      <tspan style="font: 11px 'DejaVu Sans', Arial, sans-serif" x="18.449707 21.946289 25.442871 34.439453 37.495605 41.808594 48.780273 61.633301 72.993164 79.991699 83.488281 90.486816 97.485352" y="-0.640625">, with =0.095</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="510.142773" y="320.910996" transform="rotate(-0 510.142773 320.910996)">0</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(603.737673 192.912506)">partition at</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(603.297829 204.110318)">the surface</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="610.142709" y="354.417466" transform="rotate(-0 610.142709 354.417466)">oxygen concentration</text>
+   </g>
+   <g id="text_13">
+    <!-- Steady flux through the film: $J = DKc_g/L$.  Current: $i_\mathrm{ss} = nFAJ$. -->
+    <g style="fill: #e5edf0" transform="translate(206.88 394.658818)">
+     <text>
+      <tspan style="font: 11.5px 'DejaVu Sans', Arial, sans-serif" x="0 7.299805 11.808838 18.884033 25.931152 33.230957 40.036621 43.692139 47.740723 50.935791 58.224365 65.030029 68.685547 73.19458 80.483154 85.211182 92.24707 99.535645 106.835449 114.124023 117.779541 122.288574 129.577148 136.652344 140.307861 144.356445 147.551514 150.746582 161.698975 165.573486 174.861084 214.894531 225.176025 228.831543 232.487061 236.142578 244.172363 251.460938 256.188965 260.916992 267.992188 275.280762 279.789795 283.664307 301.471533 338.509619" y="-0.875">Steady flux through the film: =/.  Current: =.</tspan>
+      <tspan style="font: oblique 11.5px 'DejaVu Sans', Arial, sans-serif" x="169.229004 186.737305 195.592529 203.133789 218.769043 287.319824 313.347754 320.636328 327.251074 335.118018" y="-0.875">JDKcLinFAJ</tspan>
+      <tspan style="font: oblique 8.05px 'DejaVu Sans', Arial, sans-serif" x="209.456543" y="1.09375">g</tspan>
+      <tspan style="font: 8.05px 'DejaVu Sans', Arial, sans-serif" x="290.514893 294.708911" y="1.09375">ss</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="14.397896" transform="rotate(-0 378 14.397896)">Oxygen on its way to the electrode (not to scale)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9fd60f0086">
+   <rect x="3.00024" y="28.397896" width="749.99952" height="386.201864"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,131 +1,96 @@
 ---
-layout: default
-title: 'Lab 05: array diversity and shared error'
+layout: course
+title: "Array design"
+section: labs
+kicker: "Lab 05 · goes with stage B8"
+meta: "About 3 hours · needs Modules 13 and 14"
+math: true
 ---
 
-<a id="page-top"></a>
+**Question.** Four elements must separate ethanol, acetone and humidity. Which elements carry that ability, how different must the diverse pair be, and what does the redundant pair add?
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [**Labs**](index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Labs](index.md) / Lab 05: array diversity and shared error
-
-**Lab 05 of 8**
-
-<!-- course-navigation:end -->
-
-# Lab 05: array diversity and shared error
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Question](#section-question)
-- [Calculation](#section-calculation)
-- [Tasks and reasoning](#section-tasks-and-reasoning)
-- [Experimental extension on paper](#section-experimental-extension-on-paper)
-- [Design decision carried forward](#section-design-decision-carried-forward)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Time:** 2–3 hours. **Preparation:** Modules 13–14 and basic matrix algebra.
+## What you need
 
-<a id="section-question"></a>
+- The notebook [`lab05-array-design.ipynb`](../assets/notebooks/lab05-array-design.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab05_array_design.py`.
+- [`b8-array-features.csv`](../assets/data/build/b8-array-features.csv): the six-day record of [stage B8](../build/b8-four-element-array.md). It is synthetic.
+- The response matrix $$S$$ of [Module 13](../modules/13-arrays-and-selectivity.md), in percent of conductance per 1000 ppm of ethanol, per 1000 ppm of acetone and per 10 % of relative humidity (RH), and two relations:
 
-## Question
+$$ \mathbf y = S\,\mathbf c + \boldsymbol\varepsilon, \qquad \operatorname{Cov}(\hat{\mathbf c}) = \sigma_y^2\,(S^\mathsf{T} S)^{-1} $$
 
-Which is more useful: several channels that measure almost the same thing, or fewer channels that respond differently? This lab separates two tasks often conflated in array design: reducing noise on one estimate and identifying several unknown components.
+The entries of $$S$$ are design values, to be replaced by your own at stage B8. The notebook runs as it stands. Lines marked `# TASK` are the ones you change.
 
-Use the linear synthetic model `y=A*c`. The two unknown concentrations are dimensionless teaching quantities. Three candidate response matrices are:
+## Tasks
 
-```text
-A_diverse = [[1.0, 0.2], [0.1, 1.0]]
-A_nearly_parallel = [[1.0, 0.9], [1.0, 0.91]]
-A_duplicate = [[1.0, 1.0], [2.0, 2.0]]
-```
+1. **Rank and units.** Find the singular values of $$S$$ with all four elements, then with each one left out. Rescale the columns to per 100 ppm, then to per 1 % RH. *Hand in* the rank and condition number of each subset, and the condition number in three sets of units.
+2. **Noise to error.** With $$\sigma_y = 0.06$$ %, compute the standard deviation of each recovered concentration and the correlation between the ethanol and acetone errors. Check both by simulating 20,000 noisy readings. *Hand in* the three standard deviations, the scatter plot of estimated acetone against estimated ethanol, and the blend the array knows worst.
+3. **Make the pair alike.** E4 is the same liquid as E1 and differs only because it is read before it has filled. Sweep its read time from 6 s to 300 s. Then slide E4's row, and separately E3's, a fraction $$\theta$$ of the way to E1's. *Hand in* the plot of ethanol error against read time, the range of read times that keeps the error under 500 ppm, and the $$\theta$$ at which each slide doubles an error.
+4. **Spend a twin.** Compute the errors for the array with no twin, and with a twin of E1, of E3 or of E4. Then, from day 1 of the stage file, fit each element's line through the origin and compare three numbers: the noise judged from E1 − E2, the scatter of each twin about its own line, and the scatter of their mean. *Hand in* the table of errors, the three numbers, the correlation $$\rho$$ of the twins' residuals, and one reason to keep the build's choice of twin.
+5. **A shared error.** Add 0.1 % to all four readings and unmix. Then give every element a shared error of 0.06 % on top of its own, and compare three ways to add one channel: a third copy of E1, a twin of E4, and a cell-temperature reading that removes the shared part. *Hand in* what the shift reads as, the ethanol error for each option, and your choice.
 
-The first matrix provides substantially different response directions. The second is invertible but nearly redundant. The third is rank deficient.
+## What good work shows
 
-> **Pause and predict** Treat the candidate matrices as possible response models for a proposed robot’s array. Before running the calculation, choose which is most sensitive to the opposing disturbances, and distinguish an unstable estimate from a mixture with no unique solution.
-{: .learning-break}
+<details markdown="1">
+<summary>Show</summary>
 
-<a id="section-calculation"></a>
+**Task 1.** The rank is 3 with all four elements and without E2. It is 2 without E3 or without E4. The twin carries no rank; each diverse element does.
 
-## Calculation
+| Columns per | Condition number |
+| --- | --- |
+| 1000 ppm, 1000 ppm, 10 % RH | 90 (86 without E2) |
+| 100 ppm, 100 ppm, 10 % RH | 882 |
+| 1000 ppm, 1000 ppm, 1 % RH | 23 |
 
-```python
-from math import sqrt
-def measure(A, c):
-    return [sum(a*b for a,b in zip(row,c)) for row in A]
-def solve2(A, y):
-    a,b = A[0]
-    c,d = A[1]
-    det = a*d-b*c
-    if abs(det) < 1e-12:
-        return None
-    return [(d*y[0]-b*y[1])/det, (-c*y[0]+a*y[1])/det]
-true_c = [1.0, 2.0]
-matrices = {
-    "diverse": [[1.0,0.2],[0.1,1.0]],
-    "nearly_parallel": [[1.0,0.9],[1.0,0.91]],
-    "duplicate": [[1.0,1.0],[2.0,2.0]],
-}
-for name,A in matrices.items():
-    y = measure(A,true_c)
-    disturbed = [y[0]+0.02,y[1]-0.02]
-    estimate = solve2(A,disturbed)
-    print(name, "clean", y, "estimated", estimate)
-# Equal variance and equal pairwise correlation model for replicated channels.
-for rho in [0.0,0.2,0.8]:
-    for n in [1,4,16]:
-        sd_of_mean = sqrt(rho+(1-rho)/n)
-        print(f"rho={rho:.1f} n={n:2d} relative_SD={sd_of_mean:.4f}")
-assert solve2(matrices["duplicate"],[3,6]) is None
-```
+The array is the same in every row. Quote a condition number only with its units.
 
-The diverse matrix gives estimates close to `[1,2]` after a small disturbance. The nearly parallel matrix yields a very different answer, including a negative inferred component in this example. Nonnegative constrained fitting can prevent negative output but does not manufacture independent information. The duplicate matrix has no unique two-component solution.
+**Task 2.** Ethanol ±320 ppm, acetone ±170 ppm, humidity ±0.24 % RH. The ethanol and acetone errors correlate at −0.96, so the cloud of estimates is a thin diagonal streak. The worst-known blend is 0.89 unit of ethanol against 0.46 unit of acetone, known to 0.36 unit. Their sum is known to 166 ppm, better than either alone: the array sees "organic vapour" well and tells the two apart poorly.
 
-<a id="section-tasks-and-reasoning"></a>
+**Task 3.** The error is lowest, 309 ppm, at a read time of 38 s; the build's 30 s gives 320 ppm. It stays under 500 ppm from 18 to 80 s. At 10 s almost nothing has reached E4's electrode and the error is 1,470 ppm. At 120 s it is 790 ppm, and by 300 s E4 has become a third copy of E1 and the rank is, in effect, 2. Sliding E4 halfway to E1 doubles the ethanol error, to 690 ppm. E3 can slide 85 % of the way before the acetone error doubles. Timing is the weaker of the two kinds of diversity, as Module 13 says.
 
-## Tasks and reasoning
+**Task 4.**
 
-[![Paired bars show the true two-component mixture and disturbed inverse estimate: the diverse matrix stays near one and two, while the nearly parallel matrix produces estimates 4.62 and minus 2.](../assets/figures/unique/u026-labs-05-array-design.svg)](../assets/figures/unique/u026-labs-05-array-design.svg)
+| Fourth element | Ethanol | Acetone | Humidity |
+| --- | --- | --- | --- |
+| None | 328 ppm | 171 ppm | 0.25 % RH |
+| Twin of E1 (the build) | 321 ppm | 171 ppm | 0.24 % RH |
+| Twin of E3 | 327 ppm | 169 ppm | 0.25 % RH |
+| Twin of E4 | 242 ppm | 125 ppm | 0.20 % RH |
 
-*Original Lab 05 calculation using the exercise’s two invertible matrices, true mixture [1, 2], and response disturbance [+0.02, −0.02]. Bars are deterministic estimates, not uncertainty intervals or measured array performance. Open the image for a larger view.*
+For unmixing, the twin belongs on the weakest element. The build twins E1 for the fault rule instead: two filled thin films must agree at every level, whereas two half-filled thick films disagree whenever their doses differ.
 
-**Read the visual:** Why can small response errors cause large inferred concentration errors in the right panel?
+On day 1 the pair gives $$\sigma_y = 0.055$$ %. Each twin scatters about its own line by 0.14 to 0.16 %, three times more, and the two residuals correlate at $$\rho = 0.90$$. Their mean scatters by 0.147 %: a gain of 3 %, not the 29 % that independent errors would give. The shared part is the dilution error of each step. The twins agree, and are wrong together.
 
-**1. Calculate determinants.** They are 0.98, 0.01, and zero. Determinant magnitude depends on scaling and is not a universal conditioning metric, but it is enough to expose the contrast in these equally scaled examples.
+**Task 5.** A shared +0.1 % reads as −315 ppm of ethanol, +238 ppm of acetone and +0.24 % RH. E1 − E2 does not move.
 
-**2. Interpret the negative estimate.** It is a symptom of an ill-conditioned inverse problem under disturbance, not evidence that a gas has negative concentration. Possible remedies include a better response basis, more independent measurements, justified constraints, or reporting that the mixture is not identifiable.
+| Added channel, with 0.06 % of shared error | Ethanol error |
+| --- | --- |
+| None (the build) | 373 ppm |
+| Third copy of E1 | 371 ppm |
+| Twin of E4 | 300 ppm |
+| Cell temperature, shared part removed | 321 ppm |
 
-**3. Analyze replication.** For equal variance and pairwise correlation 0.8, increasing from one channel to sixteen reduces relative standard deviation only to about 0.9014. With independent noise, sixteen channels would reduce it to 0.25. Shared environmental response dominates the first case.
+Either of the last two is defensible. The third copy is not.
 
-**4. Distinguish voting from quantification.** A majority vote can improve a binary decision when channel errors are sufficiently independent and their individual performance is adequate. It does not by itself identify a mixture, correct concentration bias, or reject a common contaminant affecting every channel.
+</details>
 
-**5. Add a nuisance variable.** Extend `c` to include humidity. Explain why two independent outputs cannot generally identify three unconstrained unknowns. A humidity measurement can supply additional information, but its error and the validity of the response model must be included.
+> **In the build**
+>
+> [Stage B8](../build/b8-four-element-array.md) measures $$S$$ on day 1 and requires its third singular value to exceed $$2\sigma_y$$. This lab shows what protects that margin: the read window of E4, and a noise figure that includes what the twins share. Log cell temperature and humidity with every run, because the pair cannot see a shared error.
+{: .build-box}
 
-[![Conceptual legged robot with an enclosed oval shell in a dew-covered greenhouse bed, surrounded by leaves and condensation.](../assets/editorial/unique/u042-labs-05-array-design.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u042-labs-05-array-design.png)
+> **With the ODK**
+>
+> A kit's gas channels are a ready-made array. Record steps of ethanol and of humidity, reduce each step to one number per channel, and use those columns in place of `y_e1_pct` to `y_e4_pct`, with your own `day`, `vapour` and `level`. Then run Tasks 1, 2 and 4 on your own matrix. See the [ODK route](../odk.md).
+{: .odk-box}
 
-*Conceptual artwork · An imagined field robot gives the array exercise an application context, not a validated platform. Carry the mathematical lesson into a challenge where shared humidity and background changes can affect several channels at once.*
+## Going further
 
-<a id="section-experimental-extension-on-paper"></a>
-
-## Experimental extension on paper
-
-Design a mixture grid with two targets, blanks, plausible interferents, and changing humidity. Separate the devices and days used to fit the response matrix from those used to evaluate it. Include combinations outside the training grid and decide in advance which should be rejected as out of scope. Record concentrations and their reference uncertainty; a class label alone is insufficient for quantitative mixture recovery.
-
-<a id="section-design-decision-carried-forward"></a>
-
-## Design decision carried forward
-
-Choose which channels in your architecture provide redundancy, which provide diversity, and which observe nuisance conditions. State the incremental evidence each adds. Eliminate channels justified only by quantity, appearance, or an improvement on a leaked validation split.
-
-<!-- course-footer:start -->
----
-
-[Previous: Lab 04: calibration and uncertainty](04-calibration-and-uncertainty.md) · [All labs](index.md) · [Next: Lab 06. Drift, leakage, and honest validation](06-drift-and-validation.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+- **Test the prediction.** Unmix the eight runs of [`b8-mixtures.csv`](../assets/data/build/b8-mixtures.csv) (synthetic) with the day-1 matrix. Are the errors the size Task 2 predicts, and do the ethanol and acetone errors have opposite signs?
+- **A third chemistry.** Module 13 suggests replacing the thick film with a third liquid. Invent its row, and find how far it must lie from the plane of E1 and E3 to halve the ethanol error.

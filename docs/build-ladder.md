@@ -1,173 +1,112 @@
 ---
-layout: default
-title: 'Build ladder: from models to a physical demonstrator'
+layout: course
+title: "Build track"
+section: build
+kicker: "Ten stages from a model to two sensors on a robot"
+meta: "Bench route, ODK route with a ready-made kit, or data-only route with a synthetic dataset for every stage"
+math: true
 ---
 
-<a id="page-top"></a>
+Each stage adds one part to the [reference build](the-device.md) and ends with an acceptance test. Do not start a stage until the one before it passes: a fault found at B2 costs an afternoon, and the same fault found at B8 costs a month.
 
-<!-- course-navigation:start -->
-[Home](index.md) · [Start](getting-started.md) · [Modules](modules/index.md) · [Labs](labs/index.md) · [**Projects**](projects/index.md) · [Library](references/index.md) · [Site map](navigation.md)
-
-[Course home](index.md) / [Projects](projects/index.md) / Build ladder: from models to a physical demonstrator
-
-<!-- course-navigation:end -->
-
-# Build ladder: from models to a physical demonstrator
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Stage 1: an executable measurement model](#section-stage-1-an-executable-measurement-model)
-- [Stage 2: an electrical dummy cell](#section-stage-2-an-electrical-dummy-cell)
-- [Stage 3: software and fault handling around a known input](#section-stage-3-software-and-fault-handling-around-a-known-input)
-- [Stage 4: a documented commercial or educational sensing element](#section-stage-4-a-documented-commercial-or-educational-sensing-element)
-- [Stage 5: characterize the complete sampling path](#section-stage-5-characterize-the-complete-sampling-path)
-- [Stage 6: an array and independent validation](#section-stage-6-an-array-and-independent-validation)
-- [Stage 7: new materials research](#section-stage-7-new-materials-research)
-- [The outcome of the ladder](#section-the-outcome-of-the-ladder)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-Build one evidence-producing layer at a time. The first three stages can establish substantial engineering competence without custom sensing chemistry. Later stages require the facilities, reference methods, and approvals appropriate to the chosen application. Each stage has an entry condition, an observable output, and a stopping rule.
+## How a stage works
 
-<a id="section-stage-1-an-executable-measurement-model"></a>
+Every stage page has the same seven parts.
 
-## Stage 1: an executable measurement model
+| Part | What it gives you |
+| --- | --- |
+| Parts | The specification that matters, by class of component |
+| Steps | The order of work |
+| Acceptance test | Numbers the result must meet before you move on |
+| When it fails | Symptoms, likely causes, fixes |
+| Without a bench | A synthetic dataset and the same analysis |
+| With the ODK | What to do at this stage with a ready-made kit |
+| Safety | Hazards specific to the stage |
 
-Complete labs 01–05, then run the [integrated worked example](integrated-example.md), which explicitly connects concentration, current, voltage, digitization, and calibrated output. Use its interface table to combine a sample-path response, an interfacial model, a readout model, and a calibration function. Do not directly combine quantities from different labs without defining their physical relationship and units. Keep ground-truth simulated concentration separate from the value available to the inference algorithm. Add disturbances for temperature, humidity, offset drift, and occasional invalid measurements.
+Keep a build log. For each session record the date, electrode and liquid lot numbers, room temperature and humidity, and every acceptance number. Module 11 turns that log into an uncertainty budget.
 
-**Build artifact:** a locally executable model copied from the Markdown lab blocks, with a parameter table and units.
+## The ten stages
 
-**Acceptance:** reproduce at least one hand calculation per subsystem, preserve mass balance within the selected model, and show that intentional unit or timestamp errors are detected. Changing a model parameter should produce the scaling predicted by the equations.
+| Stage | You make | Acceptance test | Reasoning |
+| --- | --- | --- | --- |
+| [B0](build/b0-model-and-parts.md) | A response model and a parts list | Predicted oxygen current within a factor of two of the B3 result | [01](modules/01-molecules-and-measurement.md)–[03](modules/03-transport-and-partitioning.md) |
+| [B1](build/b1-potentiostat-check.md) | A working potentiostat | Known resistor and capacitor recovered within 2 %; noise floor recorded | [06](modules/06-electrochemical-methods.md), [10](modules/10-electronics-and-embedded-systems.md) |
+| [B2](build/b2-electrode-and-film.md) | An electrode with a film of known thickness | Film resistance within 15 % of prediction; response time scales as thickness squared | [04](modules/04-electrode-interfaces.md), [05](modules/05-ionic-liquids-and-materials.md) |
+| [B3](build/b3-choose-the-potential.md) | An operating potential and an oxygen calibration | Three blanks; potential on a plateau and clear of water; linear calibration | [02](modules/02-thermodynamics-and-redox.md), [06](modules/06-electrochemical-methods.md) |
+| [B4](build/b4-cartridge-and-contacts.md) | A removable cartridge and flow cell | Twenty insertions: contact resistance steady, no leak | [09](modules/09-sample-storage-and-modularity.md) |
+| [B5](build/b5-sampling-path.md) | A sampling path | Recovery of each vapour through filter and dryer measured, with and without bypass | [07](modules/07-sampling-and-fluidics.md), [08](modules/08-humidity-filtration-and-conditioning.md) |
+| [B6](build/b6-base-electronics.md) | Base electronics and firmware | Eight-hour unattended log, timestamps and fault flags intact | [10](modules/10-electronics-and-embedded-systems.md) |
+| [B7](build/b7-calibration.md) | A calibrated instrument | Detection limit from blanks, confirmed on a different day | [11](modules/11-calibration-and-uncertainty.md) |
+| [B8](build/b8-four-element-array.md) | A four-element array | Two vapours separated from humidity on a day the model has not seen | [13](modules/13-arrays-and-selectivity.md)–[15](modules/15-machine-learning-and-domain-shift.md) |
+| [B9](build/b9-two-units-on-a-mobile-base.md) | Two units on a mobile base | Source reached in a fan-driven plume in repeated trials | [16](modules/16-olfaction-and-active-sampling.md)–[19](modules/19-multimodal-fusion.md) |
 
-**Stopping rule:** if the model needs undisclosed material constants to make a useful prediction, label them unknown and run sensitivity bounds. Do not fill missing properties with a claimed measured value.
+## B0 · Model and parts
+{: #b0}
 
-<a id="section-stage-2-an-electrical-dummy-cell"></a>
+Write the steady-current model $$i_\mathrm{ss} = nFADKc_g/L$$ and the response-time estimate $$L^2/D$$ as code, with every input traceable to a datasheet or a paper. Use it to choose the film volume and the current range of the potentiostat before ordering. The [integrated example](integrated-example.md) is a starting point. [Full stage page](build/b0-model-and-parts.md).
 
-## Stage 2: an electrical dummy cell
+## B1 · Potentiostat on a dummy cell
+{: #b1}
 
-A passive resistor-capacitor network allows an instrument to be checked without making any statement about chemistry. One educational example is a series resistance followed by a parallel resistance and capacitor:
+Replace the electrode with a resistor in series with a parallel resistor and capacitor. Chronoamperometry and impedance must return the known values within 2 %. Record the noise floor with the input open and with the dummy cell; that number bounds every detection limit that follows. Measure contact resistance with a shorting chip in place of the cartridge. [Full stage page](build/b1-potentiostat-check.md).
 
-```text
-terminal A ---- R_s ----+---- R_p ----+---- terminal B
-                       |             |
-                       +----- C -----+
+## B2 · Electrode and film
+{: #b2}
 
-Illustrative component targets:
-R_s = 1 kΩ
-R_p = 100 kΩ
-C   = 1 µF
-```
+Deposit the ionic-liquid film, check the dose by mass, and confirm resistance and response time. [Full stage page](build/b2-electrode-and-film.md).
 
-Use measured component values and tolerances in the prediction. Prefer a suitable nonpolar capacitor for small bidirectional test signals. Keep the excitation and wiring within the instrument manufacturer's ratings; the terminal diagram does not define a universal potentiostat electrode connection. A potentiostat's dummy-cell connection must follow its documented configuration.
+## B3 · Choose the potential
+{: #b3}
 
-For a small ideal voltage step of 10 mV across the two-terminal network, the steady current is `10 mV/(101 kΩ)≈99.0 nA`. The initially uncharged capacitor makes the initial current approach `10 mV/1 kΩ=10 µA` in the ideal model. The time constant under an ideal voltage source is `(R_s || R_p)*C≈0.990 ms`, not `R_p*C`. The impedance branch's characteristic frequency remains `1/(2*pi*R_p*C)≈1.59 Hz`. These different timescales illustrate that the imposed boundary condition matters.
+Run blanks in nitrogen, dry air and humid air, pick the operating potential, and calibrate on oxygen. [Full stage page](build/b3-choose-the-potential.md).
 
-**Build artifact:** passive network, connection diagram, measured component values, expected step and frequency responses, and a readout gain plan.
+## B4 · Cartridge and contacts
+{: #b4}
 
-**Acceptance:** measured response agrees with the network prediction within a justified budget including component tolerance, instrument accuracy, parasitic capacitance, and bandwidth. Verify the instrument does not saturate during the fast transient even if its steady response is tiny.
+Mount the chip in a carrier that seats on spring-loaded pins under a lid with one straight flow channel. Insert and remove it twenty times; contact resistance must stay within 0.5 Ω of its first value, and the leakage between adjacent pins must stay above 1 GΩ. [Full stage page](build/b4-cartridge-and-contacts.md).
 
-**Stopping rule:** diagnose disagreement in electronics and wiring before connecting any chemical sensor. A good dummy-cell measurement verifies part of the instrument, not electrochemical specificity.
+## B5 · Sampling path
+{: #b5}
 
-Public examples of open electrochemical instrumentation include [DStat, Dryden and Wheeler, 2015](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0140349) and [CheapStat, Rowe and colleagues, 2011](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023783). Use their original documentation and current project licenses when studying a physical implementation. Historical article cost figures are not present-day purchasing estimates.
+Add inlet, particle filter, dryer and bypass. For each test vapour, compare the response with and without each element. A dryer that removes water also removes polar vapours, so recovery is a measured number, never an assumption. [Full stage page](build/b5-sampling-path.md).
 
-[![A conceptual linear teaching robot places a plain ceramic block beside two others on a dark bench.](assets/editorial/unique/u056-docs-build-ladder.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u056-docs-build-ladder.png)
+## B6 · Base electronics
+{: #b6}
 
-*Conceptual artwork · Repetition becomes useful when the input and procedure are controlled. Before connecting sensing results to a robot’s actions, verify the readout and fault handling with known inputs; this imagined scene is not an apparatus specification.*
+Move from the bench potentiostat to an embedded board with timing, logging, radio and fault flags. The test is an eight-hour unattended run with no missed samples. [Full stage page](build/b6-base-electronics.md).
 
-<a id="section-stage-3-software-and-fault-handling-around-a-known-input"></a>
+## B7 · Calibration
+{: #b7}
 
-## Stage 3: software and fault handling around a known input
+Calibrate against prepared concentrations, estimate the detection limit from the blank distribution, and repeat on a different day with a freshly prepared standard. [Full stage page](build/b7-calibration.md).
 
-Feed recorded or synthetic signals through the same data schema intended for real acquisition. At minimum preserve monotonic acquisition time, channel identifier, physical units, instrument range, operating-state label, environmental context, and validity status. Separate missing data from numeric zero.
+## B8 · Four-element array
+{: #b8}
 
-A useful state model is:
+Run four films in one flow cell: two identical and two different. Show which vapours the array can separate, and test the classifier on data from a day it was not trained on. [Full stage page](build/b8-four-element-array.md).
 
-```text
-STARTUP -> SELF_CHECK -> READY -> ACQUIRING -> QUALITY_CHECK
-QUALITY_CHECK -> VALID_RESULT or UNKNOWN or INVALID
-any state -> FAULT when an unrecoverable instrument condition occurs
-```
+## B9 · Two units on a mobile base
+{: #b9}
 
-**Build artifact:** a replayable dataset and state-transition table, including recovery paths. No automated action should be attached to a model output unless that action has been explicitly specified and tested.
+Mount two calibrated units on a slow ground robot in a fan-driven plume of a benign vapour. Compare arrival times, then run the surge-and-cast search from [Module 17](modules/17-navigation-by-scent.md). [Full stage page](build/b9-two-units-on-a-mobile-base.md).
 
-**Acceptance:** inject disconnections, clipping, stale timestamps, repeated sequence numbers, out-of-range environmental conditions, and absent module identity. Verify the correct state is emitted. Confirm that reprocessing the same data with the same model version reproduces the result.
+## ODK route
 
-**Stopping rule:** fix invalid-data handling before optimizing classification accuracy. Faults must not silently become confident negative measurements.
+A Scentience Olfactory Development Kit is a finished instrument with several chemical sensors. With one, stages B1 to B4 need no bench: work them on their synthetic data. From B5 on, record with the kit and apply the same acceptance tests. The [ODK route](odk.md) gives the recording code, a way to make known ethanol levels in a closed box, and a table of what to do at each stage.
 
-<a id="section-stage-4-a-documented-commercial-or-educational-sensing-element"></a>
+## Data-only route
 
-## Stage 4: a documented commercial or educational sensing element
+Each stage's synthetic files live in `docs/assets/data/build/`. They are generated by simple models plus noise and are labelled as synthetic in their first line. Load them with any tool that skips comment lines, for example `pandas.read_csv(path, comment="#")`. The scripts that made them, and reference solutions for the figures, are in the repository's `tools/` folder.
 
-Select an authorized, publicly documented element appropriate to the teaching application. A current-output electrochemical module, an optical ambient-gas module, or a liquid conductivity cell can each support useful learning, but their transduction mechanisms differ. The [derivative-project guide](derivative-projects.md) offers alternatives.
-
-Selection starts with requirements: physical quantity, range, supply, interface, response time, environmental limits, calibration requirements, and interpretation boundaries. A digital “air-quality index” should not be relabeled as a specific VOC concentration. A module's output range can exceed the range over which its accuracy is specified.
-
-**Build artifact:** datasheet-derived interface specification, source and license record, environmental logging, and a calibration/check plan. Follow the supplier's handling and electrical instructions. Use an approved educational procedure and reference when quantitative gas exposures would otherwise be required.
-
-**Acceptance:** establish repeatability, blanks or baseline behavior, environmental sensitivity, response delay, and independent comparison where a suitable reference exists. Report the observed domain and avoid extrapolating to untested compounds or mixtures.
-
-**Stopping rule:** absence of a reference or safe controlled challenge limits the project to characterization of reported signals. It does not justify a concentration accuracy claim.
-
-> **Did you know?** A number can lie inside a module’s output range while falling outside its specified accuracy range. Record both limits in your interface contract, then decide which observations your project can interpret quantitatively.
-{: .learning-break}
-
-<a id="section-stage-5-characterize-the-complete-sampling-path"></a>
-
-## Stage 5: characterize the complete sampling path
-
-Connect the approved sensing arrangement to a testable inlet, flow path, and optional conditioning or storage. Keep each addition reversible during characterization. Measure the complete path as well as its individual elements; connector interactions and dead volumes can matter.
-
-Use a factorial comparison on paper before experiments: direct path versus proposed path, blank versus approved reference challenge, immediate versus delayed measurement, and low versus high allowed humidity. Add conditions only when the existing test can distinguish the hypotheses.
-
-**Build artifact:** flow schematic, pressure/volume budget, recovery matrix, carryover observations, and documented materials.
-
-**Acceptance:** application-specific recovery and delay limits are met with uncertainty. Distinguish any apparent sensing improvement from sample concentration changes caused by drying or storage.
-
-**Stopping rule:** characterize losses before compensating them in software. A learned correction may fail when conditions move outside the calibration domain.
-
-<a id="section-stage-6-an-array-and-independent-validation"></a>
-
-## Stage 6: an array and independent validation
-
-Introduce extra channels only after specifying their role. Compare the multi-channel system with simple baselines. Hold out devices, acquisition days, or sample batches to match the intended use. Include unknown mixtures and abnormal sample states.
-
-**Build artifact:** grouped data inventory, training and test partition, baseline model, calibrated uncertainty or rejection policy, and full error analysis.
-
-**Acceptance:** improvement survives an independent evaluation with uncertainty intervals and a documented sample domain. The test set must not have guided preprocessing, feature selection, or threshold tuning.
-
-**Stopping rule:** repeated tuning against the test set converts it into development data. Create a new independent evaluation before claiming final performance.
-
-[![Wooden steps lead toward an empty frame, suggesting a staged build and a question still to be tested.](assets/editorial/unique/u016-docs-build-ladder.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u016-docs-build-ladder.png)
-
-*Conceptual artwork · The next stage begins with an unanswered question and a testable record. More components are useful only when they add evidence for the intended result.*
-
-<a id="section-stage-7-new-materials-research"></a>
-
-## Stage 7: new materials research
-
-Custom interfaces require a separate scientific program: material characterization, electrochemical stability, response mechanism, controls, interferents, aging, and reproducibility across preparations. Begin with published procedures and appropriate institutional review. Do not infer a selective medium from an evocative structural drawing or a single favorable electrical trace.
-
-**Build artifact:** a publicly grounded research proposal with an uncertainty-ranked experiment sequence. Maintain independent-development provenance and obtain appropriate IP review before advancing a commercial concept.
-
-**Acceptance:** each proposed mechanism has discriminating controls and repeatable observations. A changed signal alone establishes neither molecular identity nor practical usefulness.
-
-**Stopping rule:** unresolved mechanism, uncontrolled water content, or absent independent replication requires additional science before packaging or product claims.
-
-<a id="section-the-outcome-of-the-ladder"></a>
-
-## The outcome of the ladder
-
-By finishing the relevant stages, students can specify, assemble, debug, and evaluate an instrument appropriate to their evidence and facilities. Their final dossier states which stages were completed physically, which were simulated, and which remain proposals. This distinction makes the work useful to the next engineer who builds on it.
-
-[Return to the design studio](design-studio.md) · [Choose an independent project](derivative-projects.md)
-
-<!-- course-footer:start -->
----
-
-[Previous: Integrated worked example: from a gas input to a valid reading](integrated-example.md) · [Project routes](projects/index.md) · [Next: Nearby projects: useful engineering with distinct architectures](derivative-projects.md)
-
-[Back to top](#page-top) · [Site map](navigation.md) · [Course home](index.md)
-<!-- course-footer:end -->
+> **Safety**
+>
+> Wear gloves and eye protection when handling ionic liquids. Never heat a wet tetrafluoroborate liquid. Use compressed nitrogen only in a ventilated room. The build is not tested on people at any stage. See [scope and safe use](responsible-innovation.md).
+{: .safety-box}

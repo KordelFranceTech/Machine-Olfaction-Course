@@ -8,3 +8,7 @@ _site/
 EDITORIAL.md
 PUBLISHING.md
 VALIDATION.md
+
+# Local tooling and release-gate terms (never publish)
+*.local.txt
+.claude/

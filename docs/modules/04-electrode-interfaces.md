@@ -1,252 +1,154 @@
 ---
-layout: default
-title: 'Electrode interfaces and electrical transduction'
+layout: course
+title: "Electrode interfaces"
+section: modules
+kicker: "Module 04 · Part 2: the sensing element"
+meta: "Entry-level graduate · about 4 hours · needs Modules 02 and 03"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** separate charging current from reaction current, say how the double layer in an ionic liquid differs from the textbook one, turn that picture into a hypothesis with a test, and predict and measure the cell constant of an interdigitated electrode.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / Electrode interfaces and electrical transduction
-
-**Module 04 of 18**
-
-<!-- course-navigation:end -->
-
-# 04. Electrode interfaces and electrical transduction
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [The interface is an active part of the device](#section-the-interface-is-an-active-part-of-the-device)
-- [Charge separation and the electrical double layer](#section-charge-separation-and-the-electrical-double-layer)
-- [Faradaic and non-Faradaic pathways](#section-faradaic-and-non-faradaic-pathways)
-- [Equivalent circuits are models of behavior](#section-equivalent-circuits-are-models-of-behavior)
-- [Geometric area, active area, and roughness](#section-geometric-area-active-area-and-roughness)
-- [Two electrodes, three electrodes, and interdigitated geometries](#section-two-electrodes-three-electrodes-and-interdigitated-geometries)
-- [Surface adsorption and competitive interactions](#section-surface-adsorption-and-competitive-interactions)
-- [What direct structural evidence can establish](#section-what-direct-structural-evidence-can-establish)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [Problems and worked answers](#section-problems-and-worked-answers)
-- [Further study](#section-further-study)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Level:** undergraduate engineering. **Suggested effort:** 6–8 hours. **Prerequisites:** Modules 01–03; capacitors, resistors, and basic complex numbers.
+## Two currents at one surface
 
-<a id="section-learning-outcomes"></a>
+Current crosses the boundary between gold and liquid in two ways. **Faradaic** current is electrons transferred in a reaction ([Module 02](02-thermodynamics-and-redox.md)). **Charging** current moves ions on the liquid side to balance charge on the metal; nothing reacts. The charge on the metal and the ions that balance it form the **double layer**, a capacitor with differential capacitance
 
-## Learning outcomes
+$$ C = \frac{dQ}{dE} $$
 
-You will distinguish Faradaic and non-Faradaic current; calculate charge and charging current; explain the double layer without treating a molecular liquid as a rigid parallel-plate capacitor; compare electrode configurations; and design observations that discriminate among possible causes of an electrical response.
+where $$Q$$ is the charge on the metal and $$E$$ the potential across the interface. During a sweep at rate $$v = dE/dt$$ the charging current is
 
-<a id="section-the-interface-is-an-active-part-of-the-device"></a>
+$$ i_c = C\,v $$
 
-## The interface is an active part of the device
+**Worked example.** In the synthetic nitrogen blank of [stage B3](../build/b3-choose-the-potential.md) the forward and return sweeps lie 0.24 µA apart at 0.1 V/s. The gap is $$2Cv$$, so $$C = 0.24/(2 \times 0.1) = 1.2$$ µF. At 1 V/s each trace would sit 1.2 µA from zero, about the signal from 1 % oxygen, while a diffusion-limited plateau would not move. That difference in scaling tells the two currents apart.
 
-An electrode is often drawn as a line touching a uniform liquid. The actual boundary contains molecules and ions with orientations, interactions, and spatial distributions that differ from those in the bulk. The electrode surface also contains defects, adsorbed species, and possibly oxide or reaction films.
+## The double layer, dilute and crowded
 
-A gas molecule entering this environment can alter electron-transfer kinetics, ionic conductivity, surface coverage, dielectric response, or the local arrangement of ions. Several of these effects can occur together. Consequently, a measurable signal need not imply that the analyte itself undergoes a direct redox reaction. Conversely, observing a current does not prove that the current is entirely capacitive.
+In a dilute salt solution, solvated counter-ions sit against the metal in a compact layer, and beyond it an excess of counter-ions fades smoothly over the Debye length. The Gouy–Chapman theory of that diffuse layer gives a capacitance that is smallest at the potential of zero charge and rises on either side.
 
-The engineering objective is to connect a signal to a testable model. A model should predict how the response changes with time, potential, frequency, concentration, temperature, and controls. A picture of a molecular interaction is a hypothesis until measurements distinguish it from alternatives.
+An ionic liquid has no solvent. Every neighbour of an ion is another ion, and theories built on dilution do not apply ([Kornyshev 2007](https://doi.org/10.1021/jp067857o); [Fedorov & Kornyshev 2014](https://doi.org/10.1021/cr400374x)). Three things replace them.
 
-<a id="section-charge-separation-and-the-electrical-double-layer"></a>
+- **Layers.** Ions stack against the surface in alternating layers of cations and anions, seen by X-ray reflectivity on charged sapphire ([Mezger et al. 2008](https://doi.org/10.1126/science.1164502)) and on graphene ([Uysal et al. 2014](https://doi.org/10.1021/jp4111025)).
+- **Overscreening at small voltage.** The first layer carries more counter-charge than the metal holds, and the second over-corrects with the opposite sign ([Bazant, Storey & Kornyshev 2011](https://doi.org/10.1103/PhysRevLett.106.046102)).
+- **Crowding at large voltage.** One layer can hold only so much charge, so counter-ions fill a second. In a lattice model with ions of finite size, capacitance then peaks near the potential of zero charge and falls roughly as the inverse square root of the potential, the opposite of the dilute result ([Kornyshev 2007](https://doi.org/10.1021/jp067857o)).
 
-## Charge separation and the electrical double layer
+[![A negatively charged gold surface against a dilute electrolyte, an ionic liquid at small voltage and an ionic liquid at large voltage, with the net charge of each layer of ions.](../assets/figures/m04-ion-layering.svg)](../assets/figures/m04-ion-layering.svg)
 
-When an electrode acquires charge, the adjacent electrolyte redistributes ions and solvent. Opposite charge tends to accumulate nearby, subject to molecular size, solvation, correlations, and surface interactions. The electrode and its ionic environment together form an electrical double layer.
+*Schematic after Bazant, Storey & Kornyshev (2011). The ion counts are illustrative.*
 
-For a local, small perturbation, define differential capacitance:
+No independent source gives the capacitance of your liquid on your chip. Measure it.
 
-```text
-C_diff = dQ/dE
-```
+## A hypothesis, and a test that could sink it
 
-`Q` is electrode charge in C and `E` is the relevant interfacial potential in V. Total capacitance is in F. Area-normalized differential capacitance is `C_diff/A` in F/m². The derivative can depend on potential, composition, and timescale; it is not necessarily a constant.
+Layers that depend on potential must rearrange when the potential changes. Hence a hypothesis: **changing the potential restructures the ion layers slowly, so what the electrode sees depends on where its potential has been, not only on where it is.** If so, a sensor's baseline depends on how the electrode was last conditioned.
 
-A parallel-plate expression `C = epsilon A/d` is useful for dimensional intuition but not a complete description of a molecular double layer. In dilute-solution models, a compact region and a diffuse ionic region are often considered separately. In concentrated electrolytes and ionic liquids, finite ion sizes and correlations can become central. [Bazant, Storey, and Kornyshev's 2011 theory](https://doi.org/10.1103/PhysRevLett.106.046102), read with its [2012 erratum](https://web.mit.edu/bazant/www/papers/pdf/Bazant_2012_PRL_ionic_liquid_erratum.pdf), is a useful example of model development beyond a dilute diffuse layer.
+There is evidence. On platinum in [EMIM][NTf₂], capacitance fitted from impedance spectra depended on the direction of the potential scan, through processes lasting minutes to hours ([Drüschler et al. 2010](https://doi.org/10.1021/jp911513k)). On graphene, X-ray reflectivity showed the layer structure answering a potential step with a slow component longer than 10 s ([Uysal et al. 2014](https://doi.org/10.1021/jp4111025)). Neither is gold under a thin sensing film, so for the build it remains a hypothesis.
 
-Do not equate a model's layers with permanent material walls. A liquid interface is dynamic. Spatial order can coexist with rapid molecular exchange, and the relation between that order and a specific sensing function requires separate evidence.
+**The test.** Use the three-electrode chip of stage B3, a dried film and nitrogen.
 
-[![A schematic negatively charged electrode is adjacent to an electrolyte enriched in positive countercharge near the surface; positive and negative ions remain farther away.](../assets/figures/f04-double-layer.svg)](../assets/figures/f04-double-layer.svg)
+1. Step the potential in 100 mV steps across the range of the nitrogen blank and back. At each step convert the impedance at one fixed frequency to a capacitance, $$C = -1/(\omega Z'')$$.
+2. Repeat with ten times the dwell at each step.
+3. Run each loop three times to find the scatter.
 
-**Read the interface.** Original qualitative illustration of interfacial charge redistribution. The positions are not a simulation, ions are not fixed in place, and the symbols are not a quantitative ion-count or molecular-structure model. The sketch does not establish any analyte-specific recognition. Select the image for its full-size version.
+| Outcome | Reading |
+| --- | --- |
+| Up and down branches agree within the scatter | Nothing slow happens. The hypothesis fails for this interface |
+| They differ, but the gap closes at the longer dwell | A short lag. Condition for longer than that |
+| They differ, and the gap survives the longer dwell | A slow process exists. The hypothesis survives, for now |
 
-**Explain:** why can charging this interface produce external current without consuming an equivalent amount of analyte?
+A surviving gap is not proof: slow water uptake or a slow reaction would draw the same loop. Integrate the current over several loops, since a rearrangement returns its charge and a reaction does not, then repeat with a wetted film. Until you have run the test, hold the operating potential for a fixed time before each reading.
 
-### Worked example 1: Charging without chemical conversion
+## Two terminals or three
 
-Assume an illustrative area-specific capacitance of `20 µF/cm²` and a planar area of `0.10 cm²`. Then total capacitance is `2.0 µF`. For a small 50 mV change over a region where capacitance is approximately constant:
+[Module 02](02-thermodynamics-and-redox.md) set out who controls which potential. The build uses both layouts.
 
-```text
-Delta Q = C Delta E
-        = (2.0 × 10^-6 F)(0.050 V)
-        = 1.0 × 10^-7 C = 100 nC
-```
+[![Plan views of an interdigitated chip and a three-electrode chip, each above a sketch of the potential along its current path.](../assets/figures/m04-electrode-layouts.svg)](../assets/figures/m04-electrode-layouts.svg)
 
-The external circuit supplies charge even if no sustained analyte redox reaction occurs. Dividing this charge by `F` would give an electron-equivalent amount, but that does not mean the same amount of analyte has reacted. The interpretation of charge requires a reaction and a Faradaic-efficiency model.
-
-[![A thin water meniscus and small droplets follow the edge of polished dark stone.](../assets/editorial/unique/u079-modules-04-electrode-interfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u079-modules-04-electrode-interfaces.png)
-
-*Conceptual artwork · Interfaces deserve their own model. This ordinary wet surface is a visual analogy, not a representation of an electrode double layer.*
-
-<a id="section-faradaic-and-non-faradaic-pathways"></a>
-
-## Faradaic and non-Faradaic pathways
-
-Faradaic current is associated with electron-transfer reactions. Non-Faradaic current can arise from charging the interface. A first approximation to the measured current is:
-
-```text
-i_total = i_Faradaic + i_charging + i_leakage + i_instrument
-```
-
-These terms are not always independently measurable or strictly additive under all conditions, but the decomposition is useful for designing controls. If capacitance is approximately constant during a potential ramp:
-
-```text
-i_charging ≈ C dE/dt
-```
-
-Increasing scan rate therefore increases charging current. Faradaic peaks can also change with scan rate, but often with a different scaling under a defined transport regime. Looking at scaling can provide evidence about the dominant contribution.
-
-### Worked example 2: Scan-rate dependence
-
-Using `C = 2.0 µF`, a ramp at `0.10 V/s` produces `0.20 µA` of ideal charging current. A ramp at `1.0 V/s` produces `2.0 µA`. If the chemical signal of interest is only `0.10 µA`, charging cannot be ignored merely because the electrode is small.
-
-Suppose a blank subtraction removes most charging but the capacitance changes by 5% between blank and sample. At `1.0 V/s`, the residual charging contribution is `0.10 µA`, equal to the stated chemical signal. A reproducible blank is necessary, but an imperfectly matched blank can leave a structured artifact.
-
-> **Pause and predict** What happens to ideal charging current when the potential ramp becomes ten times faster? It grows tenfold if capacitance stays constant, so a larger current need not mean more analyte reacted.
-{: .learning-break}
-
-<a id="section-equivalent-circuits-are-models-of-behavior"></a>
-
-## Equivalent circuits are models of behavior
-
-A minimal circuit for a reacting interface can place a charge-transfer resistance in parallel with double-layer capacitance, with solution resistance in series:
-
-```text
-            ┌── R_ct ──┐
-R_s ────────┤          ├────────
-            └── C_dl ──┘
-```
-
-`R_s` describes a lumped ohmic contribution. `R_ct` describes a local linearized reaction response. `C_dl` describes charge storage over the measurement conditions. This circuit does not establish that each fitted value corresponds uniquely to one physical object.
-
-For a simple reaction near equilibrium, linearizing Butler–Volmer gives:
-
-```text
-R_ct = RT/(n F i0)
-```
-
-Here `i0` is total exchange current, not current density. If current density `j0` is used, the area-normalized resistance is `RT/(nFj0)` in Ω m². Confusing these forms creates area-scaling errors. The circuit's relaxation timescale is `R_ct C_dl` when the ideal model applies.
-
-[![An ohmic resistance is in series with two parallel branches: charge-transfer resistance in one branch and double-layer capacitance in the other.](../assets/figures/f04-parallel-pathways.svg)](../assets/figures/f04-parallel-pathways.svg)
-
-**Read the topology.** Original rendering of the ideal circuit already defined above. Both parallel branches experience the same interfacial voltage; their currents add. `Rct` is a local linearized reaction term and `Cdl` is a charging term, not a unique microscopic interpretation. Select the image for its full-size version.
-
-**Predict:** at sufficiently high frequency, which ideal parallel branch offers the smaller impedance, and what series contribution remains?
-
-The broader interpretation and limitations of equivalent circuits are discussed in [Lazanas and Prodromidis' EIS tutorial](https://pmc.ncbi.nlm.nih.gov/articles/PMC10288619/), with a [published correction](https://pubmed.ncbi.nlm.nih.gov/39995601/). Module 06 develops the measurements that test such a circuit.
-
-<a id="section-geometric-area-active-area-and-roughness"></a>
-
-## Geometric area, active area, and roughness
-
-Geometric area comes from the device dimensions. Electrochemically accessible area depends on which parts of the surface the electrolyte and reactants can reach on the timescale of interest. A rough or porous electrode can have much more microscopic area than its footprint, but some pores may fill slowly or remain inaccessible.
-
-More area can increase both desired current and background charging. More roughness can create a wider distribution of surface environments, changing selectivity, noise, and reproducibility. A nominal area increase is therefore not a complete performance metric.
-
-Consider two devices with the same footprint. Device A doubles analyte response and doubles blank variability. Device B increases analyte response by only 40% but leaves blank variability unchanged. Depending on the error model and operating range, B may provide better detection performance. Report signal and noise together, as well as response time and stability.
-
-<a id="section-two-electrodes-three-electrodes-and-interdigitated-geometries"></a>
-
-## Two electrodes, three electrodes, and interdigitated geometries
-
-Electrode count and electrode geometry answer different questions. In a three-electrode experiment, working, reference, and counter roles are separated. In a two-electrode experiment, both interfaces contribute to the observed cell response. An interdigitated geometry places alternating finger-like conductors close together; it does not by itself specify whether the experiment is electrochemical, capacitive, resistive, or a combination.
-
-| Configuration | Useful capability | Interpretation challenge |
+| | Interdigitated chip, two terminals | Three-electrode chip |
 | --- | --- | --- |
-| Three-electrode cell | Control a working electrode relative to a reference | Reference drift, placement, junction effects, and counter limits |
-| Two-electrode cell | Compact total-cell measurement | Separate contributions from both interfaces and bulk electrolyte |
-| Interdigitated conductors | Short lateral length scales and planar integration | Fringing fields, film coverage, parasitic capacitance, geometry-dependent cell constant |
-| Microelectrode | Small area and potentially radial diffusion | Different transport scaling and demanding low-current measurement |
+| The instrument sets | The voltage between two combs | The working electrode against the reference |
+| Left unknown | How that voltage divides between two interfaces and the film | The reference's own potential |
+| In the build | The sensing element (B2) | The tool that chooses the potential (B3) |
 
-The same material can produce different signals in these configurations. Comparing raw impedance or current across geometries without a physical normalization is often misleading. Definitions of electrode systems are given in [IUPAC's electrochemical terminology recommendations](https://doi.org/10.1515/pac-2018-0109).
+**The split on two terminals.** With no reaction and equal combs, the interfaces are equal capacitors in series. Each takes half of any change in voltage, and the measured capacitance is half that of one comb. Once oxygen is reduced at one comb, the other must pass the same current by an oxidation of its own, and the split is no longer even. So B3 finds the potential on three electrodes and then transfers it.
 
-> **Why it matters** Electrode geometry changes both what can be controlled and how the signal is interpreted. State the current path and area convention before comparing nominally similar films across devices.
-{: .learning-break}
+**Why a quasi-reference drifts.** A true reference holds its potential because a redox couple of fixed composition sits at its surface. The silver pad on a printed chip has none. Whatever the liquid presents to the silver sets its potential, so it moves when the film's composition moves, with water uptake for example. Expect it to hold through a session and to wander between sessions.
 
-<a id="section-surface-adsorption-and-competitive-interactions"></a>
+**Ferrocene as a ruler.** Ferrocene dissolved in the film gives a reversible one-electron wave in the same voltammogram as everything else. Quote potentials from the midpoint of that wave and the wander cancels ([Gritzner & Kůta 1984](https://doi.org/10.1351/pac198456040461)). The couple is characterised in eight ionic liquids, [EMIM][NTf₂] among them ([Rogers et al. 2008](https://doi.org/10.1021/jp710134e)), and the published potential limits of wet and dry liquids are quoted against it ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)). Ferrocene is electroactive, so use it on the chip that finds potentials, not in the sensing film.
 
-## Surface adsorption and competitive interactions
+## The cell constant
 
-Adsorption is accumulation at an interface; absorption is incorporation into a bulk phase. A sensing film can support both. For a simplified competitive adsorption model with species A and B:
+Between the combs the film is a resistor, $$R_\mathrm{film} = K_\mathrm{cell}/\kappa$$, where $$\kappa$$ is the liquid's conductivity and the **cell constant** $$K_\mathrm{cell}$$, in m⁻¹, depends on geometry alone. For $$N$$ fingers of length $$L$$, width $$w$$ and gap $$s$$ ([Olthuis et al. 1995](https://doi.org/10.1016/0925-4005%2895%2985053-8)):
 
-```text
-theta_A = K_A c_A/(1 + K_A c_A + K_B c_B)
-theta_B = K_B c_B/(1 + K_A c_A + K_B c_B)
-```
+$$ K_\mathrm{cell} = \frac{1}{(N-1)\,L}\cdot\frac{2\,K(k)}{K\big(\sqrt{1-k^2}\big)}, \qquad k = \cos\!\left(\frac{\pi}{2}\,\frac{w}{s+w}\right) $$
 
-The expressions assume a common set of independent sites and equilibrium behavior. They are teaching models, not universal descriptions of complex films. They demonstrate why an interferent can suppress a target response even if the interferent produces little signal by itself: it occupies shared capacity.
+with $$K(k)$$ the complete elliptic integral of the first kind.
 
-For `K_A c_A = 1` and no B, `theta_A = 0.5`. With `K_B c_B = 8`, `theta_A = 0.1`. A single-analyte calibration can therefore overpredict the response in a mixture by a large factor. The appropriate test includes mixtures and realistic background conditions.
+[![Plan view and cross-section of an interdigitated electrode with its dimensions, and the cell-constant factor plotted against the ratio of finger width to pitch.](../assets/figures/m04-cell-constant.svg)](../assets/figures/m04-cell-constant.svg)
 
-[![A faceted crystal, a clear glass disk, and a dish holding a metal disk suggest complementary material observations.](../assets/editorial/unique/u018-modules-04-electrode-interfaces.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u018-modules-04-electrode-interfaces.png)
+- **Only the ratio $$w/(s+w)$$ enters.** For equal lines and gaps, $$K_\mathrm{cell} = 2/[(N-1)L]$$.
+- **The current stays near the surface.** The comb's field decays into the liquid as $$e^{-\pi z/(w+s)}$$, so one pitch, $$w+s$$, above the gold only 4 % is left. The formula assumes a liquid much deeper than that. A 27 µm film over a 10 µm pitch qualifies. Over a 200 µm pitch it reads more resistive than $$K_\mathrm{cell}/\kappa$$.
 
-*Conceptual artwork · A current trace, a surface image, and a mixture experiment answer different questions. Combining evidence makes a mechanism more testable.*
+**Worked example.** A datasheet lists 50 fingers, each 4.3 mm long, with equal lines and gaps: $$K_\mathrm{cell} = 2/(49 \times 0.0043) = 9.5$$ m⁻¹. Stage B2 measures it instead. Filled with 0.01 mol/L potassium chloride ($$\kappa = 0.1413$$ S/m) the chip reads 57.7 Ω, so $$K_\mathrm{cell} = 57.7 \times 0.1413 = 8.16$$ m⁻¹, 14 % below the formula. Olthuis and colleagues also measured constants 10–20 % below prediction. Trust the measurement: under [EMIM][NTf₂] ($$\kappa = 0.91$$ S/m) it predicts $$8.16/0.91 = 9.0$$ Ω.
 
-<a id="section-what-direct-structural-evidence-can-establish"></a>
+> **In the build**
+>
+> The sensing element is a purchased gold interdigitated chip, read on two terminals. [Stage B2](../build/b2-electrode-and-film.md) measures its cell constant with potassium chloride and checks the film against $$K_\mathrm{cell}/\kappa$$. [Stage B3](../build/b3-choose-the-potential.md) finds the operating potential on a three-electrode gold chip with a silver quasi-reference, then transfers it with a temporary silver wire.
+{: .build-box}
 
-## What direct structural evidence can establish
+> **With the ODK**
+>
+> A kit's electrodes are sealed, so on the [ODK route](../odk.md) this module is reading and [stage B2](../build/b2-electrode-and-film.md) is done on its dataset. Then log a kit for ten minutes in clean, still air. The drift and noise in that record are limits that every later stage inherits.
+{: .odk-box}
 
-Modern surface methods can examine interfacial organization with far greater detail than a current trace alone. In 2025, [Ai and colleagues](https://doi.org/10.1073/pnas.2421635122) used electrochemical three-dimensional atomic-force microscopy to study changes in liquid layering around growing interfacial structures in an ionic-liquid battery model system. This is evidence about spatial organization under the studied conditions; it is not a demonstration of general vapor recognition.
+> **Variants**
+>
+> - **A true reference.** A silver/silver-ion electrode made for ionic liquids has a defined couple ([Snook et al. 2006](https://doi.org/10.1016/j.elecom.2006.07.004)).
+> - **Cobaltocenium.** A second internal standard, much more soluble than ferrocene in these liquids ([Rogers et al. 2008](https://doi.org/10.1021/jp710134e)).
+> - **Other planar electrodes.** Screen-printed, thin-film and microarray chips are all used with ionic liquids ([Silvester 2019](https://doi.org/10.1016/j.coelec.2019.03.001)).
+{: .variants-box}
 
-An engineering inference from this work is that flat, homogeneous-surface models may miss important local behavior. The next experiment should depend on the inference being tested: surface imaging for morphology, spectroscopy for chemical identity, controlled electrochemistry for kinetics, and blinded mixture tests for analytical selectivity. Combining independent modalities is stronger than interpreting every observable through one preferred mechanism.
+> **How to read a claim**
+>
+> A drawing of ions at a surface is a model, not an observation. Before accepting a mechanism inferred from an electrical signal, look for: potentials quoted against ferrocene; capacitance from a fitted circuit, and which circuit; both sweep directions; the water content; and an independent structural measurement, such as X-ray reflectivity or [three-dimensional atomic force microscopy](https://doi.org/10.1073/pnas.2421635122).
+{: .claim-box}
 
-<a id="section-design-decision-carried-forward"></a>
+## Check yourself
 
-## Design decision carried forward
+1. A nitrogen blank shows the two sweep directions 0.6 µA apart at 0.2 V/s. Find the capacitance, and the charging current at 1 V/s.
 
-**Decision:** choose an electrode topology and a candidate electrical observable that can be interpreted under realistic background changes. **Criteria:** accessible area, charging current, current path, film coverage, reference arrangement, and separation of bulk and interface effects. **Evidence:** a calculated charging background and at least two competing physical explanations for the anticipated signal.
+   <details markdown="1"><summary>Answer</summary>
 
-**Artifact:** an interface model with a labeled equivalent circuit, an area convention, and a control experiment that can reject one explanation. Record which fitted parameters would remain ambiguous. Integrate this model with the [design studio](../design-studio.md), rather than treating an electrical response as molecular identification by itself.
+   $$C = 0.6/(2 \times 0.2) = 1.5$$ µF. At 1 V/s, $$i_c = Cv = 1.5$$ µA each way, more than the 1.3 µA that 1 % oxygen gives in stage B3.
+   </details>
 
-> **Notice this** An interferent can suppress a target response without producing much signal of its own. In the simple competitive model, occupying shared surface capacity is enough; mixture tests therefore reveal behavior that isolated exposures can miss.
-{: .learning-break}
+2. The chip of the worked example is refilled with [EMIM][BF₄] ($$\kappa = 1.55$$ S/m). Predict the film resistance. What changes if the film is thinner than the pitch?
 
-<a id="section-problems-and-worked-answers"></a>
+   <details markdown="1"><summary>Answer</summary>
 
-## Problems and worked answers
+   Use the measured constant: $$8.16/1.55 = 5.3$$ Ω. A film thinner than about one pitch cuts off the upper current paths, so the resistance rises above $$K_\mathrm{cell}/\kappa$$.
+   </details>
 
-1. **Capacitive current.** A measured interface has `C = 5 µF`. What ramp rate gives an ideal charging current of 50 nA?
+3. Capacitance differs by 8 % between the up and down branches; repeated loops scatter by 1 %. At ten times the dwell the gap is 7 %. What can you conclude, and what can you not?
 
-   **Answer:** `dE/dt = i/C = 0.010 V/s`. This estimate assumes constant capacitance and negligible other current contributions.
+   <details markdown="1"><summary>Answer</summary>
 
-2. **Relaxation time.** A circuit has `R_ct = 50 kΩ` and `C_dl = 4 µF`. Find its ideal time constant and characteristic frequency.
+   A process slower than the long dwell is at work, so the hypothesis survives. You cannot yet call it ion rearrangement: water uptake or a slow reaction would look the same. Check the net charge over several loops, and repeat with a wetted film.
+   </details>
 
-   **Answer:** `tau = 0.20 s`; `f = 1/(2 pi tau) = 0.796 Hz`. A measured feature near this frequency is compatible with the model but does not uniquely prove it.
-
-3. **Area normalization.** Total exchange current is `2 µA` on `0.20 cm²`. What is exchange current density?
-
-   **Answer:** `10 µA/cm² = 0.10 A/m²`. Convert area carefully: `1 cm² = 10^-4 m²`.
-
-4. **Design a discrimination experiment.** A vapor exposure decreases measured impedance. Give three explanations and one test for each.
-
-   **Answer guide:** increased bulk ionic conductivity: vary electrode spacing or use a separate conductivity cell; changed interfacial capacitance: examine potential/frequency dependence with a validated model; faster Faradaic kinetics: test a reaction-sensitive potential region and appropriate blanks. Temperature or water uptake could cause any of these and should be independently measured.
-
-<a id="section-further-study"></a>
-
-## Further study
-
-Read the [foundations bibliography](../references/fundamentals.md) for the status and limitations of the interface papers. Sketch a device with separate annotations for chemical species, ionic current, electronic current, charge storage, and uncontrolled parasitic paths. This diagram should be more informative than a single arrow labeled “signal.”
-
-<!-- course-footer:start -->
----
-
-[Previous: Transport, partitioning, and response time](03-transport-and-partitioning.md) · [All modules](index.md) · [Next: Ionic liquids and sensing-material selection](05-ionic-liquids-and-materials.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Kornyshev (2007), [Double-layer in ionic liquids: paradigm change?](https://doi.org/10.1021/jp067857o), *J. Phys. Chem. B* 111, 5545–5557.
+> - Bazant, Storey & Kornyshev (2011), [Double layer in ionic liquids: overscreening versus crowding](https://doi.org/10.1103/PhysRevLett.106.046102), *Phys. Rev. Lett.* 106, 046102; [erratum](https://doi.org/10.1103/PhysRevLett.109.149903) 109, 149903.
+> - Fedorov & Kornyshev (2014), [Ionic liquids at electrified interfaces](https://doi.org/10.1021/cr400374x), *Chem. Rev.* 114, 2978–3036.
+> - Drüschler, Huber, Passerini & Roling (2010), [Hysteresis effects in the potential-dependent double layer capacitance of room temperature ionic liquids at a polycrystalline platinum interface](https://doi.org/10.1021/jp911513k), *J. Phys. Chem. C* 114, 3614–3617.
+> - Olthuis, Streekstra & Bergveld (1995), [Theoretical and experimental determination of cell constants of planar-interdigitated electrolyte conductivity sensors](https://doi.org/10.1016/0925-4005%2895%2985053-8), *Sens. Actuators B* 24, 252–256.
+> - Rogers, Silvester, Poole, Aldous, Hardacre & Compton (2008), [Voltammetric characterization of the ferrocene\|ferrocenium and cobaltocenium\|cobaltocene redox couples in RTILs](https://doi.org/10.1021/jp710134e), *J. Phys. Chem. C* 112, 2729–2735.
+{: .key-papers}

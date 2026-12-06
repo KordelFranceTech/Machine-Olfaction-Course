@@ -1,117 +1,71 @@
 ---
-layout: default
-title: 'Research library and evidence-reading guide'
+layout: course
+title: "Library"
+section: library
+kicker: "Annotated reading lists"
+meta: "A reading route for each part of the course, and four lists behind them"
 ---
 
-<a id="page-top"></a>
+Every module cites its sources where it uses them and ends with a box of key papers. The library is the route across the modules: what to read first, what to read it for, and where the course uses it.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · **Library** · [Site map](../navigation.md)
-
-[Course home](../index.md) / Research library and evidence-reading guide
-
-<!-- course-navigation:end -->
-
-# Research library and evidence-reading guide
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Reading maps](#section-reading-maps)
-- [A reading sequence for a new researcher](#section-a-reading-sequence-for-a-new-researcher)
-- [Four kinds of statement to mark in your notebook](#section-four-kinds-of-statement-to-mark-in-your-notebook)
-- [Literature critique worksheet](#section-literature-critique-worksheet)
-- [Comparing research fairly](#section-comparing-research-fairly)
-- [Source and reuse practice](#section-source-and-reuse-practice)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-The bibliography is organized around engineering questions rather than a single ranking of technologies. Each linked reading map identifies the source, what it contributes, and the limits of using it. Primary research papers support reported experimental findings. Official terminology, metrology, component documentation, and reporting guidance support definitions and engineering practice.
+## Four lists
 
-**Research checkpoint: 22 November 2026.** This is a curated teaching library, not an exhaustive systematic review. Recent papers are included when they help explain a concrete advance or unresolved question. “State of the art” here means understanding the strongest relevant approaches and their evidence boundaries, not declaring a universal best sensor.
-
-<a id="section-reading-maps"></a>
-
-## Reading maps
-
-| Reading map | Questions it addresses |
-| --- | --- |
-| [Visual guide](visual-guide.md) | How can diagrams and plots help you reason about the models, and where can you find each visual? |
-| [Fundamentals](fundamentals.md) | What drives electrochemistry? How do interfaces and ionic media behave? What can electrical methods establish? |
-| [Systems and validation](systems-and-validation.md) | How do sampling, conditioning, storage, electronics, uncertainty, and clinical study design affect a result? |
-| [Olfaction and data](olfaction-and-data.md) | What do arrays add? What can biological coding teach us? Which contemporary research and datasets are informative? |
-| [Data and reproducibility](data-and-reproducibility.md) | What data can a student use, what do they represent, and how should analyses be reproduced? |
-| [Independent adjacent projects](../derivative-projects.md) | Which publicly grounded extensions are feasible with accessible tools? |
-
-<a id="section-a-reading-sequence-for-a-new-researcher"></a>
-
-## A reading sequence for a new researcher
-
-Start with a definition or a simple physical model. Read the relevant module and reproduce its worked example. Then choose one foundational primary paper, one recent primary paper, and one engineering or validation source. The goal is to connect mechanism, implementation, and evidence rather than accumulate unrelated citations.
-
-For electrochemical interfaces, compare a thermodynamic explanation with an actual structural or electrical experiment. For gas sampling, compare an ideal transport equation with a paper measuring material-dependent recovery. For machine learning, inspect dataset provenance before examining model performance. For health-related sensing, separate the analytical measurement from the study's population and reference outcome.
-
-[![An open notebook and magnifying lens beside a leaf, evoking close inspection of evidence.](../assets/editorial/evidence-workbench.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/evidence-workbench.png)
-
-*Conceptual artwork · Read with a question in mind. Separate an observation from the model used to explain it and from the experiment you would still need to perform.*
-
-<a id="section-four-kinds-of-statement-to-mark-in-your-notebook"></a>
-
-## Four kinds of statement to mark in your notebook
-
-| Label | Meaning | Example of appropriate wording |
+| List | Covers | For |
 | --- | --- | --- |
-| Established relationship with assumptions | A defined model applied within its domain | “Under the ideal-gas approximation, partial pressure is mole fraction times total pressure.” |
-| Reported observation | A result attributed to a specific study | “The authors observed this behavior in the tested materials and conditions.” |
-| Interpretation | An explanation compatible with available evidence | “This response is consistent with a transport limitation, but another control is needed.” |
-| Proposal | An untested extension or next experiment | “A reference channel might reduce humidity sensitivity; this should be tested across devices.” |
+| [Chemistry, electrochemistry and ionic liquids](fundamentals.md) | Reference data, the interface, the film, the methods | Modules 01–06 |
+| [Instrument, calibration and evidence](systems-and-validation.md) | Sampling, humidity, storage, electronics, detection limits, clinical evidence | Modules 07–12 and 20 |
+| [Machine olfaction and robotics](olfaction-and-data.md) | Arrays, fast sensing, plumes, navigation, human ratings and fusion, by research group | Modules 13–19 |
+| [Datasets and reproducibility](data-and-reproducibility.md) | Public data and simulators that extend the labs; a checklist | Labs 04–11 |
 
-A paper's conclusion may combine these categories. Separate them before reusing the result in a design. Favor the narrowest accurate interpretation. A successful component test should not silently become an instrument-level performance statement.
+Each entry gives authors, year, title, venue and a persistent link, then one line on what to read it for. A tag closes the entry. *Used in* names the modules (by number), build stages (B0–B9) and labs that cite the source. *Extends* marks further reading for that module.
 
-<a id="section-literature-critique-worksheet"></a>
+## Five routes
 
-## Literature critique worksheet
+One route for each part of the course. The reading is the same on all three ways through it: the [bench build](../build-ladder.md), the [ODK route](../odk.md) and data only.
 
-For each assigned paper, record:
+**Part 1 · Foundations (Modules 01–03)**
 
-1. The scientific question and the engineering decision it could inform.
-2. Sample phase, target species, concentration basis, reference conditions, and any preparative steps.
-3. Device count, material batches, independent samples, repeated measurements, and acquisition days.
-4. Measured quantities versus fitted, inferred, simulated, or nominal quantities.
-5. Controls that challenge the favored mechanism and alternatives that remain plausible.
-6. Sensitivity, selectivity, response/recovery, detection limit, and uncertainty definitions.
-7. Environmental conditions and whether mixtures, drift, and unknown samples were tested.
-8. Data partitions and whether preprocessing, feature selection, or thresholds used test information.
-9. Available raw data, code, supplementary methods, reuse terms, corrections, and retractions.
-10. One decisive follow-up experiment and the result that would change your interpretation.
+1. [Persaud & Dodd 1982](https://doi.org/10.1038/299352a0): the idea of the instrument, unselective sensors read as a pattern.
+2. [Buzzeo, Hardacre & Compton 2004](https://doi.org/10.1021/ac040042w): why the film is an ionic liquid.
+3. [Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834): the oxygen numbers that stage B0 predicts from.
 
-State your access basis. An abstract can verify a paper's identity and broad result; it cannot support a detailed methods audit. When full text is unavailable, choose a narrower discussion or an accessible alternative. Do not reconstruct unobserved methods from a familiar title.
+Keep the [reference data](fundamentals.md#reference-data-and-vocabulary) open while you work.
 
-> **Pause and predict** Two papers report the same detection limit, but one uses a long steady exposure and the other a brief pulse. List the timing and sample conditions you need before deciding whether the numbers support the same engineering task.
-{: .learning-break}
+**Part 2 · The sensing element (Modules 04–06)**
 
-<a id="section-comparing-research-fairly"></a>
+1. [Kornyshev 2007](https://doi.org/10.1021/jp067857o): why this interface is not the textbook double layer.
+2. [O'Mahony et al. 2008](https://doi.org/10.1021/je800678e): what water does to the usable potential window.
+3. [Elgrishi et al. 2018](https://doi.org/10.1021/acs.jchemed.7b00361): how to run and read a voltammogram.
+4. [Lazanas & Prodromidis 2023](https://doi.org/10.1021/acsmeasuresciau.2c00070): impedance, from phasors to circuits.
 
-## Comparing research fairly
+**Part 3 · The instrument (Modules 07–11)**
 
-Use a table with one column per operating condition and metric definition. A detection limit measured with a long integration time is not directly comparable with one from a brief pulse. A result from a dry pure gas differs from a humid mixture. One device measured a thousand times differs from a thousand independent devices. A test set containing neighboring samples from the same acquisition can answer a different question from a held-out manufacturing batch.
+1. [Pagonis et al. 2017](https://doi.org/10.5194/amt-10-4687-2017): the sampling line is part of the sensor.
+2. [Mansour et al. 2020](https://doi.org/10.1016/j.snb.2019.127371): how warm and how humid breath is.
+3. [Dryden & Wheeler 2015](https://doi.org/10.1371/journal.pone.0140349): an open potentiostat you can read end to end.
+4. [Burgués, Jiménez-Soto & Marco 2018](https://doi.org/10.1016/j.aca.2018.01.062): a detection limit from blanks.
 
-Treat publicly reported advantages as hypotheses about your use case until you have matched the conditions. This discipline does not diminish new research; it makes its contribution easier to identify and reproduce.
+**Part 4 · Signals to meaning (Modules 12–15)**
 
-<a id="section-source-and-reuse-practice"></a>
+1. [Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016): how breath collection is standardised.
+2. [Marco & Gutierrez-Galvez 2012](https://doi.org/10.1109/JSEN.2012.2192920): the processing chain for an array.
+3. [Vergara et al. 2012](https://doi.org/10.1016/j.snb.2012.01.074), then [Dennler et al. 2022](https://doi.org/10.1016/j.snb.2022.131668): a benchmark and its audit.
+4. [Bossuyt et al. 2015](https://doi.org/10.1136/bmj.h5527): what a diagnostic claim must report.
 
-## Source and reuse practice
+**Part 5 · Olfaction for robots (Modules 16–20)**
 
-Link to the original paper or official documentation near the supported statement. Preserve author names, year, title, and persistent identifiers where available. Avoid copying large passages or figures; write your own explanation and use original diagrams. Dataset access does not automatically imply unrestricted redistribution or commercial use. Source code, hardware files, article text, and data may each carry different terms.
+1. [Celani, Villermaux & Vergassola 2014](https://doi.org/10.1103/PhysRevX.4.041015): a plume is whiffs and blanks.
+2. [Schmuker, Bahr & Huerta 2016](https://doi.org/10.1016/j.snb.2016.05.098): the timing carries the information.
+3. [Kowadlo & Russell 2008](https://doi.org/10.1177/0278364908095118): the search problem and its sub-tasks.
+4. [Keller & Vosshall 2016](https://doi.org/10.1186/s12868-016-0287-2): what people report smelling.
+5. [Monroy et al. 2018](https://doi.org/10.3390/s18124174): a camera narrows the search.
 
-The course provides short source annotations and independently constructed examples. Its numerical teaching examples should never be cited as experimental performance data.
-
-[Explore current research](../modules/17-research-frontiers.md) · [Open the journal-club rubric](../assessments/index.md)
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+The [machine-olfaction list](olfaction-and-data.md) then gives a route for each theme: fast sensing, navigation, alignment and fusion.

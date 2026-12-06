@@ -1,193 +1,160 @@
 ---
-layout: default
-title: 'References: arrays, olfaction, data, and systems'
+layout: course
+title: "Library: machine olfaction and robotics"
+section: library
+kicker: "Library · Parts 4 and 5"
+meta: "Reading for Modules 13–19 and stages B8–B9, by theme and by research group"
 ---
 
-<a id="page-top"></a>
+Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within each theme the entries are grouped by the people whose work the course leans on. Tags are explained on the [Library page](index.md#four-lists).
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [**Library**](index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Library](index.md) / References: arrays, olfaction, data, and systems
-
-<!-- course-navigation:end -->
-
-# References: arrays, olfaction, data, and systems
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Arrays and public chemical-sensor data](#section-arrays-and-public-chemical-sensor-data)
-- [Biological and computational olfaction](#section-biological-and-computational-olfaction)
-- [Selected 2024–2026 device research](#section-selected-20242026-device-research)
-- [Signal processing and machine learning](#section-signal-processing-and-machine-learning)
-- [System design, reference data, and responsible operation](#section-system-design-reference-data-and-responsible-operation)
-- [How to maintain this reading map](#section-how-to-maintain-this-reading-map)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-This reading map supports Modules 13–18 and Labs 06–08. Sources were checked on **22 November 2026**. Primary studies support the specific observations described in the lessons; official documentation supports implementation and engineering process. Short annotations explain what each source is useful for and what it does not establish.
+[![Grid of twelve research groups against five course themes, each filled cell naming the work the library lists: for example Schmuker and Dennler under plumes and fast sensing, Lilienthal's group under navigation, Mainland, Keller and Vosshall under human–machine alignment.](../assets/figures/lib-research-map.svg)](../assets/figures/lib-research-map.svg)
 
-“Abstract-level” means metadata and an accessible primary abstract or publisher summary were checked, rather than a complete methods audit. “Documentation” means the official source was inspected. The curriculum's synthetic calculations and code are original teaching examples, not reproduced experimental results. Access restrictions and link behavior can change.
+*Each filled cell names work listed below. An empty cell means only that this page lists nothing from that group there.*
 
-<a id="section-arrays-and-public-chemical-sensor-data"></a>
+## Arrays, features and drift
 
-## Arrays and public chemical-sensor data
+**Route.** Persaud & Dodd, then Marco & Gutierrez-Galvez, then Vergara with the audit by Dennler ([below](#fast-and-neuromorphic-sensing)). Modules [13](../modules/13-arrays-and-selectivity.md) to [15](../modules/15-machine-learning-and-domain-shift.md) list the papers on calibration transfer and dataset shift.
 
-**O1. Fonollosa, J., Rodríguez-Luján, I., and Huerta, R. (2015). _Chemical gas sensor array dataset_. Data in Brief 3, 85–89.** [Primary article record](https://pubmed.ncbi.nlm.nih.gov/26217723/) · [DOI](https://doi.org/10.1016/j.dib.2015.01.003).
+- Persaud & Dodd (1982), [Analysis of discrimination mechanisms in the mammalian olfactory system using a model nose](https://doi.org/10.1038/299352a0), *Nature* 299, 352–355. The first electronic nose: unselective sensors plus pattern recognition. *Used in [01](../modules/01-molecules-and-measurement.md), [13](../modules/13-arrays-and-selectivity.md).*
+- Malnic, Hirono, Sato & Buck (1999), [Combinatorial receptor codes for odors](https://doi.org/10.1016/S0092-8674%2800%2980581-4), *Cell* 96, 713–723. The biological array: overlapping receptor responses. *Used in [13](../modules/13-arrays-and-selectivity.md).*
+- Marco & Gutierrez-Galvez (2012), [Signal and data processing for machine olfaction and chemical sensing: a review](https://doi.org/10.1109/JSEN.2012.2192920), *IEEE Sens. J.* 12, 3189–3214. The processing chain, from baseline to validation. *Used in [13](../modules/13-arrays-and-selectivity.md), [14](../modules/14-signal-processing-and-features.md).*
+- Vergara, Vembu, Ayhan, Ryan, Homer & Huerta (2012), [Chemical gas sensor drift compensation using classifier ensembles](https://doi.org/10.1016/j.snb.2012.01.074), *Sens. Actuators B* 166–167, 320–329. The three-year drift benchmark and an ensemble baseline. *Used in [01](../modules/01-molecules-and-measurement.md), [11](../modules/11-calibration-and-uncertainty.md), [13](../modules/13-arrays-and-selectivity.md), [15](../modules/15-machine-learning-and-domain-shift.md), [B8](../build/b8-four-element-array.md), [Lab 06](../labs/06-drift-and-validation.md).*
+- Vergara, Fonollosa, Mahiques, Trincavelli, Rulkov & Huerta (2013), [On the performance of gas sensor arrays in open sampling systems using inhibitory support vector machines](https://doi.org/10.1016/j.snb.2013.05.027), *Sens. Actuators B* 185, 462–477. An array in a wind tunnel, with no measurement chamber. *Used in [07](../modules/07-sampling-and-fluidics.md), [15](../modules/15-machine-learning-and-domain-shift.md), [Lab 07](../labs/07-plume-and-timing.md).*
 
-Use for the experimental provenance of a widely used drift benchmark. The measurements are from metal-oxide sensors; computational success on them does not validate electrochemical hardware. Access basis: primary abstract and author-manuscript search record.
+## Fast and neuromorphic sensing
 
-**O2. Vergara, A. (2012). _Gas Sensor Array Drift Dataset_. UCI Machine Learning Repository.** [Dataset and metadata](https://archive.ics.uci.edu/dataset/224/gas+sensor+array+drift+dataset) · [DOI](https://doi.org/10.24432/C5RP6W).
+**Route.** Schmuker, Bahr & Huerta for the idea. Drix & Schmuker and Martinez for speed from a slow sensor. Dennler (2024) for a fast instrument. Then the neuromorphic claim, its critique and the reply, read together.
 
-Use for chronological evaluation and feature metadata. Access basis: repository documentation. The page contains conflicting reuse statements: a current CC BY 4.0 section and legacy research-only language. Resolve terms before redistribution or commercial reuse; no dataset is bundled here.
+### Schmuker, Dennler and colleagues
 
-**O3. UCI Machine Learning Repository (donated 2013). _Gas Sensor Array Drift at Different Concentrations_.** [Repository record](https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations).
+- Schmuker, Bahr & Huerta (2016), [Exploiting plume structure to decode gas source distance using metal-oxide gas sensors](https://doi.org/10.1016/j.snb.2016.05.098), *Sens. Actuators B* 235, 636–646. Whiff timing, not level, gives the distance to the source. *Used in [07](../modules/07-sampling-and-fluidics.md), [14](../modules/14-signal-processing-and-features.md), [16](../modules/16-olfaction-and-active-sampling.md), [17](../modules/17-navigation-by-scent.md), [Lab 07](../labs/07-plume-and-timing.md).*
+- Drix & Schmuker (2021), [Resolving fast gas transients with metal oxide sensors](https://doi.org/10.1021/acssensors.0c02006), *ACS Sens.* 6, 688–692. Fast transients recovered from a slow sensor. *Used in [01](../modules/01-molecules-and-measurement.md), [14](../modules/14-signal-processing-and-features.md), [16](../modules/16-olfaction-and-active-sampling.md), [17](../modules/17-navigation-by-scent.md), [B9](../build/b9-two-units-on-a-mobile-base.md), [Lab 07](../labs/07-plume-and-timing.md).*
+- Dennler, Drix, Warner et al. (2024), [High-speed odor sensing using miniaturized electronic nose](https://doi.org/10.1126/sciadv.adp1764), *Sci. Adv.* 10, eadp1764. A miniature nose with high-bandwidth readout. Its data are public. *Used in [01](../modules/01-molecules-and-measurement.md), [16](../modules/16-olfaction-and-active-sampling.md).*
+- Dennler, Rastogi, Fonollosa, van Schaik & Schmuker (2022), [Drift in a popular metal oxide sensor dataset reveals limitations for gas classification benchmarks](https://doi.org/10.1016/j.snb.2022.131668), *Sens. Actuators B* 361, 131668. Read before you trust any result on the drift benchmark. *Used in [01](../modules/01-molecules-and-measurement.md), [11](../modules/11-calibration-and-uncertainty.md), [15](../modules/15-machine-learning-and-domain-shift.md), [16](../modules/16-olfaction-and-active-sampling.md), [20](../modules/20-system-design-and-evidence.md), [B8](../build/b8-four-element-array.md), [Lab 06](../labs/06-drift-and-validation.md).*
+- Dennler, van Schaik & Schmuker (2024), [Limitations in odour recognition and generalization in a neuromorphic olfactory circuit](https://doi.org/10.1038/s42256-024-00952-1), *Nat. Mach. Intell.* 6, 1451–1453. The critique. Read with the [reply](https://doi.org/10.1038/s42256-024-00951-2) by Moyal, Imam & Cleland (2024), 1454–1456. *Used in [15](../modules/15-machine-learning-and-domain-shift.md), [16](../modules/16-olfaction-and-active-sampling.md), [20](../modules/20-system-design-and-evidence.md).*
+- Dennler, True, van Schaik & Schmuker (2025), [Neuromorphic principles for machine olfaction](https://doi.org/10.1088/2634-4386/add0dc), *Neuromorph. Comput. Eng.* 5, 023001. What event-based sensing could bring to fast olfaction. *Used in [16](../modules/16-olfaction-and-active-sampling.md).*
 
-Use when concentration labels are needed. Access basis: repository documentation. Preserve batch identities and distinguish supplied features from raw traces. Its reuse text has the same inconsistency noted above.
+### Related work
 
-**O4. UCI Machine Learning Repository (donated 2014). _Gas sensor array under flow modulation_.** [Repository record](https://www.archive.ics.uci.edu/dataset/308/gas+sensor+array+under+flow+modulation).
+- Imam & Cleland (2020), [Rapid online learning and robust recall in a neuromorphic olfactory circuit](https://doi.org/10.1038/s42256-020-0159-4), *Nat. Mach. Intell.* 2, 181–191. The claim: odours learned online by a spiking circuit. *Used in [15](../modules/15-machine-learning-and-domain-shift.md), [16](../modules/16-olfaction-and-active-sampling.md), [20](../modules/20-system-design-and-evidence.md).*
+- Martinez, Burgués & Marco (2019), [Fast measurements with MOX sensors: a least-squares approach to blind deconvolution](https://doi.org/10.3390/s19184029), *Sensors* 19, 4029. Undoing a slow sensor’s response in software. *Used in [14](../modules/14-signal-processing-and-features.md).*
 
-Use for optional study of dynamic sampling and time-series features. The documented apparatus uses metal-oxide sensors; transfer to other transducers requires new evidence. Access basis: repository metadata and experimental description. Review current terms at the source.
+## Plume physics and search theory
 
-**O5. Wang, C., Chen, Z., Chan, C. L. J., et al. (2024). _Biomimetic olfactory chips based on large-scale monolithically integrated nanotube sensor arrays_. Nature Electronics 7, 157–167.** [Primary paper](https://doi.org/10.1038/s41928-023-01107-7) · [Author correction, 2024](https://doi.org/10.1038/s41928-024-01246-5).
+**Route.** Murlis for the picture, Crimaldi & Koseff for the measurement, Celani for the statistics, Vergassola for what a searcher can do with them.
 
-Use for array integration as a research direction. Access basis: publisher abstract, metadata, source-data descriptions, and correction notice metadata. The correction is linked for readers; this curriculum does not infer its content from the notice alone. Array size should not be equated with independent information dimensions.
+### Crimaldi and colleagues
 
-[![Conceptual macro portrait of a bee's head and antennae beside a golden flower, with pollen and fine hairs in teal and amber light.](../assets/editorial/unique/u039-references-olfaction-and-data.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u039-references-olfaction-and-data.png)
+- Crimaldi & Koseff (2001), [High-resolution measurements of the spatial and temporal scalar structure of a turbulent plume](https://doi.org/10.1007/s003480000263), *Exp. Fluids* 31, 90–102. The filaments, measured. *Used in [16](../modules/16-olfaction-and-active-sampling.md), [17](../modules/17-navigation-by-scent.md).*
+- Connor, McHugh & Crimaldi (2018), [Quantification of airborne odor plumes using planar laser-induced fluorescence](https://doi.org/10.1007/s00348-018-2591-3), *Exp. Fluids* 59, 137. Laser imaging of an odour plume in air. *Used in [16](../modules/16-olfaction-and-active-sampling.md), [17](../modules/17-navigation-by-scent.md).*
+- Stark, True, Crimaldi & Victor (2026), [Temporal reformatting of odor signals by flow environments](https://doi.org/10.1103/mrkx-yldh), *PRX Life* 4, 023013. The flow as a signal-processing stage before any sensor. *Extends [16](../modules/16-olfaction-and-active-sampling.md).*
+- Gumaste, Coronas-Samano, Hengenius et al. (2020), [A comparison between mouse, in silico, and robot odor plume navigation reveals advantages of mouse odor tracking](https://doi.org/10.1523/ENEURO.0212-19.2019), *eNeuro* 7, ENEURO.0212-19.2019. Mouse, model and robot in one arena. *Used in [20](../modules/20-system-design-and-evidence.md).*
 
-*Conceptual artwork · Biology supplies questions about coding and sampling. Learning from a biological principle still leaves the engineered device’s response and validation to be demonstrated.*
+### Celani, Vergassola and colleagues
 
-<a id="section-biological-and-computational-olfaction"></a>
+- Celani, Villermaux & Vergassola (2014), [Odor landscapes in turbulent environments](https://doi.org/10.1103/PhysRevX.4.041015), *Phys. Rev. X* 4, 041015. The statistics of whiffs and blanks. *Used in [16](../modules/16-olfaction-and-active-sampling.md), [17](../modules/17-navigation-by-scent.md).*
+- Vergassola, Villermaux & Shraiman (2007), ['Infotaxis' as a strategy for searching without gradients](https://doi.org/10.1038/nature05464), *Nature* 445, 406–409. Search by expected information gain when hits are rare. *Used in [17](../modules/17-navigation-by-scent.md), [19](../modules/19-multimodal-fusion.md), [Lab 09](../labs/09-search-strategies.md).*
+- Reddy, Murthy & Vergassola (2022), [Olfactory sensing and navigation in turbulent environments](https://doi.org/10.1146/annurev-conmatphys-031720-032754), *Annu. Rev. Condens. Matter Phys.* 13, 191–213. Review joining plume statistics to search and learning. *Extends [17](../modules/17-navigation-by-scent.md).*
 
-## Biological and computational olfaction
+### Animal and learned search
 
-**O6. Malnic, B., Hirono, J., Sato, T., and Buck, L. B. (1999). _Combinatorial receptor codes for odors_. Cell 96, 713–723.** [Primary record and abstract](https://pubmed.ncbi.nlm.nih.gov/10089886/) · [DOI](https://doi.org/10.1016/S0092-8674(00)80581-4).
+- Murlis, Elkinton & Cardé (1992), [Odor plumes and how insects use them](https://doi.org/10.1146/annurev.en.37.010192.002445), *Annu. Rev. Entomol.* 37, 505–532. The classic account from the insect’s side. *Used in [17](../modules/17-navigation-by-scent.md).*
+- Singh, van Breugel, Rao & Brunton (2023), [Emergent behaviour and neural dynamics in artificial agents tracking odour plumes](https://doi.org/10.1038/s42256-022-00599-w), *Nat. Mach. Intell.* 5, 58–70. Trained agents rediscover surging and casting. *Used in [17](../modules/17-navigation-by-scent.md).*
 
-A foundational experimental study of overlapping receptor responses. Use for the coding principle, not as evidence that an engineered array reproduces human perception. Access basis: abstract-level.
+## Navigation by scent
 
-**O7. Mainland, J. D., Li, Y. R., Zhou, T., Liu, W. L. L., and Matsunami, H. (2015). _Human olfactory receptor responses to odorants_. Scientific Data 2, 150002.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/25977809/) · [DOI](https://doi.org/10.1038/sdata.2015.2).
+**Route.** Kowadlo & Russell for the problem. Lilienthal (2009) for mapping, Shigaki (2018) for reactive search, Burgués (2019) and Duisterhof for small drones. Francis for what has been tried since.
 
-An optional data-reading extension about receptor assays and concentration-dependent responses. Assay outputs are not direct airborne device calibrations. Access basis: metadata, abstract, and figure descriptions.
+### Surveys
 
-**O8. Billesbølle, C. B., et al. (2023). _Structural basis of odorant recognition by a human odorant receptor_. Nature.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/36922591/).
+- Kowadlo & Russell (2008), [Robot odor localization: a taxonomy and survey](https://doi.org/10.1177/0278364908095118), *Int. J. Robot. Res.* 27, 869–894. The sub-tasks of a search. Start here. *Used in [17](../modules/17-navigation-by-scent.md).*
+- Francis, Li, Griffiths & Sienz (2022), [Gas source localization and mapping with mobile robots: a review](https://doi.org/10.1002/rob.22109), *J. Field Robot.* 39, 1341–1373. A recent broad review. *Used in [17](../modules/17-navigation-by-scent.md).*
 
-Use to connect molecular structure to testable recognition hypotheses. Structure alone does not establish immobilized-device sensitivity or lifetime. Access basis: indexed primary abstract; a later direct fetch was incomplete, so detailed methods are not summarized here.
+### Lilienthal, Fan, Hernandez Bennetts, Neumann and colleagues
 
-**O9. de March, C. A., Ma, N., Billesbølle, C. B., et al. (2024). _Engineered odorant receptors illuminate the basis of odour discrimination_. Nature 635, 499–508.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/39478229/) · [DOI](https://doi.org/10.1038/s41586-024-08126-0).
+- Lilienthal, Loutfi & Duckett (2006), [Airborne chemical sensing with mobile robots](https://doi.org/10.3390/s6111616), *Sensors* 6, 1616–1678. Review of experiments: mapping, trail following, localisation. *Extends [17](../modules/17-navigation-by-scent.md).*
+- Lilienthal, Reggente, Trincavelli, Blanco & Gonzalez (2009), [A statistical approach to gas distribution modelling with mobile robots: the Kernel DM+V algorithm](https://doi.org/10.1109/IROS.2009.5354304), *IROS 2009*, 570–576. Mean and variance maps from point readings. *Used in [17](../modules/17-navigation-by-scent.md).*
+- Hernandez Bennetts, Schaffernicht, Pomareda, Lilienthal, Marco & Trincavelli (2014), [Combining non selective gas sensors on a mobile robot for identification and mapping of multiple chemical compounds](https://doi.org/10.3390/s140917331), *Sensors* 14, 17331–17352. Open-access statement of the mapping equations; several gases. *Used in [17](../modules/17-navigation-by-scent.md).*
+- Hernandez Bennetts, Lilienthal, Neumann & Trincavelli (2012), [Mobile robots for localizing gas emission sources on landfill sites: is bio-inspiration the way to go?](https://doi.org/10.3389/fneng.2011.00020), *Front. Neuroeng.* 4, 20. The case for mapping over bio-inspired search on open sites. *Used in [17](../modules/17-navigation-by-scent.md).*
+- Neumann, Asadi, Lilienthal, Bartholmai & Schiller (2012), [Autonomous gas-sensitive microdrone: wind vector estimation and gas distribution mapping](https://doi.org/10.1109/MRA.2012.2184671), *IEEE Robot. Autom. Mag.* 19, 50–61. A drone that estimates wind as well as gas. *Used in [17](../modules/17-navigation-by-scent.md), [19](../modules/19-multimodal-fusion.md).*
+- Fan, Hernandez Bennetts, Schaffernicht & Lilienthal (2019), [Towards gas discrimination and mapping in emergency response scenarios using a mobile robot with an electronic nose](https://doi.org/10.3390/s19030685), *Sensors* 19, 685. Mapping combined with telling gases apart. *Used in [15](../modules/15-machine-learning-and-domain-shift.md), [17](../modules/17-navigation-by-scent.md).*
+- Fan, Schaffernicht & Lilienthal (2022), [Ensemble learning-based approach for gas detection using an electronic nose in robotic applications](https://doi.org/10.3389/fchem.2022.863838), *Front. Chem.* 10, 863838. Detecting a change without knowing the gases in advance. *Used in [15](../modules/15-machine-learning-and-domain-shift.md).*
+- Wiedemann, Shutin & Lilienthal (2019), [Model-based gas source localization strategy for a cooperative multi-robot system …](https://doi.org/10.1016/j.robot.2019.03.014), *Robot. Auton. Syst.* 118, 66–79. Several robots share one physics-based belief. *Used in [17](../modules/17-navigation-by-scent.md).*
 
-Use for recent receptor-structure research and the distinction between engineered consensus receptors and native-device behavior. Access basis: primary abstract and publisher metadata, not a complete supplementary-methods audit.
+### Burgués, Marco and colleagues
 
-> **Notice this** Predicting perceived odor from molecular structure and inferring a chemical input from a sensor trace are different tasks. Check the input, output, and evaluation population before transferring a result between them.
-{: .learning-break}
+- Burgués, Hernández, Lilienthal & Marco (2019), [Smelling nano aerial vehicle for gas source localization and mapping](https://doi.org/10.3390/s19030478), *Sensors* 19, 478. A 27 g drone maps an ethanol source in three dimensions in under 3 min. *Used in [01](../modules/01-molecules-and-measurement.md), [17](../modules/17-navigation-by-scent.md).*
 
-**O10. Lee, B. K., Mayhew, E. J., Sanchez-Lengeling, B., et al. (2023). _A principal odor map unifies diverse tasks in olfactory perception_. Science 381, 999–1006.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/37651511/) · [DOI](https://doi.org/10.1126/science.ade4401).
+Their detection-limit paper is under [calibration](systems-and-validation.md#calibration-and-uncertainty).
 
-Use to distinguish structure-to-perception prediction from sensor-to-chemical inference. The study's prospective evaluation has a defined task and population; it does not validate all mixtures or arbitrary sensor signals. Access basis: primary abstract and accessible article excerpts.
+### Shigaki and colleagues
 
-**O11. Vergassola, M., Villermaux, E., and Shraiman, B. I. (2007). _“Infotaxis” as a strategy for searching without gradients_. Nature 445, 406–409.** [Primary paper](https://www.nature.com/articles/nature05464).
+- Shigaki, Sakurai, Ando, Kurabayashi & Kanzaki (2018), [Time-varying moth-inspired algorithm for chemical plume tracing in turbulent environment](https://doi.org/10.1109/LRA.2017.2730361), *IEEE Robot. Autom. Lett.* 3, 76–83. A moth-inspired surge-and-cast rule with time-varying parameters. *Used in [17](../modules/17-navigation-by-scent.md).*
+- Yamada, Ohashi, Hosoda, Kurabayashi & Shigaki (2021), [Multisensory-motor integration in olfactory navigation of silkmoth, Bombyx mori, using virtual reality system](https://doi.org/10.7554/eLife.72001), *eLife* 10, e72001. How a moth weighs odour, wind and vision, measured in virtual reality. *Used in [19](../modules/19-multimodal-fusion.md).*
+- Shigaki, Yamada, Kurabayashi & Hosoda (2023), [Robust moth-inspired algorithm for odor source localization using multimodal information](https://doi.org/10.3390/s23031475), *Sensors* 23, 1475. The robot version, tested indoors and outdoors. *Used in [19](../modules/19-multimodal-fusion.md).*
+- Shigaki, Yokota, Sekiwa, Kurabayashi & Owaki (2026), [Insect-inspired adaptive behavioral compensation strategy against olfactory sensory deficiency for robotic odor source localization](https://doi.org/10.1038/s44182-026-00080-5), *npj Robot.* 4, 12. What a searcher does when a sensor fails. *Extends [17](../modules/17-navigation-by-scent.md).*
 
-Use for information-seeking motion under intermittent cues. Conclusions depend on the transport and detection model; a robot requires its own validation. Access basis: publisher abstract and article descriptions.
+### Duisterhof, de Croon and nano-drones
 
-**O27. Sato, K., Pellegrino, M., Nakagawa, T., Nakagawa, T., Vosshall, L. B., and Touhara, K. (2008). _Insect olfactory receptors are heteromeric ligand-gated ion channels_. Nature 452, 1002–1006.** [Primary paper](https://www.nature.com/articles/nature06850).
+- Duisterhof, Li, Burgués, Reddi & de Croon (2021), [Sniffy Bug: a fully autonomous swarm of gas-seeking nano quadcopters in cluttered environments](https://doi.org/10.1109/IROS51168.2021.9636217), *IROS 2021*, 9099–9106. Three 37.5 g drones seek a gas source together. *Used in [17](../modules/17-navigation-by-scent.md).*
+- Erwich, Duisterhof & de Croon (2024), [GSL-Bench: high fidelity gas source localization benchmarking tool](https://doi.org/10.1109/ICRA57147.2024.10610755), *ICRA 2024*, 17672–17678. A simulated benchmark for comparing algorithms. *Used in [17](../modules/17-navigation-by-scent.md), [20](../modules/20-system-design-and-evidence.md), [Lab 09](../labs/09-search-strategies.md).*
+- Anderson, Sullivan, Horiuchi, Fuller & Daniel (2020), [A bio-hybrid odor-guided autonomous palm-sized air vehicle](https://doi.org/10.1088/1748-3190/abbd81), *Bioinspir. Biomim.* 16, 026002. A moth antenna as the sensor on a nano-drone. *Used in [01](../modules/01-molecules-and-measurement.md), [17](../modules/17-navigation-by-scent.md).*
 
-Use for the distinction between insect receptor ion-channel mechanisms and mammalian GPCR signaling. Access basis: publisher abstract and metadata. Biological receptor classes should not be treated as interchangeable sensor components.
+### Monroy, Gonzalez-Jimenez and colleagues
 
-[![A pine cone, fallen leaves, moss, and a mushroom form a richly textured forest-floor scene.](../assets/editorial/unique/u005-references-olfaction-and-data.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u005-references-olfaction-and-data.png)
+- Monroy, Hernandez-Bennetts, Fan, Lilienthal & Gonzalez-Jimenez (2017), [GADEN: a 3D gas dispersion simulator for mobile robot olfaction in realistic environments](https://doi.org/10.3390/s17071479), *Sensors* 17, 1479. An open simulator of gas dispersion for robot tests. *Used in [17](../modules/17-navigation-by-scent.md), [Lab 09](../labs/09-search-strategies.md).*
+- Ojeda, Monroy & Gonzalez-Jimenez (2021), [Information-driven gas source localization exploiting gas and wind local measurements for autonomous mobile robots](https://doi.org/10.1109/LRA.2021.3057290), *IEEE Robot. Autom. Lett.* 6, 1320–1326. Local wind readings inside the belief update. *Used in [17](../modules/17-navigation-by-scent.md), [19](../modules/19-multimodal-fusion.md), [Lab 11](../labs/11-fusing-vision-gas-and-wind.md).*
 
-*Conceptual artwork · The application begins in a chemical world richer than a single benchmark. Use the next studies to ask which specific difficulty each device result addresses.*
+## Human–machine alignment in scent
 
-<a id="section-selected-20242026-device-research"></a>
+**Route.** Keller & Vosshall for what a rating dataset is. Keller (2017) and Lee (2023) for predicting ratings from structure. Mainland for why people disagree. Snitz and Ravia for a distance between smells.
 
-## Selected 2024–2026 device research
+### Mainland, Keller, Vosshall and colleagues
 
-**O12. Yin, X., Zhang, H., Qiao, X., et al. (2024). _Artificial olfactory memory system based on conductive metal-organic frameworks_. Nature Communications 15, 8409.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/39333101/) · [DOI](https://doi.org/10.1038/s41467-024-52567-0).
+- Keller & Vosshall (2016), [Olfactory perception of chemically diverse molecules](https://doi.org/10.1186/s12868-016-0287-2), *BMC Neurosci.* 17, 55. 55 people rate 480 molecules on intensity, pleasantness and 20 descriptors. *Used in [18](../modules/18-human-machine-alignment.md), [Lab 10](../labs/10-aligning-with-human-ratings.md).*
+- Keller, Gerkin, Guan et al. (2017), [Predicting human olfactory perception from chemical features of odor molecules](https://doi.org/10.1126/science.aal2014), *Science* 355, 820–826. A crowd-sourced contest to predict such ratings from structure. *Used in [18](../modules/18-human-machine-alignment.md).*
+- Mainland, Keller, Li et al. (2014), [The missense of smell: functional variability in the human odorant receptor repertoire](https://doi.org/10.1038/nn.3598), *Nat. Neurosci.* 17, 114–120. Any two people differ at many receptors: there is no single human nose. *Used in [18](../modules/18-human-machine-alignment.md).*
+- Trimmer, Keller, Murphy et al. (2019), [Genetic variation across the human olfactory receptor repertoire alters odor perception](https://doi.org/10.1073/pnas.1804106115), *PNAS* 116, 9475–9480. Receptor genetics tied to perceived intensity and pleasantness in 332 people. *Used in [18](../modules/18-human-machine-alignment.md).*
+- Satarifard, Sisson, Han et al. (2026), [A semantic-based community model for high-fidelity tuning of olfactory mixture distances](https://doi.org/10.1073/pnas.2611057123), *PNAS* 123, e2611057123. A community challenge on perceptual distance between mixtures. *Extends [18](../modules/18-human-machine-alignment.md).*
 
-Use to discuss persistence as both a computational opportunity and a potential carryover problem. Access basis: primary abstract and publisher discussion excerpts. This is a particular material demonstration, not universal odor memory.
+### Sobel's group
 
-**O13. Lee, K., Jo, Y.-M., Sohn, M. S., et al. (2025). _Photoactivated conductive MOF thin film arrays on micro-LEDs for chemiresistive gas sensing_. Nature Communications 16, 9612.** [Primary paper](https://doi.org/10.1038/s41467-025-64602-9).
+- Snitz, Yablonka, Weiss, Frumin, Khan & Sobel (2013), [Predicting odor perceptual similarity from odor structure](https://doi.org/10.1371/journal.pcbi.1003184), *PLoS Comput. Biol.* 9, e1003184. Similarity of mixtures predicted from one structure vector each. *Used in [18](../modules/18-human-machine-alignment.md), [Lab 10](../labs/10-aligning-with-human-ratings.md).*
+- Ravia, Snitz, Honigstein et al. (2020), [A measure of smell enables the creation of olfactory metamers](https://doi.org/10.1038/s41586-020-2891-7), *Nature* 588, 118–123. A physicochemical distance that predicts perceived similarity. *Used in [18](../modules/18-human-machine-alignment.md).*
 
-Use for controlled excitation and materials/electronics integration. Access basis: publisher abstract, article excerpts, and publication metadata. The sensing family is chemiresistive; results do not establish a different electrochemical interface's performance.
+### Lee, Wiltschko and colleagues
 
-**O14. Liu, T., Li, X., He, H., et al. (2026). _Bioinspired triboelectric droplet sensor for ammonia monitoring_. Nature Communications 17, 2153.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/41611736/) · [DOI](https://doi.org/10.1038/s41467-026-68974-4).
+- Lee, Mayhew, Sanchez-Lengeling et al. (2023), [A principal odor map unifies diverse tasks in olfactory perception](https://doi.org/10.1126/science.ade4401), *Science* 381, 999–1006. A learned odour map, tested prospectively on 400 new molecules. *Used in [18](../modules/18-human-machine-alignment.md).*
+- Tom, Ser, Rajaonson, Lo, Park, Lee & Sanchez-Lengeling (2025), [Does this smell the same? Learning representations of olfactory mixtures using inductive biases](https://doi.org/10.1088/2632-2153/adfffc), *Mach. Learn.: Sci. Technol.* 6, 035063. The odour map extended to mixtures. *Used in [18](../modules/18-human-machine-alignment.md).*
 
-Use as a recent example of liquid-interface transduction. Access basis: primary abstract and metadata. Ammonia is inorganic; broad VOC detection and field generalization are separate questions.
+### Mershin and colleagues: machine and biological noses
 
-**O15. Wang, W., Wang, Y., Lu, Z., Liu, Y., and Li, T. (2026). _On-chip integrated NDIR CO2 gas sensor_. Microsystems & Nanoengineering 12, 272.** [Primary record](https://pubmed.ncbi.nlm.nih.gov/42493497/) · [DOI](https://doi.org/10.1038/s41378-026-01388-w).
+- Guest, Harris, Sfanos, … & Mershin (2021), [Feasibility of integrating canine olfaction with chemical and microbial profiling of urine to detect lethal prostate cancer](https://doi.org/10.1371/journal.pone.0245530), *PLoS ONE* 16, e0245530. Trained dogs as the reference a machine nose is judged against. A feasibility study. *Used in [12](../modules/12-breath-sensing-and-clinical-evidence.md), [18](../modules/18-human-machine-alignment.md).*
+- Rotteveel, Lee, Kountouri, … & Mershin (2025), [Towards robust medical machine olfaction: debiasing GC-MS data enhances prostate cancer diagnosis from urine volatiles](https://doi.org/10.1371/journal.pone.0314742), *PLOS One* 20, e0314742. Learning from whole chromatograms after removing bias. *Used in [12](../modules/12-breath-sensing-and-clinical-evidence.md), [18](../modules/18-human-machine-alignment.md).*
+- McCaul, Mershin & Bondar (2021), [Diffusion fails to make a stink](https://doi.org/10.1063/5.0044064), *Phys. Fluids* 33, 031801. Diffusion alone cannot support scent tracking; turbulence must be modelled. *Extends [16](../modules/16-olfaction-and-active-sampling.md).*
+- Mershin, Stefanou, Rotteveel et al. (2025), [Machine olfaction and embedded AI are shaping the new global sensing industry](https://doi.org/10.48550/arXiv.2510.19660), arXiv preprint. Preprint. An overview of applications and of receptor-based sensors. *Extends [20](../modules/20-system-design-and-evidence.md).*
 
-Use for comparing optical integration, gas exchange, and device layout. Access basis: primary abstract, publisher article excerpts, and metadata. Carbon dioxide is not a VOC; this is a complementary instrumentation example.
+## Multimodal fusion
 
-> **Pause and predict** Choose one device paper above and name the quantity its transducer measures. Which additional calibration or validation would be needed before its output could answer your own project’s question?
-{: .learning-break}
+**Route.** Ishida for the first idea. Monroy (2018) for vision that names likely sources. Ojeda and Yamada ([above](#navigation-by-scent)) for wind, and for how a moth weighs its senses. Then Park for vision-language models.
 
-<a id="section-signal-processing-and-machine-learning"></a>
+### Monroy, Gonzalez-Jimenez and colleagues
 
-## Signal processing and machine learning
+- Monroy, Ruiz-Sarmiento, Moreno, Melendez-Fernandez, Galindo & Gonzalez-Jimenez (2018), [A semantic-based gas source localization with a mobile robot combining vision and chemical sensing](https://doi.org/10.3390/s18124174), *Sensors* 18, 4174. Recognised objects narrow the list of candidate sources. *Used in [19](../modules/19-multimodal-fusion.md), [Lab 11](../labs/11-fusing-vision-gas-and-wind.md).*
+- Monroy, Ruiz-Sarmiento, Moreno, Galindo & Gonzalez-Jimenez (2019), [Olfaction, vision, and semantics for mobile robots. Results of the IRO project](https://doi.org/10.3390/s19163488), *Sensors* 19, 3488. Five years of combining olfaction and vision, summarised. *Used in [19](../modules/19-multimodal-fusion.md).*
 
-**O16. Guo, C., Pleiss, G., Sun, Y., and Weinberger, K. Q. (2017). _On Calibration of Modern Neural Networks_. Proceedings of ICML, PMLR 70, 1321–1330.** [Primary conference paper](https://proceedings.mlr.press/v70/guo17a.html).
+### Other groups
 
-Use for separating predictive confidence from accuracy. The source experiments concern other domains; chemical-sensor calibration and domain shift require independent evaluation. Access basis: official proceedings abstract and paper excerpts.
-
-**O17. scikit-learn developers. _Cross-validation: evaluating estimator performance_.** [Official documentation](https://scikit-learn.org/stable/modules/cross_validation.html).
-
-Use for implementing group-aware and temporal evaluation. Access basis: documentation. Correct splitter selection depends on the experimental unit and deployment question.
-
-**O18. scikit-learn developers. _Common pitfalls and recommended practices_.** [Official documentation](https://scikit-learn.org/stable/common_pitfalls.html).
-
-Use for preprocessing and leakage controls. Access basis: documentation. A correctly implemented pipeline cannot compensate for an unrepresentative dataset.
-
-**O19. scikit-learn developers. _Novelty and Outlier Detection_.** [Official documentation](https://scikit-learn.org/stable/modules/outlier_detection.html).
-
-Use for distinctions between training-set outliers and new observations outside a reference distribution. Access basis: documentation. Novelty is not chemical identity.
-
-**O20. SciPy developers. _savgol_filter_.** [Official API documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.savgol_filter.html).
-
-Use for local polynomial filtering, derivative settings, spacing, and edge behavior. Access basis: documentation. Inspect numerical effects on representative signals before deployment.
-
-**O21. SciPy developers. _filtfilt_.** [Official API documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.filtfilt.html).
-
-Use to understand forward-backward filtering. Access basis: documentation. Offline zero-phase processing is not a demonstration of causal response latency.
-
-[![A closed field case, blank tag, unmarked compass, and leaf suggest keeping context with an observation.](../assets/editorial/unique/u020-references-olfaction-and-data.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u020-references-olfaction-and-data.png)
-
-*Conceptual artwork · The evidence travels with the system. Requirements, reference data, version records, and operating context help determine what a reported result means.*
-
-<a id="section-system-design-reference-data-and-responsible-operation"></a>
-
-## System design, reference data, and responsible operation
-
-**O22. NASA. _Systems Engineering Handbook_.** [Official handbook portal](https://www.nasa.gov/reference/systems-engineering-handbook/).
-
-Use for requirements, interfaces, verification, and validation. Access basis: official handbook portal. Adapt its process to the scale of the project; it does not certify the design.
-
-**O23. NIST. _AI Risk Management Framework_.** [Official framework](https://www.nist.gov/itl/ai-risk-management-framework).
-
-Use to organize risks and evidence for learned components. Access basis: official documentation. It is a voluntary risk-management resource, not a sensor-performance approval.
-
-**O24. NIST. _Privacy Framework_.** [Official framework](https://www.nist.gov/privacy-framework).
-
-Use for mapping data-processing risks and making retention/access decisions. Access basis: official documentation. Project-specific obligations require separate assessment.
-
-**O25. Fagan, M., Megas, K., Scarfone, K., and Smith, M. (2020). _IoT Device Cybersecurity Capability Core Baseline_. NIST IR 8259A.** [Official publication](https://csrc.nist.gov/pubs/ir/8259/a/final).
-
-Use for device cybersecurity capability planning. Access basis: official publication metadata and abstract. Select controls for the actual device and deployment environment.
-
-**O26. NIST. _Standard Reference Database 1A_.** [Official database description](https://www.nist.gov/srd/nist-standard-reference-database-1a).
-
-Use as an example of curated mass-spectral reference information. Access basis: official database documentation. Reference-library matching requires appropriate analytical context and does not independently prove every identification.
-
-<a id="section-how-to-maintain-this-reading-map"></a>
-
-## How to maintain this reading map
-
-Add a source only when it supports a specific teaching statement or experiment. Record whether the evidence was an abstract, full methods, source data, or independent replication. Check corrections and retractions at the publisher before reusing quantitative results. Preserve distinctions between simulation, laboratory demonstration, external validation, and operational evidence.
-
-For a student literature update, search by physical question rather than by superlatives: sample recovery under humidity, calibration transfer across devices, causal latency, independent mixture validation, or receptor activity after immobilization. A useful update can identify a negative result, a missing control, or a better benchmark as readily as a new material.
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+- Ishida, Tanaka, Taniguchi & Moriizumi (2006), [Mobile robot navigation using vision and olfaction to search for a gas/odor source](https://doi.org/10.1007/s10514-006-7100-5), *Auton. Robots* 20, 231–238. An early robot with a camera and a gas sensor. *Used in [19](../modules/19-multimodal-fusion.md).*
+- van Breugel, Riffell, Fairhall & Dickinson (2015), [Mosquitoes use vision to associate odor plumes with thermal targets](https://doi.org/10.1016/j.cub.2015.06.046), *Curr. Biol.* 25, 2123–2129. An animal that chains odour, vision and heat. *Used in [19](../modules/19-multimodal-fusion.md).*
+- Hassan, Wang & Mahmud (2024), [Robotic odor source localization via vision and olfaction fusion navigation algorithm](https://doi.org/10.3390/s24072309), *Sensors* 24, 2309. One navigation rule that uses camera and plume. *Used in [19](../modules/19-multimodal-fusion.md).*
+- Park, Jang, Kim, Lee, Kim & Oh (2026), [Semantic-GSL: vision-language semantics for information-theoretic gas source localization](https://doi.org/10.1109/LRA.2026.3746162), *IEEE Robot. Autom. Lett.* 11, 14180–14187. Vision-language semantics inside an information-driven search. *Used in [19](../modules/19-multimodal-fusion.md), [Lab 11](../labs/11-fusing-vision-gas-and-wind.md).*

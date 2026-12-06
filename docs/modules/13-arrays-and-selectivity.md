@@ -1,227 +1,158 @@
 ---
-layout: default
-title: '13. Arrays, selectivity, and identifiable mixtures'
+layout: course
+title: "Arrays and selectivity"
+section: modules
+kicker: "Module 13 · Part 4: signals to meaning"
+meta: "Entry-level graduate · about 4 hours · needs Modules 05 and 11"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** write the response matrix of a sensor array, tell from its rank and condition number which mixtures it can identify, and say what a redundant element adds and what it cannot.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / 13. Arrays, selectivity, and identifiable mixtures
-
-**Module 13 of 18**
-
-<!-- course-navigation:end -->
-
-# 13. Arrays, selectivity, and identifiable mixtures
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [From one response to a response vector](#section-from-one-response-to-a-response-vector)
-- [A local linear model and its limits](#section-a-local-linear-model-and-its-limits)
-- [Conditioning: the distance between possible explanations](#section-conditioning-the-distance-between-possible-explanations)
-- [Redundant channels and diverse channels serve different purposes](#section-redundant-channels-and-diverse-channels-serve-different-purposes)
-- [Majority decisions require an error model](#section-majority-decisions-require-an-error-model)
-- [Design the experiment before selecting the channels](#section-design-the-experiment-before-selecting-the-channels)
-- [What published arrays do and do not establish](#section-what-published-arrays-do-and-do-not-establish)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [Problems and worked answers](#section-problems-and-worked-answers)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-A single sensor compresses a chemical environment into a small number of electrical measurements. An array offers several views of that environment. Its value depends on whether those views contain different information, whether their errors are understood, and whether the sample reaches them in a comparable way. Adding channels is easy to count; adding useful information is harder.
+## One element, several causes
 
-**Prerequisites:** calibration and uncertainty, elementary probability, vectors, matrices, and the distinction between concentration and electrical response. **Suggested effort:** 3 hours of study and 2 hours of problems.
+A film read by impedance responds to anything that dissolves in it. Water and organic solvents both lower an ionic liquid's viscosity ([Seddon et al. 2000](https://doi.org/10.1351/pac200072122275)), so both raise its conductance. One film gives one number, the percentage change in conductance $$y$$:
 
-<a id="section-learning-outcomes"></a>
+$$ y = s_\mathrm{e}\,c_\mathrm{e} + s_\mathrm{a}\,c_\mathrm{a} + s_\mathrm{w}\,c_\mathrm{w} $$
 
-## Learning outcomes
+for ethanol, acetone and water, each with its own sensitivity $$s$$. Take the design values for a thin [EMIM][NTf₂] film: 1.0 % per 1000 ppm of ethanol, 1.3 % per 1000 ppm of acetone and 4.4 % per 10 % of relative humidity (RH). A reading of +2.0 % is then 2000 ppm of ethanol, or 1540 ppm of acetone, or air 4.5 % RH wetter, or any blend of the three. That is one equation in three unknowns.
 
-After this module, you should be able to:
+*Selectivity*, a response to one vapour only, is rare in a film. The alternative is an *array*: several elements that all respond to everything, each in different proportions. Noses work this way ([Malnic et al. 1999](https://doi.org/10.1016/S0092-8674%2800%2980581-4)), and the first electronic nose copied them ([Persaud & Dodd 1982](https://doi.org/10.1038/299352a0)).
 
-- Distinguish chemical selectivity, statistical discriminability, and redundancy.
-- Build a local linear response model and determine when mixture concentrations are identifiable.
-- Explain why correlated errors limit averaging and majority voting.
-- Design a challenge matrix that tests interference, mixtures, environmental variation, and failed channels.
-- Select array channels using independent validation and realistic measurement cost.
+## The response matrix
 
-<a id="section-from-one-response-to-a-response-vector"></a>
+Stack the readings of $$m$$ elements into a vector:
 
-## From one response to a response vector
+$$ \mathbf y = S\,\mathbf c + \boldsymbol\varepsilon $$
 
-Imagine two hypothetical gases, A and B. A channel that responds to both is cross-sensitive. That channel can still be useful if another channel responds to A and B in a different proportion. The pair may support a distinction that neither channel supports alone. Biological olfaction provides a motivation for distributed representations: Malnic and colleagues demonstrated that odorants and mammalian receptors participate in overlapping response combinations. This is evidence about a biological coding scheme, not proof that any engineered array reproduces perception. [Malnic et al., 1999](https://pubmed.ncbi.nlm.nih.gov/10089886/)
+Entry $$S_{ij}$$ is the response of element $$i$$ per unit of vapour $$j$$, and $$\boldsymbol\varepsilon$$ is noise. The model is a first-order expansion about clean carrier air. Films saturate, vapours compete and yesterday's exposure lingers, so $$S$$ is measured and re-measured, never looked up.
 
-For an array, write the measurement as a vector. Each element could be a current, a conductance, or an impedance feature. Keep the feature definitions and units explicit. If one coordinate is measured in amperes and another in ohms, Euclidean distance between raw vectors has no physically meaningful interpretation until the scaling is defined.
+The reference build's array is four films in one plane on a flat carrier.
 
-```text
-y = f(c, e, h, d) + epsilon
+| Element | Film | Ethanol, per 1000 ppm | Acetone, per 1000 ppm | Water, per 10 % RH |
+| --- | --- | --- | --- | --- |
+| E1, E2 | [EMIM][NTf₂], 27 µm | 1.0 | 1.3 | 4.4 |
+| E3 | [EMIM][BF₄], 27 µm | 1.5 | 1.1 | 13 |
+| E4 | [EMIM][NTf₂], 135 µm, read after 30 s | 0.255 | 0.495 | 2.60 |
 
-y: vector of measured responses
-c: vector of analyte concentrations
-e: environment, such as temperature and humidity
-h: exposure and regeneration history
-d: device properties, including manufacturing variation and age
-epsilon: random measurement error
-```
+Entries are percentage changes in conductance. They are placeholders, the values behind the stage B8 synthetic data. No independent source gives them for this arrangement, so stage B8 measures them.
 
-The function can be nonlinear and history-dependent. A learning algorithm does not remove these dependencies; it approximates some of them over its training domain. A response pattern can change because the analyte changes, because the device changes, or because the same analyte arrives under different conditions.
+- **E1 and E2 are the redundant pair:** the same row twice.
+- **E3 and E4 are the diverse pair.** E3 differs in chemistry: [BF₄]⁻ takes up far more water than [NTf₂]⁻ ([Module 05](05-ionic-liquids-and-materials.md)). E4 differs in time. A film five times thicker fills 25 times more slowly, so 30 s after a step it shows a fraction of its final response that depends on how fast each vapour diffuses.
 
-[![Four dark bowls hold cardamom, lemon zest, rosemary, and cocoa nibs, presenting distinct aroma sources together.](../assets/editorial/unique/u004-modules-13-arrays-and-selectivity.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u004-modules-13-arrays-and-selectivity.png)
+[![Arrows for the array's response to ethanol, acetone and water in two planes: thin films only, where an ethanol mixture lands on acetone, and with the thick film, where it does not.](../assets/figures/m13-response-directions.svg)](../assets/figures/m13-response-directions.svg)
 
-*Conceptual artwork · One environment can produce several overlapping responses. The engineering question is whether those responses contain enough distinct information to separate the quantities of interest.*
+*Synthetic data. Design values, not measurements. Three arrows in one plane cannot be independent; the thick film lifts them out of it.*
 
-<a id="section-a-local-linear-model-and-its-limits"></a>
+## Rank and conditioning
 
-## A local linear model and its limits
+To recover $$p$$ concentrations, $$S$$ needs $$p$$ linearly independent columns: rank $$p$$. Counting elements is not enough.
 
-Near a reference operating point, a first-order expansion gives a useful approximation:
+- **E1, E2 and E3 give rank 2** for three vapours. Acetone at 1000 ppm produces the same three readings as 1880 ppm of ethanol arriving in air 1.3 % RH drier. No averaging separates them.
+- **E4 raises the rank to 3.** Acetone gives 0.50 % on E4 and the ethanol blend gives 0.13 %.
 
-```text
-y - b = S c + epsilon
+Rank says whether a mixture can be recovered. Conditioning says how well. Let $$s_1 \ge \dots \ge s_p$$ be the singular values of $$S$$; the condition number is $$\kappa = s_1/s_p$$. With independent noise of standard deviation $$\sigma_y$$ on each element, least squares gives
 
-b: blank response at the stated operating conditions
-S[i,j] = change in response i per unit concentration of analyte j
-```
+$$ \hat{\mathbf c} = (S^\mathsf{T} S)^{-1} S^\mathsf{T}\,\mathbf y, \qquad \operatorname{Cov}(\hat{\mathbf c}) = \sigma_y^2\,(S^\mathsf{T} S)^{-1} $$
 
-For this simplified form, concentrations are referenced so that `c = 0` represents the blank. More generally the expansion uses `c - c0`. The model assumes approximately additive responses in a defined neighborhood. Competitive adsorption, electrochemical reaction competition, saturation, pH changes, and sample depletion can violate that assumption.
+and the worst-determined blend has standard deviation $$\sigma_y/s_p$$.
 
-With `m` channels and `p` unknown concentrations, `m >= p` is necessary for unconstrained linear identification but is not sufficient. The columns of `S` must be linearly independent. Two channels with exactly proportional selectivities measure the same mixture direction, even if their outputs have different amplitudes. Unknown humidity adds another degree of freedom unless it is measured, controlled, or otherwise constrained.
+**Worked example.** Two elements with rows (2, 0.5) and (0.5, 2), in response units per ppm, read (6.5, 3.5). The determinant is 3.75, the solution is 3 ppm of A and 1 ppm of B, and $$\kappa = 1.7$$. Now take rows (1, 1) and (1, 1.01). The two readings differ by $$0.01\,c_B$$, so 0.01 unit of noise moves $$c_B$$ by 1 ppm, and $$\kappa = 402$$.
 
-### Worked example: recovering a two-component mixture
+[![Bands of mixtures allowed by each of two elements, for a diverse pair and a nearly redundant pair, and condition number against the angle between response patterns.](../assets/figures/m13-conditioning-diversity.svg)](../assets/figures/m13-conditioning-diversity.svg)
 
-All numbers below are synthetic teaching values. Suppose response is in arbitrary units and concentration is in ppm by amount fraction:
+*Synthetic data. Each band is the set of mixtures one element's reading allows. For two patterns of equal length at angle $$\theta$$, $$\kappa = \cot(\theta/2)$$.*
 
-```text
-S = [[2.0, 0.5],
-     [0.5, 2.0]] response units/ppm
+The build's matrix has singular values 14.9, 1.32 and 0.17, so $$\kappa = 90$$. With $$\sigma_y = 0.06$$ %, ethanol is recovered to ±320 ppm, acetone to ±170 ppm and humidity to ±0.24 % RH, at one standard deviation. The rank is 3, but only just: timing is weak diversity. Since $$\kappa$$ depends on units, scale each column to the step that matters before comparing designs.
 
-y - b = [6.5, 3.5] response units
+## What the array cannot tell you
 
-det(S) = 2*2 - 0.5*0.5 = 3.75
+**More components than its rank.** A fourth vapour needs a fourth independent pattern.
 
-c_A = (2*6.5 - 0.5*3.5)/3.75 = 3 ppm
-c_B = (-0.5*6.5 + 2*3.5)/3.75 = 1 ppm
-```
+**Anything outside the linear range.** Check with known mixtures; stage B8 supplies eight.
 
-The result is an estimate conditional on the response model. A negative estimate in another sample would not imply a negative physical concentration. It could indicate noise, an incorrect baseline, model mismatch, or an unmodeled interferent. Nonnegative least squares imposes a physical constraint but does not prove that the assumed analytes are the correct ones.
+**That a stranger is present.** Least squares forces an unknown vapour onto the three known columns. Four elements and three unknowns leave one spare dimension, but here it is E1 − E2, which no vapour moves. The array can catch a faulty element; it cannot catch a fourth vapour. A negative estimate is the only hint. A three-class classifier has the same blind spot unless you add the "unknown" rule of [Module 15](15-machine-learning-and-domain-shift.md).
 
-Now replace the second row with `[4, 1]`. It becomes exactly twice the first row. The determinant is zero; infinitely many mixtures yield the same measurements. Collecting more repeated samples can reduce noise but cannot recover the missing chemical dimension.
+## Redundancy and shared error
 
-> **Pause and predict** If every new channel is an exact scaled copy of the first, what happens to the set of mixtures consistent with the measurements? More readings can improve precision without supplying a missing chemical dimension.
-{: .learning-break}
+A twin adds two things, and no rank.
 
-<a id="section-conditioning-the-distance-between-possible-explanations"></a>
+**Precision.** The mean of $$n$$ identical elements whose errors have variance $$\sigma^2$$ and pairwise correlation $$\rho$$ has
 
-## Conditioning: the distance between possible explanations
+$$ \operatorname{Var}(\bar y) = \sigma^2\,\frac{1 + (n-1)\rho}{n} $$
 
-A nearly singular matrix is also troublesome. Consider channels `[1, 1]` and `[1, 1.01]`. Their difference isolates B, but that difference is only `0.01*c_B`. A response error of 0.01 unit can change the inferred B concentration by approximately 1 ppm. The subtraction extracts chemical information and amplifies measurement uncertainty at the same time.
+Two independent elements give $$0.71\sigma$$. Four with $$\rho = 0.6$$ give $$0.84\sigma$$, not $$0.50\sigma$$.
 
-Singular-value decomposition formalizes this geometry. A small singular value corresponds to a mixture direction that changes the outputs very little. For equal response scaling and white measurement noise, the ratio of largest to smallest singular value is the 2-norm condition number. It describes sensitivity of the inverse problem, not an intrinsic chemical property independent of units. Scale concentrations and responses meaningfully before comparing designs.
+**A fault check.** E1 − E2 cancels everything the twins share and exposes what they do not: a bad contact, or a film pulling back from its electrode.
 
-When errors have covariance `Sigma`, a weighted fit minimizes:
+What the twins share is the problem. All four elements sit in one gas stream, at one temperature, behind one switch. A dilution error or a warm afternoon moves them together. This *common-mode* error leaves the twins in perfect agreement, and wrong. Only a different kind of measurement sees it: a humidity and temperature sensor, a reference step, or a diverse element.
 
-```text
-r = y - b - S c
-objective = transpose(r) inverse(Sigma) r
+**Voting** fails for the same reason. Three independent detectors, each wrong with probability $$p = 0.10$$, give a wrong majority with probability $$3p^2(1-p) + p^3 = 2.8$$ %. Add a shared event that fools all three 5 % of the time, and the vote is wrong $$0.05 + 0.95 \times 0.028 = 7.7$$ % of the time. Voting helps only against errors shown to be independent, by correlations measured across days and conditions. A pair cannot vote at all: when E1 and E2 disagree, the pair does not say which is wrong.
 
-Cov(c_hat) approximately equals inverse(transpose(S) inverse(Sigma) S)
-```
+[![Noise of the mean against number of elements for four error correlations, and majority-vote error against the chance of a shared event.](../assets/figures/m13-redundancy-errors.svg)](../assets/figures/m13-redundancy-errors.svg)
 
-This covariance expression assumes the model and `S` are known, errors are approximately Gaussian with the specified covariance, and the inverse exists. Calibration uncertainty and model discrepancy add further uncertainty. The matrix inside the inverse is a local information measure: good array design makes difficult concentration directions distinguishable relative to noise.
+*Synthetic data. Both panels are the formulas above with illustrative numbers.*
 
-[![Two response-space plots compare distinct unit-concentration vectors, with condition number 1.67, against nearly parallel vectors, with condition number about 402.](../assets/figures/f13-array-directions.svg)](../assets/figures/f13-array-directions.svg)
+> **In the build**
+>
+> [Stage B8](../build/b8-four-element-array.md) sets four films side by side under one straight channel: two 27 µm [EMIM][NTf₂] films, one 27 µm [EMIM][BF₄] film and one 135 µm [EMIM][NTf₂] film. You measure $$S$$, its rank and $$\kappa$$, flag every run in which E1 and E2 disagree, and test a classifier on a day it has not seen.
+{: .build-box}
 
-**Read the geometry.** Original synthetic illustration of the two sensitivity matrices above. Each arrow is the response to 1 ppm of one analyte; both channels use the same arbitrary response-unit scale. Nearly parallel columns make distinct mixtures difficult to separate in the presence of noise. These condition numbers depend on the stated scaling. **Predict:** would multiplying both channels by the same gain fix the nearly parallel case? Select the figure to open it at full size.
+> **With the ODK**
+>
+> A kit's gas channels are an array you did not have to build. Expose it to two vapours and a humidity change, form the response matrix (channels by causes), and compute its singular values and condition number. How many causes can it tell apart? See the [ODK route](../odk.md).
+{: .odk-box}
 
-<a id="section-redundant-channels-and-diverse-channels-serve-different-purposes"></a>
+> **Variants**
+>
+> - **A third chemistry.** Swap the thick film for [EMIM][OTf] to get a third direction that does not depend on timing.
+> - **One film, several settings.** Stepping the potential ([stage B3](../build/b3-choose-the-potential.md)) or the temperature gives several rows of $$S$$ from one element; light does it for framework films on micro-LEDs ([Lee et al. 2025](https://doi.org/10.1038/s41467-025-64602-9)).
+> - **Amperometric arrays.** Planar ionic-liquid sensors for several pollutant gases ([Wan et al. 2018](https://doi.org/10.1016/j.snb.2017.08.109)); arrays that run hot ([Jin et al. 2006](https://doi.org/10.1021/ac0608669)).
+> - **Count is not rank.** A chip with up to 10,000 addressable nanotube sensors ([Wang et al. 2024](https://doi.org/10.1038/s41928-023-01107-7)) resolves only as many components as it has independent patterns.
+{: .variants-box}
 
-## Redundant channels and diverse channels serve different purposes
+> **How to read a claim**
+>
+> Ask of any array paper: how many independent response patterns, not how many elements? Was humidity varied independently of every vapour? Were mixtures and an untrained vapour tested? Is the correlation between elements' errors reported, and over what time span? Were training and test runs from different days?
+{: .claim-box}
 
-Repeated channels with similar response chemistry can expose manufacturing outliers, provide fault tolerance, and improve precision. Diverse channels can help separate analytes and environmental effects. A practical array may need both. A humidity reference may contribute more useful information than another high-amplitude gas channel if humidity dominates the error budget.
+## Check yourself
 
-An integrated chip can contain a large number of addressable elements. For example, Wang and colleagues reported a 2024 nanotube array architecture with up to 10,000 individually addressable sensors. Addressable element count, number of distinct response types, and number of independently recoverable chemical variables remain different quantities. [Wang et al., 2024](https://doi.org/10.1038/s41928-023-01107-7)
+1. Two elements respond (1, 2) and (3, 6) to two vapours. What does the second add?
 
-### Worked example: correlated noise defeats naive averaging
+   <details markdown="1"><summary>Answer</summary>
 
-For `n` equal-variance measurements with pairwise correlation `rho`:
+   The rows are proportional, so the rank is 1. The second element adds precision and a fault check. It adds nothing that separates the vapours.
+   </details>
 
-```text
-Var(mean) = sigma^2 * [1 + (n - 1)*rho] / n
-```
+2. E1 reads +2.6 % and E3 reads +2.2 %. Using the table, find the ethanol and acetone levels if humidity is constant. Then give another explanation if it is not, and the reading that settles it.
 
-Four channels with `sigma = 1` response unit and independent noise have a mean standard deviation of 0.5 unit. If `rho = 0.6`, the standard deviation becomes `sqrt(0.7) = 0.837` unit. Their average is only modestly better than one channel. This result follows directly by summing the four variances and twelve cross-covariance terms, then dividing by sixteen.
+   <details markdown="1"><summary>Answer</summary>
 
-Shared airflow fluctuations, electrolyte changes, reference-electrode movement, and common electronics can create correlated errors. Estimating correlation from repeated measurements of one stable sample captures only the errors present in that experiment. It may miss correlations that appear across days or during environmental excursions.
+   Solve $$1.0\,c_\mathrm{e} + 1.3\,c_\mathrm{a} = 2.6$$ and $$1.5\,c_\mathrm{e} + 1.1\,c_\mathrm{a} = 2.2$$: no ethanol, 2000 ppm of acetone. If humidity can change, 3770 ppm of ethanol in air 2.7 % RH drier fits equally well. E4 settles it: 0.99 % for acetone, 0.27 % for the ethanol blend.
+   </details>
 
-> **Did you know?** A robot entering more humid air could see several channels change together. That agreement can reflect a shared environmental effect, so channel diversity and independent nuisance observations matter as much as channel count.
-{: .learning-break}
+3. Four identical elements show an error correlation of 0.1 within one hour and 0.7 across days. What is the noise of their mean in each case, and which applies to a week-long deployment?
 
-<a id="section-majority-decisions-require-an-error-model"></a>
+   <details markdown="1"><summary>Answer</summary>
 
-## Majority decisions require an error model
+   $$\sqrt{(1 + 3 \times 0.1)/4} = 0.57\sigma$$ and $$\sqrt{(1 + 3 \times 0.7)/4} = 0.88\sigma$$. The second applies: over a week the shared, slow errors dominate.
+   </details>
 
-For three independent binary detectors with equal error probability `p`, a majority decision is wrong when exactly two or all three are wrong:
-
-```text
-P(majority error) = 3*p^2*(1-p) + p^3
-```
-
-At `p = 0.10`, the result is 0.028. This attractive improvement depends on independence and on using comparable decision problems. Suppose a shared interference event occurs with probability 0.05 and makes all channels wrong. Outside that event, each channel has independent error probability 0.10. Majority error becomes `0.05 + 0.95*0.028 = 0.0766`. Repetition cannot vote away the common cause.
-
-Voting also discards confidence and concentration information. A weak, noisy channel counts as much as a stable one in an unweighted vote. A continuous multivariate model may preserve more information, but it needs its own validated uncertainty and rejection behavior. Avoid multiplying channel probabilities unless their conditional dependence has been justified.
-
-[![Conceptual crablike field robot on a wet mangrove boardwalk, with colored wisps between roots and reflections in dark water.](../assets/editorial/unique/u044-modules-13-arrays-and-selectivity.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u044-modules-13-arrays-and-selectivity.png)
-
-*Conceptual artwork · An imagined field robot places the array question in a changing environment. The wisps are artistic, and no chemical capability is demonstrated: a proposed array must distinguish target changes from shared humidity, background, and instrument effects.*
-
-<a id="section-design-the-experiment-before-selecting-the-channels"></a>
-
-## Design the experiment before selecting the channels
-
-A useful challenge matrix crosses analyte identity and concentration with independent nuisance conditions. For a teaching design, include blanks, pure A, pure B, mixtures, and an unknown compound U. Distribute them across multiple days and devices. Cross at least two humidity conditions with every class so that humidity cannot become a shortcut for chemical identity.
-
-Measure the full response and recovery, not only a handpicked peak. Record the sample path, device identity, conditioning history, and timing. Randomize presentation order where feasible and use appropriate carryover checks. A sequence in which every A exposure precedes every B exposure lets drift imitate chemical discrimination.
-
-Channel selection must occur within the training portion of each validation split. Selecting the best channels using the entire dataset, then reporting test performance, leaks information from the test labels. Official machine-learning documentation explains why preprocessing and feature selection belong inside a fitted pipeline. [scikit-learn, common pitfalls](https://scikit-learn.org/stable/common_pitfalls.html)
-
-Evaluate more than accuracy: calibration effort, power, response time, recovery, replaceability, and robustness to a missing channel all matter. A four-channel model that works across devices can be more useful than a larger model that requires device-specific retraining.
-
-<a id="section-what-published-arrays-do-and-do-not-establish"></a>
-
-## What published arrays do and do not establish
-
-The UCI drift benchmark is valuable for studying changing response patterns, but its metal-oxide measurements do not establish electrochemical sensing performance. A public dataset can test a computational idea while leaving the target hardware unvalidated. [Fonollosa, Rodríguez-Luján, and Huerta, 2015](https://pubmed.ncbi.nlm.nih.gov/26217723/)
-
-Light-activated conductive framework arrays are another route to generating differentiated responses. A 2025 study integrated such films with micro-LEDs. The general engineering lesson is that controlled excitation can add response dimensions, while also introducing energy, timing, and stability costs. Transfer to another material system requires new measurements. [Lee et al., 2025](https://doi.org/10.1038/s41467-025-64602-9)
-
-<a id="section-design-decision-carried-forward"></a>
-
-## Design decision carried forward
-
-**Choice:** allocate channels among redundancy, diversity, and environmental controls. **Criteria:** response-matrix conditioning, correlated error, calibration effort, and tolerance of failed channels. **Evidence:** synthetic mixture inversion, covariance analysis, and a proposed independent interference challenge. **Artifact:** an array-selection table with each channel's role, expected information, shared failure causes, and replacement/calibration implications. Add it to the [design studio](../design-studio.md).
-
-> **Why it matters** A useful channel earns its place by adding information, precision, or a fault check under the intended conditions. Explain that role before counting the number of elements in the array.
-{: .learning-break}
-
-<a id="section-problems-and-worked-answers"></a>
-
-## Problems and worked answers
-
-1. **Three channels, three gases:** Does a square sensitivity matrix guarantee identification? **Answer:** No. Its columns must be independent, conditioning must be acceptable relative to noise, and environmental or unknown-mixture effects must not invalidate the model.
-2. **Redundant gain:** Two channels have responses `[1, 2]` and `[3, 6]` to two gases. What does the second add? **Answer:** Potentially precision and fault monitoring, but no new linear chemical dimension. The rows are proportional.
-3. **Common humidity effect:** Every channel rises during a humidity change. Does agreement establish the target gas? **Answer:** No. Agreement is compatible with a common nuisance effect. A humidity challenge and independent reference are needed.
-4. **Unknown U:** A classifier always assigns A or B. What must change before open-environment use? **Answer:** Add validation with unknowns and mixtures, a defined abstention rule, and a way to distinguish invalid measurement from a supported classification.
-5. **Array proposal:** Allocate six channels to precision, diversity, and controls. **Answer guide:** Several allocations can be defensible. Credit depends on an explicit error model, controls for shared drift, expected matrix conditioning, and a validation experiment that can reject the design.
-
-<!-- course-footer:start -->
----
-
-[Previous: 12 · Breath sensing and clinical evidence](12-breath-sensing-and-clinical-evidence.md) · [All modules](index.md) · [Next: 14. Signal processing, time response, and features](14-signal-processing-and-features.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Persaud & Dodd (1982), [Analysis of discrimination mechanisms in the mammalian olfactory system using a model nose](https://doi.org/10.1038/299352a0), *Nature* 299, 352–355.
+> - Hierlemann & Gutierrez-Osuna (2008), [Higher-order chemical sensing](https://doi.org/10.1021/cr068116m), *Chem. Rev.* 108, 563–613.
+> - Marco & Gutierrez-Galvez (2012), [Signal and data processing for machine olfaction and chemical sensing: a review](https://doi.org/10.1109/JSEN.2012.2192920), *IEEE Sensors J.* 12, 3189–3214.
+> - Jin, Yu, Garcia, Ren & Zeng (2006), [Ionic liquid high-temperature gas sensor array](https://doi.org/10.1021/ac0608669), *Anal. Chem.* 78, 6980–6989.
+> - Wan, Yin, Lin, Zeng & Mason (2018), [Miniaturized planar room temperature ionic liquid electrochemical gas sensor for rapid multiple gas pollutants monitoring](https://doi.org/10.1016/j.snb.2017.08.109), *Sens. Actuators B* 255, 638–646.
+> - Vergara, Vembu, Ayhan, Ryan, Homer & Huerta (2012), [Chemical gas sensor drift compensation using classifier ensembles](https://doi.org/10.1016/j.snb.2012.01.074), *Sens. Actuators B* 166–167, 320–329.
+{: .key-papers}

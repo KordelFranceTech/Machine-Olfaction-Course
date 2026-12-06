@@ -1,130 +1,80 @@
 ---
-layout: default
-title: 'Lab 02: transport, recovery, and storage'
+layout: course
+title: "Transport and storage"
+section: labs
+kicker: "Lab 02 · goes with stages B0 and B5"
+meta: "About 3 hours · needs Modules 03, 07 and 09"
+math: true
 ---
 
-<a id="page-top"></a>
+**Question.** How fast can a film of thickness $$L$$ answer a change in the gas, what can hide that speed, and how long can a test atmosphere wait in a bag before it stops being the sample you made?
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [**Labs**](index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Labs](index.md) / Lab 02: transport, recovery, and storage
-
-**Lab 02 of 8**
-
-<!-- course-navigation:end -->
-
-# Lab 02: transport, recovery, and storage
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Question](#section-question)
-- [Calculation](#section-calculation)
-- [Tasks](#section-tasks)
-- [Worked answers](#section-worked-answers)
-- [Engineering discussion](#section-engineering-discussion)
-- [Design decision carried forward](#section-design-decision-carried-forward)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Time:** 2–3 hours. **Preparation:** Modules 03 and 07–09.
+## What you need
 
-<a id="section-question"></a>
+- The notebook [`lab02-transport-and-storage.ipynb`](../assets/notebooks/lab02-transport-and-storage.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab02_transport_and_storage.py`.
+- No data file. The film is computed from the design values of [stage B0](../build/b0-model-and-parts.md). The stored-sample readings are synthetic: the notebook generates them from invented rate constants with a fixed seed.
 
-## Question
+Two models carry the lab. Inside the film, with the gold at $$x = 0$$ and the gas at $$x = L$$:
 
-Can a sampling chamber produce a faster electrical response while delivering less of the target? This lab separates equilibration speed, transport loss, and sample preservation. Everything is synthetic and dimensionless except the explicitly stated time and volume variables.
+$$ \frac{\partial c}{\partial t} = D\,\frac{\partial^2 c}{\partial x^2} $$
 
-Consider a perfectly mixed 20 mL chamber fed at 5 mL/s by a stream whose normalized concentration changes from zero to one. A first-order loss process removes target at rate constant `k`. The model is:
+At the gold, amperometry consumes every molecule ($$c = 0$$) and impedance consumes none (no flux). In a storage bag, a vapour is lost to the wall and permeates through it towards the concentration outside:
 
-```text
-dc/dt = (Q/V)*(c_in-c) - k*c
-c(t) = c_in * a/(a+k) * [1-exp(-(a+k)*t)]
-a = Q/V
-```
+$$ \frac{dc}{dt} = -k_\mathrm{wall}\,c - k_\mathrm{perm}\,(c - c_\mathrm{out}) $$
 
-This model deliberately omits spatial gradients, saturating adsorption, back-desorption, and nonlinear sensing. It is a useful starting point whose limitations are part of the assignment.
-
-[![Amber color descends from a tea bag into clearer water inside a plain glass.](../assets/editorial/unique/u074-labs-02-transport-and-storage.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u074-labs-02-transport-and-storage.png)
-
-*Conceptual artwork · A changing trace can reflect several simultaneous processes. The calculation separates approach speed from the amount ultimately delivered.*
-
-<a id="section-calculation"></a>
-
-## Calculation
-
-```python
-from math import exp, log
-V = 20.0  # mL
-Q = 5.0   # mL/s
-rate = Q/V
-for loss in [0.0, 0.05, 0.25]:
-    tau = 1/(rate+loss)
-    recovery = rate/(rate+loss)
-    t90_own_plateau = -log(0.1)*tau
-    print(f"loss={loss:.2f}/s tau={tau:.3f}s "
-          f"recovery={recovery:.3f} t90={t90_own_plateau:.3f}s")
-    for t in [0, 2, 5, 10, 20]:
-        c = recovery*(1-exp(-t/tau))
-        print(f"  t={t:2d}s c={c:.4f}")
-# After collection: a separate, sealed storage model.
-k_store = 0.002  # 1/s, invented effective loss
-for seconds in [0, 60, 300, 600]:
-    print(f"storage {seconds:3d}s fraction={exp(-k_store*seconds):.4f}")
-assert abs(exp(-k_store*300)-0.5488116361) < 1e-9
-```
-
-For loss rates 0, 0.05, and 0.25 per second, recovery is respectively 1, 0.8333, and 0.5. Time constants are 4, 3.3333, and 2 seconds. A faster approach to a lower plateau can therefore conceal a worse sample path. The reported `t90` is 90% of each path's own plateau, not 90% of the inlet concentration.
-
-<a id="section-tasks"></a>
+Permeation is the passage of molecules through the wall material itself. Take it as inversely proportional to wall thickness, and wall loss as independent of it.
 
 ## Tasks
 
-[![Three loading curves reach different plateaus despite faster approach under greater loss; a separate sealed-storage example shows original target declining while a deliberately compensating background keeps the apparent total unchanged.](../assets/figures/unique/u024-labs-02-transport-and-storage.svg)](../assets/figures/unique/u024-labs-02-transport-and-storage.svg)
+1. **Solve and check.** Run the explicit finite-difference solver for the 27 µm film with each condition at the gold. Express both times to 90 % as multiples of $$L^2/D$$. Repeat on 5, 10, 20, 40 and 80 cells, then raise $$r = D\,\Delta t/\Delta x^2$$ until the solution breaks. *Hand in* the two multiples, the error against cell count, and the largest stable time step for oxygen on 40 cells.
+2. **Thickness series.** Simulate 1, 2, 3 and 5 µL on the 37 mm² well: oxygen by amperometry ($$D = 7.3\times10^{-10}$$ m²/s) and a vapour by impedance ($$D = 3\times10^{-10}$$ m²/s, a design value). *Hand in* a log–log plot of time to 90 % against thickness, its slope, and the largest film volume that answers within 5 s by impedance.
+3. **A step that is not a step.** Let the gas side rise as $$1 - e^{-t/\tau}$$, a stirred volume ahead of the film, and repeat the series for $$\tau$$ = 0.3, 1 and 3 s. *Hand in* the slope for each, the largest $$\tau$$ that still passes the slope test of stage B2 (1.8 to 2.2), and one way to recover the slope without changing the plumbing.
+4. **Fit a holding time.** Fit the decay rate to the synthetic ethanol readings from the single-wall bag, with its standard error. *Hand in* the rate, the longest wait that keeps 95 % of the ethanol, and the new figure if the bag is filled to 1 L instead of 3 L.
+5. **Split the loss, then decide.** One decay gives only $$k_\mathrm{wall} + k_\mathrm{perm}$$. Use the bag with twice the wall thickness to separate them. Then find when a bag of dry air in a room at 50 % relative humidity passes 5 %. *Hand in* both rates with uncertainties, that time, the holding time you would write into the procedure, and the one change to the bag that lengthens it most.
 
-*Original Lab 02 model figure. Loading uses V = 20 mL, Q = 5 mL/s, and the three stated loss rates. Storage uses k = 0.002/s; the compensating background is an invented counterexample, not a prediction that contamination exactly cancels loss. Open the image for a larger view.*
+## What good work shows
 
-**Read the visual:** Can a stable total response establish that the original sample composition was preserved?
+<details markdown="1">
+<summary>Show</summary>
 
-1. Derive the steady-state value by setting `dc/dt=0`.
-2. Derive the complete step response using an integrating factor or separation after shifting by the steady state.
-3. Increase flow to 10 mL/s at fixed volume and `k=0.05/s`. Calculate recovery and time constant. Explain what the model omits about pressure drop and power.
-4. Determine the maximum storage time that preserves at least 95% of target under `k_store=0.002/s`.
-5. Design a control that would reveal target contamination originating from the chamber itself.
-6. Replace irreversible loss with a reversible surface reservoir. Sketch the additional state equation and predict a qualitative effect during a blank purge.
+**Task 1.** The current reaches 90 % at $$0.304\,L^2/D$$ and the concentration at a blocked base at $$1.031\,L^2/D$$: 0.30 s for oxygen and 2.5 s for the vapour. Forty cells give both within 0.1 %. The error falls fourfold for each halving of the spacing. Above $$r = 0.5$$ the solution oscillates and grows without limit, so the largest step on 40 cells is 0.31 ms.
 
-<a id="section-worked-answers"></a>
+**Task 2.** Both slopes are 2.00. Times to 90 % run from 0.30 s to 7.6 s by amperometry and from 2.5 s to 63 s by impedance. A 5 s limit by impedance allows 38 µm, or 1.4 µL.
 
-## Worked answers
+**Task 3.**
 
-At 10 mL/s, `a=0.5/s`, recovery is `0.5/0.55=0.9091`, and time constant is `1/0.55=1.8182 s`. The benefit comes with unmodeled pumping requirements and possibly altered interface dynamics.
+| $$\tau$$ (s) | 0 | 0.3 | 1 | 3 |
+| --- | --- | --- | --- | --- |
+| Slope | 2.00 | 1.92 | 1.70 | 1.28 |
 
-The preservation condition is `exp(-k*t)>=0.95`, giving `t<=-ln(0.95)/k=25.65 s`. This is only a result of the invented first-order model. A real storage qualification needs time-resolved recovery measurements across analytes, humidity, temperature, material lots, and blank conditions.
+The slope passes up to about 0.6 s. Behind the 5 mL dryer (3 s) the thinnest film seems to take 8.3 s instead of 2.5 s, and the test fails although the film is sound. The thin films are hidden first. Fitting only the 2, 3 and 5 µL films brings the slope back to 1.92 at 0.8 s, but not at 3 s. A slope below 2 accuses the plumbing, not the diffusion equation.
 
-A reversible model could include surface amount `s` with `ds/dt=k_ads*c-k_des*s`, using units and area/volume factors consistently. Release during a clean-gas purge can produce a long tail. Measuring only the loading phase would miss the memory effect.
+**Task 4.** $$k = 0.015 \pm 0.0004$$ per hour. Ninety-five percent survives 3.4 h, or 3.3 h if the rate is taken two standard errors high; 89 % is left after 8 h. Both rates scale as wall area over gas volume, so a bag one-third full holds for 1.1 h.
 
-> **Notice this** A faster approach to a lower plateau can make a lossy path appear quicker. State the concentration used to define 90% response before comparing times between models or experiments.
-{: .learning-break}
+**Task 5.** $$k_\mathrm{perm} = 0.011 \pm 0.001$$ and $$k_\mathrm{wall} = 0.004 \pm 0.001$$ per hour. Each is far less certain than their sum: a difference of two fits inherits both errors. Water reaches 5 % relative humidity after 2.1 h, when 97 % of the ethanol is still there. So water, not ethanol, sets the holding time: write 2 h. A wall twice as thick halves both permeation rates and gives about 4 h. A better lining removes only the smaller term and does nothing about the water.
 
-<a id="section-engineering-discussion"></a>
+</details>
 
-## Engineering discussion
+> **In the build**
+>
+> [Stage B0](../build/b0-model-and-parts.md) uses $$L^2/D$$ to choose 1 µL. [Stage B2](../build/b2-electrode-and-film.md) tests the slope of 2 with a humidity step, which must be faster than the thinnest film. [Stage B5](../build/b5-sampling-path.md) makes each test atmosphere in a 3 L bag, keeps a blank bag beside it and uses both the same day. The rates in this lab are invented. Your own bag needs its own recovery curve.
+{: .build-box}
 
-A smaller chamber does not always improve the whole measurement. It can reduce residence time while changing the flow field, the amount of sample available, and the relative contribution of surfaces. A low-permeability bag can still have seal leaks. A valve can prevent reverse bulk flow while contributing adsorption and dead volume. Separate the failure mechanisms in the test plan.
+> **With the ODK**
+>
+> Measure what Tasks 4 and 5 simulate. Seal a kit in a closed box at a known ethanol level ([ODK route](../odk.md)), log for a day, and fit the decay rate with its standard error. Your rate replaces the invented one.
+{: .odk-box}
 
-<a id="section-design-decision-carried-forward"></a>
+## Going further
 
-## Design decision carried forward
-
-Draw the sample path with a volume and residence-time estimate for each section. Define recovery and storage criteria before choosing a reservoir or conditioning element. Add procedural blanks, immediate-versus-delayed comparisons, and a carryover challenge to the verification matrix.
-
-<!-- course-footer:start -->
----
-
-[Previous: Lab 01: units and the measurement chain](01-units-and-measurement.md) · [All labs](index.md) · [Next: Lab 03: impedance and identifiability](03-impedance-and-identifiability.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+- **A lossy path looks faster.** Add a wall loss $$k$$ to a stirred volume: $$dc/dt = a\,(c_\mathrm{in} - c) - kc$$ with $$a = Q/V$$. Show that the plateau is $$a/(a+k)$$ of the inlet and that 90 % of that plateau is reached in $$2.3/(a+k)$$. Always state which plateau a response time refers to, then compare areas as well as plateaus in [`b5-step-responses.csv`](../assets/data/build/b5-step-responses.csv) (synthetic).
+- **Background.** Add the constant source $$b$$ of [Module 09](../modules/09-sample-storage-and-modularity.md) to the bag model and find a pair $$(k, b)$$ that gives a steady reading while the sample is being lost.
+- **Published bag studies.** [Beauchamp et al. (2008)](https://doi.org/10.1088/1752-7155/2/4/046001) and [Mochalski et al. (2013)](https://doi.org/10.1039/C2AN36193K) measured recovery against storage time in polymer sampling bags. List the controls each used that this lab's model leaves out.

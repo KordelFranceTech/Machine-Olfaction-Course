@@ -1,0 +1,74 @@
+# Reading order for the previous/next links and the jump strip on every course page.
+# One list per track. A page takes its neighbours from the track named by its `section`
+# front matter if it appears there, otherwise from the first track that lists it.
+# Entries whose page does not exist are skipped, so the chain never points at a missing page.
+# `short` is the label in the jump strip; entries without one are left out of the strip.
+
+build:
+  - { url: /the-device.html, title: "What you will build" }
+  - { url: /odk.html, title: "The ODK route", short: "ODK" }
+  - { url: /build-ladder.html, title: "Build track", short: "All" }
+  - { url: /build/b0-model-and-parts.html, title: "B0 · Model and parts", short: "B0" }
+  - { url: /build/b1-potentiostat-check.html, title: "B1 · Potentiostat on a dummy cell", short: "B1" }
+  - { url: /build/b2-electrode-and-film.html, title: "B2 · Electrode and film", short: "B2" }
+  - { url: /build/b3-choose-the-potential.html, title: "B3 · Choose the potential", short: "B3" }
+  - { url: /build/b4-cartridge-and-contacts.html, title: "B4 · Cartridge and contacts", short: "B4" }
+  - { url: /build/b5-sampling-path.html, title: "B5 · Sampling path", short: "B5" }
+  - { url: /build/b6-base-electronics.html, title: "B6 · Base electronics", short: "B6" }
+  - { url: /build/b7-calibration.html, title: "B7 · Calibration", short: "B7" }
+  - { url: /build/b8-four-element-array.html, title: "B8 · Four-element array", short: "B8" }
+  - { url: /build/b9-two-units-on-a-mobile-base.html, title: "B9 · Two units on a mobile base", short: "B9" }
+  - { url: /derivative-projects.html, title: "Design variants" }
+
+modules:
+  - { url: /the-device.html, title: "What you will build" }
+  - { url: /modules/, title: "Modules", short: "All" }
+  - { url: /modules/01-molecules-and-measurement.html, title: "01 · Molecules and measurement", short: "01" }
+  - { url: /modules/02-thermodynamics-and-redox.html, title: "02 · Thermodynamics and redox", short: "02" }
+  - { url: /modules/03-transport-and-partitioning.html, title: "03 · Transport and partitioning", short: "03" }
+  - { url: /modules/04-electrode-interfaces.html, title: "04 · Electrode interfaces", short: "04" }
+  - { url: /modules/05-ionic-liquids-and-materials.html, title: "05 · Ionic liquids for the sensing film", short: "05" }
+  - { url: /modules/06-electrochemical-methods.html, title: "06 · Electrochemical methods", short: "06" }
+  - { url: /modules/07-sampling-and-fluidics.html, title: "07 · Sampling and fluidics", short: "07" }
+  - { url: /modules/08-humidity-filtration-and-conditioning.html, title: "08 · Humidity, filtration and conditioning", short: "08" }
+  - { url: /modules/09-sample-storage-and-modularity.html, title: "09 · Sample storage and the cartridge", short: "09" }
+  - { url: /modules/10-electronics-and-embedded-systems.html, title: "10 · Electronics and embedded systems", short: "10" }
+  - { url: /modules/11-calibration-and-uncertainty.html, title: "11 · Calibration and uncertainty", short: "11" }
+  - { url: /modules/12-breath-sensing-and-clinical-evidence.html, title: "12 · Breath sensing and clinical evidence", short: "12" }
+  - { url: /modules/13-arrays-and-selectivity.html, title: "13 · Arrays and selectivity", short: "13" }
+  - { url: /modules/14-signal-processing-and-features.html, title: "14 · Signal processing and features", short: "14" }
+  - { url: /modules/15-machine-learning-and-domain-shift.html, title: "15 · Machine learning and domain shift", short: "15" }
+  - { url: /modules/16-olfaction-and-active-sampling.html, title: "16 · Plumes and fast sensing", short: "16" }
+  - { url: /modules/17-navigation-by-scent.html, title: "17 · Navigation by scent", short: "17" }
+  - { url: /modules/18-human-machine-alignment.html, title: "18 · Human–machine alignment in scent", short: "18" }
+  - { url: /modules/19-multimodal-fusion.html, title: "19 · Multimodal fusion", short: "19" }
+  - { url: /modules/20-system-design-and-evidence.html, title: "20 · System design and evidence", short: "20" }
+  - { url: /derivative-projects.html, title: "Design variants" }
+
+labs:
+  - { url: /labs/, title: "Labs", short: "All" }
+  - { url: /labs/01-units-and-measurement.html, title: "Lab 01 · Units and measurement", short: "01" }
+  - { url: /labs/02-transport-and-storage.html, title: "Lab 02 · Transport and storage", short: "02" }
+  - { url: /labs/03-impedance-and-identifiability.html, title: "Lab 03 · Impedance and identifiability", short: "03" }
+  - { url: /labs/04-calibration-and-uncertainty.html, title: "Lab 04 · Calibration and uncertainty", short: "04" }
+  - { url: /labs/05-array-design.html, title: "Lab 05 · Array design", short: "05" }
+  - { url: /labs/06-drift-and-validation.html, title: "Lab 06 · Drift and validation", short: "06" }
+  - { url: /labs/07-plume-and-timing.html, title: "Lab 07 · Plume and timing", short: "07" }
+  - { url: /labs/08-capstone-studio.html, title: "Lab 08 · Capstone studio", short: "08" }
+  - { url: /labs/09-search-strategies.html, title: "Lab 09 · Search strategies", short: "09" }
+  - { url: /labs/10-aligning-with-human-ratings.html, title: "Lab 10 · Aligning with human ratings", short: "10" }
+  - { url: /labs/11-fusing-vision-gas-and-wind.html, title: "Lab 11 · Fusing vision, gas and wind", short: "11" }
+
+projects:
+  - { url: /projects/, title: "Projects" }
+  - { url: /derivative-projects.html, title: "Design variants" }
+  - { url: /design-studio.html, title: "Design dossier" }
+  - { url: /integrated-example.html, title: "Integrated example" }
+  - { url: /responsible-innovation.html, title: "Scope and safe use" }
+
+library:
+  - { url: /references/, title: "Library" }
+  - { url: /references/fundamentals.html, title: "Chemistry, electrochemistry and ionic liquids" }
+  - { url: /references/systems-and-validation.html, title: "Instrument, calibration and evidence" }
+  - { url: /references/olfaction-and-data.html, title: "Machine olfaction and robotics" }
+  - { url: /references/data-and-reproducibility.html, title: "Datasets and reproducibility" }

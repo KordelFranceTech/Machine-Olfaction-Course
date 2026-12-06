@@ -1,50 +1,64 @@
 ---
-layout: default
-title: 'Computational and design laboratories'
+layout: course
+title: "Labs"
+section: labs
+kicker: "Eleven questions, each answered in a notebook"
+meta: "Every lab runs offline on labelled synthetic data; a bench log or a kit recording can take its place"
 ---
 
-<a id="page-top"></a>
+A lab asks one question about the device and answers it with a calculation you can run again. Each has a short page that sets the tasks and a notebook with a working baseline. The data are synthetic and say so. Each notebook generates its own from fixed seeds or reads a stage's synthetic dataset, so the numbers on the page are the numbers you get.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · **Labs** · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
+## The labs
 
-[Course home](../index.md) / Computational and design laboratories
-
-<!-- course-navigation:end -->
-
-# Computational and design laboratories
-
-These labs build the habit of predicting a response, calculating it independently, and then deciding whether the prediction answers the engineering question. Most exercises run with Python's standard library. Code appears in the Markdown so that the course remains portable; copy a complete Python block into a local script or notebook cell.
-
-**All numerical datasets embedded in the labs are synthetic unless explicitly identified otherwise.** Their results demonstrate model behavior, not the performance of an actual sensor. Public datasets are linked separately with provenance and licensing caveats.
-
-| Lab | Question | Main artifact | Preparation |
+| Lab | Goes with stage | Needs modules | Notebook |
 | --- | --- | --- | --- |
-| [01. Units and the measurement chain](01-units-and-measurement.md) | How much material reaches the instrument? | Unit audit and mass-balance worksheet | 01–02 |
-| [02. Transport, loss, and storage](02-transport-and-storage.md) | Can a fast response conceal poor recovery? | Response and storage model | 03, 07–09 |
-| [03. Impedance and identifiability](03-impedance-and-identifiability.md) | What can a spectrum distinguish? | Equivalent-circuit comparison and experimental plan | 04–06 |
-| [04. Calibration and uncertainty](04-calibration-and-uncertainty.md) | What does a concentration estimate actually mean? | Fit, residual analysis, and uncertainty budget | 10–11 |
-| [05. Array diversity and shared error](05-array-design.md) | When is another channel worth adding? | Mixing-matrix and redundancy analysis | 13–14 |
-| [06. Drift and validation](06-drift-and-validation.md) | Can a model survive a new acquisition batch? | Honest validation protocol | 14–15 |
-| [07. Plume timing](07-plume-and-timing.md) | Is a measured delay caused by transport or sensing? | Timing model with ambiguity analysis | 16 |
-| [08. Capstone studio](08-capstone-studio.md) | Can the complete design be defended? | Requirements, architecture, evidence, tests, and limitations | Complete course |
+| [01 · Units and measurement](01-units-and-measurement.md) | [B0](../build/b0-model-and-parts.md) | 01 to 03 | [lab01](../assets/notebooks/lab01-units-and-measurement.ipynb) |
+| [02 · Transport and storage](02-transport-and-storage.md) | [B0](../build/b0-model-and-parts.md), [B5](../build/b5-sampling-path.md) | 03, 07, 09 | [lab02](../assets/notebooks/lab02-transport-and-storage.ipynb) |
+| [03 · Impedance and identifiability](03-impedance-and-identifiability.md) | [B2](../build/b2-electrode-and-film.md) | 04 to 06 | [lab03](../assets/notebooks/lab03-impedance-and-identifiability.ipynb) |
+| [04 · Calibration and uncertainty](04-calibration-and-uncertainty.md) | [B7](../build/b7-calibration.md) | 11 | [lab04](../assets/notebooks/lab04-calibration-and-uncertainty.ipynb) |
+| [05 · Array design](05-array-design.md) | [B8](../build/b8-four-element-array.md) | 13, 14 | [lab05](../assets/notebooks/lab05-array-design.ipynb) |
+| [06 · Drift and validation](06-drift-and-validation.md) | [B8](../build/b8-four-element-array.md) | 13, 15 | [lab06](../assets/notebooks/lab06-drift-and-validation.ipynb) |
+| [07 · Plume and timing](07-plume-and-timing.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 14, 16 | [lab07](../assets/notebooks/lab07-plume-and-timing.ipynb) |
+| [08 · Capstone studio](08-capstone-studio.md) | All ten | 20 | [lab08](../assets/notebooks/lab08-capstone-studio.ipynb) |
+| [09 · Search strategies](09-search-strategies.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 16, 17 | [lab09](../assets/notebooks/lab09-search-strategies.ipynb) |
+| [10 · Aligning with human ratings](10-aligning-with-human-ratings.md) | [B8](../build/b8-four-element-array.md) | 13, 18 | [lab10](../assets/notebooks/lab10-aligning-with-human-ratings.ipynb) |
+| [11 · Fusing vision, gas and wind](11-fusing-vision-gas-and-wind.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 17, 19 | [lab11](../assets/notebooks/lab11-fusing-vision-gas-and-wind.ipynb) |
 
-[![A generic bench robot arm handles a closed unlabelled vial beside plain laboratory glassware.](../assets/editorial/robot-lab-assistant.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/robot-lab-assistant.png)
+Do a lab when you reach its stage on the [build track](../build-ladder.md). Lab 08 comes last: it defends the whole [design dossier](../design-studio.md).
 
-*Conceptual artwork · Automation still needs checks. Whether a step is performed by a person or a robot, the experiment needs known inputs, recorded conditions, and a reproducible comparison; this is an imagined laboratory scene.*
+## Three routes
 
-<a id="section-standard-lab-report"></a>
+| Route | What the notebook runs on |
+| --- | --- |
+| Bench build | Your own log from the stage. The lab's **In the build** box says which file to load |
+| ODK | A recording from a ready-made kit. The lab's **With the ODK** box says what to record. See the [ODK route](../odk.md) |
+| Data only | The synthetic data, as shipped |
 
-## Standard lab report
+A few labs stay on synthetic data on every route, because they concern what is sealed inside a finished sensor or are simulations. Their boxes say so. No lab needs hardware, a test vapour or a person.
 
-Include the question, model and assumptions, units, reproducible calculation, numerical results, interpretation, one falsifying test, and the decision carried into your design notebook. Show at least one manual calculation that checks the code. Report errors you find and explain how you corrected them.
+## Run a notebook
 
-For a physical extension, use the [build ladder](../build-ladder.md). Institutionally approved apparatus and procedures are required before chemical or biological experimentation. No core assessment requires collecting breath, exposing a person to a test vapor, handling a hazardous target, or synthesizing a sensing material.
+You need Python 3 with numpy, scipy, pandas and matplotlib, and a copy of the repository. Several notebooks read the stage datasets in `docs/assets/data/build/`, so leave each notebook in its folder.
 
-[Read the data guide](../references/data-and-reproducibility.md) · [Review assessment rubrics](../assessments/index.md)
+1. Open the notebook from `docs/assets/notebooks/` in Jupyter and run every cell from the top. Each finishes in under a minute.
+2. Read the output of the baseline before you change anything. It already works.
+3. Find the lines marked `# TASK`. Each is one task from the lab's page.
 
-<!-- course-footer:start -->
----
+No Jupyter? The same code is a plain script in `tools/labs/`. From the top folder of the repository:
 
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+```bash
+python3 tools/labs/lab09_search_strategies.py
+```
+
+Each plot opens in a window; close it to go on. If you edit a script, `python3 tools/labs/make_notebooks.py lab09_search_strategies` rebuilds its notebook.
+
+## What to hand in
+
+Each task ends with a *Hand in* line. For each lab, give:
+
+- **The items asked for.** A number with its unit and uncertainty, a table or a plot. Label each one as synthetic, bench or kit data.
+- **The notebook as you ran it.** Keep the seeds, so that a marker gets your numbers. If a task changes a seed, say which.
+- **One decision for each task.** Say what the result changes in the build, in a sentence.
+- **One check by hand.** Work one number without the code and show that the two agree.
+
+Each page ends with **What good work shows**, folded shut. Open it after you have your own answer. If your numbers differ, find out why before you copy the page's. Marking follows the [assessment rubrics](../assessments/index.md).

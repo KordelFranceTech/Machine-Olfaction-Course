@@ -1,225 +1,130 @@
 ---
-layout: default
-title: 'Mathematics and dimensional reference'
+layout: course
+title: "Mathematics reference"
+kicker: "Study tools · Every equation the course relies on"
+meta: "Grouped by part · each with its symbols, its assumptions and the module that derives it"
+math: true
 ---
 
-<a id="page-top"></a>
+Look an equation up here; learn it in the module named beside it. Numbers in the notes belong to the [reference build](the-device.md). Results used in one place only, such as contact resistance and film creep, stay in [Module 09](modules/09-sample-storage-and-modularity.md).
 
-<!-- course-navigation:start -->
-[Home](index.md) · [Start](getting-started.md) · [Modules](modules/index.md) · [Labs](labs/index.md) · [Projects](projects/index.md) · [Library](references/index.md) · [Site map](navigation.md)
-
-[Course home](index.md) / Mathematics and dimensional reference
-
-<!-- course-navigation:end -->
-
-# Mathematics and dimensional reference
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Units and constants](#section-units-and-constants)
-- [Composition and ideal gases](#section-composition-and-ideal-gases)
-- [Equilibrium and kinetics](#section-equilibrium-and-kinetics)
-- [Transport and partitioning](#section-transport-and-partitioning)
-- [Fluidics](#section-fluidics)
-- [Electrical response and spectra](#section-electrical-response-and-spectra)
-- [Calibration and uncertainty](#section-calibration-and-uncertainty)
-- [Detection and decisions](#section-detection-and-decisions)
-- [Arrays and inverse problems](#section-arrays-and-inverse-problems)
-- [Three sanity checks before reporting a number](#section-three-sanity-checks-before-reporting-a-number)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-This page collects the course's working models. It is a reminder of assumptions, not a substitute for the derivations in the modules. Concentration examples and component values are pedagogical choices, not operating specifications for a device.
+## Symbols and constants
+{: #symbols}
 
-<a id="section-units-and-constants"></a>
-
-## Units and constants
-
-| Symbol or quantity | Meaning | Typical SI unit |
+| Symbol | Meaning | Unit |
 | --- | --- | --- |
-| c | Amount concentration | mol m^-3 |
-| x | Mole fraction | Dimensionless |
-| p, P | Partial and total pressure | Pa |
-| T | Thermodynamic temperature | K |
-| E, eta | Electrode potential and overpotential | V, with a stated reference |
-| I, j | Current and current density | A; A m^-2 |
-| D | Diffusion coefficient | m^2 s^-1 |
-| Q | Volumetric flow rate, at specified conditions | m^3 s^-1 |
-| C | Capacitance; avoid confusing with concentration | F |
-| R_s, R_ct | Solution and charge-transfer resistance | Ω |
-| u, U | Standard and expanded uncertainty in metrology | Same unit as measurand |
-| v | Mean flow velocity here | m s^-1 |
+| $$x$$, $$p$$, $$P$$ | Amount fraction; partial and total pressure | 1 (%, ppm); Pa |
+| $$c$$, $$c_g$$ | Amount concentration; in the gas | mol/m³ |
+| $$T$$ | Temperature | K, or °C where stated |
+| $$D$$, $$K$$ | Diffusion coefficient; film-to-gas partition coefficient | m²/s; 1 |
+| $$L$$, $$A$$ | Film thickness; electrode area | m; m² |
+| $$E$$, $$\eta$$ | Electrode potential against a stated reference; overpotential | V |
+| $$i$$, $$j$$ | Current; current density. In impedance, $$j = \sqrt{-1}$$ | A; A/m² |
+| $$n$$ | Electrons per molecule | 1 |
+| $$\kappa$$ | Conductivity. In [Part 4](#part-4), the condition number | S/m; 1 |
+| $$Q$$ | Volume flow. In impedance, the constant-phase magnitude | m³/s; S·s<sup>α</sup> |
+| $$\tau$$, $$t_{90}$$ | Time constant; time to 90 % after a step | s |
+| $$u$$, $$\sigma$$ | Standard uncertainty; standard deviation | as the quantity |
 
-Useful approximate constants: `R = 8.31446 J mol^-1 K^-1`, `F = 96485.3 C mol^-1`, `k_B = 1.380649e-23 J K^-1`. Use sufficient precision for the exercise; do not report more significant figures than the input uncertainty supports. The SI definitions and unit conventions are maintained in the [BIPM SI Brochure](https://www.bipm.org/en/publications/si-brochure).
+Constants: $$R = 8.314$$ J/(mol·K), $$F = 96\,485$$ C/mol, $$k_B = 1.381\times10^{-23}$$ J/K, $$q = 1.602\times10^{-19}$$ C. At 25 °C, $$RT/F = 25.69$$ mV, and a mole of ideal gas at 101.325 kPa fills 24.5 L.
 
-<a id="section-composition-and-ideal-gases"></a>
+## Part 1 · Foundations
+{: #part-1}
 
-## Composition and ideal gases
+| Result | Equation | Notes | Module |
+| --- | --- | --- | --- |
+| Gas amounts | $$p = xP,\quad c = \dfrac{xP}{RT},\quad \rho = cM$$ | Ideal gas; $$M$$ molar mass. 1 ppm at 25 °C and 101.325 kPa is $$4.09\times10^{-5}$$ mol/m³ | [01](modules/01-molecules-and-measurement.md) |
+| Dry basis | $$x_\mathrm{dry} = \dfrac{x_\mathrm{wet}}{1 - x_\mathrm{water}}$$ | Water removed from the denominator | [01](modules/01-molecules-and-measurement.md) |
+| Nernst | $$E_\mathrm{eq} = E^{\circ\prime} + \dfrac{RT}{nF}\ln\dfrac{a_\mathrm{Ox}}{a_\mathrm{Red}}$$ | Equilibrium; activities $$a$$; formal potential $$E^{\circ\prime}$$ for one liquid. $$59.16/n$$ mV per decade at 25 °C | [02](modules/02-thermodynamics-and-redox.md) |
+| Butler–Volmer | $$j = j_0\left[e^{\alpha_a F\eta/RT} - e^{-\alpha_c F\eta/RT}\right]$$ | One-electron step, no transport limit; exchange current density $$j_0$$; $$\eta = E - E_\mathrm{eq}$$ | [02](modules/02-thermodynamics-and-redox.md) |
+| Wave shape | $$\dfrac{i}{i_\mathrm{ss}} = \dfrac{1}{1 + e^{F(E - E_{1/2})/RT}}$$ | Fast one-electron reduction with a transport-limited plateau | [02](modules/02-thermodynamics-and-redox.md) |
+| Fick's laws | $$J = -D\,\dfrac{\partial c}{\partial x},\quad \dfrac{\partial c}{\partial t} = D\,\dfrac{\partial^2 c}{\partial x^2}$$ | Flux $$J$$ in mol/(m²·s); constant $$D$$; no flow, no field | [03](modules/03-transport-and-partitioning.md) |
+| Diffusion time | $$t \sim \dfrac{L^2}{D}$$ | Order of magnitude only | [03](modules/03-transport-and-partitioning.md) |
+| Response time | $$t_{90} = 0.30\,\dfrac{L^2}{D}$$ by amperometry; $$1.03\,\dfrac{L^2}{D}$$ by impedance | Step in the gas above a uniform film. Consuming electrode against no flux at the gold | [03](modules/03-transport-and-partitioning.md) |
+| Henry's law | $$c_\mathrm{liquid} = H^{cp}p,\quad K = H^{cp}RT$$ | Equilibrium; $$H^{cp}$$ in mol/(m³·Pa). Oxygen in [EMIM][NTf₂]: $$K = 0.095$$ | [03](modules/03-transport-and-partitioning.md) |
+| Cottrell | $$i(t) = nFAc\sqrt{\dfrac{D}{\pi t}}$$ | Potential step; valid until $$t^{*} = L^2/\pi D$$ | [03](modules/03-transport-and-partitioning.md), [06](modules/06-electrochemical-methods.md) |
+| Steady current | $$i_\mathrm{ss} = \dfrac{nFADKc_g}{L}$$ | On the plateau; gas supply keeps up. 27 µA for oxygen in air | [03](modules/03-transport-and-partitioning.md) |
 
-```text
-x = n_target / n_total
-ppmv = x * 10^6                    ppbv = x * 10^9
-p_target = x * P
-c_gas = p_target / (R*T)
-mass concentration = c_gas * molar mass
-```
+## Part 2 · The sensing element
+{: #part-2}
 
-The ideal-gas relation is an approximation; volume ratios correspond to mole ratios for ideal gases at the same temperature and pressure. Report whether water is included in `n_total`. At `T=298.15 K`, `P=100000 Pa`, and `x=1e-6`, concentration is approximately `4.03e-5 mol m^-3`. For a fictitious molar mass of `50 g mol^-1`, this is about `2.02 mg m^-3`.
+| Result | Equation | Notes | Module |
+| --- | --- | --- | --- |
+| Charging current | $$C = \dfrac{dQ}{dE},\quad i_c = C\,v$$ | Charge $$Q$$ on the metal; sweep rate $$v$$ in V/s | [04](modules/04-electrode-interfaces.md) |
+| Film resistance | $$R_\mathrm{film} = \dfrac{K_\mathrm{cell}}{\kappa},\quad K_\mathrm{cell} = R_\mathrm{KCl}\,\kappa_\mathrm{KCl}$$ | Cell constant in m⁻¹, measured with a standard. $$8.16/0.91 = 9.0$$ Ω | [04](modules/04-electrode-interfaces.md) |
+| Cell constant from geometry | $$K_\mathrm{cell} = \dfrac{1}{(N-1)\ell}\cdot\dfrac{2K(k)}{K(\sqrt{1-k^2})},\quad k = \cos\!\left(\dfrac{\pi}{2}\dfrac{w}{s+w}\right)$$ | $$N$$ fingers of length $$\ell$$, width $$w$$, gap $$s$$; $$K(k)$$ the complete elliptic integral. Liquid deeper than one pitch | [04](modules/04-electrode-interfaces.md) |
+| Film thickness | $$L = \dfrac{V}{A}$$ | Uniform film. 1 µL on 37 mm² is 27 µm | [05](modules/05-ionic-liquids-and-materials.md) |
+| Vapour held | $$n_\mathrm{film} = K c_g A L$$ | Amount in mol, at equilibrium | [05](modules/05-ionic-liquids-and-materials.md) |
+| Peak in a deep liquid | $$i_p = 0.4463\,nFAc\sqrt{\dfrac{nFvD}{RT}}$$ | Fast couple; film much thicker than the depleted layer | [06](modules/06-electrochemical-methods.md) |
+| Impedance | $$Z_R = R,\quad Z_C = \dfrac{1}{j\omega C},\quad \omega = 2\pi f$$ | About 10 mV amplitude; cell steady and linear | [06](modules/06-electrochemical-methods.md) |
+| Constant-phase element | $$Z = R_s + \dfrac{1}{Q\,(j\omega)^{\alpha}}$$ | A capacitor when $$\alpha = 1$$; otherwise $$Q$$ is not a capacitance | [06](modules/06-electrochemical-methods.md) |
 
-<a id="section-equilibrium-and-kinetics"></a>
+## Part 3 · The instrument
+{: #part-3}
 
-## Equilibrium and kinetics
+| Result | Equation | Notes | Module |
+| --- | --- | --- | --- |
+| Tube flow | $$u = \dfrac{Q}{A},\quad \mathrm{Re} = \dfrac{\rho u d}{\mu}$$ | Bore $$d$$, density $$\rho$$, viscosity $$\mu$$. Laminar below about 2,000 | [07](modules/07-sampling-and-fluidics.md) |
+| Pressure drop | $$\Delta p = \dfrac{128\,\mu L Q}{\pi d^4}$$ | Steady laminar flow in a round tube of length $$L$$ | [07](modules/07-sampling-and-fluidics.md) |
+| Mixing volume | $$V\dfrac{dc}{dt} = Q(c_\mathrm{in} - c),\quad \tau = \dfrac{V}{Q},\quad t_{90} = 2.3\,\tau$$ | Well stirred. A tube is the other limit: a pure delay $$V/Q$$ | [07](modules/07-sampling-and-fluidics.md) |
+| Saturation pressure | $$p_\mathrm{sat} = 610.94\,\exp\!\left(\dfrac{17.625\,T}{T + 243.04}\right)\ \mathrm{Pa}$$ | Magnus form over liquid water; $$T$$ in °C. $$\mathrm{RH} = p_w/p_\mathrm{sat}$$ | [08](modules/08-humidity-filtration-and-conditioning.md) |
+| Dew point | $$T_d = \dfrac{243.04\,x}{17.625 - x},\quad x = \ln\dfrac{p_w}{610.94\ \mathrm{Pa}}$$ | The same form inverted; $$T_d$$ in °C | [08](modules/08-humidity-filtration-and-conditioning.md) |
+| Stored sample | $$c(t) = c_0 e^{-kt} + \dfrac{b}{k}\left(1 - e^{-kt}\right)$$ | First-order loss $$k$$; steady release $$b$$ from the wall | [09](modules/09-sample-storage-and-modularity.md) |
+| Transimpedance | $$V_\mathrm{out} = V_\mathrm{mid} - iR_f$$ | Ideal amplifier, inside its output swing | [10](modules/10-electronics-and-embedded-systems.md) |
+| Thermal and shot noise | $$i_n = \sqrt{\dfrac{4k_BTB}{R_f}},\quad i_n = \sqrt{2qiB}$$ | RMS current in bandwidth $$B$$ (Hz); $$T$$ in K. Independent terms add in quadrature | [10](modules/10-electronics-and-embedded-systems.md) |
+| Averaging window | $$\left\lvert\dfrac{\sin \pi fT}{\pi fT}\right\rvert$$ | Gain at frequency $$f$$ for a window $$T$$; noise bandwidth $$1/2T$$ | [10](modules/10-electronics-and-embedded-systems.md) |
+| Calibration | $$y = b + s\,c,\quad \hat c = \dfrac{y_0 - b}{s}$$ | Linear range only; check the residuals | [11](modules/11-calibration-and-uncertainty.md) |
+| Uncertainty of $$\hat c$$ | $$u(\hat c) = \dfrac{s_y}{s}\sqrt{\dfrac{1}{m} + \dfrac{1}{n} + \dfrac{(\hat c - \bar c)^2}{\sum_i (c_i - \bar c)^2}}$$ | $$m$$ readings of the unknown, $$n$$ calibration points, residual scatter $$s_y$$ | [11](modules/11-calibration-and-uncertainty.md) |
+| Detection | $$L_C = 1.645\,\sigma_0,\quad L_D = 3.29\,\sigma_0$$ | Normal blanks of constant $$\sigma_0$$; 5 % false positives and misses. Divide by $$s$$ for concentration | [11](modules/11-calibration-and-uncertainty.md) |
+| Detection from $$n$$ blanks | $$y_C = \bar y_B + t_{0.95,\,n-1}\,s_B\sqrt{1 + \tfrac{1}{n}},\quad c_D \approx \dfrac{2(y_C - \bar y_B)}{s}$$ | With 20 blanks $$t = 1.729$$ and $$c_D = 3.5\,s_B/s$$ | [11](modules/11-calibration-and-uncertainty.md) |
+| Propagation | $$u_f^2 = \sum_i \left(\dfrac{\partial f}{\partial x_i}\right)^2 u_i^2$$ | Independent inputs, small errors. For a product, relative uncertainties add in quadrature ([JCGM 100](https://doi.org/10.59161/JCGM100-2008E)) | [11](modules/11-calibration-and-uncertainty.md), [20](modules/20-system-design-and-evidence.md) |
 
-For the reduction convention `Ox + n e^- -> Red`:
+## Part 4 · Signals to meaning
+{: #part-4}
 
-```text
-E = E0 + (R*T/(n*F)) * ln(a_Ox/a_Red)
-eta = E - E_equilibrium
-j = j0 * [exp(alpha_a*n*F*eta/(R*T))
-          - exp(-alpha_c*n*F*eta/(R*T))]
-```
+| Result | Equation | Notes | Module |
+| --- | --- | --- | --- |
+| Wrong side of a cut point | $$P = \Phi\!\left(-\dfrac{\lvert x - c\rvert}{u}\right)$$ | Normal error; $$\Phi$$ the standard normal distribution function | [12](modules/12-breath-sensing-and-clinical-evidence.md) |
+| Predictive value | $$\mathrm{PPV} = \dfrac{\mathrm{sens}\cdot\pi}{\mathrm{sens}\cdot\pi + (1 - \mathrm{spec})(1 - \pi)}$$ | Prevalence $$\pi$$; sensitivity and specificity must transfer to the population | [12](modules/12-breath-sensing-and-clinical-evidence.md) |
+| Array model | $$\mathbf y = S\mathbf c + \boldsymbol\varepsilon,\quad \hat{\mathbf c} = (S^\mathsf{T}S)^{-1}S^\mathsf{T}\mathbf y$$ | Linear about clean air; $$S$$ of full column rank; independent noise | [13](modules/13-arrays-and-selectivity.md) |
+| Condition number | $$\kappa = \dfrac{s_1}{s_p},\quad \operatorname{Cov}(\hat{\mathbf c}) = \sigma_y^2 (S^\mathsf{T}S)^{-1}$$ | Singular values $$s_1 \ge \dots \ge s_p$$. Depends on units: scale columns first | [13](modules/13-arrays-and-selectivity.md) |
+| Mean of correlated elements | $$\operatorname{Var}(\bar y) = \sigma^2\,\dfrac{1 + (n-1)\rho}{n}$$ | Equal variances, pairwise correlation $$\rho$$ | [13](modules/13-arrays-and-selectivity.md) |
+| Film as a lag | $$\tau\dfrac{dy}{dt} + y = G\,c(t - t_d),\quad \tau = \dfrac{4L^2}{\pi^2 D},\quad t_d \approx 0.10\,\dfrac{L^2}{D}$$ | Slowest diffusion mode, no flux at the gold; slope $$G$$ | [14](modules/14-signal-processing-and-features.md) |
+| Exponential average | $$z_k = z_{k-1} + \alpha(x_k - z_{k-1}),\quad \alpha = 1 - e^{-\Delta t/\tau_f}$$ | Causal; delays by about $$\tau_f$$ | [14](modules/14-signal-processing-and-features.md) |
+| Undoing the lag | $$\hat c = \dfrac{1}{G}\left(y + \tau\dfrac{dy}{dt}\right)$$ | Needs the true $$\tau$$; multiplies noise by about $$\tau/\tau_f$$ | [14](modules/14-signal-processing-and-features.md) |
+| Calibration transfer | $$x_j' = x_j\,\dfrac{s_j(\mathrm{ref})}{s_j(d)}$$ | One standard on day $$d$$; response still linear | [15](modules/15-machine-learning-and-domain-shift.md) |
+| Distance to a class | $$D_k^2 = (\mathbf x - \boldsymbol\mu_k)^{\top}\Sigma^{-1}(\mathbf x - \boldsymbol\mu_k)$$ | Gaussian classes, pooled covariance. Abstain above 13.3 for four features | [15](modules/15-machine-learning-and-domain-shift.md) |
 
-The Nernst relation concerns equilibrium activities. The Butler–Volmer form describes a particular electrode-kinetics model; its parameters and transfer-coefficient conventions must be stated. Concentration gradients, uncompensated resistance, adsorption, and multi-step reactions can invalidate a naive fit. At 298.15 K, a decade increase in the activity ratio changes the equilibrium potential by approximately `59.16/n mV`.
+## Part 5 · Olfaction for robots
+{: #part-5}
 
-[![Fine luminous granules follow folds in a dark surface, creating an imagined population with changing density.](assets/editorial/unique/u033-docs-math-reference.png){: loading="lazy" decoding="async" width="1672" height="941"}](assets/editorial/unique/u033-docs-math-reference.png)
+| Result | Equation | Notes | Module |
+| --- | --- | --- | --- |
+| Averaging in a plume | $$\dfrac{\sigma}{\mu} = \sqrt{\dfrac{2}{rT}}$$ | Whiffs at random, rate $$r$$, exponential sizes, averaged over $$T$$ | [16](modules/16-olfaction-and-active-sampling.md) |
+| Film bandwidth | $$H(f) = \dfrac{1}{\cosh\sqrt{j\,2\pi f L^2/D}},\quad f_c = 0.39\,\dfrac{D}{L^2}$$ | Film that does not consume the vapour; $$f_c$$ the half-power corner | [16](modules/16-olfaction-and-active-sampling.md) |
+| Smear | $$d = v\,\tau$$ | Robot speed $$v$$; sensor response time $$\tau$$ | [17](modules/17-navigation-by-scent.md) |
+| Kernel DM+V | $$w_{ik} = e^{-\lVert \mathbf x_i - \mathbf x_k\rVert^2/2\sigma^2},\quad \Omega_k = \sum_i w_{ik},\quad \alpha_k = 1 - e^{-\Omega_k^2/\sigma_\Omega^2}$$ | Readings $$r_i$$ at $$\mathbf x_i$$; cell $$k$$; kernel width $$\sigma$$; confidence $$\alpha_k$$ | [17](modules/17-navigation-by-scent.md) |
+| Map value | $$\hat r_k = \alpha_k\,\dfrac{\sum_i w_{ik}r_i}{\Omega_k} + (1 - \alpha_k)\,\bar r$$ | Falls back to the overall mean $$\bar r$$ where data are sparse | [17](modules/17-navigation-by-scent.md) |
+| Infotaxis | $$\overline{\Delta S}(\mathbf r \to \mathbf r_j) = P(\mathbf r_j)[-S] + [1 - P(\mathbf r_j)]\sum_k \rho_k(\mathbf r_j)\,\Delta S_k$$ | Entropy $$S = -\sum P\ln P$$ of the source belief; $$k$$ hits with probability $$\rho_k$$ | [17](modules/17-navigation-by-scent.md) |
+| Panel ceiling | $$r_n = \sqrt{\dfrac{n\rho}{1 + (n-1)\rho}}$$ | $$n$$ raters who correlate pairwise at $$\rho$$ | [18](modules/18-human-machine-alignment.md) |
+| Representational similarity | $$D_{ij} = \lVert \mathbf x_i - \mathbf x_j\rVert,\quad \rho_{SH} = 1 - \dfrac{6\sum_k d_k^2}{N(N^2 - 1)}$$ | Spearman correlation over the $$N = m(m-1)/2$$ pairs; $$d_k$$ the rank differences; no ties. Test by relabelling stimuli | [18](modules/18-human-machine-alignment.md) |
+| Reliability and ceiling | $$R = \dfrac{2r_{hh}}{1 + r_{hh}},\quad \rho_\mathrm{max} = \sqrt{R_S R_H}$$ | Split-half correlation $$r_{hh}$$ on each side | [18](modules/18-human-machine-alignment.md) |
+| Bayes' rule on a grid | $$b_t(k) = \dfrac{P(z_t \mid k)\,b_{t-1}(k)}{\sum_j P(z_t \mid j)\,b_{t-1}(j)}$$ | Belief $$b$$ over cells $$k$$; readings independent given the source | [19](modules/19-multimodal-fusion.md) |
+| Camera prior | $$b_0(k) = \dfrac{\epsilon}{N} + (1 - \epsilon)\sum_o q_o\,[k = k_o]$$ | Object $$o$$ in cell $$k_o$$ with weight $$q_o$$; floor $$\epsilon$$ for unseen sources | [19](modules/19-multimodal-fusion.md) |
+| Chance of a hit | $$P(z = 1 \mid k) = p_f + (p_0 - p_f)\,e^{-d/\lambda}\,e^{-c^2/2(\sigma_0 + \beta d)^2}$$ | Robot $$d > 0$$ downwind and $$c$$ to the side of cell $$k$$; otherwise $$p_f$$. A design model to fit at B9 | [19](modules/19-multimodal-fusion.md) |
+| Error budget | $$u = \sqrt{u_1^2 + u_2^2 + \dots + u_m^2}$$ | Independent shares; shared causes add before squaring | [20](modules/20-system-design-and-evidence.md) |
+| Allan deviation | $$\sigma(T) = \sqrt{\sigma_s^2\,\dfrac{\Delta t}{T} + \dfrac{(rT)^2}{2}}$$ | White noise $$\sigma_s$$ per sample every $$\Delta t$$, plus linear drift $$r$$ | [20](modules/20-system-design-and-evidence.md) |
 
-*Conceptual artwork · The equations turn an imagined moving population into quantities with units and boundary conditions. This artwork is conceptual, not a molecular simulation.*
+## Three checks before you report a number
 
-<a id="section-transport-and-partitioning"></a>
-
-## Transport and partitioning
-
-```text
-J = -D * dc/dz                         one-dimensional diffusive flux
-partial c/partial t = D * partial^2 c/partial z^2
-rms displacement in one dimension = sqrt(2*D*t)
-characteristic transport time ~ L^2/D  scale estimate, not exact t90
-c_liquid = Hcp * p_gas                 Hcp in mol m^-3 Pa^-1
-K_lg = c_liquid/c_gas = Hcp*R*T         ideal gas, same concentration basis
-```
-
-For gas-to-liquid equilibrium, Henry constants require a defined solvent, temperature, and convention. A water value is not an ionic-liquid value. See the author-maintained [Henry's-law compilation](https://acp.copernicus.org/articles/23/10901/2023/). At `L=100 µm` and `D=1e-10 m^2 s^-1`, `L^2/D = 100 s`; changing the length by ten changes the timescale by one hundred.
-
-For an ideal planar diffusion-limited potential step:
-
-```text
-I(t) = n*F*A*c_bulk*sqrt(D/(pi*t))
-```
-
-This Cottrell result assumes suitable boundary conditions, fast interfacial reaction, and semi-infinite diffusion. Its singularity at zero time is not a physical current specification. Electrode geometry, double-layer charging, finite kinetics, and instrumentation govern the early response.
-
-<a id="section-fluidics"></a>
-
-## Fluidics
-
-```text
-v = Q / A_tube
-Re = rho*v*d / mu
-Pe = v*L/D
-residence time = V/Q
-Delta P = 128*mu*L*Q/(pi*d^4)
-```
-
-The last expression is Hagen–Poiseuille pressure drop for steady fully developed laminar flow of a Newtonian incompressible fluid in a circular tube. Gas use requires pressure changes small enough for the approximation or a compressible-flow treatment. Entries, filters, bends, valves, and pulsation contribute separately.
-
-For a perfectly mixed chamber:
-
-```text
-V * dc/dt = Q*(c_in - c) - k_loss*V*c
-steady c/c_in = (Q/V)/(Q/V + k_loss)
-tau = 1/(Q/V + k_loss)
-```
-
-Loss can make the observed response faster while decreasing recovery. A short apparent time constant is not automatically good sample handling.
-
-<a id="section-electrical-response-and-spectra"></a>
-
-## Electrical response and spectra
-
-```text
-I_C = C * dE/dt
-Z_R = R
-Z_C = 1/(j*omega*C) = -j/(omega*C)
-omega = 2*pi*f
-Z = R_s + R_ct/(1 + j*omega*R_ct*C_dl)
-f_peak = 1/(2*pi*R_ct*C_dl)
-```
-
-Here `j=sqrt(-1)`; it is not current density. A common Nyquist convention plots `-Im(Z)` against `Re(Z)`. State your sign convention. The simple circuit's semicircle needs neither a chemical identification nor a unique microscopic interpretation.
-
-```text
-TIA output-voltage change magnitude = |I| * R_f
-ideal transimpedance magnitude = R_f
-ideal ADC step = V_span / 2^N
-resistor voltage-noise density = sqrt(4*k_B*T*R)
-```
-
-An ADC's nominal bit depth does not determine actual system resolution. Noise bandwidth, amplifier current noise, reference drift, and effective number of bits matter. Noise density must be integrated over the relevant transfer function to obtain an RMS noise.
-
-> **Notice this** The same symbol can play different roles across disciplines: here j can denote an imaginary unit or current density, and C can denote capacitance rather than concentration. Write the physical meaning and unit alongside the symbol before combining equations.
-{: .learning-break}
-
-<a id="section-calibration-and-uncertainty"></a>
-
-## Calibration and uncertainty
-
-For a linear signal model `y = b + m*c`:
-
-```text
-c_est = (y-b)/m
-u_c^2 ≈ (u_y/m)^2 + (u_b/m)^2 + ((y-b)*u_m/m^2)^2
-```
-
-This simplified expression neglects covariance. In an actual fitted calibration, slope and intercept are commonly correlated; use the full covariance propagation or a suitable numerical model. The [JCGM publications](https://www.bipm.org/en/committees/jc/jcgm/publications) provide the authoritative metrology framework.
-
-```text
-variance(mean of n independent equal-variance observations) = sigma^2/n
-variance(mean with equal pairwise correlation rho)
-  = sigma^2 * [rho + (1-rho)/n]
-```
-
-If `rho=0.5` and `n=10`, variance is `0.55*sigma^2`, not `0.10*sigma^2`. Replication is most valuable when it introduces independent evidence.
-
-<a id="section-detection-and-decisions"></a>
-
-## Detection and decisions
-
-```text
-sensitivity = TP/(TP+FN)
-specificity = TN/(TN+FP)
-precision or PPV = TP/(TP+FP)
-PPV = Se*p / [Se*p + (1-Sp)*(1-p)]
-```
-
-A sensitivity evaluated in a biased cohort may not transfer to the intended population. Prevalence `p` alone cannot repair a nonrepresentative validation study.
-
-<a id="section-arrays-and-inverse-problems"></a>
-
-## Arrays and inverse problems
-
-```text
-y = A*c + b + epsilon
-least-squares estimate, when appropriate:
-  c_hat = (A^T*A)^-1 * A^T*(y-b)
-```
-
-The explicit inverse is a mathematical description, not the preferred numerical implementation for large problems. Full column rank is necessary for an unconstrained unique estimate in this linear model. Poor conditioning amplifies noise even when an inverse exists. Nonnegative concentrations constrain a model but do not create missing physical information.
-
-<a id="section-three-sanity-checks-before-reporting-a-number"></a>
-
-## Three sanity checks before reporting a number
-
-1. **Dimensions:** Does a voltage emerge in volts and a concentration in the intended concentration unit?
-2. **Limits:** What happens at zero concentration, infinite flow, zero noise, or identical sensor channels?
-3. **Interpretation:** Is the answer an equilibrium value, a transient response, a fitted parameter, or a population-level performance metric?
-
-[Return to the curriculum](curriculum.md) · [Apply these models in the labs](labs/index.md)
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](navigation.md) · [Course home](index.md)
-<!-- course-footer:end -->
+1. **Units.** Carry them through every step. A current comes out in amperes, a concentration in the unit you defined in [Module 01](modules/01-molecules-and-measurement.md).
+2. **Limits.** Put in zero concentration, a very thin film, identical array elements. The answer should do what the physics does.
+3. **Kind.** Say whether the number is an equilibrium value, a transient, a fitted parameter or a rate over a population.

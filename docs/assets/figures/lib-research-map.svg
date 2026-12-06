@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="633.6pt" viewBox="0 0 720 633.6" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Research groups against the themes of the machine-olfaction reading list</title>
+<desc id="figure-description">Grid. Twelve rows are research groups; five columns are themes with their modules: arrays, features and drift (Modules 13 to 15), plumes and fast sensing (16), navigation by scent (17), human–machine alignment (18) and multimodal fusion (19). A filled cell names work the reading list gives for that group under that theme. Schmuker · Dennler (Arrays, features, drift: drift benchmark audit; Plumes and fast sensing: whiff timing, fast nose). Crimaldi (Plumes and fast sensing: plume imaging; Navigation by scent: mouse, model and robot). Celani · Vergassola (Plumes and fast sensing: whiff statistics; Navigation by scent: infotaxis). Lilienthal · Fan · Hernandez Bennetts · Neumann (Arrays, features, drift: telling gases apart; Navigation by scent: gas distribution maps; Multimodal fusion: wind estimated on a drone). Burgués · Marco (Arrays, features, drift: processing chain; Plumes and fast sensing: speed from a slow sensor; Navigation by scent: nano-drone mapping). Shigaki (Navigation by scent: moth-inspired search; Multimodal fusion: odour, wind and vision). Duisterhof · de Croon (Navigation by scent: drone swarm, benchmark). Monroy · Gonzalez-Jimenez (Navigation by scent: simulator, wind in the belief; Multimodal fusion: vision and semantics). Mainland · Keller · Vosshall (Human–machine alignment: ratings, receptor variation). Sobel group (Human–machine alignment: a distance between smells). Lee · Wiltschko (Human–machine alignment: principal odour map). Mershin (Plumes and fast sensing: diffusion is not enough; Human–machine alignment: dogs as the reference). Empty cells mean only that the list has no entry there.</desc>
+ <title>Research groups against the themes of the machine-olfaction reading list</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Research groups against the themes of the machine-olfaction reading list</dc:title>
+    <dc:description>Grid. Twelve rows are research groups; five columns are themes with their modules: arrays, features and drift (Modules 13 to 15), plumes and fast sensing (16), navigation by scent (17), human–machine alignment (18) and multimodal fusion (19). A filled cell names work the reading list gives for that group under that theme. Schmuker · Dennler (Arrays, features, drift: drift benchmark audit; Plumes and fast sensing: whiff timing, fast nose). Crimaldi (Plumes and fast sensing: plume imaging; Navigation by scent: mouse, model and robot). Celani · Vergassola (Plumes and fast sensing: whiff statistics; Navigation by scent: infotaxis). Lilienthal · Fan · Hernandez Bennetts · Neumann (Arrays, features, drift: telling gases apart; Navigation by scent: gas distribution maps; Multimodal fusion: wind estimated on a drone). Burgués · Marco (Arrays, features, drift: processing chain; Plumes and fast sensing: speed from a slow sensor; Navigation by scent: nano-drone mapping). Shigaki (Navigation by scent: moth-inspired search; Multimodal fusion: odour, wind and vision). Duisterhof · de Croon (Navigation by scent: drone swarm, benchmark). Monroy · Gonzalez-Jimenez (Navigation by scent: simulator, wind in the belief; Multimodal fusion: vision and semantics). Mainland · Keller · Vosshall (Human–machine alignment: ratings, receptor variation). Sobel group (Human–machine alignment: a distance between smells). Lee · Wiltschko (Human–machine alignment: principal odour map). Mershin (Plumes and fast sensing: diffusion is not enough; Human–machine alignment: dogs as the reference). Empty cells mean only that the list has no entry there.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 633.6 
+L 720 633.6 
+L 720 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 201.498032 129.167146 
+L 288.007517 129.167146 
+Q 293.932824 129.167146 293.932824 123.133059 
+L 293.932824 98.996712 
+Q 293.932824 92.962625 288.007517 92.962625 
+L 201.498032 92.962625 
+Q 195.572725 92.962625 195.572725 98.996712 
+L 195.572725 123.133059 
+Q 195.572725 129.167146 201.498032 129.167146 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 305.783439 129.167146 
+L 392.292924 129.167146 
+Q 398.218232 129.167146 398.218232 123.133059 
+L 398.218232 98.996712 
+Q 398.218232 92.962625 392.292924 92.962625 
+L 305.783439 92.962625 
+Q 299.858132 92.962625 299.858132 98.996712 
+L 299.858132 123.133059 
+Q 299.858132 129.167146 305.783439 129.167146 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 305.783439 173.819388 
+L 392.292924 173.819388 
+Q 398.218232 173.819388 398.218232 167.785302 
+L 398.218232 143.648954 
+Q 398.218232 137.614868 392.292924 137.614868 
+L 305.783439 137.614868 
+Q 299.858132 137.614868 299.858132 143.648954 
+L 299.858132 167.785302 
+Q 299.858132 173.819388 305.783439 173.819388 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 410.068846 173.819388 
+L 496.578331 173.819388 
+Q 502.503639 173.819388 502.503639 167.785302 
+L 502.503639 143.648954 
+Q 502.503639 137.614868 496.578331 137.614868 
+L 410.068846 137.614868 
+Q 404.143539 137.614868 404.143539 143.648954 
+L 404.143539 167.785302 
+Q 404.143539 173.819388 410.068846 173.819388 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 305.783439 218.471631 
+L 392.292924 218.471631 
+Q 398.218232 218.471631 398.218232 212.437544 
+L 398.218232 188.301197 
+Q 398.218232 182.26711 392.292924 182.26711 
+L 305.783439 182.26711 
+Q 299.858132 182.26711 299.858132 188.301197 
+L 299.858132 212.437544 
+Q 299.858132 218.471631 305.783439 218.471631 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 410.068846 218.471631 
+L 496.578331 218.471631 
+Q 502.503639 218.471631 502.503639 212.437544 
+L 502.503639 188.301197 
+Q 502.503639 182.26711 496.578331 182.26711 
+L 410.068846 182.26711 
+Q 404.143539 182.26711 404.143539 188.301197 
+L 404.143539 212.437544 
+Q 404.143539 218.471631 410.068846 218.471631 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 201.498032 263.123873 
+L 288.007517 263.123873 
+Q 293.932824 263.123873 293.932824 257.089786 
+L 293.932824 232.953439 
+Q 293.932824 226.919352 288.007517 226.919352 
+L 201.498032 226.919352 
+Q 195.572725 226.919352 195.572725 232.953439 
+L 195.572725 257.089786 
+Q 195.572725 263.123873 201.498032 263.123873 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 410.068846 263.123873 
+L 496.578331 263.123873 
+Q 502.503639 263.123873 502.503639 257.089786 
+L 502.503639 232.953439 
+Q 502.503639 226.919352 496.578331 226.919352 
+L 410.068846 226.919352 
+Q 404.143539 226.919352 404.143539 232.953439 
+L 404.143539 257.089786 
+Q 404.143539 263.123873 410.068846 263.123873 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 618.63966 263.123873 
+L 705.149146 263.123873 
+Q 711.074453 263.123873 711.074453 257.089786 
+L 711.074453 232.953439 
+Q 711.074453 226.919352 705.149146 226.919352 
+L 618.63966 226.919352 
+Q 612.714353 226.919352 612.714353 232.953439 
+L 612.714353 257.089786 
+Q 612.714353 263.123873 618.63966 263.123873 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ff8f8f; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 201.498032 307.776116 
+L 288.007517 307.776116 
+Q 293.932824 307.776116 293.932824 301.742029 
+L 293.932824 277.605682 
+Q 293.932824 271.571595 288.007517 271.571595 
+L 201.498032 271.571595 
+Q 195.572725 271.571595 195.572725 277.605682 
+L 195.572725 301.742029 
+Q 195.572725 307.776116 201.498032 307.776116 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 305.783439 307.776116 
+L 392.292924 307.776116 
+Q 398.218232 307.776116 398.218232 301.742029 
+L 398.218232 277.605682 
+Q 398.218232 271.571595 392.292924 271.571595 
+L 305.783439 271.571595 
+Q 299.858132 271.571595 299.858132 277.605682 
+L 299.858132 301.742029 
+Q 299.858132 307.776116 305.783439 307.776116 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 410.068846 307.776116 
+L 496.578331 307.776116 
+Q 502.503639 307.776116 502.503639 301.742029 
+L 502.503639 277.605682 
+Q 502.503639 271.571595 496.578331 271.571595 
+L 410.068846 271.571595 
+Q 404.143539 271.571595 404.143539 277.605682 
+L 404.143539 301.742029 
+Q 404.143539 307.776116 410.068846 307.776116 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 410.068846 352.428358 
+L 496.578331 352.428358 
+Q 502.503639 352.428358 502.503639 346.394271 
+L 502.503639 322.257924 
+Q 502.503639 316.223837 496.578331 316.223837 
+L 410.068846 316.223837 
+Q 404.143539 316.223837 404.143539 322.257924 
+L 404.143539 346.394271 
+Q 404.143539 352.428358 410.068846 352.428358 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 618.63966 352.428358 
+L 705.149146 352.428358 
+Q 711.074453 352.428358 711.074453 346.394271 
+L 711.074453 322.257924 
+Q 711.074453 316.223837 705.149146 316.223837 
+L 618.63966 316.223837 
+Q 612.714353 316.223837 612.714353 322.257924 
+L 612.714353 346.394271 
+Q 612.714353 352.428358 618.63966 352.428358 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ff8f8f; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 410.068846 397.0806 
+L 496.578331 397.0806 
+Q 502.503639 397.0806 502.503639 391.046514 
+L 502.503639 366.910166 
+Q 502.503639 360.87608 496.578331 360.87608 
+L 410.068846 360.87608 
+Q 404.143539 360.87608 404.143539 366.910166 
+L 404.143539 391.046514 
+Q 404.143539 397.0806 410.068846 397.0806 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 410.068846 441.732843 
+L 496.578331 441.732843 
+Q 502.503639 441.732843 502.503639 435.698756 
+L 502.503639 411.562409 
+Q 502.503639 405.528322 496.578331 405.528322 
+L 410.068846 405.528322 
+Q 404.143539 405.528322 404.143539 411.562409 
+L 404.143539 435.698756 
+Q 404.143539 441.732843 410.068846 441.732843 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 618.63966 441.732843 
+L 705.149146 441.732843 
+Q 711.074453 441.732843 711.074453 435.698756 
+L 711.074453 411.562409 
+Q 711.074453 405.528322 705.149146 405.528322 
+L 618.63966 405.528322 
+Q 612.714353 405.528322 612.714353 411.562409 
+L 612.714353 435.698756 
+Q 612.714353 441.732843 618.63966 441.732843 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #ff8f8f; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 514.354253 486.385085 
+L 600.863738 486.385085 
+Q 606.789046 486.385085 606.789046 480.350998 
+L 606.789046 456.214651 
+Q 606.789046 450.180564 600.863738 450.180564 
+L 514.354253 450.180564 
+Q 508.428946 450.180564 508.428946 456.214651 
+L 508.428946 480.350998 
+Q 508.428946 486.385085 514.354253 486.385085 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 514.354253 531.037328 
+L 600.863738 531.037328 
+Q 606.789046 531.037328 606.789046 525.003241 
+L 606.789046 500.866894 
+Q 606.789046 494.832807 600.863738 494.832807 
+L 514.354253 494.832807 
+Q 508.428946 494.832807 508.428946 500.866894 
+L 508.428946 525.003241 
+Q 508.428946 531.037328 514.354253 531.037328 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 514.354253 575.68957 
+L 600.863738 575.68957 
+Q 606.789046 575.68957 606.789046 569.655483 
+L 606.789046 545.519136 
+Q 606.789046 539.485049 600.863738 539.485049 
+L 514.354253 539.485049 
+Q 508.428946 539.485049 508.428946 545.519136 
+L 508.428946 569.655483 
+Q 508.428946 575.68957 514.354253 575.68957 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 305.783439 620.341812 
+L 392.292924 620.341812 
+Q 398.218232 620.341812 398.218232 614.307726 
+L 398.218232 590.171378 
+Q 398.218232 584.137292 392.292924 584.137292 
+L 305.783439 584.137292 
+Q 299.858132 584.137292 299.858132 590.171378 
+L 299.858132 614.307726 
+Q 299.858132 620.341812 305.783439 620.341812 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 514.354253 620.341812 
+L 600.863738 620.341812 
+Q 606.789046 620.341812 606.789046 614.307726 
+L 606.789046 590.171378 
+Q 606.789046 584.137292 600.863738 584.137292 
+L 514.354253 584.137292 
+Q 508.428946 584.137292 508.428946 590.171378 
+L 508.428946 614.307726 
+Q 508.428946 620.341812 514.354253 620.341812 
+z
+" clip-path="url(#p4710496d63)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 5.962894 88.738764 
+L 711.074453 88.738764 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 5.962894 133.391007 
+L 711.074453 133.391007 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 5.962894 178.043249 
+L 711.074453 178.043249 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 5.962894 222.695492 
+L 711.074453 222.695492 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 5.962894 267.347734 
+L 711.074453 267.347734 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 5.962894 311.999976 
+L 711.074453 311.999976 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 5.962894 356.652219 
+L 711.074453 356.652219 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 5.962894 401.304461 
+L 711.074453 401.304461 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 5.962894 445.956704 
+L 711.074453 445.956704 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 5.962894 490.608946 
+L 711.074453 490.608946 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 5.962894 535.261188 
+L 711.074453 535.261188 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 5.962894 579.913431 
+L 711.074453 579.913431 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 5.962894 624.565673 
+L 711.074453 624.565673 
+" clip-path="url(#p4710496d63)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(194.861368 47.297544)">Arrays, features,</text>
+    <text style="fill: #56d9c9; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(231.813165 58.738361)">drift</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="244.752775" y="81.705632" transform="rotate(-0 244.752775 81.705632)">Modules 13–15</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #8dbdff; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(314.630994 47.297544)">Plumes and</text>
+    <text style="fill: #8dbdff; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(312.907518 58.656329)">fast sensing</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="349.038182" y="81.705632" transform="rotate(-0 349.038182 81.705632)">Module 16</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffbe78; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(421.210815 47.256529)">Navigation</text>
+    <text style="fill: #ffbe78; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(428.271245 58.697345)">by scent</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="453.323589" y="81.705632" transform="rotate(-0 453.323589 81.705632)">Module 17</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #c1a5ff; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(509.140832 47.297544)">Human–machine</text>
+    <text style="fill: #c1a5ff; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.693019 58.656329)">alignment</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="557.608996" y="81.705632" transform="rotate(-0 557.608996 81.705632)">Module 18</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #ff8f8f; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(628.645497 47.33856)">Multimodal</text>
+    <text style="fill: #ff8f8f; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(643.604715 58.697345)">fusion</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="661.894403" y="81.705632" transform="rotate(-0 661.894403 81.705632)">Module 19</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="113.962229" transform="rotate(-0 183.72211 113.962229)">Schmuker · Dennler</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(206.692657 108.367331)">drift benchmark</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(232.634337 119.005253)">audit</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(319.30615 108.367331)">whiff timing,</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(327.295057 119.005253)">fast nose</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="158.614472" transform="rotate(-0 183.72211 158.614472)">Crimaldi</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="349.038182" y="158.338534" transform="rotate(-0 349.038182 158.338534)">plume imaging</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(419.572612 153.019573)">mouse, model</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(430.341011 163.657495)">and robot</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="203.266714" transform="rotate(-0 183.72211 203.266714)">Celani · Vergassola</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="349.038182" y="202.990777" transform="rotate(-0 349.038182 202.990777)">whiff statistics</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="453.323589" y="202.990777" transform="rotate(-0 453.323589 202.990777)">infotaxis</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(101.028048 242.239564)">Lilienthal · Fan ·</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(15.425157 253.598349)">Hernandez Bennetts · Neumann</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(214.675626 242.324058)">telling gases</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(232.100704 252.96198)">apart</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(416.344839 242.324058)">gas distribution</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(440.295972 252.96198)">maps</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(625.237762 242.324058)">wind estimated</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(636.346825 252.96198)">on a drone</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="292.781199" transform="rotate(-0 183.72211 292.781199)">Burgués · Marco</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="244.752775" y="292.295261" transform="rotate(-0 244.752775 292.295261)">processing chain</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(317.705994 286.9763)">speed from a</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(321.202439 297.614222)">slow sensor</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(425.982143 286.9763)">nano-drone</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(432.409487 297.614222)">mapping</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="337.223441" transform="rotate(-0 183.72211 337.223441)">Shigaki</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(420.280659 331.628543)">moth-inspired</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(437.547651 342.266465)">search</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(633.853817 331.628543)">odour, wind</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(637.606317 342.266465)">and vision</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="381.875684" transform="rotate(-0 183.72211 381.875684)">Duisterhof · de Croon</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(420.8373 376.280785)">drone swarm,</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(426.512065 386.918707)">benchmark</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="426.527926" transform="rotate(-0 183.72211 426.527926)">Monroy · Gonzalez-Jimenez</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(416.69144 420.933028)">simulator, wind</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(425.006909 431.57095)">in the belief</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(637.606317 420.933028)">vision and</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(637.681278 431.57095)">semantics</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="471.180169" transform="rotate(-0 183.72211 471.180169)">Mainland · Keller · Vosshall</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(518.004386 465.58527)">ratings, receptor</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(536.60509 476.223192)">variation</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="515.832411" transform="rotate(-0 183.72211 515.832411)">Sobel group</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(533.061144 510.237512)">a distance</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(520.420949 520.875434)">between smells</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="560.484653" transform="rotate(-0 183.72211 560.484653)">Lee · Wiltschko</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(537.133527 554.889755)">principal</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(531.754894 565.527677)">odour map</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="183.72211" y="605.136896" transform="rotate(-0 183.72211 605.136896)">Mershin</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(323.334002 599.541997)">diffusion is</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(321.874119 610.179919)">not enough</text>
+   </g>
+   <g id="text_44">
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(529.997394 599.541997)">dogs as the</text>
+    <text style="fill: #e5edf0; font: 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(534.932199 610.179919)">reference</text>
+   </g>
+   <g id="text_45">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">Whose work to read for which theme</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4710496d63">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="602.201864"/>
+  </clipPath>
+ </defs>
+</svg>

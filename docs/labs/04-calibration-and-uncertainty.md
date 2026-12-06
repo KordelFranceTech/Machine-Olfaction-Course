@@ -1,133 +1,82 @@
 ---
-layout: default
-title: 'Lab 04: calibration and uncertainty'
+layout: course
+title: "Calibration and uncertainty"
+section: labs
+kicker: "Lab 04 · goes with stage B7"
+meta: "About 3 hours · needs Module 11"
+math: true
 ---
 
-<a id="page-top"></a>
+**Question.** A calibration line with $$R^2 = 0.99996$$ looks finished. What does it establish, and what does it leave open: the smallest level you can detect, the uncertainty of a reported value, and whether either holds tomorrow?
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [**Labs**](index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Labs](index.md) / Lab 04: calibration and uncertainty
-
-**Lab 04 of 8**
-
-<!-- course-navigation:end -->
-
-# Lab 04: calibration and uncertainty
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Question](#section-question)
-- [Calculation](#section-calculation)
-- [Tasks](#section-tasks)
-- [Worked interpretation](#section-worked-interpretation)
-- [Design decision carried forward](#section-design-decision-carried-forward)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Time:** 3 hours. **Preparation:** Modules 10–11 and introductory statistics.
+## What you need
 
-<a id="section-question"></a>
+- The notebook [`lab04-calibration-and-uncertainty.ipynb`](../assets/notebooks/lab04-calibration-and-uncertainty.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab04_calibration_and_uncertainty.py`.
+- [`b7-oxygen.csv`](../assets/data/build/b7-oxygen.csv): two days of the oxygen element of [stage B7](../build/b7-calibration.md). Each row is one exposure, with the current in the zero gas and in the sample. Synthetic.
 
-## Question
+A *reading* is sample minus its own zero. From $$n$$ blank readings with mean $$\bar y_B$$ and standard deviation $$s_B$$, and a calibration slope $$s$$, [Module 11](../modules/11-calibration-and-uncertainty.md) gives the critical value and the detection limit:
 
-What is established by a good linear calibration, and what remains unknown? Fit invented measurements, inspect residuals, compute an illustrative blank-based detection estimate, and examine a new-day offset that the original regression cannot remove.
-
-The concentration unit is a fictitious arbitrary concentration unit, abbreviated `cu`. Response is nA. Neither represents a particular chemical system.
-
-| c (cu) | Response (nA) |
-| --- | --- |
-| 0 | 1.1 |
-| 1 | 2.8 |
-| 2 | 5.1 |
-| 3 | 6.9 |
-| 4 | 9.2 |
-| 5 | 10.8 |
-| 6 | 13.1 |
-| 7 | 14.9 |
-
-[![A conceptual robot arm moves a closed amber vial beside a circular tray of separate clear vials.](../assets/editorial/unique/u057-labs-04-calibration-and-uncertainty.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u057-labs-04-calibration-and-uncertainty.png)
-
-*Conceptual robotics artwork · Repeated robotic handling would still leave the calibration question: does the same response relationship hold today? The new-day offset in this exercise is synthetic; no robot performance is implied.*
-
-<a id="section-calculation"></a>
-
-## Calculation
-
-```python
-from math import sqrt
-from statistics import mean, stdev
-x = [0,1,2,3,4,5,6,7]
-y = [1.1,2.8,5.1,6.9,9.2,10.8,13.1,14.9]
-xb, yb = mean(x), mean(y)
-Sxx = sum((v-xb)**2 for v in x)
-m = sum((a-xb)*(b-yb) for a,b in zip(x,y))/Sxx
-b = yb-m*xb
-res = [v-(b+m*c) for c,v in zip(x,y)]
-s = sqrt(sum(e*e for e in res)/(len(x)-2))
-blank = [0.97,1.02,1.01,0.99,1.03,0.98]
-s_blank = stdev(blank)
-illustrative_lod = 3*s_blank/abs(m)
-y_unknown = 7.05
-c_est = (y_unknown-b)/m
-# Local delta-method approximation, one future response, no x uncertainty.
-u_c = s/abs(m)*sqrt(1+1/len(x)+(c_est-xb)**2/Sxx)
-print(f"slope={m:.6f} nA/cu intercept={b:.6f} nA")
-print(f"residual SD={s:.6f} nA")
-print("residuals:", [round(v,6) for v in res])
-print(f"illustrative 3s blank estimate={illustrative_lod:.6f} cu")
-print(f"unknown estimate={c_est:.6f} cu approximate u={u_c:.6f} cu")
-print(f"0.5 nA new-day offset creates error={0.5/m:.6f} cu")
-assert 1.9 < m < 2.1
-assert 2.9 < c_est < 3.1
-```
-
-The fit should yield a slope near 2 nA/cu and an unknown estimate near 3 cu. The code's uncertainty is an illustrative local approximation using the linear calibration residuals and leverage. It assumes independent homoscedastic response errors, negligible reference-concentration uncertainty, an adequate linear model, and a future observation from the same population. It is not a complete uncertainty budget.
-
-<a id="section-tasks"></a>
+$$ y_C = \bar y_B + t_{0.95,\,n-1}\; s_B \sqrt{1 + \tfrac{1}{n}}, \qquad c_D = \frac{2\,(y_C - \bar y_B)}{s} $$
 
 ## Tasks
 
-1. Derive the least-squares slope and intercept from the two normal equations.
-2. Plot the residuals or inspect their signs. Is a high coefficient of determination enough to establish low-concentration detection?
-3. Explain why the separate blank standard deviation is much smaller than the calibration residual standard deviation in this invented example. What evidence would be needed before using it for detection performance?
-4. Add 0.5 nA to every reading on a new day. Evaluate the concentration error if the old calibration is used unchanged.
-5. Identify the covariance between estimated slope and intercept. Explain how the compact prediction-uncertainty expression accounts for calibration leverage without treating those parameters as independent.
-6. Design a study to determine whether the response variance increases with concentration. Describe when a weighted fit might be appropriate.
+1. **Blanks.** Compute the mean and standard deviation of the twenty day-1 blanks. Test for a trend against run order and for a normal shape. Repeat on the raw sample current. *Hand in* $$s_B$$, both test results, and what pairing with the zero removes.
+2. **The line.** Fit the fifteen calibration readings. Plot residuals against level and tabulate their scatter at each level. *Hand in* the slope with its standard error, the plot, and a reason why the residual standard deviation $$s_y$$ is not the scatter to use for a detection limit.
+3. **Limits.** Compute $$y_C$$ and $$c_D$$. Count the low-level readings above $$y_C$$. Put a 90 % interval on $$s_B$$ with the chi-squared distribution and carry it to $$c_D$$. *Hand in* $$c_D$$ with its interval, the count, and the number of blanks that would bring the upper end within 20 %.
+4. **Two concentrations and a t-test.** Simulate thirty blanks and thirty readings at 0.03 % oxygen, a quarter of $$c_D$$, and run a t-test. *Hand in* the p-value, the fraction of single readings above $$y_C$$, the smallest level the test calls significant with 3, 30 and 100 readings, and a two-sentence verdict on the shortcut.
+5. **Budget.** For one reading near 10 % and one near 1 %, list four standard uncertainties: repeatability, the calibration line, the standards and the day-to-day change of sensitivity. *Hand in* both budgets, the expanded uncertainty $$U$$ of each, and the term to attack first in each.
+6. **Day 2.** Apply the day-1 line and $$y_C$$ to day 2 and run the acceptance rows of stage B7. Then find how often an instrument that detects only 80 % of samples at $$c_D$$ still passes "17 of 20". *Hand in* pass or fail for each row and that probability.
 
-<a id="section-worked-interpretation"></a>
+## What good work shows
 
-## Worked interpretation
+<details markdown="1">
+<summary>Show</summary>
 
-[![The actual synthetic lab observations sit near a fitted line; a second panel separates residual scatter from the same residuals shifted by a common 0.5 nanoampere offset on a new day.](../assets/figures/unique/u025-labs-04-calibration-and-uncertainty.svg)](../assets/figures/unique/u025-labs-04-calibration-and-uncertainty.svg)
+**Task 1.** $$s_B = 0.044$$ µA about a mean of zero; no trend ($$p = 0.65$$); normality not rejected ($$p = 0.26$$). The raw sample currents scatter less, 0.037 µA, but about 0.39 µA: the baseline of the cell. Pairing costs some noise and removes the baseline, which is the part that moves from day to day.
 
-*Original Lab 04 figure calculated from the eight invented observations in the exercise. The right panel adds the task’s 0.5 nA offset without changing residual scatter; it illustrates shared bias rather than a confidence interval. Open the image for a larger view.*
+**Task 2.** Slope $$1.279 \pm 0.002$$ µA per percent. The intercept, $$0.04 \pm 0.03$$ µA, agrees with the blank mean. Replicates scatter by about 0.03 µA up to 10 % and by 0.07 to 0.10 µA above it, so $$s_y = 0.061$$ µA is set by the top of the range. Used in "3.3 σ over slope" it gives 0.16 %. A weighted fit moves the slope by 0.1 %, inside its standard error.
 
-**Read the visual:** Which contribution would repeated response measurements reduce, and which would they leave unresolved?
+**Task 3.** $$t = 1.729$$, $$y_C$$ corresponds to 0.061 % and $$c_D = 0.12$$ %. Nineteen of twenty readings at 0.12 % lie above $$y_C$$, with the same scatter as the blanks. Twenty blanks fix $$s_B$$ only to within 0.035 to 0.061 µA, so $$c_D$$ lies between 0.10 and 0.17 %. About fifty blanks bring the upper end within 20 %. A detection limit quoted to three figures is not believable.
 
-A small blank fluctuation can coexist with poor between-run reproducibility. The `3*s_blank/m` calculation illustrates a common convention; it does not establish false-positive and false-negative probabilities for the whole method. The calibration contains few low-level measurements and no independent recovery, selectivity, storage, or device-to-device assessment.
+**Task 4.** The t-test gives $$p = 0.0003$$, and "different" in 92 % of repeated experiments. Yet one reading at 0.03 % exceeds $$y_C$$ only 18 % of the time. The smallest "significant" level is 0.078 % with three readings per level, 0.018 % with thirty and 0.010 % with a hundred. It follows the number of readings, not the sensor. The test compares means and controls false positives only. A detection limit is about one reading and both kinds of error.
 
-A 0.5 nA offset produces approximately 0.25 cu error at every concentration in this linear model. Repeating the unknown many times reduces independent random scatter but does not remove that offset. A new-day blank or check standard can detect some changes, though a zero check alone cannot establish that gain and selectivity remain stable.
+**Task 5.**
 
-For homoscedastic least squares, `cov(b,m)=-xb*s^2/Sxx`. Ignoring this term while propagating slope and intercept independently can produce misleading intervals. The leverage term in the code comes from the fitted response variance at a specified concentration; inverse calibration also requires attention to its nonlinear character when slope uncertainty is substantial.
+| Input | At 10 % | At 1 % |
+| --- | --- | --- |
+| Repeatability | 0.048 | 0.035 |
+| Calibration line | 0.012 | 0.021 |
+| Standards | 0.148 | 0.027 |
+| Day to day | 0.36 | 0.036 |
+| **Combined** | **0.39** | **0.060** |
+| $$U$$ ($$k = 2$$) | 0.8 | 0.12 |
 
-> **Notice this** An automated laboratory can repeat a measurement many times while retaining the same shared calibration offset. Averaging reduces independent scatter, so ask what a new blank or check standard would reveal before asking a robot for more repeats.
-{: .learning-break}
+All in percent oxygen. At 10 % the sensitivity shift dominates, and nine readings instead of one still give 0.39. A span standard each session is the remedy. At 1 % repeatability is one of the two largest terms, and nine readings lower the total to 0.051. Use $$s_B$$ for the reading at 1 % and $$s_y$$ at 10 %: scatter grows with level.
 
-<a id="section-design-decision-carried-forward"></a>
+**Task 6.** Low level, day 1: 19 of 20, pass. Blanks, day 2: 1 of 10 above $$y_C$$, pass. Low level, day 2: 10 of 10, pass. Check standard: 9.4 % for 10 %, an error of 0.64 % against a day-1 $$U$$ of 0.31 %: fail. Sensitivity fell by 6 %, and blanks cannot see a change of slope. A sound instrument fails each count by chance less than 2 % of the time, but one that detects only 80 % still passes "17 of 20" with probability 0.41. The count catches gross failures only. To pass a sound instrument 95 % of the time and an 80 % one no more than 10 % of the time takes 38 readings with a pass mark of 34.
 
-## Design decision carried forward
+</details>
 
-Prepare a calibration table covering reference provenance, levels, replicates, device groups, humidity/temperature conditions, blanks, independent test samples, and acceptance criteria. Identify which uncertainty terms are random, shared, or correlated. Choose an explicit recalibration trigger.
+> **In the build**
+>
+> [Stage B7](../build/b7-calibration.md) runs this protocol on the oxygen element and on the ethanol element: twenty blanks, fifteen calibration readings and twenty low-level readings on day 1, then fresh standards on day 2. The numbers in this lab are those of its synthetic oxygen file. Your instrument's limits come from your own blanks.
+{: .build-box}
 
-<!-- course-footer:start -->
----
+> **With the ODK**
+>
+> Run the same protocol on one kit channel, with ethanol levels set by microlitre injections into a closed box ([ODK route](../odk.md)). Build a table with the columns of `b7-oxygen.csv`: the injected level for `oxygen_percent`, the channel's mean before the injection for `zero_ua`, and its plateau mean for `sample_ua`. Day, run and kind come from your notes.
+{: .odk-box}
 
-[Previous: Lab 03: impedance and identifiability](03-impedance-and-identifiability.md) · [All labs](index.md) · [Next: Lab 05: array diversity and shared error](05-array-design.md)
+## Going further
 
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+- **The ethanol element.** Rerun the notebook on [`b7-ethanol.csv`](../assets/data/build/b7-ethanol.csv) (synthetic), with the reading taken as zero minus sample because the resistance falls. Then set the threshold on the raw sample resistance and count the day-2 blanks it calls ethanol.
+- **Curved responses.** Where the calibration is not a line, the limit has to be found through a linearised model ([Burgués et al. 2018](https://doi.org/10.1016/j.aca.2018.01.062)).
+- **Definitions.** The decision and detection limits used here are those of [Currie (1995)](https://doi.org/10.1351/pac199567101699).

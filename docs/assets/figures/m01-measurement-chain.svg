@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="756pt" height="403.2pt" viewBox="0 0 756 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">From source to reported value: where each quantity is defined</title>
+<desc id="figure-description">Block diagram of five stages. Source: a release rate that is usually unknown. Air at the inlet: the amount fraction averaged over ten seconds, marked as the place where the measurand is defined. Gas above the film: a concentration, after the filter, dryer and tube walls. Gold under the film: a current, after partition, diffusion and reaction. Reported value: an estimate with its uncertainty, after a calibration model. Brackets assign the links to the plume modules, the sampling-path modules, the sensing-element modules and the calibration and inference modules.</desc>
+ <title>From source to reported value: where each quantity is defined</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>From source to reported value: where each quantity is defined</dc:title>
+    <dc:description>Block diagram of five stages. Source: a release rate that is usually unknown. Air at the inlet: the amount fraction averaged over ten seconds, marked as the place where the measurand is defined. Gas above the film: a concentration, after the filter, dryer and tube walls. Gold under the film: a current, after partition, diffusion and reaction. Reported value: an estimate with its uncertainty, after a calibration model. Brackets assign the links to the plume modules, the sampling-path modules, the sensing-element modules and the calibration and inference modules.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 756 403.2 
+L 756 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 23.000227 212.439819 
+L 127.285875 212.439819 
+Q 134.428727 212.439819 134.428727 206.243121 
+L 134.428727 151.092511 
+Q 134.428727 144.895814 127.285875 144.895814 
+L 23.000227 144.895814 
+Q 15.857375 144.895814 15.857375 151.092511 
+L 15.857375 206.243121 
+Q 15.857375 212.439819 23.000227 212.439819 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 174.428702 212.439819 
+L 278.714349 212.439819 
+Q 285.857202 212.439819 285.857202 206.243121 
+L 285.857202 151.092511 
+Q 285.857202 144.895814 278.714349 144.895814 
+L 174.428702 144.895814 
+Q 167.285849 144.895814 167.285849 151.092511 
+L 167.285849 206.243121 
+Q 167.285849 212.439819 174.428702 212.439819 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 2.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 325.857176 212.439819 
+L 430.142824 212.439819 
+Q 437.285676 212.439819 437.285676 206.243121 
+L 437.285676 151.092511 
+Q 437.285676 144.895814 430.142824 144.895814 
+L 325.857176 144.895814 
+Q 318.714324 144.895814 318.714324 151.092511 
+L 318.714324 206.243121 
+Q 318.714324 212.439819 325.857176 212.439819 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 477.285651 212.439819 
+L 581.571298 212.439819 
+Q 588.714151 212.439819 588.714151 206.243121 
+L 588.714151 151.092511 
+Q 588.714151 144.895814 581.571298 144.895814 
+L 477.285651 144.895814 
+Q 470.142798 144.895814 470.142798 151.092511 
+L 470.142798 206.243121 
+Q 470.142798 212.439819 477.285651 212.439819 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 628.714125 212.439819 
+L 732.999773 212.439819 
+Q 740.142625 212.439819 740.142625 206.243121 
+L 740.142625 151.092511 
+Q 740.142625 144.895814 732.999773 144.895814 
+L 628.714125 144.895814 
+Q 621.571273 144.895814 621.571273 151.092511 
+L 621.571273 206.243121 
+Q 621.571273 212.439819 628.714125 212.439819 
+z
+" clip-path="url(#p3784404602)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 138.570047 178.667816 
+Q 150.855818 178.667816 161.129127 178.667816 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 155.129127 175.667816 
+L 161.129127 178.667816 
+L 155.129127 181.667816 
+z
+" clip-path="url(#p3784404602)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 289.998522 178.667816 
+Q 302.284292 178.667816 312.557602 178.667816 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 306.557602 175.667816 
+L 312.557602 178.667816 
+L 306.557602 181.667816 
+z
+" clip-path="url(#p3784404602)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 441.426996 178.667816 
+Q 453.712767 178.667816 463.986076 178.667816 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 457.986076 175.667816 
+L 463.986076 178.667816 
+L 457.986076 181.667816 
+z
+" clip-path="url(#p3784404602)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 592.855471 178.667816 
+Q 605.141241 178.667816 615.414551 178.667816 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 609.414551 175.667816 
+L 615.414551 178.667816 
+L 609.414551 181.667816 
+z
+" clip-path="url(#p3784404602)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 226.571525 68.815388 
+Q 226.571525 104.616726 226.571525 138.741013 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 229.571525 132.741013 
+L 226.571525 138.741013 
+L 223.571525 132.741013 
+z
+" clip-path="url(#p3784404602)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 83.714474 299.813257 
+L 83.714474 310.347643 
+L 218.000102 310.347643 
+L 218.000102 299.813257 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 235.142949 299.813257 
+L 235.142949 310.347643 
+L 369.428577 310.347643 
+L 369.428577 299.813257 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #8dbdff; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 386.571423 299.813257 
+L 386.571423 310.347643 
+L 520.857051 310.347643 
+L 520.857051 299.813257 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #ffbe78; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 537.999898 299.813257 
+L 537.999898 310.347643 
+L 672.285526 310.347643 
+L 672.285526 299.813257 
+" clip-path="url(#p3784404602)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="75.143051" y="181.841097" transform="rotate(-0 75.143051 181.841097)">Source</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(41.999965 231.572234)">release rate,</text>
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(30.98891 243.329937)">usually unknown</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(211.071682 175.402355)">Air at</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(202.676682 188.27984)">the inlet</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #56d9c9; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(176.267502 231.572234)">x: amount fraction,</text>
+    <text style="fill: #56d9c9; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(175.615354 243.329937)">averaged over 10 s</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(347.564531 175.402355)">Gas above</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(355.916406 188.27984)">the film</text>
+   </g>
+   <g id="text_6">
+    <!-- $c_g = x^\prime P/RT$ -->
+    <g style="fill: #8dbdff" transform="translate(349.965 231.783875)">
+     <text>
+      <tspan style="font: oblique 10.5px 'DejaVu Sans', Arial, sans-serif" x="0 23.628418 32.654875 42.399259 49.694914" y="-0.6765624999999993">cxPRT</tspan>
+      <tspan style="font: oblique 7.35px 'DejaVu Sans', Arial, sans-serif" x="5.772949" y="1.1281250000000007">g</tspan>
+      <tspan style="font: 10.5px 'DejaVu Sans', Arial, sans-serif" x="12.784912 38.986662" y="-0.6765624999999993">=/</tspan>
+      <tspan style="font: 7.35px 'cmsy10'" x="30.333561" y="-4.887499999999999">0</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(497.539334 175.402355)">Gold under</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(507.344881 188.27984)">the film</text>
+   </g>
+   <g id="text_8">
+    <!-- $i = nFADKc_g/L$ -->
+    <g style="fill: #ffbe78" transform="translate(494.043475 231.573875)">
+     <text>
+      <tspan style="font: oblique 10.5px 'DejaVu Sans', Arial, sans-serif" x="0 15.806396 22.461182 28.500732 35.683594 43.768799 50.654297 64.931152" y="-0.640625">inFADKcL</tspan>
+      <tspan style="font: 10.5px 'DejaVu Sans', Arial, sans-serif" x="4.962891 61.393555" y="-0.640625">=/</tspan>
+      <tspan style="font: oblique 7.35px 'DejaVu Sans', Arial, sans-serif" x="56.427246" y="1.1640625">g</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(654.607301 175.402355)">Reported</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(665.150465 188.27984)">value</text>
+   </g>
+   <g id="text_10">
+    <!-- $\hat{x} \pm u$ -->
+    <g style="fill: #c1a5ff" transform="translate(667.941949 231.572234)">
+     <text>
+      <tspan style="font: 10.5px 'DejaVu Sans', Arial, sans-serif" x="6.819092 8.259521" y="-1.203125 -0.03125">̂±</tspan>
+      <tspan style="font: oblique 10.5px 'DejaVu Sans', Arial, sans-serif" x="0 19.103027" y="-0.03125">xu</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(115.570569 119.224918)">wind, dilution,</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(117.161194 130.422731)">intermittency</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(272.567013 119.224918)">filter, dryer,</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(276.781075 130.422731)">tube walls</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(430.904862 108.027106)">partition,</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(430.650956 119.224918)">diffusion,</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(433.304081 130.422731)">reaction</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(578.680212 119.224918)">calibration</text>
+    <text style="fill: #aebec7; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(589.573181 130.422731)">model</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #56d9c9; font: 700 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="226.571525" y="59.456317" transform="rotate(-0 226.571525 59.456317)">the measurand is defined here</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(134.394437 327.621049)">plume</text>
+    <text style="fill: #aebec7; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(110.664437 339.378752)">Modules 16, 17</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #8dbdff; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(264.705606 327.621049)">sampling path</text>
+    <text style="fill: #8dbdff; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(262.804942 339.378752)">Modules 07–09</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #ffbe78; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(410.2508 327.621049)">sensing element</text>
+    <text style="fill: #ffbe78; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(414.233417 339.378752)">Modules 02–06</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #c1a5ff; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(549.441032 327.621049)">calibration, inference</text>
+    <text style="fill: #c1a5ff; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(565.661891 339.378752)">Modules 11–15</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="389.602337" transform="rotate(-0 378 389.602337)">Every arrow can change the number. A calibration ties the last box back to the second.</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="378" y="14.397896" transform="rotate(-0 378 14.397896)">Where each number lives</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3784404602">
+   <rect x="3.00024" y="28.397896" width="749.99952" height="371.801864"/>
+  </clipPath>
+ </defs>
+</svg>

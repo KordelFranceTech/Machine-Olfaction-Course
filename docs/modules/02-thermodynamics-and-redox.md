@@ -1,270 +1,173 @@
 ---
-layout: default
-title: 'Thermodynamics, redox, and electrode potential'
+layout: course
+title: "Thermodynamics and redox"
+section: modules
+kicker: "Module 02 · Part 1: foundations"
+meta: "Entry-level graduate · about 4 hours · needs Module 01"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** read an electrode potential as an energy for electrons, apply the Nernst equation with its reference stated, tell a kinetic limit from a transport limit, and explain how stage B3 chooses an operating potential.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / Thermodynamics, redox, and electrode potential
-
-**Module 02 of 18**
-
-<!-- course-navigation:end -->
-
-# 02. Thermodynamics, redox, and electrode potential
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [An electrode is an adjustable electron reservoir](#section-an-electrode-is-an-adjustable-electron-reservoir)
-- [Chemical and electrochemical potential](#section-chemical-and-electrochemical-potential)
-- [Deriving the Nernst relation](#section-deriving-the-nernst-relation)
-- [Potential exists between two points](#section-potential-exists-between-two-points)
-- [Overpotential and kinetic limitation](#section-overpotential-and-kinetic-limitation)
-- [Tafel behavior is a conditional approximation](#section-tafel-behavior-is-a-conditional-approximation)
-- [Ohmic drop and what the potentiostat actually controls](#section-ohmic-drop-and-what-the-potentiostat-actually-controls)
-- [Coupling thermodynamics, kinetics, and transport](#section-coupling-thermodynamics-kinetics-and-transport)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [Problems and worked answers](#section-problems-and-worked-answers)
-- [Further study](#section-further-study)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-**Level:** undergraduate engineering. **Suggested effort:** 6–8 hours. **Prerequisites:** Module 01; logarithms; introductory Gibbs energy and electric circuits.
+## An electrode sets the energy of electrons
 
-<a id="section-learning-outcomes"></a>
+An **electrode** is an electron conductor, here gold, in contact with an ion conductor, the **electrolyte**, here the ionic-liquid film. At their interface a molecule can gain electrons (**reduction**) or lose them (**oxidation**):
 
-## Learning outcomes
+$$ \mathrm{Ox} + n\,e^- \rightleftharpoons \mathrm{Red} $$
 
-You will relate chemical potential to electrical work; use the Nernst equation with an explicit reaction and reference; distinguish equilibrium, kinetic, and transport effects; calculate simple Butler–Volmer behavior; and identify errors caused by reference drift and uncompensated resistance.
+The reference build uses one such reaction. In a dry ionic liquid, oxygen takes one electron and becomes superoxide ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834)):
 
-<a id="section-an-electrode-is-an-adjustable-electron-reservoir"></a>
+$$ \mathrm{O_2} + e^- \rightleftharpoons \mathrm{O_2^{\bullet-}} $$
 
-## An electrode is an adjustable electron reservoir
+The electrode **potential** $$E$$ is energy per unit charge. Making it more negative raises the energy of electrons in the gold until moving one onto an oxygen molecule is downhill. For a complete cell that passes $$n$$ electrons per reaction, the Gibbs energy change is
 
-In a metal wire, electrons carry current. In an electrolyte, ions carry much of the current. An electrode interface connects these worlds. Electrons can cross the interface through a chemical reaction, or charge can accumulate without a sustained electron-transfer reaction. The second mechanism is explored in Module 04.
+$$ \Delta G = -nFE_\mathrm{cell} $$
 
-Consider a generic dissolved couple:
+with $$F = 96\,485$$ C/mol, the Faraday constant. One electron moved through 1.0 V is 96.5 kJ/mol, so a few volts span the energies of chemical bonds. An adjustable potential is a chemical reagent with a dial.
 
-```text
-Ox + n e^- ⇌ Red
-```
+Whether a current flows, and how large it is, depends on three separate questions.
 
-The symbols represent oxidized and reduced forms, not a recommended sensing chemistry. A reduction accepts electrons; oxidation releases them. Changing electrode potential changes the energetic conditions for transfer. It does not guarantee that a reaction proceeds rapidly, selectively, reversibly, or without competition.
+| Question | Decided by | Quantities | Where |
+| --- | --- | --- | --- |
+| Is the reaction downhill? | Thermodynamics | Potential, activities | This module |
+| Is electron transfer fast? | Kinetics | Exchange current, overpotential | This module |
+| Can the reactant arrive fast enough? | Transport | Diffusion coefficient, film thickness | [Module 03](03-transport-and-partitioning.md) |
 
-Three separate questions are needed. Is a process thermodynamically favorable? Is electron transfer fast enough? Can reactant reach the electrode at the required rate? A large driving force answers only the first question. In sensing, a plateau current often reflects supply of molecules rather than a ceiling on the electrical capability of the instrument.
+The standard text is [Bard, Faulkner & White, *Electrochemical Methods*](https://www.wiley.com/en-us/electrochemical-methods-fundamentals-and-applications-3rd-edition-p-9781119334064); [Elgrishi et al. (2018)](https://doi.org/10.1021/acs.jchemed.7b00361) is a free and practical introduction.
 
-For a structured course reference, see [Bard, Faulkner, and White, *Electrochemical Methods*, third edition](https://www.wiley.com/en-us/electrochemical-methods-fundamentals-and-applications-3rd-edition-p-9781119334064). The publisher provides a first-chapter excerpt; the complete textbook is a library or purchase resource.
+## The Nernst equation
 
-[![An abstract field of luminous particles suggesting molecular motion.](../assets/editorial/molecular-motion.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/molecular-motion.png)
+At equilibrium no net current flows, and the potential is fixed by how much of each form is present:
 
-*Conceptual artwork · Chemical and electrical driving forces share an energy accounting framework. The particles are an artistic metaphor, not a simulated reaction.*
+$$ E_\mathrm{eq} = E^{\circ\prime} + \frac{RT}{nF}\,\ln\frac{a_\mathrm{Ox}}{a_\mathrm{Red}} $$
 
-<a id="section-chemical-and-electrochemical-potential"></a>
+The **activity** $$a$$ is an effective concentration: concentration multiplied by a coefficient that equals one only in dilute solution. An ionic liquid is nowhere near dilute, so the **formal potential** $$E^{\circ\prime}$$ absorbs those coefficients and belongs to one liquid at one water content ([IUPAC](https://goldbook.iupac.org/terms/view/09068)).
 
-## Chemical and electrochemical potential
+At 25 °C, $$RT/F = 25.69$$ mV, so each tenfold change in the ratio moves the potential by $$59.16/n$$ mV.
 
-Chemical potential is the change in Gibbs energy associated with adding a small amount of a species under specified conditions. For a simple activity convention:
+**Worked example.** For one electron and $$a_\mathrm{Ox}/a_\mathrm{Red} = 100$$, $$E_\mathrm{eq} - E^{\circ\prime} = 25.69 \times \ln 100 = 118.3$$ mV. At a ratio of 10 it is 59.2 mV.
 
-```text
-mu_i = mu_i° + RT ln(a_i)
-mu_tilde_i = mu_i + z_i F phi
-```
+[![Left: the Nernst slope, 59.2 millivolts per decade for one electron. Right: one electrode potential read as three numbers against three references.](../assets/figures/m02-nernst-and-references.svg)](../assets/figures/m02-nernst-and-references.svg)
 
-`mu_i` and `mu_tilde_i` are in J/mol; `z_i` is signed ionic charge number; `F ≈ 96485.33212 C/mol`; `phi` is electric potential in V. The product `C/mol × J/C` has units of J/mol. This unit check explains why electrical and chemical driving forces can appear in one expression. IUPAC defines [electrochemical potential](https://goldbook.iupac.org/terms/view/E01945) in terms of the partial molar Gibbs energy in a specified phase.
+A sensor that reads potential at zero current therefore covers many decades, but a 1 mV error is a 4 % error in concentration. The reference build works differently: it runs far from equilibrium and reads a current proportional to concentration.
 
-For a complete reversible cell transferring `n` electrons per reaction event written in molar form:
+## A potential is always against something
 
-```text
-Delta_r G = -n F E_cell
-```
+A voltmeter has two leads. Only differences of potential can be measured, so "held at −1.25 V" means nothing until the second electrode is named.
 
-The reaction equation matters. Multiplying every coefficient by two doubles `n` and `Delta_r G`, but leaves the equilibrium cell voltage unchanged. Do not confuse extensive reaction energy with the intensive potential difference.
+A **reference electrode** is that second electrode: one whose own potential stays put, because its redox couple has fixed activities and almost no current passes through it. The same working electrode gives a different number against each reference.
 
-<a id="section-deriving-the-nernst-relation"></a>
+| Reference, in water at 25 °C | Position on the hydrogen scale |
+| --- | --- |
+| Standard hydrogen electrode | 0 V, by definition |
+| Silver/silver chloride in saturated KCl | +0.197 V |
+| Saturated calomel | +0.241 V |
 
-## Deriving the Nernst relation
+None of these fits inside a 27 µm film, so the build's three-electrode chip uses a bare silver track. That is a **quasi-reference**: it has no defined couple, and its potential drifts with the liquid's composition. The remedy is an internal standard. Dissolve a little ferrocene, measure its wave in the same film, and quote every potential against it, as recommended for non-aqueous work ([Gritzner & Kůta 1984](https://doi.org/10.1351/pac198456040461)) and characterised in ionic liquids ([Rogers et al. 2008](https://doi.org/10.1021/jp710134e)).
 
-For a reaction with reaction quotient `Q`, combine `Delta_r G = Delta_r G° + RT ln Q` with electrical work:
+[![Left: a three-electrode chip, where the potentiostat controls one interface. Right: a two-terminal chip, where the applied voltage is shared between two interfaces and the film.](../assets/figures/m02-three-electrode-cell.svg)](../assets/figures/m02-three-electrode-cell.svg)
 
-```text
--n F E_eq = -n F E° + RT ln Q
-E_eq = E° - (RT/nF) ln Q
-```
+A **potentiostat** uses three electrodes to control one interface. It senses the potential between the **working** electrode and the reference, and drives whatever current is needed through a third, **counter** electrode to hold that potential at the set value. The reference carries no current, so it stays put.
 
-For `Ox + n e^- ⇌ Red`, with the electron contribution represented by electrode potential:
+An interdigitated chip has two terminals. The applied voltage is then shared:
 
-```text
-E_eq = E° + (RT/nF) ln(a_Ox/a_Red)
-```
+$$ V = \Delta\phi_1 + iR_\mathrm{film} + \Delta\phi_2 $$
 
-At `298.15 K`, one decade in the activity ratio changes potential by about `59.16/n mV`. That familiar slope applies to this defined equilibrium model; it is not a universal sensor sensitivity. The [IUPAC Nernst entry](https://goldbook.iupac.org/terms/view/09068) also distinguishes a standard potential from a formal potential adapted to a particular chemical environment.
+Neither interfacial drop $$\Delta\phi$$ is known on its own. This is why stage B3 finds potentials on a three-electrode chip first. The middle term, the **ohmic drop**, is small in the build: 9 Ω of film at 30 µA is 0.27 mV ([Module 05](05-ionic-liquids-and-materials.md)). In a film that has pulled back from the electrode it need not be.
 
-### Worked example 1: An activity ratio changes
+## Kinetics: what a current costs
 
-A one-electron couple has `a_Ox/a_Red = 100`. At 298.15 K:
+Driving a net current takes a departure from equilibrium, the **overpotential** $$\eta = E - E_\mathrm{eq}$$. For a one-electron step the Butler–Volmer equation gives the current density:
 
-```text
-E_eq - E° = (0.0256926 V) ln(100)
-           = 0.1183 V
-```
+$$ j = j_0\left[\exp\!\left(\frac{\alpha_a F\eta}{RT}\right) - \exp\!\left(-\frac{\alpha_c F\eta}{RT}\right)\right] $$
 
-If the ratio falls to 10, the potential becomes `E° + 0.05916 V`. The change is minus 59.16 mV. No absolute numerical potential can be reported until `E°` and its reference scale are specified.
+The **exchange current density** $$j_0$$ is the rate at which the couple swaps electrons in both directions at equilibrium; it measures how fast the reaction is on this surface. The transfer coefficients $$\alpha_a$$ and $$\alpha_c$$ are both near 0.5 for a simple step.
 
-For a two-electron reaction with the same quotient structure, each decade would contribute about 29.58 mV. Real multistep reactions can involve proton coupling, intermediates, or changing activities; the simple slope must not be applied without the balanced reaction.
+**Worked example.** Take $$j_0 = 1$$ A/m² and $$\alpha_a = \alpha_c = 0.5$$. At $$\eta = 10$$ mV, $$j = 0.392$$ A/m², or 4.9 µA on the build's 12.6 mm² disc. The linear rule $$j \approx j_0 F\eta/RT$$ gives 0.389: close. At 100 mV the equation gives 6.86 A/m² and the linear rule 3.89: not close.
 
-[![Equilibrium potential relative to the standard potential increases linearly with log activity ratio, with a slope of 59.16 millivolts per decade for one electron and half that for two.](../assets/figures/f02-nernst-ratio.svg)](../assets/figures/f02-nernst-ratio.svg)
+Two limits are worth keeping.
 
-**Read the slope.** Original plot of the stated Nernst equation for `Ox + n e⁻ ⇌ Red` at 298.15 K. The horizontal axis is logarithmic. It describes equilibrium activity dependence; it is not a measured gas-sensor calibration. Select the image for its full-size version.
+- **Small $$\eta$$: a resistor.** The interface behaves as a charge-transfer resistance $$R_\mathrm{ct} = RT/(F j_0 A)$$, here $$25.69\ \mathrm{mV}/12.6\ \mathrm{µA} = 2.0$$ kΩ. It is the parallel resistor of the dummy cell in [stage B1](../build/b1-potentiostat-check.md).
+- **Large $$\eta$$: one exponential.** The current grows tenfold for every $$59.16/\alpha = 118$$ mV, the Tafel slope.
 
-**Predict:** how would the plotted voltage difference change if both activities doubled while their ratio stayed constant?
+## From wave to plateau
 
-<a id="section-potential-exists-between-two-points"></a>
+Push the potential far enough and the reaction outruns the supply. Every oxygen molecule that reaches the gold reacts, the concentration there falls to zero, and the current stops rising. That **plateau** is set by transport alone ([Module 03](03-transport-and-partitioning.md)):
 
-## Potential exists between two points
+$$ i_\mathrm{ss} = \frac{nFADKc_g}{L} $$
 
-A statement such as “the electrode was held at 0.3 V” is incomplete. Relative to which electrode, in which electrolyte, at what temperature? A reference electrode provides a reproducible potential against which a working electrode can be controlled or measured. Its composition and junction environment are part of the experiment.
+[![Left: Butler–Volmer current against overpotential with its two limits. Right: reduction waves for fast and slow electron transfer rising to the same plateau.](../assets/figures/m02-kinetics-to-plateau.svg)](../assets/figures/m02-kinetics-to-plateau.svg)
 
-An ideal reference draws negligible current. Passing substantial current through it changes interfacial conditions and can move its potential. A three-electrode arrangement therefore separates functions:
+On the way there the current traces a wave. For a fast couple whose product does not build up, the wave of a reduction is
 
-```text
-Working electrode: reaction or interfacial response of interest
-Reference electrode: potential observation with negligible current
-Counter electrode: completes the current path
-```
+$$ \frac{i}{i_\mathrm{ss}} = \frac{1}{1 + \exp\!\big[F(E - E_{1/2})/RT\big]} $$
 
-A potentiostat adjusts the counter electrode so that the measured working-to-reference potential follows the requested value, subject to its voltage and current limits. A two-electrode cell controls a total cell voltage that includes both interfaces and the electrolyte. It may be appropriate, but its voltage cannot automatically be interpreted as one working-electrode potential.
+where the **half-wave potential** $$E_{1/2}$$ is where the current is half the plateau. Slow electron transfer moves the wave to more negative potentials and stretches it, but leaves the plateau where it was. In the figure, a standard rate constant $$k^0$$ of one hundredth of the film's mass-transfer coefficient $$D/L$$ shifts the half-wave by 237 mV.
 
-Miniaturized quasi-reference electrodes may be useful but require stability checks. A drifting reference can make a perfectly stable surface appear to have a changing reaction potential. Recording a reference check before and after an experiment can expose this failure mode. Formal definitions of electrode arrangements and electroanalytical quantities are available in [Pingarrón and colleagues' IUPAC recommendations](https://doi.org/10.1515/pac-2018-0109).
+Three consequences decide how stage B3 is run.
 
-> **Pause and predict** If a check standard and a sample shift together on the potential scale, what would you examine first? A reference shift is a plausible shared cause; a new chemical mechanism is not required to explain both observations.
-{: .learning-break}
+1. **The operating potential is measured, not looked up.** $$E_{1/2}$$ depends on the kinetics on your gold, on the water in your film, and on your reference.
+2. **Sit on the plateau.** There the current reports concentration and nothing else. At 150 mV beyond $$E_{1/2}$$ a fast wave has reached 99.7 % of its plateau and a slow one about 95 %. A 10 mV drift of the reference changes the current by 9.7 % of the plateau at the half-wave, and by 0.1 % at 150 mV beyond it.
+3. **Do not go further than you must.** Every liquid has a window of potentials in which it is itself inert. Water narrows that window ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)), and beyond its edge the liquid or the water in it supplies the current.
 
-<a id="section-overpotential-and-kinetic-limitation"></a>
+> **In the build**
+>
+> [Stage B3](../build/b3-choose-the-potential.md) records voltammograms in nitrogen, dry air and humid air on a three-electrode chip, finds $$E_{1/2}$$ for oxygen, and sets the operating potential at least 150 mV beyond it and at least 150 mV short of the water current. It then transfers that potential to the two-terminal chip. [Stage B1](../build/b1-potentiostat-check.md) first proves the potentiostat on a resistor–capacitor network.
+{: .build-box}
 
-## Overpotential and kinetic limitation
+> **With the ODK**
+>
+> A kit sets its own operating point, so there is no potential to choose. Work [stage B3](../build/b3-choose-the-potential.md) on its synthetic voltammograms. The question carries over to any finished sensor: what else responds at its operating point? Start with humid air. See the [ODK route](../odk.md).
+{: .odk-box}
 
-Overpotential is the difference between the interfacial electrode potential and the equilibrium potential for the reaction under the relevant local conditions:
+> **Variants**
+>
+> - **Potentiometric readout.** Read the potential at zero current: a wide range, at 4 % per millivolt.
+> - **Internal reference.** Ferrocene in the film turns a drifting silver track into a reportable scale ([Rogers et al. 2008](https://doi.org/10.1021/jp710134e)).
+> - **Beyond Butler–Volmer.** For oxygen reduction in ionic liquids, Butler–Volmer has been compared with Marcus–Hush kinetics ([Tanner et al. 2014](https://doi.org/10.1016/j.jelechem.2014.05.022)).
+{: .variants-box}
 
-```text
-eta = E_interface - E_eq
-```
+> **How to read a claim**
+>
+> When a paper quotes a potential, look for the reference electrode and how its stability was checked; whether the blank was dry and free of oxygen; whether the feature was a peak or a plateau; and how the number of electrons was established. A potential "against a silver wire" cannot be transferred to another laboratory.
+{: .claim-box}
 
-A common elementary kinetic model is Butler–Volmer. For a simple reaction with fixed surface activities and an anodic-positive sign convention:
+## Check yourself
 
-```text
-j = j0 [exp(alpha_a nF eta/RT) - exp(-alpha_c nF eta/RT)]
-```
+1. The oxygen half-wave sits at −0.95 V against the silver track on Monday and at −1.02 V on Tuesday. A ferrocene wave in the same film moved by the same 70 mV. What changed, and what do you do?
 
-`j` is current density in A/m²; `j0` is exchange current density; `alpha_a` and `alpha_c` are transfer coefficients. In the simplest one-step representation their sum is one. Real multistep reactions need not reduce to this interpretation. The formula alone does not handle changing surface concentrations or every chemical mechanism. [COMSOL's electrochemistry documentation](https://doc.comsol.com/6.4/doc/com.comsol.help.echem/ElectrochemistryModuleUsersGuide.pdf) is an example of an engineering implementation that makes kinetic models and their coupling to transport explicit.
+   <details markdown="1"><summary>Answer</summary>
 
-At equilibrium, the net current is zero even though forward and reverse microscopic reactions can continue at equal rates. Exchange current characterizes this dynamic balance. It is not an offset current that should simply be subtracted from an experimental trace.
+   The reference moved, not the chemistry: against ferrocene the half-wave is unchanged. Set the operating potential relative to the wave found that day, or relative to ferrocene.
+   </details>
 
-### Worked example 2: Small and moderate overpotential
+2. For a fast one-electron wave, what fraction of the plateau is reached 60 mV beyond the half-wave, and what does a 10 mV reference drift do there?
 
-Assume `n = 1`, `alpha_a = alpha_c = 0.5`, `T = 298.15 K`, and `j0 = 1.0 A/m²`. At `eta = 10 mV`:
+   <details markdown="1"><summary>Answer</summary>
 
-```text
-nF eta/(RT) = 0.3892
-j = exp(0.1946) - exp(-0.1946)
-  ≈ 0.392 A/m²
-```
+   $$1/(1 + e^{-60/25.69}) = 0.91$$. The slope is $$(F/RT)\,f(1-f) = 38.9 \times 0.912 \times 0.088 = 3.1$$ per volt, so 10 mV changes the current by 3 % of the plateau. At 150 mV it would be 0.1 %.
+   </details>
 
-Linearization gives `j ≈ j0 nF eta/(RT) = 0.389 A/m²`, a close approximation. At 100 mV, the exact model gives approximately `6.86 A/m²`, while the same linear approximation gives `3.89 A/m²`. Linear behavior has a limited neighborhood around equilibrium.
+3. Stage B2 measures impedance with a 10 mV amplitude. How wrong is the linear rule at 10 mV, and at what overpotential is it wrong by 10 %?
 
-For a working area of `1 mm² = 10^-6 m²`, the 10 mV example corresponds to about `0.392 µA`. These are synthetic calculations for the stated model, not expected performance of a specific device.
+   <details markdown="1"><summary>Answer</summary>
 
-<a id="section-tafel-behavior-is-a-conditional-approximation"></a>
+   With $$\alpha = 0.5$$ the exact current over the linear one is $$\sinh(u)/u$$ with $$u = F\eta/2RT$$. At 10 mV, $$u = 0.195$$ and the error is 0.6 %. The ratio reaches 1.10 at $$u = 0.77$$, which is 39 mV.
+   </details>
 
-## Tafel behavior is a conditional approximation
-
-When one Butler–Volmer exponential dominates and transport remains unimportant, taking a logarithm gives an approximately linear relationship between overpotential and log current. This is the Tafel region. A straight-looking line over a small range is not enough to establish that those conditions hold.
-
-If reactant supply is depleted, measured current bends toward a limiting value. If ohmic loss grows with current, the apparent slope changes. If the surface changes composition or coverage during the sweep, the fitted slope may combine several processes. Before assigning mechanistic meaning, test the effect of flow, concentration, scan direction, stabilization time, and resistance correction.
-
-[![Generic laboratory glassware arranged under controlled light.](../assets/editorial/careful-measurement.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/careful-measurement.png)
-
-*Conceptual artwork · A stated voltage becomes useful evidence when its reference and current path are known. The scene depicts measurement discipline, not a particular cell.*
-
-<a id="section-ohmic-drop-and-what-the-potentiostat-actually-controls"></a>
-
-## Ohmic drop and what the potentiostat actually controls
-
-Electrolyte between the working surface and the point sensed by the reference has finite resistance. In a simple lumped model:
-
-```text
-E_interface ≈ E_measured - i R_u
-```
-
-The signs depend on the defined current direction and potential convention; the magnitude of the lost potential is `|i|R_u`. `R_u` is uncompensated resistance in ohms. The geometry matters because the electrolyte potential is a spatial field, not a single universal voltage.
-
-### Worked example 3: A small current can matter
-
-Suppose `i = 20 µA` and `R_u = 2.0 kΩ`. The ohmic drop is `40 mV`. If the intended kinetic perturbation is only 10 mV, ignoring this drop overwhelms the perturbation of interest. Compensation may help, but aggressive feedback can become unstable; geometry, reference placement, conductivity, and current range should also be considered.
-
-The important design comparison is not simply whether current is “small.” It is whether the associated voltage error is small relative to the effect being interpreted.
-
-<a id="section-coupling-thermodynamics-kinetics-and-transport"></a>
-
-## Coupling thermodynamics, kinetics, and transport
-
-An electrochemical sensor can be understood as three coupled descriptions:
-
-| Description | Question | Typical quantities |
-| --- | --- | --- |
-| Thermodynamics | What equilibrium is favored? | activity, formal potential, Gibbs energy |
-| Kinetics | How rapidly can charge transfer occur? | exchange current, rate constant, overpotential |
-| Transport | How rapidly can reactant arrive or product leave? | diffusion coefficient, flow, film thickness |
-
-Changing temperature can affect all three. A larger signal after heating does not, by itself, identify which changed. Changing electrode material can alter kinetics and adsorption. Changing the electrolyte can alter activities, conductivity, and diffusion. Controlled experiments vary one factor where possible and record the others.
-
-<a id="section-design-decision-carried-forward"></a>
-
-## Design decision carried forward
-
-**Decision:** choose whether the prototype needs controlled working-electrode potential, a total-cell voltage, or a passive potential measurement. **Criteria:** interpretation of the intended response, reference stability, expected current, uncompensated resistance, and instrument compliance. **Evidence:** a balanced generic reaction where relevant, an electrical-work calculation, and an estimated `iR` error budget.
-
-**Artifact:** an annotated electrode schematic showing the reference convention, current path, controlled voltage, and plausible competing reactions. State which parts of the measurement depend on equilibrium and which depend on kinetics. Connect the schematic to the [design studio](../design-studio.md).
-
-> **Why it matters** More driving force does not guarantee more informative current. If transport limits reactant delivery, changing the potential can leave the desired current nearly unchanged while changing background processes.
-{: .learning-break}
-
-<a id="section-problems-and-worked-answers"></a>
-
-## Problems and worked answers
-
-1. **Energy per mole.** A reversible complete cell transfers two electrons per reaction and has `E_cell = 0.250 V`. Find `Delta_r G`.
-
-   **Answer:** `-2 × 96485.33212 × 0.250 = -48.24 kJ/mol` of the reaction as written. A half-cell potential alone cannot be inserted into this complete-cell energy calculation without specifying the paired process.
-
-2. **Reference drift.** A feature shifts by 18 mV while a check standard shifts by 17 mV in the same direction. What is the first hypothesis?
-
-   **Answer:** a largely common reference or measurement-scale shift. The approximately 1 mV residual is not automatically significant; compare the combined uncertainties before assigning a chemical change.
-
-3. **Current scaling.** Under the worked Butler–Volmer assumptions, doubling electrode area leaves what unchanged?
-
-   **Answer:** current density remains unchanged and total current doubles, provided mass transport and potential distribution are unchanged. Those provisos can fail in a real geometry.
-
-4. **Mechanism critique.** A large cathodic peak is described as proof that an electrode recognizes one specific vapor. Is this justified?
-
-   **Answer:** no. A peak can reflect analyte reaction, electrolyte decomposition, impurity reduction, adsorption, or a coupled process. Recognition requires controlled interferent and mixture tests plus evidence connecting the response to the proposed chemistry.
-
-<a id="section-further-study"></a>
-
-## Further study
-
-Use [NIST's constants database](https://www.nist.gov/pml/fundamental-physical-constants) to verify the values used in numerical work. Read the source notes in the [foundations bibliography](../references/fundamentals.md). Prepare a diagram marking every potential difference and current path before analyzing any experimental cell.
-
-<!-- course-footer:start -->
----
-
-[Previous: Molecules, odor, and measurement](01-molecules-and-measurement.md) · [All modules](index.md) · [Next: Transport, partitioning, and response time](03-transport-and-partitioning.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Gritzner & Kůta (1984), [Recommendations on reporting electrode potentials in nonaqueous solvents](https://doi.org/10.1351/pac198456040461), *Pure Appl. Chem.* 56, 461–466.
+> - O'Mahony, Silvester, Aldous, Hardacre & Compton (2008), [Effect of water on the electrochemical window and potential limits of room-temperature ionic liquids](https://doi.org/10.1021/je800678e), *J. Chem. Eng. Data* 53, 2884–2891.
+> - Rogers, Silvester, Poole, Aldous, Hardacre & Compton (2008), [Voltammetric characterization of the ferrocene\|ferrocenium and cobaltocenium\|cobaltocene redox couples in RTILs](https://doi.org/10.1021/jp710134e), *J. Phys. Chem. C* 112, 2729–2735.
+> - Tanner, Xiong, Barnes & Compton (2014), [One electron oxygen reduction in room temperature ionic liquids: a comparative study of Butler–Volmer and symmetric Marcus–Hush theories using microdisc electrodes](https://doi.org/10.1016/j.jelechem.2014.05.022), *J. Electroanal. Chem.* 727, 59–68.
+> - Elgrishi, Rountree, McCarthy, Rountree, Eisenhart & Dempsey (2018), [A practical beginner's guide to cyclic voltammetry](https://doi.org/10.1021/acs.jchemed.7b00361), *J. Chem. Educ.* 95, 197–206.
+{: .key-papers}

@@ -1,190 +1,160 @@
 ---
-layout: default
-title: '15. Machine learning, uncertainty, and domain shift'
+layout: course
+title: "Machine learning and domain shift"
+section: modules
+kicker: "Module 15 · Part 4: signals to meaning"
+meta: "Entry-level graduate · about 4 hours · needs Modules 11, 13 and 14"
+math: true
 ---
 
-<a id="page-top"></a>
+**After this module you can** split sensor data so that the test matches the claim, recognise drift as a change in the input distribution, restore a model with a few transfer standards, and decide when a classifier should answer "unknown".
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [**Modules**](index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [Library](../references/index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Modules](index.md) / 15. Machine learning, uncertainty, and domain shift
-
-**Module 15 of 18**
-
-<!-- course-navigation:end -->
-
-# 15. Machine learning, uncertainty, and domain shift
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Learning outcomes](#section-learning-outcomes)
-- [Define the task before choosing the algorithm](#section-define-the-task-before-choosing-the-algorithm)
-- [The unit of independence controls the evaluation](#section-the-unit-of-independence-controls-the-evaluation)
-- [Build a simple baseline that can fail transparently](#section-build-a-simple-baseline-that-can-fail-transparently)
-- [A four-part development protocol](#section-a-four-part-development-protocol)
-- [Performance is a collection of quantities](#section-performance-is-a-collection-of-quantities)
-- [Probability calibration and abstention](#section-probability-calibration-and-abstention)
-- [Drift and the moving measurement function](#section-drift-and-the-moving-measurement-function)
-- [Public data as a methods laboratory](#section-public-data-as-a-methods-laboratory)
-- [Design decision carried forward](#section-design-decision-carried-forward)
-- [Problems and worked answers](#section-problems-and-worked-answers)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-A classifier can be excellent at recognizing the circumstances of an experiment while being poor at recognizing chemistry. If one gas is measured on Monday and another on Friday, a model may learn drift. If one class is always humid, it may learn water. The central engineering problem is to define the future decision first and then design a dataset that tests that decision honestly.
+## Count experiments, not rows
 
-**Prerequisites:** vectors, basic probability, calibration, arrays, and feature extraction. **Suggested effort:** 3 hours of study and 3 hours for the linked lab.
+A classifier can learn the circumstances of an experiment instead of its chemistry. If one vapour was measured on Monday and another on Friday, it can learn the day.
 
-<a id="section-learning-outcomes"></a>
+One exposure cut into 100 windows is one experiment, not 100: the windows share the dose, the film's state and the day. With 20 such exposures, a random split of rows, 1,600 to train and 400 to test, puts every exposure on both sides. A grouped split trains on 16 whole exposures and tests on four.
 
-## Learning outcomes
+What you hold out decides what the test asks.
 
-- Specify a prediction target, unit of independence, and deployment population.
-- Separate training, model selection, calibration, and final evaluation.
-- Compare physically motivated baselines with flexible models.
-- Explain drift, domain shift, open-set recognition, and abstention.
-- Report performance with its coverage, uncertainty, and failure conditions.
+| Hold out whole | The test asks whether the model works on |
+| --- | --- |
+| Windows | Nothing new: each exposure is on both sides |
+| Exposures | A new exposure on a day already seen |
+| Days | A new day: fresh standards, different humidity, an older film |
+| Cartridges | A new film and chip |
+| Lots | A new bottle of liquid or batch of electrodes |
 
-<a id="section-define-the-task-before-choosing-the-algorithm"></a>
+Hold out the largest unit that will be new in use.
 
-## Define the task before choosing the algorithm
+[![Bar chart of accuracy for a linear model and a nearest-neighbour model under four ways of holding data out, falling from near 100 percent to about 75 percent.](../assets/figures/m15-split-accuracy.svg)](../assets/figures/m15-split-accuracy.svg)
 
-Chemical classification, concentration regression, anomaly detection, and medical inference are different tasks. A model trained to distinguish pure laboratory gases cannot automatically quantify mixtures or determine why a person produced a breath signal. Its target label must match the question the device is intended to answer.
+*Synthetic data: a four-element array, three classes, ten days, with sensitivities that fall from day to day. The nearest-neighbour model scores 100 % on random windows because it has memorised their siblings.*
 
-A useful specification has five parts: input measurements, output, sample population, operating conditions, and acceptable consequences of error. For example: “Using a valid, quality-checked array exposure, distinguish synthetic class A from class B within the stated temperature and humidity envelope; otherwise return indeterminate.” This is testable. “Recognize odors” is too broad to support an experimental design.
+Two things stand out. The model that memorises gains most from a leaky split. And holding out a day in the middle of the record is easier than predicting forward, because the model has seen days on both sides. Test on days after the last training day.
 
-Separate chemical identity from perceptual description. Molecular-structure models can predict aspects of human odor descriptions, but they operate on molecular information rather than directly measuring an unknown environment. Lee and colleagues' principal odor map study is an important example of structure-to-perception learning, with a defined prospective evaluation. It does not supply a universal decoder for arbitrary sensor voltages or all mixtures. [Lee et al., 2023](https://pubmed.ncbi.nlm.nih.gov/37651511/)
+The same rule applies inside the pipeline. Fit every scaling constant, feature choice and threshold on the training groups only, and keep one test set that you use once.
 
-[![Conceptual circular floor robot and taller wheeled cart in adjoining industrial rooms, contrasting cool concrete and warm brick environments.](../assets/editorial/unique/u053-modules-15-machine-learning-and-domain-shift.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u053-modules-15-machine-learning-and-domain-shift.png)
+## Drift is a change in the input distribution
 
-*Conceptual artwork · An imagined inspection route makes generalization concrete: must the model work on another run, another robot, or another site? The artwork shows no validated detector; the required deployment boundary determines the evaluation split.*
+Training assumes that the data met in use are drawn like the training data. [Moreno-Torres et al. (2012)](https://doi.org/10.1016/j.patcog.2011.06.019) name three ways this fails.
 
-<a id="section-the-unit-of-independence-controls-the-evaluation"></a>
+| Shift | What changes | In a sensor |
+| --- | --- | --- |
+| Covariate | Which inputs occur, $$p(\mathbf x)$$ | A concentration range not in the training set |
+| Prior | How often each class occurs, $$p(y)$$ | A vapour rarer in use than in the lab |
+| Concept | What a class looks like, $$p(\mathbf x \mid y)$$ | The film ages: same vapour, different response |
 
-## The unit of independence controls the evaluation
+Sensor drift is the third. Water uptake, ageing and electrode fouling change sensitivity, baseline and time constant, so each class moves through feature space while the boundaries stay where training put them.
 
-Suppose one exposure produces 1,000 time samples. Those samples share the same delivered gas, device, chamber, and preparation. Splitting the rows at random puts highly related observations into both training and test sets. The apparent sample count is 1,000, but the number of independent exposures is one.
+[![Left: class clusters on day 1, day 6 and day 10 moving across fixed decision boundaries. Right: accuracy by day for a frozen model and for one corrected with daily standards.](../assets/figures/m15-cluster-drift.svg)](../assets/figures/m15-cluster-drift.svg)
 
-Potential grouping variables include exposure, collection session, person, sample reservoir, sensor cartridge, manufacturing lot, and site. The correct split depends on the intended generalization. If the device must work on a new cartridge, holding out new time windows from an old cartridge is insufficient. If it must work next month, a random split across all months hides the temporal challenge.
+*Synthetic data. Axes are in within-class standard deviations. The frozen model falls from 99 % on day 1 to 61 % on day 10.*
 
-Official cross-validation tools distinguish group-aware and time-aware splitting. Their availability does not choose the right grouping for you; that comes from the data-generating process. [scikit-learn, cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+The standard public test of this is a [metal-oxide dataset](https://doi.org/10.24432/C5RP6W): 16 sensors, six gases, 13,910 measurements in ten batches spanning 36 months, each reduced to two steady-state and six transient features per sensor ([Module 14](14-signal-processing-and-features.md)). [Vergara et al. (2012)](https://doi.org/10.1016/j.snb.2012.01.074) released it to test drift compensation by an ensemble of classifiers. It teaches method. It says nothing about ionic-liquid films.
 
-### Worked example: why many windows are not many experiments
+## Calibration transfer
 
-Assume 20 exposures, each divided into 100 adjacent windows. A row-level split can provide 1,600 training windows and 400 test windows while exposing the model to every exposure during training. A group split might instead use 16 whole exposures for training and four for testing. Both have 2,000 rows, but only the second asks whether patterns transfer to unseen exposures.
+Retraining needs a new labelled campaign. Transfer needs a few standards. Measure the same standard on the reference days and on day $$d$$, and rescale each element $$j$$:
 
-Even the group split leaves uncertainty when there are only four test exposures. If all four are correct, that is encouraging but not a precise estimate of reliability. The evaluation should report four independent test exposures, not claim certainty from hundreds of overlapping windows.
+$$ \hat g_j(d) = \frac{s_j(d)}{s_j(\mathrm{ref})}, \qquad x_j' = \frac{x_j}{\hat g_j(d)} $$
 
-[![Six exposure rows each contain ten time windows. In a row split, every exposure has both training and test windows; in the grouped split, four full exposures train and two entirely different exposures test.](../assets/figures/f15-exposure-splits.svg)](../assets/figures/f15-exposure-splits.svg)
+In the figure above, four ethanol standards at the start of each day hold accuracy between 91 % and 95 % through day 10.
 
-**Count experiments, not windows.** Original conceptual diagram. The six exposures and ten windows per exposure are reduced illustrative counts, separate from the numerical example above. Colors mark training and test membership; exposure identity stays fixed along a row. Holding out an exposure tests transfer to an unseen exposure, but does not automatically test transfer to a new device or site. **Predict:** how should the grouping change if the intended use requires a new manufacturing lot? Select the figure to open it at full size.
+That works because the synthetic drift scales every vapour alike on a given element. A real film need not, so check with a second standard. The general form, direct standardisation, fits a matrix that maps new responses onto reference responses; it is determined only with at least as many standards as features ([Wang et al. 1991](https://doi.org/10.1021/ac00023a016); for sensor arrays, [Fonollosa et al. 2016](https://doi.org/10.1016/j.snb.2016.05.089)).
 
-<a id="section-build-a-simple-baseline-that-can-fail-transparently"></a>
+A blank is not a transfer standard. It corrects an offset and leaves the slope wrong. Nor are the model's own predictions: updating on them reinforces its errors.
 
-## Build a simple baseline that can fail transparently
+## Unknown inputs and abstention
 
-Start with a constant predictor, then a physically motivated linear model, then a modest nonlinear model if needed. For classification, nearest-centroid or regularized logistic regression can reveal whether classes are already separable. For regression, compare against predicting the training mean and against the calibration model from the measurement physics.
+A model trained on three classes will label anything as one of them. Give it two ways to decline. With class means $$\boldsymbol\mu_k$$ and a pooled covariance $$\Sigma$$, the squared distance of a feature vector to class $$k$$ is
 
-A nearest-centroid classifier uses the average feature vector for each class and predicts the closest centroid under a specified metric. Standardization is often needed, but its means and scales must be estimated from training data. Fit imputation, feature selection, and normalization within the training pipeline. [scikit-learn, preprocessing pitfalls](https://scikit-learn.org/stable/common_pitfalls.html)
+$$ D_k^2(\mathbf x) = (\mathbf x - \boldsymbol\mu_k)^{\top}\,\Sigma^{-1}\,(\mathbf x - \boldsymbol\mu_k) $$
 
-A neural network is reasonable when the dataset and question justify its flexibility, such as learning temporal patterns from many independent exposures. It also introduces more opportunities for tuning, hidden shortcuts, and overfitting. Architecture size is not evidence that the model learned chemistry.
+- **Unfamiliar.** Abstain when the smallest $$D_k^2$$ exceeds the 99 % point of a chi-squared distribution: 13.3 for four features. For Gaussian classes this rejects 1 % of genuine members.
+- **Ambiguous.** Abstain when the gap between the two smallest $$D_k^2$$ is small. A gap of 4 means odds of $$e^2 \approx 7$$ to 1.
 
-<a id="section-a-four-part-development-protocol"></a>
+[![Left: histograms of distance to the nearest class for familiar, drifted and unknown inputs with the abstention limit. Right: accuracy on answered exposures against coverage for two rules.](../assets/figures/m15-abstention.svg)](../assets/figures/m15-abstention.svg)
 
-## A four-part development protocol
+*Synthetic data. Without the distance rule, every isopropanol exposure would have been reported as ethanol.*
 
-1. **Training:** fit model parameters using the designated development data.
-2. **Validation:** select features, regularization, architecture, and stopping rules using independent development groups or nested cross-validation.
-3. **Calibration and threshold selection:** estimate probability calibration and choose decision thresholds using held-out data without touching the final test labels.
-4. **Final test:** evaluate the frozen pipeline once on independent data representing the intended deployment challenge.
+The distance rule catches the unknown vapour: 96 % rejected. It does not catch drift. On days 8 to 10 it rejects 28 % of exposures while 34 % are misclassified, because drift carries a cluster toward another class's mean. Abstention is a safety net, not a drift correction.
 
-When data are scarce, the roles can be implemented by nested grouped folds, but all reported choices must remain inside the appropriate outer training partition. A final test set becomes development data once its outcomes repeatedly guide model changes. Preserve a genuinely new evaluation after substantial revision.
+Always report coverage with accuracy ([Chow 1970](https://doi.org/10.1109/TIT.1970.1054406)). On days 4 to 10 the frozen model is 78 % right when it answers everything and 90 % right when the gap rule lets it answer 60 %.
 
-> **Did you know?** The same final test set stops being independent when its results repeatedly guide model changes. Preserve a new evaluation boundary after substantial revision so that the reported test still asks about unseen data.
-{: .learning-break}
+Robots meet unknowns routinely. For emergency response, where the gases cannot be listed in advance, the Lilienthal group learns classes online without labels ([Fan et al. 2019](https://doi.org/10.3390/s19030685)) and detects "something new" with one-class models trained on clean air alone ([Fan et al. 2022](https://doi.org/10.3389/fchem.2022.863838)).
 
-<a id="section-performance-is-a-collection-of-quantities"></a>
+## Benchmark hygiene
 
-## Performance is a collection of quantities
+A second public dataset shows how a benchmark fails: [72 metal-oxide sensors in a wind tunnel](https://doi.org/10.24432/C5JP5N), ten gases, recorded over 16 months ([Vergara et al. 2013](https://doi.org/10.1016/j.snb.2013.05.027)). [Dennler et al. (2022)](https://doi.org/10.1016/j.snb.2022.131668) read the time stamps and found that the gases were recorded in clusters in time. The sensor response *before* the gas was released often sufficed to predict which gas would come. Subtracting that offset did not remove the leak. On a subset with little drift, accuracy was substantially lower.
 
-For a two-class example, treat A as the positive class. Suppose the following counts arise from 100 independent synthetic cases:
+Five rules follow.
 
-| True class | Predicted A | Predicted B |
-| --- | ---: | ---: |
-| A | 45 | 5 |
-| B | 10 | 40 |
+1. Randomise the order of classes within every session, and record time stamps.
+2. Split by the largest unit that is new in use, and say which.
+3. Run a null model that sees only the time stamp or the pre-stimulus baseline. If it beats chance, the benchmark leaks.
+4. Report the number of independent test groups and an interval, not the number of rows.
+5. Say what any adaptive method was allowed to see: future inputs, future labels, or neither.
 
-Accuracy is `(45 + 40)/100 = 0.85`. Sensitivity is `45/50 = 0.90`; specificity is `40/50 = 0.80`; positive predictive value is `45/55 = 0.818`. These answer different questions. Changing class prevalence changes predictive values even if conditional error rates remain the same.
+> **In the build**
+>
+> [Stage B8](../build/b8-four-element-array.md) passes only on a day the model has not seen; make it a later day. It randomises the order of vapours within each day and opens and closes the day with a reference step, which is its transfer standard. If that correction is not enough, add one standard of each vapour at the start of the day, the stage's second variant. The stage's classifier has no "unknown" class: with four features, add one at $$D^2 = 13.3$$ and report coverage. [Lab 06](../labs/06-drift-and-validation.md) practises the splits.
+{: .build-box}
 
-For regression, report residuals against concentration, humidity, time, device, and predicted value. A single root-mean-square error can hide a large bias near the decision boundary. Report units and the tested range. Extrapolation beyond that range is a new scientific question.
+> **With the ODK**
+>
+> Record the same exposures with a kit on three days. Train on two and test on the third, then compare with a random split of all three. The gap between the two scores is this module's domain shift, measured on your own instrument. See the [ODK route](../odk.md).
+{: .odk-box}
 
-Confidence intervals should respect the dependence structure. Resampling windows independently from the same exposure yields overly narrow intervals. Resample independent groups when using a grouped bootstrap, and explain what population those groups represent.
+> **Variants**
+>
+> - **Remove the drift subspace.** Orthogonal signal correction strips variance unrelated to the labels, drift included ([Padilla et al. 2010](https://doi.org/10.1016/j.chemolab.2009.10.002)).
+> - **Calibrated probabilities.** A network's confidence is not a probability until it is checked on held-out data ([Guo et al. 2017](https://proceedings.mlr.press/v70/guo17a.html)), and the check does not reach beyond the training distribution.
+> - **Neuromorphic classifiers.** A neuromorphic olfactory circuit learns odours online ([Imam & Cleland 2020](https://doi.org/10.1038/s42256-020-0159-4)). A replication found its test data drifting and non-randomised, and matched the result with a hash table ([Dennler et al. 2024](https://doi.org/10.1038/s42256-024-00952-1)).
+{: .variants-box}
 
-<a id="section-probability-calibration-and-abstention"></a>
+> **How to read a claim**
+>
+> Six questions for any classification result. What was held out: rows, exposures, days or devices? Were the classes presented in random order over time? What does a model score from the time stamp or the baseline alone? Was any scaling or selection fitted on test data? How many independent test groups were there? What did the model do with an input it had never seen?
+{: .claim-box}
 
-## Probability calibration and abstention
+## Check yourself
 
-A score of 0.9 is useful as a probability only if cases with similar scores have approximately the stated frequency of the event in the relevant population. Guo and colleagues demonstrated that strong classification performance can coexist with poor probability calibration and studied post-processing approaches. Their experiments were not a validation of any chemical sensor. [Guo et al., 2017](https://proceedings.mlr.press/v70/guo17a.html)
+1. Twenty exposures give 100 windows each. A random split scores 99 % on 400 test windows. A grouped split tests four whole exposures and gets all four right. What can you claim?
 
-Temperature scaling changes neural-network logits before the softmax. It can improve calibration on held-out data but does not create knowledge of unseen chemicals or protect against arbitrary domain shift. Reliability diagrams, Brier scores, and negative log-likelihood provide complementary checks. Report sample counts within bins rather than only a smooth curve.
+   <details markdown="1"><summary>Answer</summary>
 
-An abstaining model returns “indeterminate” when evidence is insufficient. Define separately: invalid measurement, outside-calibration conditions, unknown response pattern, and ambiguous supported classes. These states can require different actions.
+   The 99 % measures recall of exposures already seen. The grouped test has four independent trials. Four out of four is compatible, at 95 % confidence, with a true accuracy as low as $$0.05^{1/4} = 47$$ %. Report "4 of 4 exposures" and collect more.
+   </details>
 
-### Worked example: accuracy among accepted cases
+2. An oxygen calibration reads $$i = 1.3\,c + b$$, in µA with $$c$$ in percent, as in stage B3. A month later the slope has fallen to 1.0. You re-zero on a blank and keep the old slope. What does the instrument report at 10 % oxygen, and what fixes it?
 
-A system evaluates 100 cases, accepts 90, and gets 80 of the accepted cases correct. Its coverage is 90%; its accuracy among accepted cases is `80/90 = 88.9%`; it makes a correct accepted decision on 80% of all cases. Reporting only 88.9% hides the ten abstentions. If the rejected cases systematically come from one environment or user group, that matters to both utility and equity.
+   <details markdown="1"><summary>Answer</summary>
 
-Novelty detection estimates whether a new observation resembles the reference distribution. It is not a chemical identification method: an unfamiliar vector can result from a new gas, a failed sensor, or a changed environment. [scikit-learn, novelty and outlier detection](https://scikit-learn.org/stable/modules/outlier_detection.html)
+   The blank removes $$b$$. The remaining 10 µA divided by 1.3 gives 7.7 %: 23 % low. One standard of known concentration restores the slope if the response is still linear; a second checks that.
+   </details>
 
-[![Amber liquid lingers in the lower chamber of an hourglass-shaped glass vessel, a conceptual image of history.](../assets/editorial/unique/u075-modules-15-machine-learning-and-domain-shift.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u075-modules-15-machine-learning-and-domain-shift.png)
+3. A classifier sees 100 exposures, abstains on 10 and gets 80 of the rest right. Give the coverage, the accuracy on answered cases and the fraction of all cases answered correctly. Why report all three?
 
-*Conceptual artwork · The relationship between a sample and its signal can change with time. This artwork suggests that history matters; it does not depict a particular aging mechanism.*
+   <details markdown="1"><summary>Answer</summary>
 
-<a id="section-drift-and-the-moving-measurement-function"></a>
+   90 %, $$80/90 = 89$$ % and 80 %. The 89 % alone hides ten refusals. If all ten came from one humid day, the instrument does not work on humid days.
+   </details>
 
-## Drift and the moving measurement function
-
-Drift can change the baseline, sensitivity, selectivity, dynamics, or noise. Label shift changes the class proportions; covariate shift changes the inputs; a changing relationship between inputs and labels creates a more difficult problem. These categories can overlap in sensor systems.
-
-Blank subtraction can remove some additive drift but cannot generally fix changing sensitivity. Suppose the original response is `y = 2*c + b`. If aging changes it to `y = c + b_new`, subtracting a new blank leaves a factor-of-two concentration error when the old calibration slope is used. Reference measurements at multiple concentrations are needed to detect this change.
-
-Adaptive learning requires a source of trustworthy information. Updating a model using its own unverified predictions can reinforce errors. A maintenance policy should specify which references or labels authorize an update, how it is validated, and how rollback works. Preserve the old model and record the changed operating domain.
-
-<a id="section-public-data-as-a-methods-laboratory"></a>
-
-## Public data as a methods laboratory
-
-The UCI drift dataset contains 13,910 measurements from 16 metal-oxide sensors for six gases; an extension includes concentration labels. These are useful for developing evaluation methods, not for establishing electrochemical device performance. The repository pages currently contain a CC BY 4.0 license statement alongside legacy research-only wording. Resolve intended reuse terms with the repository or data creators before redistribution or commercial use; this curriculum does not redistribute the data. [UCI drift dataset](https://archive.ics.uci.edu/dataset/224/gas+sensor+array+drift+dataset), [concentration extension](https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations)
-
-For a temporal benchmark, retain batch metadata, specify training and testing batches, and distinguish a frozen model from an adaptation method. If adaptation accesses unlabeled future inputs, state that explicitly. If it accesses future labels, include the labeling cost. Performance numbers from protocols with different information access are not directly comparable.
-
-<a id="section-design-decision-carried-forward"></a>
-
-## Design decision carried forward
-
-**Choice:** define the device's output contract and the conditions that cause abstention. **Criteria:** independent generalization, required latency, false-alarm cost, missed-event cost, and available calibration labels. **Evidence:** grouped and chronological evaluation, calibration curves, unknown-class challenges, and error analysis by device and environment. **Artifact:** a model card specifying target, inputs, splits, versions, operating envelope, rejection rules, metrics, and update policy. Attach it to the [design studio](../design-studio.md).
-
-> **Pause and predict** A robot enters a new building and an unfamiliar response receives a confident class label. Which independent checks would distinguish a new mixture, changed environmental conditions, and an instrument fault before the robot acts on that label?
-{: .learning-break}
-
-<a id="section-problems-and-worked-answers"></a>
-
-## Problems and worked answers
-
-1. **Same person, different breaths:** Can breaths from one person appear in both training and test for a new-person evaluation? **Answer:** No. Hold out people, and consider site and collection session as additional grouping variables.
-2. **New cartridge:** A model performs well on future days using the same cartridge. What remains untested? **Answer:** Manufacturing variation and transfer to unseen cartridges or lots.
-3. **Baseline adaptation:** Does a new blank correct a sensitivity decrease? **Answer:** No. A blank constrains an offset, not the response slope or selectivity.
-4. **Unknown mixture:** A model outputs 0.99 for A on an A+B mixture never seen before. Is this calibrated evidence? **Answer:** Not without a validation domain containing comparable mixtures; high confidence can occur outside the training distribution.
-5. **Best algorithm:** A complex model improves random-split accuracy but loses on a future-device test. Which is preferable? **Answer:** Prefer the model supported by the deployment-relevant test, considering uncertainty and operational cost. More complexity is not itself an advantage.
-
-<!-- course-footer:start -->
----
-
-[Previous: 14. Signal processing, time response, and features](14-signal-processing-and-features.md) · [All modules](index.md) · [Next: 16. Biological olfaction, plumes, and active sampling](16-olfaction-and-active-sampling.md)
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+> **Key papers**
+>
+> - Vergara, Vembu, Ayhan, Ryan, Homer & Huerta (2012), [Chemical gas sensor drift compensation using classifier ensembles](https://doi.org/10.1016/j.snb.2012.01.074), *Sens. Actuators B* 166–167, 320–329.
+> - Dennler, Rastogi, Fonollosa, van Schaik & Schmuker (2022), [Drift in a popular metal oxide sensor dataset reveals limitations for gas classification benchmarks](https://doi.org/10.1016/j.snb.2022.131668), *Sens. Actuators B* 361, 131668.
+> - Fonollosa, Fernández, Gutiérrez-Gálvez, Huerta & Marco (2016), [Calibration transfer and drift counteraction in chemical sensor arrays using direct standardization](https://doi.org/10.1016/j.snb.2016.05.089), *Sens. Actuators B* 236, 1044–1053.
+> - Moreno-Torres, Raeder, Alaiz-Rodríguez, Chawla & Herrera (2012), [A unifying view on dataset shift in classification](https://doi.org/10.1016/j.patcog.2011.06.019), *Pattern Recognit.* 45, 521–530.
+> - Chow (1970), [On optimum recognition error and reject tradeoff](https://doi.org/10.1109/TIT.1970.1054406), *IEEE Trans. Inf. Theory* 16, 41–46.
+> - Fan, Schaffernicht & Lilienthal (2022), [Ensemble learning-based approach for gas detection using an electronic nose in robotic applications](https://doi.org/10.3389/fchem.2022.863838), *Front. Chem.* 10, 863838.
+{: .key-papers}

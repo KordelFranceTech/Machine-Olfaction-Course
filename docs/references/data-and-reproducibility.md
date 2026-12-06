@@ -1,134 +1,80 @@
 ---
-layout: default
-title: 'Public data, provenance, and reproducibility'
+layout: course
+title: "Library: datasets and reproducibility"
+section: library
+kicker: "Library · data for the labs"
+meta: "Public records and simulators that extend the labs, and a checklist"
 ---
 
-<a id="page-top"></a>
+The labs run on synthetic data, labelled as synthetic. The public records here let you repeat a lab's method on real measurements. They teach method. None describes the build's films or its numbers.
 
-<!-- course-navigation:start -->
-[Home](../index.md) · [Start](../getting-started.md) · [Modules](../modules/index.md) · [Labs](../labs/index.md) · [Projects](../projects/index.md) · [**Library**](index.md) · [Site map](../navigation.md)
-
-[Course home](../index.md) / [Library](index.md) / Public data, provenance, and reproducibility
-
-<!-- course-navigation:end -->
-
-# Public data, provenance, and reproducibility
-
-<!-- course-toc:start -->
 <details markdown="1">
 <summary>On this page</summary>
 
-- [Four data sources and what they can teach](#section-four-data-sources-and-what-they-can-teach)
-- [Synthetic data as a controlled experiment](#section-synthetic-data-as-a-controlled-experiment)
-- [Minimum data dictionary](#section-minimum-data-dictionary)
-- [Partition before processing](#section-partition-before-processing)
-- [Reproducibility record](#section-reproducibility-record)
-- [Data-quality exercises](#section-data-quality-exercises)
+* TOC
+{:toc}
 
 </details>
-<!-- course-toc:end -->
 
-A useful dataset is an experimental record with a meaning, not just a matrix. Before selecting a modeling method, determine what each row represents, how the input was generated, how the reference was established, and which observations share a device, sample, or acquisition session.
+Each row gives creators, year, the persistent link, what the record holds, the licence where the record states one, and the lab it extends. Cite both the record and its paper.
 
-<a id="section-four-data-sources-and-what-they-can-teach"></a>
+## Sensor arrays and drift
 
-## Four data sources and what they can teach
+| Record | Holds | Licence | Extends |
+| --- | --- | --- | --- |
+| Vergara (2012), [Gas sensor array drift dataset](https://doi.org/10.24432/C5RP6W), UCI Machine Learning Repository ([UCI page](https://archive.ics.uci.edu/dataset/224/gas+sensor+array+drift+dataset)) | 13,910 measurements from 16 metal-oxide sensors: six gases, ten batches, 36 months | CC BY 4.0 | [Lab 06](../labs/06-drift-and-validation.md) |
+| Vergara (2012), [Gas sensor array drift at different concentrations](https://doi.org/10.24432/C5MK6M), UCI ([UCI page](https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations)) | The drift record with the concentration of each exposure. Described by Fonollosa, Rodríguez-Luján & Huerta (2015), [Chemical gas sensor array dataset](https://doi.org/10.1016/j.dib.2015.01.003), *Data in Brief* 3, 85–89 | CC BY 4.0 | [Lab 04](../labs/04-calibration-and-uncertainty.md), [Lab 06](../labs/06-drift-and-validation.md) |
+| Vergara (2013), [Gas sensor arrays in open sampling settings](https://doi.org/10.24432/C5JP5N), UCI ([UCI page](https://archive.ics.uci.edu/dataset/251/gas+sensor+arrays+in+open+sampling+settings)) | 72 metal-oxide sensors in a wind tunnel, recorded over 16 months | See record | [Lab 06](../labs/06-drift-and-validation.md), [Lab 07](../labs/07-plume-and-timing.md) |
 
-| Resource | Appropriate educational use | Important boundary |
-| --- | --- | --- |
-| [NIST Chemistry WebBook, SRD 69](https://webbook.nist.gov/chemistry/) | Look up thermochemical, vapor-pressure, spectral, or other property records and trace their references | Data availability differs by compound and property; conditions and uncertainties must be preserved |
-| [Sander's Henry-law compilation, 2023](https://acp.copernicus.org/articles/23/10901/2023/) | Practice partition-coefficient conventions, unit conversion, and source-quality comparison | These compiled values are for water as solvent; do not substitute them for a different sensing medium |
-| [UCI gas-sensor drift dataset](https://archive.ics.uci.edu/dataset/224/gas+sensor+array+drift+dataset) | Study batch separation, changing response, classification baselines, and validation design | Metal-oxide array data do not establish electrochemical performance; inspect terms before reuse |
-| [UCI drift data with concentration labels](https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations) | Compare classification with concentration estimation and calibration-transfer questions | Supplied features are not interchangeable with raw electrochemical traces; retain acquisition grouping |
+Read [Dennler et al. (2022)](olfaction-and-data.md#fast-and-neuromorphic-sensing) before you report a score on any of the three.
 
-The original experimental context for the drift resources is described by [Fonollosa, Rodríguez-Luján, and Huerta, 2015](https://doi.org/10.1016/j.dib.2015.01.003). The repository pages contain both a current license section and legacy restrictions whose wording is inconsistent. The course therefore links to the records without redistributing the data. Resolve permitted use with the responsible source before redistribution or commercial reuse.
+## Plumes and fast sensing
 
-<a id="section-synthetic-data-as-a-controlled-experiment"></a>
+| Record | Holds | Licence | Extends |
+| --- | --- | --- | --- |
+| Álvarez-Salvado, Licata, Connor et al. (2019), [Data from: Elementary sensory-motor transformations underlying olfactory navigation in walking fruit flies](https://doi.org/10.5061/dryad.g27mq71), Dryad | Includes laser-imaged plume measurements in air. The paper is in [*eLife* 7, e37815](https://doi.org/10.7554/eLife.37815) | CC0 | [Lab 09](../labs/09-search-strategies.md) |
+| Boie, Connor, McHugh et al. (2019), [Data from: Information-theoretic analysis of realistic odor plumes](https://doi.org/10.5061/dryad.04t19), Dryad | Laser-imaged plumes in three flows: averages, snapshots and four-minute time series | CC0 | [Lab 07](../labs/07-plume-and-timing.md), [Lab 09](../labs/09-search-strategies.md) |
+| Dennler, Drix, Warner et al. (2024), [High-speed odour sensing using miniaturised electronic nose](https://doi.org/10.5061/dryad.pg4f4qrxz), Dryad | 4,875 electronic-nose trials and 2,670 photo-ionisation reference trials of fast odour pulses | CC0 | [Lab 07](../labs/07-plume-and-timing.md) |
+| Dennler (2026), [Dataset: Odour sensing in turbulent plumes with high-speed electronic nose and non-invasive ground truth](https://doi.org/10.3929/ethz-c-000782611), ETH Zurich | Plume images and a kilohertz metal-oxide nose, synchronised, in a wind tunnel. Preprint by Dennler, Stark, Collaku et al. (2026): [arXiv:2604.19626](https://doi.org/10.48550/arXiv.2604.19626) | CC BY 4.0 | [Lab 07](../labs/07-plume-and-timing.md) |
+| Hinsen, Wiedemann, Shutin & Lilienthal (2026), [Rasterized experimental data: vapor advection plumes for open research](https://doi.org/10.5281/zenodo.18299926), Zenodo | Metal-oxide and photo-ionisation sensors scan a released vapour plume on a dense 3D grid in a wind tunnel. Described in [*Sci. Data* 13, 586](https://doi.org/10.1038/s41597-026-06927-8) | CC BY 4.0 | [Lab 09](../labs/09-search-strategies.md) |
 
-## Synthetic data as a controlled experiment
+## Simulators and benchmarks
 
-The core labs use invented systems with known equations and explicit assumptions. This makes it possible to deliberately introduce drift, label confounding, sensor delay, and shared error. Synthetic data are valuable precisely because you know how they were generated. They cannot establish the frequency of those mechanisms in real use.
+| Record | Holds | Licence | Extends |
+| --- | --- | --- | --- |
+| Monroy, Hernandez-Bennetts, Fan, Lilienthal & Gonzalez-Jimenez (2017), [GADEN: a 3D gas dispersion simulator for mobile robot olfaction in realistic environments](https://doi.org/10.3390/s17071479), *Sensors* 17, 1479 | An open simulator of gas dispersion in 3D environments | See the paper | [Lab 09](../labs/09-search-strategies.md) |
+| Ojeda, Monroy & Gonzalez-Jimenez (2023), [VGR dataset: a CFD-based gas dispersion dataset for mobile robotic olfaction](https://doi.org/10.1007/s10846-023-02012-z), *J. Intell. Robot. Syst.* 109, 75 | Computed gas dispersion in 30 house models ([download page](https://mapir.isa.uma.es/mapirwebsite/?p=1708)) | See record | [Lab 09](../labs/09-search-strategies.md), [Lab 11](../labs/11-fusing-vision-gas-and-wind.md) |
+| Erwich, Duisterhof & de Croon (2024), [GSL-Bench: high fidelity gas source localization benchmarking tool](https://doi.org/10.1109/ICRA57147.2024.10610755), *ICRA 2024* ([code](https://github.com/Herwich012/GSL-Bench)) | A simulated benchmark that scores search algorithms on the same tasks | See repository | [Lab 09](../labs/09-search-strategies.md) |
 
-Record the generator, parameters, random seed when applicable, and whether test conditions differ from training conditions. Keep the simulated truth available for evaluation but hidden from the inference function. A model accidentally given the true concentration, future samples, or batch outcome is solving a different problem from a deployed instrument.
+A simulator's output is synthetic data. Label it so.
 
-A simulated classifier can obtain 100% accuracy and still be a poor scientific demonstration if the labels were encoded directly into an input field. The lab report should describe what information was available at decision time.
+## Human ratings and paired images
 
-[![Conceptual inspection cart in an industrial hall beyond a warmly lit desk with a blank notebook and pencil.](../assets/editorial/unique/u055-references-data-and-reproducibility.png){: loading="lazy" decoding="async" width="1672" height="941"}](../assets/editorial/unique/u055-references-data-and-reproducibility.png)
+| Record | Holds | Licence | Extends |
+| --- | --- | --- | --- |
+| Keller & Vosshall (2016), [Olfactory perception of chemically diverse molecules](https://doi.org/10.1186/s12868-016-0287-2), *BMC Neurosci.* 17, 55 | 55 people rate 480 molecules at two concentrations: intensity, pleasantness, familiarity and 20 descriptors | Open access | [Lab 10](../labs/10-aligning-with-human-ratings.md) |
+| Snitz, Yablonka, Weiss, Frumin, Khan & Sobel (2013), [Predicting odor perceptual similarity from odor structure](https://doi.org/10.1371/journal.pcbi.1003184), *PLoS Comput. Biol.* 9, e1003184 | Pairwise similarity of 64 mixtures, rated by 139 subjects | CC BY 4.0 | [Lab 10](../labs/10-aligning-with-human-ratings.md) |
+| Dravnieks (1985), [Atlas of odor character profiles](https://doi.org/10.1520/DS61-EB), ASTM Data Series DS 61 | Descriptor profiles from an earlier panel | Not open | [Lab 10](../labs/10-aligning-with-human-ratings.md) |
+| Ozguroglu, Liang, Liu et al. (2025), [New York Smells: a large multimodal dataset for olfaction](https://doi.org/10.48550/arXiv.2511.20544), arXiv preprint | 7,000 smell–image pairs from 3,500 objects, indoors and outdoors | See the project site | [Lab 11](../labs/11-fusing-vision-gas-and-wind.md) |
 
-*Conceptual artwork · A robot’s reading needs a record too: acquisition time, device identity, units, quality, and calibration version. This imagined inspection scene motivates traceable data without asserting any sensing performance.*
+## Kit documentation
 
-<a id="section-minimum-data-dictionary"></a>
+**Vendor documentation, not peer-reviewed.** Three pages for the [ODK route](../odk.md). They are the vendor's own account of the Olfactory Development Kit (ODK-1). Measure the kit's behaviour yourself before you rely on it.
 
-## Minimum data dictionary
+- [Product page](https://scentience.ai/product): what the kit is, and the research agreement it is supplied under.
+- [API documentation](https://scentience.github.io/docs-api/): the keys in each record, and how to sample, stream, log and export.
+- [Python client](https://pypi.org/project/scentience/): the package you install. Note its version with every recording.
 
-The following is a proposed schema, not a file format you must adopt.
+## Reproducibility checklist
 
-| Field | Meaning | Example type |
-| --- | --- | --- |
-| record_id | Unique record identity | String |
-| acquisition_id | One physically coherent acquisition | String |
-| sample_id | Underlying sample identity | String |
-| device_id and module_id | Instrument and interchangeable element identity | String |
-| batch_id | Manufacturing or experimental grouping, explicitly defined | String |
-| time_monotonic_s | Acquisition time for ordering and intervals | Float, seconds |
-| time_utc | Optional wall-clock time for cross-system provenance | Timestamp with timezone |
-| channel_id | Physical measurement channel | String |
-| measured_quantity | Current, potential, impedance component, or other observable | Controlled vocabulary |
-| value and unit | Measured numeric value and unit | Float and string |
-| environmental_context | Temperature, humidity, pressure, flow, and their units | Structured fields |
-| reference_value | Independently established target/reference result | Value plus method |
-| reference_uncertainty | Uncertainty and convention for the reference | Value plus definition |
-| quality_status | Valid, clipped, missing, unstable, fault, or other defined state | Enumeration |
-| calibration_id and model_id | Versions used to interpret the record | String |
-| split_group | Grouping relevant to a predeclared validation design | String |
+Before you report a result, on a record above or on your own recording:
 
-Do not put personal health information into an educational dataset by default. If a clinical study is genuinely part of the project, its consent, governance, access, and retention practices require a separate institutionally approved plan.
-
-<a id="section-partition-before-processing"></a>
-
-## Partition before processing
-
-Decide what “new” means in the intended application. For a new instrument, hold out instruments. For future operation, hold out later periods. For a new hospital, hold out sites. For repeated measurements from a person or sample, keep that entity on one side of the partition.
-
-Fit scaling, imputation, baseline selection rules, feature selection, model parameters, and decision thresholds using only the permitted development data. Preserve a final independent evaluation. A normalization computed over the whole dataset can leak information even when the classifier never directly sees test labels.
-
-Use a manifest table in a Markdown report to state the exact group membership and reason for each split. When the dataset is too small to support the intended evaluation, describe that limit instead of presenting an optimistic random split as field evidence.
-
-<a id="section-reproducibility-record"></a>
-
-## Reproducibility record
-
-For every result, retain:
-
-- Source URL or identifier and access date.
-- Dataset version and a file hash if a download is authorized.
-- Current license or terms, plus unresolved restrictions.
-- Data dictionary, exclusions, unit conversions, and missing-data treatment.
-- Development and evaluation partitions.
-- Exact code, dependency versions, parameters, and random seeds.
-- Baseline results, uncertainty intervals, failed cases, and interpretation limits.
-
-The lab examples are self-contained enough to reproduce without downloading data. Optional external-data projects should keep their downloaded data outside the published course unless redistribution rights and sensitivity have been reviewed.
-
-> **Did you know?** If a model must work on a new robot or a later inspection run, randomly splitting neighboring records may test a different question. Preserve the device and acquisition groups, then fit preprocessing only on the permitted development data. A large log does not automatically contain many independent trials.
-{: .learning-break}
-
-<a id="section-data-quality-exercises"></a>
-
-## Data-quality exercises
-
-**Unit collision.** Combine a hypothetical channel in nA with one in A. Show how a naive distance classifier is dominated by numerical scale, and explain why scaling must be learned within the training partition.
-
-**Acquisition confounding.** Assign each class to a different day and add an unrelated day-specific offset. Compare a random row split with a held-out day. Explain which result answers the intended deployment question.
-
-**Reference uncertainty.** Perturb nominal concentrations within a known uncertainty distribution. Determine whether the model is resolving differences smaller than the reference permits. An overprecise model output cannot create a more accurate reference.
-
-**Unknown mixture.** Train on isolated substances and evaluate mixtures. Compare forced classification with a declared unknown state. Explain why the appropriate behavior depends on the intended use.
-
-[Continue to machine learning](../modules/15-machine-learning-and-domain-shift.md) · [Open drift lab](../labs/06-drift-and-validation.md)
-
-<!-- course-footer:start -->
----
-
-[Back to top](#page-top) · [Site map](../navigation.md) · [Course home](../index.md)
-<!-- course-footer:end -->
+1. Name the source: record, version, date retrieved, file hash.
+2. State the licence. Cite the record and its paper.
+3. Keep a data dictionary: every column, its unit, its instrument.
+4. Split before you process. Fit scalers, baselines and feature choices on the training part only.
+5. Keep groups together. One device, one day or one batch never sits on both sides of a split.
+6. Record seeds, software versions and the commit.
+7. Report a baseline, an interval and the cases that failed.
+8. Label synthetic data as synthetic, in the file and on every figure.
+9. Share no personal data: no names and no health details in any file.
