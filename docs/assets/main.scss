@@ -31,7 +31,7 @@ a:active { color: #008b8b; }
 a:focus-visible, summary:focus-visible { outline: 2px solid orange; outline-offset: 5px; border-radius: 2px; }
 [id] { scroll-margin-top: 24px; }
 hr { margin: 2rem 0; border: 0; border-top: 1px solid #444; }
-blockquote { color: #c0c0c0; border-left-color: #666; font-size: 1rem; font-style: normal; }
+blockquote { color: #c0c0c0; border-left-color: #666; font-size: 1rem; font-style: normal; letter-spacing: normal; }
 img { max-width: 100%; height: auto; }
 
 .site-header { position: relative; z-index: 10; background: #000; border-top: 0; border-bottom: 1px solid #333; }
@@ -322,3 +322,10 @@ img.part-banner {
 .fact-box .fact-source { color: #aebec7; font-size: .9rem; }
 @media (max-width: 560px) { .page-content .fact-box img.fact-art { float: none; display: block; width: 100%; max-width: 340px; margin: 0 auto .8rem; } }
 @media print { .page-content .fact-box { background: #fff; color: #000; border-color: #555; break-inside: avoid; } }
+
+// "ODK: Getting Started": the kit's photograph beside the opening text, and a line of facts under each application heading.
+.odk-lead::after { content: ""; display: block; clear: both; }
+.page-content img.odk-photo { float: right; width: 42%; max-width: 400px; height: auto; margin: 0 0 1rem 1.8rem; border: 0; border-radius: 14px; }
+.page-content .app-facts { margin: -.3rem 0 .9rem; color: #aebec7; font-size: .93rem; }
+.app-facts strong { color: #a6e36e; font-weight: 600; }
+@media (max-width: 640px) { .page-content img.odk-photo { float: none; display: block; width: 100%; max-width: 420px; margin: 0 auto 1.3rem; } }

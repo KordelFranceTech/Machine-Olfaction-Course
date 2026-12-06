@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="522.1008pt" viewBox="0 0 720 522.1008" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Which Scentience ODK interface to use for which job</title>
+<desc id="figure-description">Six rows, each a job, the interface to use and what it needs. See live readings, record and export: the mobile app, which needs a phone and no code or key. Read one or more nearby kits from a short script: the Bluetooth API, which needs an API key and Bluetooth 4.0 or later. Feed readings to a networked application or a ground robot: the Sockets API, which needs an API key and a network link to the kit. Fly with scent in the loop: the UAV Sockets API, which needs an API key, a drone and a safe test space. Turn readings into words, vectors or regions of a photo: the models, which need nothing more in the app, pip extras when run locally and a key when hosted. Practise before the hardware arrives: the simulation environments, which need Python with Gymnasium or Isaac Sim.</desc>
+ <title>Which Scentience ODK interface to use for which job</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Which Scentience ODK interface to use for which job</dc:title>
+    <dc:description>Six rows, each a job, the interface to use and what it needs. See live readings, record and export: the mobile app, which needs a phone and no code or key. Read one or more nearby kits from a short script: the Bluetooth API, which needs an API key and Bluetooth 4.0 or later. Feed readings to a networked application or a ground robot: the Sockets API, which needs an API key and a network link to the kit. Fly with scent in the loop: the UAV Sockets API, which needs an API key, a drone and a safe test space. Turn readings into words, vectors or regions of a photo: the models, which need nothing more in the app, pip extras when run locally and a key when hosted. Practise before the hardware arrives: the simulation environments, which need Python with Gymnasium or Isaac Sim.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 522.1008
+L 720 522.1008
+L 720 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.852231 139.054018
+L 272.178059 139.054018
+Q 279.318054 139.054018 279.318054 131.422561
+L 279.318054 84.10753
+Q 279.318054 76.476073 272.178059 76.476073
+L 15.852231 76.476073
+Q 8.712236 76.476073 8.712236 84.10753
+L 8.712236 131.422561
+Q 8.712236 139.054018 15.852231 139.054018
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 326.442023 139.054018
+L 482.807917 139.054018
+Q 489.947913 139.054018 489.947913 131.422561
+L 489.947913 84.10753
+Q 489.947913 76.476073 482.807917 76.476073
+L 326.442023 76.476073
+Q 319.302027 76.476073 319.302027 84.10753
+L 319.302027 131.422561
+Q 319.302027 139.054018 326.442023 139.054018
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #a6e36e; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 285.600065 107.765046
+Q 299.308937 107.765046 311.228955 107.765046
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #a6e36e; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 305.228955 104.765046
+L 311.228955 107.765046
+L 305.228955 110.765046
+z
+" clip-path="url(#pe337f23109)" style="fill: #a6e36e; stroke: #a6e36e; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 15.852231 213.842293
+L 272.178059 213.842293
+Q 279.318054 213.842293 279.318054 206.210837
+L 279.318054 158.895805
+Q 279.318054 151.264349 272.178059 151.264349
+L 15.852231 151.264349
+Q 8.712236 151.264349 8.712236 158.895805
+L 8.712236 206.210837
+Q 8.712236 213.842293 15.852231 213.842293
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 326.442023 213.842293
+L 482.807917 213.842293
+Q 489.947913 213.842293 489.947913 206.210837
+L 489.947913 158.895805
+Q 489.947913 151.264349 482.807917 151.264349
+L 326.442023 151.264349
+Q 319.302027 151.264349 319.302027 158.895805
+L 319.302027 206.210837
+Q 319.302027 213.842293 326.442023 213.842293
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 285.600065 182.553321
+Q 299.308937 182.553321 311.228955 182.553321
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 305.228955 179.553321
+L 311.228955 182.553321
+L 305.228955 185.553321
+z
+" clip-path="url(#pe337f23109)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 15.852231 288.630569
+L 272.178059 288.630569
+Q 279.318054 288.630569 279.318054 280.999112
+L 279.318054 233.684081
+Q 279.318054 226.052624 272.178059 226.052624
+L 15.852231 226.052624
+Q 8.712236 226.052624 8.712236 233.684081
+L 8.712236 280.999112
+Q 8.712236 288.630569 15.852231 288.630569
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 326.442023 288.630569
+L 482.807917 288.630569
+Q 489.947913 288.630569 489.947913 280.999112
+L 489.947913 233.684081
+Q 489.947913 226.052624 482.807917 226.052624
+L 326.442023 226.052624
+Q 319.302027 226.052624 319.302027 233.684081
+L 319.302027 280.999112
+Q 319.302027 288.630569 326.442023 288.630569
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 285.600065 257.341596
+Q 299.308937 257.341596 311.228955 257.341596
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #8dbdff; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 305.228955 254.341596
+L 311.228955 257.341596
+L 305.228955 260.341596
+z
+" clip-path="url(#pe337f23109)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 15.852231 363.418844
+L 272.178059 363.418844
+Q 279.318054 363.418844 279.318054 355.787387
+L 279.318054 308.472356
+Q 279.318054 300.840899 272.178059 300.840899
+L 15.852231 300.840899
+Q 8.712236 300.840899 8.712236 308.472356
+L 8.712236 355.787387
+Q 8.712236 363.418844 15.852231 363.418844
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 326.442023 363.418844
+L 482.807917 363.418844
+Q 489.947913 363.418844 489.947913 355.787387
+L 489.947913 308.472356
+Q 489.947913 300.840899 482.807917 300.840899
+L 326.442023 300.840899
+Q 319.302027 300.840899 319.302027 308.472356
+L 319.302027 355.787387
+Q 319.302027 363.418844 326.442023 363.418844
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 285.600065 332.129872
+Q 299.308937 332.129872 311.228955 332.129872
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #ffbe78; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 305.228955 329.129872
+L 311.228955 332.129872
+L 305.228955 335.129872
+z
+" clip-path="url(#pe337f23109)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 15.852231 438.207119
+L 272.178059 438.207119
+Q 279.318054 438.207119 279.318054 430.575663
+L 279.318054 383.260631
+Q 279.318054 375.629175 272.178059 375.629175
+L 15.852231 375.629175
+Q 8.712236 375.629175 8.712236 383.260631
+L 8.712236 430.575663
+Q 8.712236 438.207119 15.852231 438.207119
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 326.442023 438.207119
+L 482.807917 438.207119
+Q 489.947913 438.207119 489.947913 430.575663
+L 489.947913 383.260631
+Q 489.947913 375.629175 482.807917 375.629175
+L 326.442023 375.629175
+Q 319.302027 375.629175 319.302027 383.260631
+L 319.302027 430.575663
+Q 319.302027 438.207119 326.442023 438.207119
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 285.600065 406.918147
+Q 299.308937 406.918147 311.228955 406.918147
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 305.228955 403.918147
+L 311.228955 406.918147
+L 305.228955 409.918147
+z
+" clip-path="url(#pe337f23109)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 15.852231 512.995395
+L 272.178059 512.995395
+Q 279.318054 512.995395 279.318054 505.363938
+L 279.318054 458.048907
+Q 279.318054 450.41745 272.178059 450.41745
+L 15.852231 450.41745
+Q 8.712236 450.41745 8.712236 458.048907
+L 8.712236 505.363938
+Q 8.712236 512.995395 15.852231 512.995395
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 326.442023 512.995395
+L 482.807917 512.995395
+Q 489.947913 512.995395 489.947913 505.363938
+L 489.947913 458.048907
+Q 489.947913 450.41745 482.807917 450.41745
+L 326.442023 450.41745
+Q 319.302027 450.41745 319.302027 458.048907
+L 319.302027 505.363938
+Q 319.302027 512.995395 326.442023 512.995395
+z
+" clip-path="url(#pe337f23109)" style="fill: #0c1419; stroke: #ffd166; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 285.600065 481.706422
+Q 299.308937 481.706422 311.228955 481.706422
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #ffd166; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 305.228955 478.706422
+L 311.228955 481.706422
+L 305.228955 484.706422
+z
+" clip-path="url(#pe337f23109)" style="fill: #ffd166; stroke: #ffd166; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 495.659909 107.765046
+L 519.221893 107.765046
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 495.659909 182.553321
+L 519.221893 182.553321
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 495.659909 257.341596
+L 519.221893 257.341596
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 495.659909 332.129872
+L 519.221893 332.129872
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 495.659909 406.918147
+L 519.221893 406.918147
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 495.659909 481.706422
+L 519.221893 481.706422
+" clip-path="url(#pe337f23109)" style="fill: none; stroke: #33454e; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #aebec7; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="144.015145" y="48.084445" transform="rotate(-0 144.015145 48.084445)">YOU WANT TO</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="404.62497" y="48.084445" transform="rotate(-0 404.62497 48.084445)">USE</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 700 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="615.254828" y="48.084445" transform="rotate(-0 615.254828 48.084445)">YOU NEED</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(97.286864 104.783538)">See live readings,</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(97.024364 116.541241)">record and export</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #a6e36e; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="404.62497" y="110.938327" transform="rotate(-0 404.62497 110.938327)">Mobile app</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 104.355632)">a phone</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 116.69321)">no code, no key</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(66.078075 179.571813)">Read one or more nearby kits</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(95.457567 191.329516)">from a short script</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #56d9c9; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="404.62497" y="185.726602" transform="rotate(-0 404.62497 185.726602)">Bluetooth API</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 179.143907)">an API key</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 191.481485)">Bluetooth 4.0 or later</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(65.961591 254.360088)">Feed readings to a networked</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(67.364325 266.117792)">application or a ground robot</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #8dbdff; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="404.62497" y="260.514878" transform="rotate(-0 404.62497 260.514878)">Sockets API</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 253.932182)">an API key</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 266.26976)">a network link to the kit</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(107.717958 329.148364)">Fly with scent</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(116.060536 340.906067)">in the loop</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #ffbe78; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="404.62497" y="335.303153" transform="rotate(-0 404.62497 335.303153)">UAV Sockets API</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 328.720458)">an API key</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 341.058036)">a drone and a safe test space</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(77.837255 403.936639)">Turn readings into words,</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(68.156747 415.694342)">vectors or regions of a photo</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #c1a5ff; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="404.62497" y="410.091428" transform="rotate(-0 404.62497 410.091428)">Models</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 403.508733)">app: nothing more</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 415.846311)">local: pip extras · hosted: a key</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(104.634403 478.724915)">Practise before</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(89.364286 490.482618)">the hardware arrives</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #ffd166; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(373.997236 478.440961)">Simulation</text>
+    <text style="fill: #ffd166; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(365.012861 491.318446)">environments</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 478.297008)">Python</text>
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.789887 490.634586)">Gymnasium or Isaac Sim</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">Which interface, when</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe337f23109">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="490.702664"/>
+  </clipPath>
+ </defs>
+</svg>

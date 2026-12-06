@@ -68,6 +68,11 @@ The ODK is a general olfactory sensor rather than a laboratory analytical instru
 
 Use the [benchmark card](benchmark-card.md) to make an experiment reproducible and the [citation guide](references/citing-the-course.md) to credit the course and its scientific sources.
 
+> **In a hurry?**
+>
+> Skip the course and get started with the Scentience olfactory development kit (ODK) here: [ODK: Getting Started](odk-getting-started.md).
+{: .odk-box}
+
 Scientific references updated: 5 December 2026. ODK integration updated from Scentience onboarding information: 5 December 2026.
 
 ---

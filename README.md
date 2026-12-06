@@ -12,6 +12,7 @@ A graduate course by Kordel Kade France (Scentience) for students of mathematics
 | --- | --- | --- |
 | Path A · ODK | [docs/odk.md](docs/odk.md), [docs/odk-track.md](docs/odk-track.md) | App setup, an API map, first models and eight practical stages (O0–O7) alongside the scientific modules |
 | ODK data exercise | [docs/odk-data.md](docs/odk-data.md) | A standalone notebook for inspecting exports, with labelled synthetic practice data |
+| ODK quick start | [docs/odk-getting-started.md](docs/odk-getting-started.md) | A page apart from the course: what the kit does, which API to use when, and ten applications to try |
 | Path B · The reference build | [docs/the-device.md](docs/the-device.md) | The independent instrument, its design values and where each comes from |
 | Build track | [docs/build-ladder.md](docs/build-ladder.md), [docs/build/](docs/build/) | Ten stages (B0–B9), each with an acceptance test and a synthetic dataset |
 | Applications | [docs/applications.md](docs/applications.md) | Case studies that map an engineering problem to modules, labs and both paths |

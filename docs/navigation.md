@@ -38,6 +38,7 @@ For a guided sequence, start with [Path A, the Scentience ODK](odk.md), or with 
 
 - [ODK experiment track](odk-track.md): O0–O7, from the first recording to robotics and OVLM evaluation
 - [Your first ODK dataset](odk-data.md): local notebook, field mapping and a synthetic practice export
+- [ODK: Getting Started](odk-getting-started.md): a quick start apart from the course, with the API guide and ten applications to try
 
 **Path B · Independent reference build:** [ten stages](build-ladder.md), each with an acceptance test and a synthetic dataset.
 

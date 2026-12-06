@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="354.456pt" viewBox="0 0 720 354.456" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Ten quick applications of the Scentience ODK and the interface each uses</title>
+<desc id="figure-description">Grid of ten applications against six interfaces: the app, the Bluetooth API, the Sockets API, the UAV Sockets API, the models and the simulation environments, with an estimated time to a first result. 1, Room-air diary: needs App; first result in about 10 minutes. 2, Ventilation rate of a room: needs App; first result in about 1 hour. 3, Fermentation and ripening: needs App; first result in about an evening. 4, Tell two smells apart: needs App; can also use Bluetooth API; first result in about three short days. 5, A scent trigger: needs Bluetooth API; first result in about 1 hour. 6, Two kits, one source: needs Bluetooth API; first result in about an afternoon. 7, A rover that follows its nose: needs Sockets API; can also use Simulation; first result in about a weekend. 8, Drone search, simulated first: needs UAV Sockets and Simulation; first result in about a day, simulated. 9, Ask what a smell means: needs Models; can also use App; first result in about 15 minutes. 10, Search places by smell and sight: needs Bluetooth API and Models; first result in about an afternoon. The times are estimates for planning, not measurements.</desc>
+ <title>Ten quick applications of the Scentience ODK and the interface each uses</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Ten quick applications of the Scentience ODK and the interface each uses</dc:title>
+    <dc:description>Grid of ten applications against six interfaces: the app, the Bluetooth API, the Sockets API, the UAV Sockets API, the models and the simulation environments, with an estimated time to a first result. 1, Room-air diary: needs App; first result in about 10 minutes. 2, Ventilation rate of a room: needs App; first result in about 1 hour. 3, Fermentation and ripening: needs App; first result in about an evening. 4, Tell two smells apart: needs App; can also use Bluetooth API; first result in about three short days. 5, A scent trigger: needs Bluetooth API; first result in about 1 hour. 6, Two kits, one source: needs Bluetooth API; first result in about an afternoon. 7, A rover that follows its nose: needs Sockets API; can also use Simulation; first result in about a weekend. 8, Drone search, simulated first: needs UAV Sockets and Simulation; first result in about a day, simulated. 9, Ask what a smell means: needs Models; can also use App; first result in about 15 minutes. 10, Search places by smell and sight: needs Bluetooth API and Models; first result in about an afternoon. The times are estimates for planning, not measurements.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 354.456
+L 720 354.456
+L 720 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 6.318082 95.924277
+L 12.290197 95.924277
+L 12.290197 78.43543
+L 6.318082 78.43543
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #a6e36e"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 6.318082 121.185944
+L 12.290197 121.185944
+L 12.290197 103.697098
+L 6.318082 103.697098
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #a6e36e"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 6.318082 146.447612
+L 12.290197 146.447612
+L 12.290197 128.958765
+L 6.318082 128.958765
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #a6e36e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 6.318082 171.709279
+L 12.290197 171.709279
+L 12.290197 154.220433
+L 6.318082 154.220433
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 6.318082 196.970947
+L 12.290197 196.970947
+L 12.290197 179.4821
+L 6.318082 179.4821
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 6.318082 222.232615
+L 12.290197 222.232615
+L 12.290197 204.743768
+L 6.318082 204.743768
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 6.318082 247.494282
+L 12.290197 247.494282
+L 12.290197 230.005435
+L 6.318082 230.005435
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 6.318082 272.75595
+L 12.290197 272.75595
+L 12.290197 255.267103
+L 6.318082 255.267103
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 6.318082 298.017617
+L 12.290197 298.017617
+L 12.290197 280.52877
+L 6.318082 280.52877
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #c1a5ff"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 6.318082 323.279285
+L 12.290197 323.279285
+L 12.290197 305.790438
+L 6.318082 305.790438
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #c1a5ff"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 221.977788 345.626144
+L 227.949903 345.626144
+L 227.949903 335.910118
+L 221.977788 335.910118
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #a6e36e"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 310.895944 345.626144
+L 316.868059 345.626144
+L 316.868059 335.910118
+L 310.895944 335.910118
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 441.618904 345.626144
+L 447.591019 345.626144
+L 447.591019 335.910118
+L 441.618904 335.910118
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 523.569593 345.626144
+L 529.541708 345.626144
+L 529.541708 335.910118
+L 523.569593 335.910118
+z
+" clip-path="url(#pe14e1b5030)" style="fill: #c1a5ff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 6.318082 74.54902
+L 713.681918 74.54902
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 287.007484 87.179853
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #a6e36e; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="me1d7edaa96" d="M 0 5.5
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087
+C 4.920485 2.857689 5.5 1.458617 5.5 0
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087
+C -2.857689 4.920485 -1.458617 5.5 0 5.5
+z
+" style="stroke: #a6e36e"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#me1d7edaa96" x="287.007484" y="87.179853" style="fill: #a6e36e; stroke: #a6e36e"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <path d="M 6.318082 99.810687
+L 713.681918 99.810687
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 287.007484 112.441521
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #a6e36e; stroke-width: 2.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#me1d7edaa96" x="287.007484" y="112.441521" style="fill: #a6e36e; stroke: #a6e36e"/>
+    </g>
+   </g>
+   <g id="line2d_5">
+    <path d="M 6.318082 125.072355
+L 713.681918 125.072355
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 287.007484 137.703188
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #a6e36e; stroke-width: 2.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#me1d7edaa96" x="287.007484" y="137.703188" style="fill: #a6e36e; stroke: #a6e36e"/>
+    </g>
+   </g>
+   <g id="line2d_7">
+    <path d="M 6.318082 150.334022
+L 713.681918 150.334022
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 287.007484 162.964856
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #56d9c9; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mb8ca6dd498" d="M 0 5.5
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087
+C 4.920485 2.857689 5.5 1.458617 5.5 0
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087
+C -2.857689 4.920485 -1.458617 5.5 0 5.5
+z
+" style="stroke: #56d9c9"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#mb8ca6dd498" x="287.007484" y="162.964856" style="fill: #56d9c9; stroke: #56d9c9"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path d="M 344.07436 162.964856
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #1f77b4; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m6a5933956a" d="M 0 5
+C 1.326016 5 2.597899 4.473168 3.535534 3.535534
+C 4.473168 2.597899 5 1.326016 5 0
+C 5 -1.326016 4.473168 -2.597899 3.535534 -3.535534
+C 2.597899 -4.473168 1.326016 -5 0 -5
+C -1.326016 -5 -2.597899 -4.473168 -3.535534 -3.535534
+C -4.473168 -2.597899 -5 -1.326016 -5 0
+C -5 1.326016 -4.473168 2.597899 -3.535534 3.535534
+C -2.597899 4.473168 -1.326016 5 0 5
+z
+" style="stroke: #56d9c9; stroke-width: 1.8"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#m6a5933956a" x="344.07436" y="162.964856" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 6.318082 175.59569
+L 713.681918 175.59569
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 344.07436 188.226524
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #56d9c9; stroke-width: 2.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#mb8ca6dd498" x="344.07436" y="188.226524" style="fill: #56d9c9; stroke: #56d9c9"/>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <path d="M 6.318082 200.857357
+L 713.681918 200.857357
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 344.07436 213.488191
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #56d9c9; stroke-width: 2.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#mb8ca6dd498" x="344.07436" y="213.488191" style="fill: #56d9c9; stroke: #56d9c9"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 6.318082 226.119025
+L 713.681918 226.119025
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 401.141236 238.749859
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #ffbe78; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m4945476eca" d="M 0 5.5
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087
+C 4.920485 2.857689 5.5 1.458617 5.5 0
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087
+C -2.857689 4.920485 -1.458617 5.5 0 5.5
+z
+" style="stroke: #ffbe78"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#m4945476eca" x="401.141236" y="238.749859" style="fill: #ffbe78; stroke: #ffbe78"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 572.341865 238.749859
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #ff7f0e; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m3c87f22e32" d="M 0 5
+C 1.326016 5 2.597899 4.473168 3.535534 3.535534
+C 4.473168 2.597899 5 1.326016 5 0
+C 5 -1.326016 4.473168 -2.597899 3.535534 -3.535534
+C 2.597899 -4.473168 1.326016 -5 0 -5
+C -1.326016 -5 -2.597899 -4.473168 -3.535534 -3.535534
+C -4.473168 -2.597899 -5 -1.326016 -5 0
+C -5 1.326016 -4.473168 2.597899 -3.535534 3.535534
+C -2.597899 4.473168 -1.326016 5 0 5
+z
+" style="stroke: #ffbe78; stroke-width: 1.8"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#m3c87f22e32" x="572.341865" y="238.749859" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 6.318082 251.380692
+L 713.681918 251.380692
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 458.208112 264.011526
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #ffbe78; stroke-width: 2.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#m4945476eca" x="458.208112" y="264.011526" style="fill: #ffbe78; stroke: #ffbe78"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 572.341865 264.011526
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #ffbe78; stroke-width: 2.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#m4945476eca" x="572.341865" y="264.011526" style="fill: #ffbe78; stroke: #ffbe78"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 6.318082 276.64236
+L 713.681918 276.64236
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 287.007484 289.273194
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #2ca02c; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m760d90ae1a" d="M 0 5
+C 1.326016 5 2.597899 4.473168 3.535534 3.535534
+C 4.473168 2.597899 5 1.326016 5 0
+C 5 -1.326016 4.473168 -2.597899 3.535534 -3.535534
+C 2.597899 -4.473168 1.326016 -5 0 -5
+C -1.326016 -5 -2.597899 -4.473168 -3.535534 -3.535534
+C -4.473168 -2.597899 -5 -1.326016 -5 0
+C -5 1.326016 -4.473168 2.597899 -3.535534 3.535534
+C -2.597899 4.473168 -1.326016 5 0 5
+z
+" style="stroke: #c1a5ff; stroke-width: 1.8"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#m760d90ae1a" x="287.007484" y="289.273194" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 515.274989 289.273194
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #c1a5ff; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="md92b4b751f" d="M 0 5.5
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087
+C 4.920485 2.857689 5.5 1.458617 5.5 0
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087
+C -2.857689 4.920485 -1.458617 5.5 0 5.5
+z
+" style="stroke: #c1a5ff"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#md92b4b751f" x="515.274989" y="289.273194" style="fill: #c1a5ff; stroke: #c1a5ff"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 6.318082 301.904028
+L 713.681918 301.904028
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 344.07436 314.534861
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #c1a5ff; stroke-width: 2.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#md92b4b751f" x="344.07436" y="314.534861" style="fill: #c1a5ff; stroke: #c1a5ff"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 515.274989 314.534861
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #c1a5ff; stroke-width: 2.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#md92b4b751f" x="515.274989" y="314.534861" style="fill: #c1a5ff; stroke: #c1a5ff"/>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <path d="M 6.318082 327.165695
+L 713.681918 327.165695
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 19.589448 340.768131
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #aebec7; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m3f913cc0af" d="M 0 5
+C 1.326016 5 2.597899 4.473168 3.535534 3.535534
+C 4.473168 2.597899 5 1.326016 5 0
+C 5 -1.326016 4.473168 -2.597899 3.535534 -3.535534
+C 2.597899 -4.473168 1.326016 -5 0 -5
+C -1.326016 -5 -2.597899 -4.473168 -3.535534 -3.535534
+C -4.473168 -2.597899 -5 -1.326016 -5 0
+C -5 1.326016 -4.473168 2.597899 -3.535534 3.535534
+C -2.597899 4.473168 -1.326016 5 0 5
+z
+" style="stroke: #aebec7"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#m3f913cc0af" x="19.589448" y="340.768131" style="fill: #aebec7; stroke: #aebec7"/>
+    </g>
+   </g>
+   <g id="line2d_28">
+    <path d="M 109.171172 340.768131
+" clip-path="url(#pe14e1b5030)" style="fill: none; stroke: #d62728; stroke-width: 2.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mac3914e8b7" d="M 0 4.5
+C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981
+C 4.025852 2.338109 4.5 1.193414 4.5 0
+C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981
+C 2.338109 -4.025852 1.193414 -4.5 0 -4.5
+C -1.193414 -4.5 -2.338109 -4.025852 -3.181981 -3.181981
+C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0
+C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981
+C -2.338109 4.025852 -1.193414 4.5 0 4.5
+z
+" style="stroke: #aebec7; stroke-width: 1.8"/>
+    </defs>
+    <g clip-path="url(#pe14e1b5030)">
+     <use xlink:href="#mac3914e8b7" x="109.171172" y="340.768131" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.8"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="287.007484" y="54.094864" transform="rotate(-0 287.007484 54.094864)">App</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(317.773462 48.775903)">Bluetooth</text>
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(335.149555 59.413825)">API</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(380.287994 48.775903)">Sockets</text>
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(392.216432 59.413825)">API</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(447.467917 48.775903)">UAV</text>
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(437.35487 59.413825)">Sockets</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="515.274989" y="54.094864" transform="rotate(-0 515.274989 54.094864)">Models</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="572.341865" y="54.094864" transform="rotate(-0 572.341865 54.094864)">Simulation</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(614.146669 48.775903)">First result</text>
+    <text style="fill: #aebec7; font: 700 9.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(614.146669 59.413825)">(estimate)</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="90.215166" transform="rotate(-0 21.580153 90.215166)">1 · Room-air diary</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="89.939228" transform="rotate(-0 614.146669 89.939228)">10 minutes</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="115.476833" transform="rotate(-0 21.580153 115.476833)">2 · Ventilation rate of a room</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="115.200896" transform="rotate(-0 614.146669 115.200896)">1 hour</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="140.738501" transform="rotate(-0 21.580153 140.738501)">3 · Fermentation and ripening</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="140.462563" transform="rotate(-0 614.146669 140.462563)">an evening</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="166.000169" transform="rotate(-0 21.580153 166.000169)">4 · Tell two smells apart</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="165.724231" transform="rotate(-0 614.146669 165.724231)">three short days</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="191.261836" transform="rotate(-0 21.580153 191.261836)">5 · A scent trigger</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="190.985899" transform="rotate(-0 614.146669 190.985899)">1 hour</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="216.523504" transform="rotate(-0 21.580153 216.523504)">6 · Two kits, one source</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="216.247566" transform="rotate(-0 614.146669 216.247566)">an afternoon</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="241.785171" transform="rotate(-0 21.580153 241.785171)">7 · A rover that follows its nose</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="241.509234" transform="rotate(-0 614.146669 241.509234)">a weekend</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="267.046839" transform="rotate(-0 21.580153 267.046839)">8 · Drone search, simulated first</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="266.770901" transform="rotate(-0 614.146669 266.770901)">a day, simulated</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="292.308506" transform="rotate(-0 21.580153 292.308506)">9 · Ask what a smell means</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="292.032569" transform="rotate(-0 614.146669 292.032569)">15 minutes</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="21.580153" y="317.570174" transform="rotate(-0 21.580153 317.570174)">10 · Search places by smell and sight</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #e5edf0; font: 10px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="614.146669" y="317.294236" transform="rotate(-0 614.146669 317.294236)">an afternoon</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="32.860815" y="343.389538" transform="rotate(-0 32.860815 343.389538)">needed</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="122.442539" y="343.389538" transform="rotate(-0 122.442539 343.389538)">optional</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="233.922018" y="343.389538" transform="rotate(-0 233.922018 343.389538)">app only</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="322.840174" y="343.389538" transform="rotate(-0 322.840174 343.389538)">a short script</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="453.563134" y="343.389538" transform="rotate(-0 453.563134 343.389538)">a robot</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #aebec7; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="535.513823" y="343.389538" transform="rotate(-0 535.513823 343.389538)">a model</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">Ten applications and what each one uses</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe14e1b5030">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="323.057864"/>
+  </clipPath>
+ </defs>
+</svg>

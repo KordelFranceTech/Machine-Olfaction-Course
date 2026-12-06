@@ -15,6 +15,7 @@ Prepared the current second edition as a versioned local release package. Added 
 - Added 45 original figures drawn by `tools/figures/coverage.py`, `applications.py`, `labs_gallery.py` and `course_maps.py`; every new reference was checked against its DOI record.
 - Added a search description to every page.
 - Added 81 further visuals to pages that were mostly text: diagrams and calculated or synthetic charts on the assessment, reference, glossary, syllabus, teaching, project, build-stage and ODK pages and in ten modules, and 18 "Did you know?" boxes, each a fact checked against its source with a small illustration (`tools/figures/spot.py`, `facts_core.py` and the `visuals_*.py` scripts). Every content page now has at least one visual.
+- Added "ODK: Getting Started", a quick-start page apart from the course flow: the kit's capabilities, a guide to which API to use when, and ten applications that do not need the course, with four new figures (`tools/figures/odk_start.py`). It is the last entry in the menu and is linked from an "In a hurry?" box at the foot of the home page.
 
 ## Graduate curriculum and research integration (5 December 2026)
 

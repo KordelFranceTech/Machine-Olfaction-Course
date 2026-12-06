@@ -113,5 +113,7 @@ navigation:
     url: /search.html
   - title: Site map
     url: /navigation.html
+  - title: "ODK: Getting Started"
+    url: /odk-getting-started.html
 sass:
   style: compressed
