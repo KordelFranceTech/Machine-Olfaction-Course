@@ -96,6 +96,16 @@ There are three ways to keep a humid sample above its dew point:
 > Carbon dioxide above the outdoor level shows how much room air has already been breathed, and humidity moves every low-cost sensor that tries to watch it. [Read the case](../applications.md#indoor-air): the requirement, the published evidence and a first experiment on either path.
 {: .case-box}
 
+> **Did you know?**
+>
+> [![A grid of 32 dots for the sensing films of an electronic nose, above a dashed orbit and the curve of the Earth, labelled six days in orbit and seen: humidity.](../assets/figures/fact-nose-in-orbit.svg){: .fact-art}](../assets/figures/fact-nose-in-orbit.svg)
+>
+> An electronic nose with 32 polymer–carbon-black sensing films ran continuously for six days on a Space Shuttle flight in 1998. It detected and quantified the changes in cabin humidity; none of its ten target contaminants appeared, in its record or in the air samples analysed afterwards. Water is usually the most abundant vapour a film meets, in orbit as on the bench.
+>
+> Source: [Ryan et al. 2004](https://doi.org/10.1109/JSEN.2004.827275), *IEEE Sensors Journal*.
+> {: .fact-source}
+{: .fact-box}
+
 ## Filtering particles
 
 A membrane filter rated at about 1 µm stops dust and droplets, which strike or brush its fibres. Vapour molecules are under a nanometre across and pass through the pores. They are lost only if they stick to the membrane or dissolve in water it has collected.

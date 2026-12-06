@@ -43,6 +43,10 @@ This stage needs a computer and datasheets. Its product is the list below: what 
 | Array | Three more interdigitated chips, a four-way switch under 1 Ω, a carrier and lid with one straight channel over four wells | Four films: 9.0, 9.0, 5.3 and 9.0 Ω | B8 |
 | Mobile base | Slow wheeled robot that logs its position; two-axis wind sensor; a second complete unit | 0.05 m/s keeps the smear to 0.13 m | B9 |
 
+[![Calculation graph of the stage B0 model: eight inputs in blue feed a film thickness of 27 micrometres and an oxygen concentration in the film of 0.82 moles per cubic metre, which give a diffusion time of 1.0 second and a steady current of 27 microamperes.](../assets/figures/b0-model-graph.svg)](../assets/figures/b0-model-graph.svg)
+
+*Calculated from the reference inputs of step 2. Film thickness feeds both predictions, so the dose matters twice.*
+
 ## Steps
 
 1. **Write the model.** Three relations from [Module 03](../modules/03-transport-and-partitioning.md):

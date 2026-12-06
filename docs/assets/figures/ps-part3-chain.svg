@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="356.4pt" viewBox="0 0 828 356.4" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Problems 11 to 14 placed along the path of one sample through the instrument</title>
+<desc id="figure-description">Seven blocks in a row, read from left to right. Gas at 100 millilitres per minute passes from the sample, simulated breath at 33 degrees Celsius and 80 percent relative humidity, through an inlet tube 0.50 metres long with a 1.5 millimetre bore at 24 degrees, a filter with recovery 0.97 and a dryer with recovery 0.80, to the flow cell, where the film current reaches 40 microamperes in humid air. The current then passes to an amplifier whose feedback resistor is to be chosen and whose output swings 1 volt, and to a 16-bit converter spanning 2.5 volts. Brackets mark which problem covers which link: Problem 12 the sample entering cooler tubing, Problem 11 the tube, Problem 13 the filter, the dryer and a stored sample that loses 0.02 per hour, and Problem 14 the amplifier and converter. No answer is shown.</desc>
+ <title>Problems 11 to 14 placed along the path of one sample through the instrument</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Problems 11 to 14 placed along the path of one sample through the instrument</dc:title>
+    <dc:description>Seven blocks in a row, read from left to right. Gas at 100 millilitres per minute passes from the sample, simulated breath at 33 degrees Celsius and 80 percent relative humidity, through an inlet tube 0.50 metres long with a 1.5 millimetre bore at 24 degrees, a filter with recovery 0.97 and a dryer with recovery 0.80, to the flow cell, where the film current reaches 40 microamperes in humid air. The current then passes to an amplifier whose feedback resistor is to be chosen and whose output swings 1 volt, and to a 16-bit converter spanning 2.5 volts. Brackets mark which problem covers which link: Problem 12 the sample entering cooler tubing, Problem 11 the tube, Problem 13 the filter, the dryer and a stored sample that loses 0.02 per hour, and Problem 14 the amplifier and converter. No answer is shown.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 356.4
+L 828 356.4
+L 828 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.894747 212.759953
+L 105.706749 212.759953
+Q 110.540707 212.759953 110.540707 207.959959
+L 110.540707 122.040077
+Q 110.540707 117.240084 105.706749 117.240084
+L 12.894747 117.240084
+Q 8.060789 117.240084 8.060789 122.040077
+L 8.060789 207.959959
+Q 8.060789 212.759953 12.894747 212.759953
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 129.876541 212.759953
+L 222.688542 212.759953
+Q 227.522501 212.759953 227.522501 207.959959
+L 227.522501 122.040077
+Q 227.522501 117.240084 222.688542 117.240084
+L 129.876541 117.240084
+Q 125.042582 117.240084 125.042582 122.040077
+L 125.042582 207.959959
+Q 125.042582 212.759953 129.876541 212.759953
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 246.858334 212.759953
+L 339.670336 212.759953
+Q 344.504294 212.759953 344.504294 207.959959
+L 344.504294 122.040077
+Q 344.504294 117.240084 339.670336 117.240084
+L 246.858334 117.240084
+Q 242.024376 117.240084 242.024376 122.040077
+L 242.024376 207.959959
+Q 242.024376 212.759953 246.858334 212.759953
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 363.840128 212.759953
+L 456.652129 212.759953
+Q 461.486088 212.759953 461.486088 207.959959
+L 461.486088 122.040077
+Q 461.486088 117.240084 456.652129 117.240084
+L 363.840128 117.240084
+Q 359.006169 117.240084 359.006169 122.040077
+L 359.006169 207.959959
+Q 359.006169 212.759953 363.840128 212.759953
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 480.821921 212.759953
+L 573.633923 212.759953
+Q 578.467881 212.759953 578.467881 207.959959
+L 578.467881 122.040077
+Q 578.467881 117.240084 573.633923 117.240084
+L 480.821921 117.240084
+Q 475.987963 117.240084 475.987963 122.040077
+L 475.987963 207.959959
+Q 475.987963 212.759953 480.821921 212.759953
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 597.803715 212.759953
+L 690.615716 212.759953
+Q 695.449675 212.759953 695.449675 207.959959
+L 695.449675 122.040077
+Q 695.449675 117.240084 690.615716 117.240084
+L 597.803715 117.240084
+Q 592.969756 117.240084 592.969756 122.040077
+L 592.969756 207.959959
+Q 592.969756 212.759953 597.803715 212.759953
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 714.785508 212.759953
+L 807.59751 212.759953
+Q 812.431468 212.759953 812.431468 207.959959
+L 812.431468 122.040077
+Q 812.431468 117.240084 807.59751 117.240084
+L 714.785508 117.240084
+Q 709.95155 117.240084 709.95155 122.040077
+L 709.95155 207.959959
+Q 709.95155 212.759953 714.785508 212.759953
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 113.023304 165.000018
+Q 117.790023 165.000018 120.767888 165.000018
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 114.767888 162.000018
+L 120.767888 165.000018
+L 114.767888 168.000018
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 230.005097 165.000018
+Q 234.771816 165.000018 237.749681 165.000018
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 231.749681 162.000018
+L 237.749681 165.000018
+L 231.749681 168.000018
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 346.986891 165.000018
+Q 351.75361 165.000018 354.731475 165.000018
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 348.731475 162.000018
+L 354.731475 165.000018
+L 348.731475 168.000018
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 463.968684 165.000018
+Q 468.735403 165.000018 471.713268 165.000018
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 465.713268 162.000018
+L 471.713268 165.000018
+L 465.713268 168.000018
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 580.950478 165.000018
+Q 585.717197 165.000018 588.695062 165.000018
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #ffbe78; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 582.695062 162.000018
+L 588.695062 165.000018
+L 582.695062 168.000018
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 697.932271 165.000018
+Q 702.69899 165.000018 705.676855 165.000018
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #ffbe78; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 699.676855 162.000018
+L 705.676855 165.000018
+L 699.676855 168.000018
+z
+" clip-path="url(#p3f7e1aa7a7)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 12.894747 110.520093
+L 12.894747 103.800102
+L 222.688542 103.800102
+L 222.688542 110.520093
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #8dbdff; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 246.858334 110.520093
+L 246.858334 103.800102
+L 456.652129 103.800102
+L 456.652129 110.520093
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #8dbdff; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 597.803715 110.520093
+L 597.803715 103.800102
+L 807.59751 103.800102
+L 807.59751 110.520093
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #8dbdff; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 129.876541 236.27992
+L 129.876541 242.999911
+L 222.688542 242.999911
+L 222.688542 236.27992
+" clip-path="url(#p3f7e1aa7a7)" style="fill: none; stroke: #8dbdff; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.060789" y="20.71147" transform="rotate(-0 8.060789 20.71147)">PROBLEMS 11 TO 14 · ONE SAMPLE, FOLLOWED THROUGH THE INSTRUMENT</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="59.300748" y="137.35131" transform="rotate(-0 59.300748 137.35131)">Sample</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(32.134186 170.78638)">simulated</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(20.589342 182.435311)">breath: 33 °C,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(35.622389 194.084242)">80 % RH</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="176.282542" y="137.35131" transform="rotate(-0 176.282542 137.35131)">Inlet tube</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(141.564651 170.78638)">0.50 m long,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(139.198792 182.435311)">1.5 mm bore,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(153.670667 194.084242)">at 24 °C</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="293.264335" y="137.35131" transform="rotate(-0 293.264335 137.35131)">Filter</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(269.197538 176.610845)">recovery</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(281.018241 188.259776)">0.97</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="410.246129" y="137.25756" transform="rotate(-0 410.246129 137.25756)">Dryer</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(386.179332 176.610845)">recovery</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(398.000035 188.259776)">0.80</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="527.227922" y="137.35131" transform="rotate(-0 527.227922 137.35131)">Flow cell</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(495.292688 170.78638)">film current</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(504.457922 182.435311)">40 µA in</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(500.972297 194.084242)">humid air</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="644.209716" y="137.35131" transform="rotate(-0 644.209716 137.35131)">Amplifier</text>
+   </g>
+   <g id="text_13">
+    <!-- $R_f$ to choose; -->
+    <g style="fill: #e5edf0" transform="translate(608.514716 170.78638)">
+     <text>
+      <tspan style="font: oblique 11px 'DejaVu Sans', Arial, sans-serif" x="0" y="-0.640625">R</tspan>
+      <tspan style="font: oblique 7.7px 'DejaVu Sans', Arial, sans-serif" x="7.643066" y="1.1640625">f</tspan>
+      <tspan style="font: 11px 'DejaVu Sans', Arial, sans-serif" x="10.654639 14.151221 18.464209 25.194189 28.690771 34.738623 41.710303 48.440283 55.170264 60.901221 67.668799" y="-0.640625"> to choose;</tspan>
+     </text>
+    </g>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(605.587684 182.435311)">output swings</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(635.200028 194.084242)">1 V</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="761.191509" y="137.35131" transform="rotate(-0 761.191509 137.35131)">Converter</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(742.403853 176.610845)">16 bits</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(732.92065 188.259776)">over 2.5 V</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="293.264335" y="229.235247" transform="rotate(-0 293.264335 229.235247)">gas, at 100 mL/min</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="702.700612" y="229.235247" transform="rotate(-0 702.700612 229.235247)">current, then codes</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(22.022035 81.223526)">Problem 12 · warm, wet gas meets</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(16.19891 92.872458)">cooler tubing: does water condense?</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(264.30781 81.223526)">Problem 13 · how much ethanol</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(299.336794 92.872458)">gets through both?</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(614.050925 81.223526)">Problem 14 · which resistor, and</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(629.737956 92.872458)">what limits the resolution?</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(121.443245 260.958179)">Problem 11 · speed,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(132.190588 272.607111)">transit time and</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(138.298167 284.256042)">pressure drop</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(5.915514 260.958179)">or a stored sample,</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(3.812623 272.607111)">losing 0.02 per hour</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(23.778482 284.256042)">(Problem 13)</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="8.060789" y="342.035092" transform="rotate(-0 8.060789 342.035092)">Each problem isolates one link. The numbers are those of the reference build and of stated hypothetical cases.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3f7e1aa7a7">
+   <rect x="3.226831" y="3.00024" width="821.772929" height="350.39952"/>
+  </clipPath>
+ </defs>
+</svg>

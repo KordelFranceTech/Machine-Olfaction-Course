@@ -86,6 +86,10 @@ One three-hour bench session a week, except where the table says otherwise. The 
 - **Lab 08 is the capstone.** It runs for three to five weeks and ends with a defence of the [design dossier](design-studio.md). It needs Module 20, so that module is read early.
 - **Workload.** The modules total about 83 hours of reading, the labs about 30 before the capstone, the bench about 60. Plan on 12 hours a week, more in weeks 10 and 11.
 
+[![Left: bench sessions in each of the fourteen weeks on Path B: one a week from week 2 to week 7, two in weeks 8, 9 and 13 and three in weeks 10 and 11, nineteen in all. Right: about 83 hours of reading, 30 of labs and 60 at the bench.](assets/figures/curriculum-bench-load.svg)](assets/figures/curriculum-bench-load.svg)
+
+*The bench load is uneven: ten of the nineteen sessions fall in weeks 8 to 11. Reading still takes more hours than the bench.*
+
 ## ODK alongside the course
 
 **Path A · Scentience ODK, recommended.**
@@ -125,6 +129,10 @@ For a seminar using the data-only access mode. Work reference-build stages from 
 | 10 | | Dossier defence | 08 ends |
 
 Part 5 takes four of the ten weeks. That is deliberate: search, alignment and fusion are where a reader with no bench can do original work. Plan on 13 hours a week; weeks 2 and 3 are the heaviest.
+
+[![A ten-week timeline for the data-only plan: the five parts, the modules read, the stage datasets B0 to B9 and the labs in each week, with the capstone lab across weeks 8 to 10.](assets/figures/curriculum-ten-weeks.svg)](assets/figures/curriculum-ten-weeks.svg)
+
+*The ten-week plan in the same layout as the course map above. Weeks 2 and 3 each carry three modules and two or three stage datasets; Part 5 has four weeks.*
 
 ## Mixing routes
 

@@ -48,6 +48,10 @@ description: "You make a removable cartridge that seats on spring-loaded pins un
 6. **Film check.** Seat the film cartridge from stage B2 and repeat its impedance fit.
 7. **Label.** Give the cartridge an identifier and log its cell constant, chip lot, liquid lot and dates.
 
+[![Four panels, one for each check of stage B4: a shorting cartridge isolates the contacts, a blank cartridge isolates the insulation, the film cartridge checks the film, and a capped cell with a syringe and gauge isolates the gasket seal. Each panel gives its pass limit.](../assets/figures/b4-four-checks.svg)](../assets/figures/b4-four-checks.svg)
+
+*Each test piece leaves one fault in the circuit, so a failure names its cause. The limits are those of the acceptance test below.*
+
 ## Make replacement repeatable
 
 Write a small interface drawing for the purchased chip and readout module you actually use. The two-terminal cartridge below carries only its electrode connections; a three-electrode development fixture needs its separately identified working, reference and counter connections. Copy actual pin numbers and voltage limits from the selected components' datasheets. A connector's shape does not define its electrical assignment.

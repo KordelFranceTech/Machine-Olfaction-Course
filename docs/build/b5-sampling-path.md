@@ -51,6 +51,10 @@ description: "You make the gas path: inlet, particle filter, dryer with bypass, 
 
 Step 4 uses dry air on purpose. The humidity at the film is then the same on every path, so a difference between paths is the element and not the water.
 
+[![Three test paths drawn as straight rows of blocks ending at the flow cell, flow meter and pump: bag direct to the cell; bag, filter and bypass; bag, filter and dryer. Filter recovery is the filter plateau over the direct one, and dryer recovery is the dryer plateau over the bypass one.](../assets/figures/b5-three-routes.svg)](../assets/figures/b5-three-routes.svg)
+
+*Each ratio compares two paths that differ by one element. The limits are the starting points of the acceptance test below.*
+
 ## Stored-sample check
 
 This extension validates a detachable sample as part of the path. Use the purchased gas-sampling bags already in the parts list, with a documented inlet, outlet and compatible closures. Add commercial low-pressure check valves only if their cracking pressure and flow range suit the bag and pump. Follow the bag's rated filling method; never connect an unregulated compressed-gas supply or force a rigid volume into a full bag.
@@ -62,6 +66,10 @@ This extension validates a detachable sample as part of the path. Use the purcha
 5. **Test reuse separately.** After the specified cleaning procedure, fill the used sampler with clean test gas and compare it with a new blank. Retain a sampler only if its carry-over meets the declared blank criterion; do not conceal carry-over by adjusting the baseline after seeing the sample.
 
 Compare baseline-corrected signals first. Call their ratio a concentration recovery only within an independently established calibration and under matched conditions. If the fresh references disagree beyond their repeatability, the storage result is unresolved until instrument drift is addressed. Bag materials, water and fill fraction can all affect sample stability ([Mochalski et al. 2013](https://doi.org/10.1039/C2AN36193K)); no single holding time applies to every gas.
+
+[![Two bar charts of synthetic data, each with a fresh reference, the stored sample, a matched blank and a second fresh reference. Left: the two references agree within the declared repeatability, so stored over fresh can be read. Right: the second reference has fallen outside it, so the result is unresolved.](../assets/figures/b5-bracketed-storage.svg)](../assets/figures/b5-bracketed-storage.svg)
+
+*Synthetic data. The stored sample reads much the same in both cases. Only the second fresh reference shows whether the difference came from the bag or from the instrument.*
 
 **Sampler checkpoint:** the closures and flow-direction checks pass within component ratings; the sample history is complete; the matched blank and reused-bag blank meet a limit set before the test; and the fresh references agree within their declared repeatability. Report recovery with uncertainty over the intended holding time. If storage preservation fails the application's stated requirement, shorten the hold or change the sampler and repeat. [Module 09](../modules/09-sample-storage-and-modularity.md#from-capture-to-replay) shows the workflow.
 

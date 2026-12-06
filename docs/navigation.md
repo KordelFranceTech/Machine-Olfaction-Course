@@ -16,6 +16,10 @@ For a guided sequence, start with [Path A, the Scentience ODK](odk.md), or with 
 
 </details>
 
+[![A diagram of the site in four tiers: the start pages; Path A, the Scentience ODK, and Path B, the independent reference build; the twenty modules in five parts and the eleven labs that both paths share; and the projects, assessments and library.](assets/figures/site-map.svg)](assets/figures/site-map.svg)
+
+*The whole site on one page. Choose one practical path; the modules, labs, projects, assessments and library are the same for both.*
+
 ## Start
 
 - [Course home](index.md)
@@ -78,6 +82,16 @@ For a guided sequence, start with [Path A, the Scentience ODK](odk.md), or with 
 - [13 · Arrays and selectivity](modules/13-arrays-and-selectivity.md): response matrix, rank, redundancy, shared error
 - [14 · Signal processing and features](modules/14-signal-processing-and-features.md): baseline, filtering, delay, deconvolution
 - [15 · Machine learning and domain shift](modules/15-machine-learning-and-domain-shift.md): grouped evaluation, drift, abstention
+
+> **Did you know?**
+>
+> [![Two paths toward an odour source: with both nostrils open the path reaches it; with the left nostril blocked the path veers to the right and misses.](assets/figures/fact-mole-nostrils.svg){: .fact-art}](assets/figures/fact-mole-nostrils.svg)
+>
+> A blind mole combines sniff-by-sniff sampling with a comparison between its two nostrils to find an odour source; block one nostril and it errs toward the open side, most strongly within 4–5 cm of the source. Module 17 and stage B9 set a robot the same task, comparing two sensing units in place of two nostrils.
+>
+> Source: [Catania 2013](https://doi.org/10.1038/ncomms2444), *Nature Communications*.
+> {: .fact-source}
+{: .fact-box}
 
 **Part 5 · Olfaction for robots**
 

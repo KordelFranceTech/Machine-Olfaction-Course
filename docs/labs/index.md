@@ -67,6 +67,12 @@ You need Python 3 with numpy, scipy, pandas and matplotlib, and a copy of the re
 2. Read the output of the baseline before you change anything. It already works.
 3. Find the lines marked `# TASK`. Each is one task from the lab's page.
 
+Each baseline ends in a plot of its own.
+
+[![Eleven thumbnail sketches, one for each lab, from bars of four rates in Lab 01 to a belief on a grid in Lab 11.](../assets/figures/labs-plot-gallery.svg)](../assets/figures/labs-plot-gallery.svg)
+
+*Sketches, not data: the shape of the main plot in each lab. The plots themselves, with their numbers, are on the lab pages.*
+
 No Jupyter? The same code is a plain script in `tools/labs/`. From the top folder of the repository:
 
 ```bash

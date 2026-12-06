@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="381.6pt" viewBox="0 0 792 381.6" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">One number from the acceptance test of each of the ten build stages</title>
+<desc id="figure-description">Ten cards in two rows, one for each stage. B0: times 2, prediction within a factor of two of B3. B1: 2 %, known resistor and capacitor recovered. B2: 15 %, film resistance against prediction. B3: 3, blanks: nitrogen, dry air, humid air. B4: 20, insertions, within 0.5 Ω, above 1 GΩ. B5: 2, paths for each vapour: dryer and bypass. B6: 8 h, unattended, with no missed samples. B7: 2, days: the limit is checked on the second. B8: 4, films: two identical, two different. B9: 2, units on one robot, in repeated trials.</desc>
+ <title>One number from the acceptance test of each of the ten build stages</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>One number from the acceptance test of each of the ten build stages</dc:title>
+    <dc:description>Ten cards in two rows, one for each stage. B0: times 2, prediction within a factor of two of B3. B1: 2 %, known resistor and capacitor recovered. B2: 15 %, film resistance against prediction. B3: 3, blanks: nitrogen, dry air, humid air. B4: 20, insertions, within 0.5 Ω, above 1 GΩ. B5: 2, paths for each vapour: dryer and bypass. B6: 8 h, unattended, with no missed samples. B7: 2, days: the limit is checked on the second. B8: 4, films: two identical, two different. B9: 2, units on one robot, in repeated trials.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 381.6
+L 792 381.6
+L 792 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.292879 196.27244
+L 149.219268 196.27244
+Q 157.888381 196.27244 157.888381 187.934301
+L 157.888381 49.521183
+Q 157.888381 41.183044 149.219268 41.183044
+L 16.292879 41.183044
+Q 7.623767 41.183044 7.623767 49.521183
+L 7.623767 187.934301
+Q 7.623767 196.27244 16.292879 196.27244
+L 16.292879 196.27244
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 172.914842 196.27244
+L 305.841232 196.27244
+Q 314.510344 196.27244 314.510344 187.934301
+L 314.510344 49.521183
+Q 314.510344 41.183044 305.841232 41.183044
+L 172.914842 41.183044
+Q 164.24573 41.183044 164.24573 49.521183
+L 164.24573 187.934301
+Q 164.24573 196.27244 172.914842 196.27244
+L 172.914842 196.27244
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 329.536805 196.27244
+L 462.463195 196.27244
+Q 471.132307 196.27244 471.132307 187.934301
+L 471.132307 49.521183
+Q 471.132307 41.183044 462.463195 41.183044
+L 329.536805 41.183044
+Q 320.867693 41.183044 320.867693 49.521183
+L 320.867693 187.934301
+Q 320.867693 196.27244 329.536805 196.27244
+L 329.536805 196.27244
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 486.158768 196.27244
+L 619.085158 196.27244
+Q 627.75427 196.27244 627.75427 187.934301
+L 627.75427 49.521183
+Q 627.75427 41.183044 619.085158 41.183044
+L 486.158768 41.183044
+Q 477.489656 41.183044 477.489656 49.521183
+L 477.489656 187.934301
+Q 477.489656 196.27244 486.158768 196.27244
+L 486.158768 196.27244
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 642.780732 196.27244
+L 775.707121 196.27244
+Q 784.376233 196.27244 784.376233 187.934301
+L 784.376233 49.521183
+Q 784.376233 41.183044 775.707121 41.183044
+L 642.780732 41.183044
+Q 634.111619 41.183044 634.111619 49.521183
+L 634.111619 187.934301
+Q 634.111619 196.27244 642.780732 196.27244
+L 642.780732 196.27244
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 16.292879 363.035233
+L 149.219268 363.035233
+Q 157.888381 363.035233 157.888381 354.697093
+L 157.888381 216.283976
+Q 157.888381 207.945836 149.219268 207.945836
+L 16.292879 207.945836
+Q 7.623767 207.945836 7.623767 216.283976
+L 7.623767 354.697093
+Q 7.623767 363.035233 16.292879 363.035233
+L 16.292879 363.035233
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 172.914842 363.035233
+L 305.841232 363.035233
+Q 314.510344 363.035233 314.510344 354.697093
+L 314.510344 216.283976
+Q 314.510344 207.945836 305.841232 207.945836
+L 172.914842 207.945836
+Q 164.24573 207.945836 164.24573 216.283976
+L 164.24573 354.697093
+Q 164.24573 363.035233 172.914842 363.035233
+L 172.914842 363.035233
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 329.536805 363.035233
+L 462.463195 363.035233
+Q 471.132307 363.035233 471.132307 354.697093
+L 471.132307 216.283976
+Q 471.132307 207.945836 462.463195 207.945836
+L 329.536805 207.945836
+Q 320.867693 207.945836 320.867693 216.283976
+L 320.867693 354.697093
+Q 320.867693 363.035233 329.536805 363.035233
+L 329.536805 363.035233
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 486.158768 363.035233
+L 619.085158 363.035233
+Q 627.75427 363.035233 627.75427 354.697093
+L 627.75427 216.283976
+Q 627.75427 207.945836 619.085158 207.945836
+L 486.158768 207.945836
+Q 477.489656 207.945836 477.489656 216.283976
+L 477.489656 354.697093
+Q 477.489656 363.035233 486.158768 363.035233
+L 486.158768 363.035233
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 642.780732 363.035233
+L 775.707121 363.035233
+Q 784.376233 363.035233 784.376233 354.697093
+L 784.376233 216.283976
+Q 784.376233 207.945836 775.707121 207.945836
+L 642.780732 207.945836
+Q 634.111619 207.945836 634.111619 216.283976
+L 634.111619 354.697093
+Q 634.111619 363.035233 642.780732 363.035233
+L 642.780732 363.035233
+z
+" clip-path="url(#p1e17cae4fc)" style="fill: none; stroke: #33454e; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.338465" y="63.949953" transform="rotate(-0 20.338465 63.949953)">B0</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="82.756074" y="112.559093" transform="rotate(-0 82.756074 112.559093)">× 2</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(31.616386 159.378484)">prediction within a</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(31.755605 172.531905)">factor of two of B3</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="176.960428" y="63.949953" transform="rotate(-0 176.960428 63.949953)">B1</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="239.378037" y="112.559093" transform="rotate(-0 239.378037 112.559093)">2 %</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(186.952724 159.378484)">known resistor and</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(184.475146 172.531905)">capacitor recovered</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="333.582391" y="63.949953" transform="rotate(-0 333.582391 63.949953)">B2</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="112.559093" transform="rotate(-0 396 112.559093)">15 %</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(355.702187 159.378484)">film resistance</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(346.392578 172.531905)">against prediction</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="490.204354" y="63.949953" transform="rotate(-0 490.204354 63.949953)">B3</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="552.621963" y="112.559093" transform="rotate(-0 552.621963 112.559093)">3</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(506.313682 159.378484)">blanks: nitrogen,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(504.95501 172.531905)">dry air, humid air</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="646.826317" y="63.949953" transform="rotate(-0 646.826317 63.949953)">B4</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="709.243926" y="112.559093" transform="rotate(-0 709.243926 112.559093)">20</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(662.142442 159.378484)">insertions, within</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(658.722989 172.531905)">0.5 Ω, above 1 GΩ</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.338465" y="230.712745" transform="rotate(-0 20.338465 230.712745)">B5</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="82.756074" y="279.321885" transform="rotate(-0 82.756074 279.321885)">2</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(20.330214 326.141276)">paths for each vapour:</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(34.919824 339.294698)">dryer and bypass</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="176.960428" y="230.712745" transform="rotate(-0 176.960428 230.712745)">B6</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="239.378037" y="279.321885" transform="rotate(-0 239.378037 279.321885)">8 h</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(192.322959 326.141276)">unattended, with</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(186.677724 339.294698)">no missed samples</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="333.582391" y="230.712745" transform="rotate(-0 333.582391 230.712745)">B7</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="279.321885" transform="rotate(-0 396 279.321885)">2</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(350.404141 326.141276)">days: the limit is</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(332.483594 339.294698)">checked on the second</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="490.204354" y="230.712745" transform="rotate(-0 490.204354 230.712745)">B8</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="552.621963" y="279.321885" transform="rotate(-0 552.621963 279.321885)">4</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(498.79501 326.141276)">films: two identical,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(517.415088 339.294698)">two different</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #ffbe78; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="646.826317" y="230.712745" transform="rotate(-0 646.826317 230.712745)">B9</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #56d9c9; font: 700 27px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="709.243926" y="279.321885" transform="rotate(-0 709.243926 279.321885)">2</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(657.129708 326.141276)">units on one robot,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(662.225801 339.294698)">in repeated trials</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="14.397896" transform="rotate(-0 396 14.397896)">One number to remember from each stage</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1e17cae4fc">
+   <rect x="3.00024" y="28.397896" width="785.99952" height="350.201864"/>
+  </clipPath>
+ </defs>
+</svg>

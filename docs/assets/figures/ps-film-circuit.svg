@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="388.8pt" viewBox="0 0 792 388.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The film on its chip and the circuit that a fit returns, for Problems 6, 8 and 10</title>
+<desc id="figure-description">Left: a side view of an ionic-liquid film on a flat chip with two gold electrodes, ions moving through the film between them, a charged layer at each gold surface and two terminals leading to the instrument. Right: the series circuit a fit returns: a resistance for contacts and leads, a resistance for the film, and a constant-phase element with parameters Q and alpha for the charged layers at the gold surfaces. A bracket marks that the series resistance of the fit is the sum of the first two. Below, a frequency ruler from 1 hertz to 100 kilohertz marks the three frequencies Problem 8 asks about. No answer is shown.</desc>
+ <title>The film on its chip and the circuit that a fit returns, for Problems 6, 8 and 10</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The film on its chip and the circuit that a fit returns, for Problems 6, 8 and 10</dc:title>
+    <dc:description>Left: a side view of an ionic-liquid film on a flat chip with two gold electrodes, ions moving through the film between them, a charged layer at each gold surface and two terminals leading to the instrument. Right: the series circuit a fit returns: a resistance for contacts and leads, a resistance for the film, and a constant-phase element with parameters Q and alpha for the charged layers at the gold surfaces. A bracket marks that the series resistance of the fit is the sum of the first two. Below, a frequency ruler from 1 hertz to 100 kilohertz marks the three frequencies Problem 8 asks about. No answer is shown.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 388.8
+L 792 388.8
+L 792 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.562725 224.877669
+L 317.400048 224.877669
+L 317.400048 200.495534
+L 27.562725 200.495534
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #33454e"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 47.212713 200.495534
+L 297.75006 200.495534
+L 297.75006 115.158061
+L 47.212713 115.158061
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #56d9c9; fill-opacity: 0.2; stroke: #56d9c9; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 69.31895 200.495534
+L 123.356416 200.495534
+L 123.356416 187.816824
+L 69.31895 187.816824
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 96.337683 261.938514
+C 97.510211 261.938514 98.634874 261.476084 99.463977 260.653069
+C 100.29308 259.830054 100.75893 258.713649 100.75893 257.54973
+C 100.75893 256.385811 100.29308 255.269406 99.463977 254.446391
+C 98.634874 253.623375 97.510211 253.160945 96.337683 253.160945
+C 95.165155 253.160945 94.040492 253.623375 93.211389 254.446391
+C 92.382286 255.269406 91.916436 256.385811 91.916436 257.54973
+C 91.916436 258.713649 92.382286 259.830054 93.211389 260.653069
+C 94.040492 261.476084 95.165155 261.938514 96.337683 261.938514
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 221.606356 200.495534
+L 275.643823 200.495534
+L 275.643823 187.816824
+L 221.606356 187.816824
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 248.62509 261.938514
+C 249.797618 261.938514 250.922281 261.476084 251.751384 260.653069
+C 252.580487 259.830054 253.046337 258.713649 253.046337 257.54973
+C 253.046337 256.385811 252.580487 255.269406 251.751384 254.446391
+C 250.922281 253.623375 249.797618 253.160945 248.62509 253.160945
+C 247.452562 253.160945 246.327899 253.623375 245.498796 254.446391
+C 244.669693 255.269406 244.203843 256.385811 244.203843 257.54973
+C 244.203843 258.713649 244.669693 259.830054 245.498796 260.653069
+C 246.327899 261.476084 247.452562 261.938514 248.62509 261.938514
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 102.584185 155.632405
+Q 172.481667 155.632405 242.379149 155.632405
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 107.784185 158.232405
+L 102.584185 155.632405
+L 107.784185 153.032405
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 237.179149 153.032405
+L 242.379149 155.632405
+L 237.179149 158.232405
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 373.893763 136.61434
+C 375.066292 136.61434 376.190955 136.15191 377.020057 135.328895
+C 377.84916 134.50588 378.315011 133.389475 378.315011 132.225556
+C 378.315011 131.061636 377.84916 129.945232 377.020057 129.122217
+C 376.190955 128.299201 375.066292 127.836771 373.893763 127.836771
+C 372.721235 127.836771 371.596572 128.299201 370.76747 129.122217
+C 369.938367 129.945232 369.472516 131.061636 369.472516 132.225556
+C 369.472516 133.389475 369.938367 134.50588 370.76747 135.328895
+C 371.596572 136.15191 372.721235 136.61434 373.893763 136.61434
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 749.699784 136.61434
+C 750.872312 136.61434 751.996975 136.15191 752.826078 135.328895
+C 753.655181 134.50588 754.121031 133.389475 754.121031 132.225556
+C 754.121031 131.061636 753.655181 129.945232 752.826078 129.122217
+C 751.996975 128.299201 750.872312 127.836771 749.699784 127.836771
+C 748.527256 127.836771 747.402593 128.299201 746.57349 129.122217
+C 745.744387 129.945232 745.278537 131.061636 745.278537 132.225556
+C 745.278537 133.389475 745.744387 134.50588 746.57349 135.328895
+C 747.402593 136.15191 748.527256 136.61434 749.699784 136.61434
+z
+" clip-path="url(#p00f9d394c7)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 73.248947 181.477468
+L 119.426419 181.477468
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke-dasharray: 2.4,2.88; stroke-dashoffset: 0; stroke: #c1a5ff; stroke-width: 2.4"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 96.337683 200.495534
+L 96.337683 253.160945
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #ffbe78; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 225.536354 181.477468
+L 271.713826 181.477468
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke-dasharray: 2.4,2.88; stroke-dashoffset: 0; stroke: #c1a5ff; stroke-width: 2.4"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 248.62509 200.495534
+L 248.62509 253.160945
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #ffbe78; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 373.893763 132.225556
+L 403.368746 132.225556
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #e5edf0; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 403.368746 132.225556
+L 409.414896 132.225556
+L 415.461046 141.97841
+L 421.507196 122.472702
+L 427.553346 141.97841
+L 433.599496 122.472702
+L 439.645646 141.97841
+L 445.691797 122.472702
+L 451.737947 141.97841
+L 457.784097 122.472702
+L 463.830247 141.97841
+L 469.876397 122.472702
+L 475.922547 132.225556
+L 481.968698 132.225556
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #ffbe78; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 481.968698 132.225556
+L 511.443679 132.225556
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #e5edf0; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 511.443679 132.225556
+L 517.48983 132.225556
+L 523.53598 141.97841
+L 529.58213 122.472702
+L 535.62828 141.97841
+L 541.67443 122.472702
+L 547.72058 141.97841
+L 553.766731 122.472702
+L 559.812881 141.97841
+L 565.859031 122.472702
+L 571.905181 141.97841
+L 577.951331 122.472702
+L 583.997481 132.225556
+L 590.043631 132.225556
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #56d9c9; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 590.043631 132.225556
+L 653.906092 132.225556
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #e5edf0; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 644.081098 111.744562
+L 653.906092 132.225556
+L 644.081098 152.706549
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #c1a5ff; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 658.81859 111.744562
+L 668.643583 132.225556
+L 658.81859 152.706549
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #c1a5ff; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 668.643583 132.225556
+L 749.699784 132.225556
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #e5edf0; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 403.368746 106.868135
+L 403.368746 98.090567
+L 590.043631 98.090567
+L 590.043631 106.868135
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #e5edf0; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 189.675126 324.844422
+L 705.487311 324.844422
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 214.237611 330.696135
+L 214.237611 318.99271
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 307.575054 330.696135
+L 307.575054 318.99271
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 400.912497 330.696135
+L 400.912497 318.99271
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 494.24994 330.696135
+L 494.24994 318.99271
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 587.587383 330.696135
+L 587.587383 318.99271
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 680.924826 330.696135
+L 680.924826 318.99271
+" clip-path="url(#p00f9d394c7)" style="fill: none; stroke: #aebec7; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <defs>
+     <path id="mb5db28d308" d="M 0 4.5
+C 1.193414 4.5 2.338109 4.025852 3.181981 3.181981
+C 4.025852 2.338109 4.5 1.193414 4.5 0
+C 4.5 -1.193414 4.025852 -2.338109 3.181981 -3.181981
+C 2.338109 -4.025852 1.193414 -4.5 0 -4.5
+C -1.193414 -4.5 -2.338109 -4.025852 -3.181981 -3.181981
+C -4.025852 -2.338109 -4.5 -1.193414 -4.5 0
+C -4.5 1.193414 -4.025852 2.338109 -3.181981 3.181981
+C -2.338109 4.025852 -1.193414 4.5 0 4.5
+z
+" style="stroke: #c1a5ff"/>
+    </defs>
+    <g clip-path="url(#p00f9d394c7)">
+     <use xlink:href="#mb5db28d308" x="214.237611" y="324.844422" style="fill: #c1a5ff; stroke: #c1a5ff"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p00f9d394c7)">
+     <use xlink:href="#mb5db28d308" x="680.924826" y="324.844422" style="fill: #c1a5ff; stroke: #c1a5ff"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.912737" y="20.940771" transform="rotate(-0 7.912737 20.940771)">PROBLEMS 6, 8 AND 10 · WHAT THE FITTED CIRCUIT STANDS FOR</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="172.481386" y="59.952187" transform="rotate(-0 172.481386 59.952187)">The film on the chip, seen from the side</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="172.481386" y="215.721914" transform="rotate(-0 172.481386 215.721914)">chip</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="172.481386" y="186.463352" transform="rotate(-0 172.481386 186.463352)">charged layers</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="172.481386" y="145.013722" transform="rotate(-0 172.481386 145.013722)">ions cross the film</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="172.481386" y="103.564093" transform="rotate(-0 172.481386 103.564093)">ionic-liquid film</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="172.481386" y="244.980476" transform="rotate(-0 172.481386 244.980476)">gold electrodes</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="172.481386" y="281.553678" transform="rotate(-0 172.481386 281.553678)">two terminals to the instrument</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="570.393643" y="59.952187" transform="rotate(-0 570.393643 59.952187)">The circuit a fit returns</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(419.221534 167.556116)">contacts</text>
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(415.933565 179.037882)">and leads</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.767405 167.556116)">the film:</text>
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(509.557249 179.037882)">ions crossing it</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(617.648426 167.556116)">the charged layers:</text>
+    <!-- $Q$ and $\alpha$ -->
+    <g style="fill: #c1a5ff" transform="translate(649.264832 179.037882)">
+     <text>
+      <tspan style="font: oblique 11px 'DejaVu Sans', Arial, sans-serif" x="0 36.346191" y="-0.640625">Qα</tspan>
+      <tspan style="font: 11px 'DejaVu Sans', Arial, sans-serif" x="8.658203 12.154785 18.895508 25.867188 32.849609" y="-0.640625"> and </tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- $R_s$: the fit cannot tell these two apart -->
+    <g style="fill: #e5edf0" transform="translate(394.516189 86.486286)">
+     <text>
+      <tspan style="font: oblique 11px 'DejaVu Sans', Arial, sans-serif" x="0" y="-0.640625">R</tspan>
+      <tspan style="font: oblique 7.7px 'DejaVu Sans', Arial, sans-serif" x="7.643066" y="1.1640625">s</tspan>
+      <tspan style="font: 11px 'DejaVu Sans', Arial, sans-serif" x="11.955518 15.661572 19.158154 23.471143 30.442822 37.2104 40.706982 44.579541 47.635693 51.948682 55.445264 61.493115 68.233838 75.205518 82.177197 88.907178 93.220166 96.716748 101.029736 107.797314 110.853467 113.909619 117.406201 121.719189 128.690869 135.458447 141.189404 147.956982 151.453564 155.766553 164.763135 171.493115 174.989697 181.73042 188.712842 195.453564 199.976025" y="-0.640625">: the fit cannot tell these two apart</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="214.237611" y="349.823656" transform="rotate(-0 214.237611 349.823656)">1 Hz</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="307.575054" y="349.823656" transform="rotate(-0 307.575054 349.823656)">10 Hz</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="400.912497" y="349.823656" transform="rotate(-0 400.912497 349.823656)">100 Hz</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="494.24994" y="349.823656" transform="rotate(-0 494.24994 349.823656)">1 kHz</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="587.587383" y="349.823656" transform="rotate(-0 587.587383 349.823656)">10 kHz</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="680.924826" y="349.823656" transform="rotate(-0 680.924826 349.823656)">100 kHz</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(7.912737 322.138852)">Problem 8 asks about</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(7.912737 333.620618)">three frequencies</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="214.237611" y="304.748823" transform="rotate(-0 214.237611 304.748823)">(a)</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #c1a5ff; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="680.924826" y="304.748823" transform="rotate(-0 680.924826 304.748823)">(c)</text>
+   </g>
+   <g id="text_23">
+    <!-- (b) where has the element fallen to $R_s$? -->
+    <g style="fill: #c1a5ff" transform="translate(339.451219 304.472885)">
+     <text>
+      <tspan style="font: 11px 'DejaVu Sans', Arial, sans-serif" x="0 4.291504 11.273926 15.56543 19.062012 28.058594 35.030273 41.797852 46.320312 53.087891 56.584473 63.556152 70.296875 76.027832 79.524414 83.837402 90.809082 97.57666 101.073242 107.84082 110.896973 117.664551 128.379883 135.147461 142.119141 146.432129 149.928711 153.80127 160.541992 163.598145 166.654297 173.421875 180.393555 183.890137 188.203125 194.933105 210.385205" y="-0.640625">(b) where has the element fallen to ?</tspan>
+      <tspan style="font: oblique 11px 'DejaVu Sans', Arial, sans-serif" x="198.429688" y="-0.640625">R</tspan>
+      <tspan style="font: oblique 7.7px 'DejaVu Sans', Arial, sans-serif" x="206.072754" y="1.1640625">s</tspan>
+     </text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p00f9d394c7">
+   <rect x="3.00024" y="3.00024" width="785.99952" height="382.79952"/>
+  </clipPath>
+ </defs>
+</svg>

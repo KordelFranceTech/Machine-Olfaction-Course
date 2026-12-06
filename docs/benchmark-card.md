@@ -37,6 +37,10 @@ A classifier can report a confusion matrix and a declared summary such as balanc
 
 For a fixed test set, archive the predictions and exclusions before interpreting them. If a test result prompts a new model choice, mark that iteration as development and obtain a new held-out test before making a confirmatory claim. When there is too little independent data, report an exploratory comparison with that limitation.
 
+[![Left: a benchmark card drawn as one page with its thirteen fields, from question and decision to sources and reuse. Right: the order of work in five steps, with a dashed line between freezing every choice and running the sealed test.](assets/figures/benchmark-card-layout.svg)](assets/figures/benchmark-card-layout.svg)
+
+*The card and the order of work. Everything above the dashed line is done before the test results are opened; later amendments are retained.*
+
 ## Example: a comparison plan on synthetic data
 
 **This is an invented teaching design, not an experiment performed with either instrument. No performance is asserted.** The question is whether sensor features help distinguish two labelled conditions on a new day beyond environmental information alone.

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">A mean reported fall of 79.7 points in the sense of smell</title>
+<desc id="figure-description">The number minus 79.7 above a bar that fills 79.7 percent of a 100-point scale: the mean fall in the sense of smell reported by 4,039 people with COVID-19 in a 2020 survey.</desc>
+ <title>A mean reported fall of 79.7 points in the sense of smell</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>A mean reported fall of 79.7 points in the sense of smell</dc:title>
+    <dc:description>The number minus 79.7 above a bar that fills 79.7 percent of a 100-point scale: the mean fall in the sense of smell reported by 4,039 people with COVID-19 in a 2020 survey.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.3002 132.104898
+L 248.2998 132.104898
+L 248.2998 107.189964
+L 25.3002 107.189964
+z
+" clip-path="url(#p7a3a284995)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 25.3002 132.104898
+L 203.030881 132.104898
+L 203.030881 107.189964
+L 25.3002 107.189964
+z
+" clip-path="url(#p7a3a284995)" style="fill: #ff9ecf; stroke: #ff9ecf; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #ff9ecf; font: 700 38px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="47.460775" transform="rotate(-0 136.8 47.460775)">−79.7</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="83.459255" transform="rotate(-0 136.8 83.459255)">points: mean reported fall</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="25.3002" y="159.425084" transform="rotate(-0 25.3002 159.425084)">0</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="248.2998" y="159.425084" transform="rotate(-0 248.2998 159.425084)">100</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="159.425084" transform="rotate(-0 136.8 159.425084)">100-point scale</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a3a284995">
+   <rect x="3.00024" y="3.00024" width="267.59952" height="181.19952"/>
+  </clipPath>
+ </defs>
+</svg>

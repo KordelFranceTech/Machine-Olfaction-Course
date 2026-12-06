@@ -52,6 +52,10 @@ Agree the practical checkpoints before teaching begins. Dataset, replay and simu
 
 Do not let a group start a stage until the one before it passes. A fault left at B2 becomes a mystery at B8.
 
+[![Left: a group of three with rotating roles around one potentiostat, the chips and films to order first, and the equipment a class shares. Right: the number of three-hour sessions each build stage needs, from none for B0 to six for B8.](assets/figures/teaching-build-lab.svg)](assets/figures/teaching-build-lab.svg)
+
+*Staffing, stock and time for Path B at a glance. Stage B8 alone takes six of the eighteen or nineteen sessions.*
+
 ## The ODK in a teaching lab
 
 **Path A · Scentience ODK, recommended.**
@@ -74,6 +78,10 @@ Before the first session, check that each group can power its ODK, install the a
 Use these integrations where they serve the [course plan](curriculum.md). Select the relevant activities for each group; do not require all ODK activities in addition to the complete bench route. Begin the dossier before collecting the validation sessions. A cohort can complete its practical work using ordinary ambient recordings and computation; none of the eleven compound labels is a request to generate that gas. Any deliberately introduced vapour belongs to a supervised, approved protocol. A group without reference standards reports response and repeatability, not an independently established concentration calibration or detection limit.
 
 For model work, keep the app's edge OVLM and an optional keyed cloud request distinct in the session record. The normal recording workflow stores data locally; a cloud request transmits its selected inputs. Students can complete the model comparison with the edge model, or document why a model interface was unavailable and evaluate the supplied simulation instead.
+
+[![Three bands for Path A: four checks before the first session, three rotating roles in a session, and the eight ODK checkpoints O0 to O7 with the teaching activity at each.](assets/figures/teaching-odk-session.svg)](assets/figures/teaching-odk-session.svg)
+
+*Path A in a teaching lab: prepare once, keep the same three roles in every session, and collect evidence one checkpoint at a time.*
 
 ## Mixing routes
 

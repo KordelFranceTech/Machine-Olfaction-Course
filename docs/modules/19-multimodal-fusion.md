@@ -36,6 +36,10 @@ A gas reading says that vapour was here, a while ago. Three things are missing.
 - **Timeliness.** The vapour left the source a transit time ago, and the film adds about 2.5 s of its own.
 - **Bearing.** One number does not say where the vapour came from.
 
+[![Three panels: a minute of vapour at one point as a few short whiffs; a reading that arrives a transit time plus about 2.5 s after the vapour left its source; and a single hit with question marks in every direction.](../assets/figures/m19-what-gas-lacks.svg)](../assets/figures/m19-what-gas-lacks.svg)
+
+*Synthetic data. The three gaps in a gas reading: blanks between whiffs, a delay of transit plus film (the 4 s transit is an example), and no direction.*
+
 Other senses fill the gaps.
 
 | Sense | Adds | Cannot | Shown by |

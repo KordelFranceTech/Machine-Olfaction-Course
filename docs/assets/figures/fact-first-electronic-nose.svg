@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">A few broadly tuned sensors give each odour its own pattern</title>
+<desc id="figure-description">Two groups of three bars. The same three sensors respond to odour A and to odour B, but with different relative heights, so the two patterns differ. Heights are schematic.</desc>
+ <title>A few broadly tuned sensors give each odour its own pattern</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>A few broadly tuned sensors give each odour its own pattern</dc:title>
+    <dc:description>Two groups of three bars. The same three sensors respond to odour A and to odour B, but with different relative heights, so the two patterns differ. Heights are schematic.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.990188 141.164874
+L 52.506151 141.164874
+L 52.506151 55.095102
+L 31.990188 55.095102
+z
+" clip-path="url(#p7a3a284995)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 59.642138 141.164874
+L 80.158102 141.164874
+L 80.158102 91.335006
+L 59.642138 91.335006
+z
+" clip-path="url(#p7a3a284995)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 87.294089 141.164874
+L 107.810052 141.164874
+L 107.810052 113.984946
+L 87.294089 113.984946
+z
+" clip-path="url(#p7a3a284995)" style="fill: #c1a5ff"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 165.789948 141.164874
+L 186.305911 141.164874
+L 186.305911 109.454958
+L 165.789948 109.454958
+z
+" clip-path="url(#p7a3a284995)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 193.441898 141.164874
+L 213.957862 141.164874
+L 213.957862 73.215054
+L 193.441898 73.215054
+z
+" clip-path="url(#p7a3a284995)" style="fill: #ffbe78"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 221.093849 141.164874
+L 241.609812 141.164874
+L 241.609812 50.565114
+L 221.093849 50.565114
+z
+" clip-path="url(#p7a3a284995)" style="fill: #c1a5ff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 20.840208 141.164874
+L 118.960032 141.164874
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #33454e; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 154.639968 141.164874
+L 252.759792 141.164874
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #33454e; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="69.90012" y="165.137008" transform="rotate(-0 69.90012 165.137008)">odour A</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="203.69988" y="165.137008" transform="rotate(-0 203.69988 165.137008)">odour B</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="26.834405" transform="rotate(-0 136.8 26.834405)">the same few sensors,</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 700 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="47.495288" transform="rotate(-0 136.8 47.495288)">two patterns</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a3a284995">
+   <rect x="3.00024" y="3.00024" width="267.59952" height="181.19952"/>
+  </clipPath>
+ </defs>
+</svg>

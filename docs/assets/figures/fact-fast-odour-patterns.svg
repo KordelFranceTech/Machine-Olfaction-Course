@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Odour patterns followed at 40 hertz by mice and 60 hertz by an electronic nose</title>
+<desc id="figure-description">Two horizontal bars: mice discriminate odour patterns fluctuating at up to 40 hertz; a miniature electronic nose encoded patterns switching at up to 60 hertz.</desc>
+ <title>Odour patterns followed at 40 hertz by mice and 60 hertz by an electronic nose</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Odour patterns followed at 40 hertz by mice and 60 hertz by an electronic nose</dc:title>
+    <dc:description>Two horizontal bars: mice discriminate odour patterns fluctuating at up to 40 hertz; a miniature electronic nose encoded patterns switching at up to 60 hertz.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 68.94649 149.97226
+L 270.59976 149.97226
+L 270.59976 3.00024
+L 68.94649 3.00024
+z
+" style="fill: #0c1419"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 68.94649 60.739248
+L 167.313939 60.739248
+L 167.313939 22.246576
+L 68.94649 22.246576
+z
+" clip-path="url(#p2e5c868cc0)" style="fill: #56d9c9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 68.94649 130.725924
+L 216.497663 130.725924
+L 216.497663 92.233252
+L 68.94649 92.233252
+z
+" clip-path="url(#p2e5c868cc0)" style="fill: #ff9ecf"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m36fdcaa6cf" d="M 0 0
+L 0 3.5
+" style="stroke: #aebec7; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="68.94649" y="149.97226" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="68.94649" y="166.090385" transform="rotate(-0 68.94649 166.090385)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="118.130214" y="149.97226" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="118.130214" y="166.090385" transform="rotate(-0 118.130214 166.090385)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="167.313939" y="149.97226" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="167.313939" y="166.090385" transform="rotate(-0 167.313939 166.090385)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m36fdcaa6cf" x="216.497663" y="149.97226" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="216.497663" y="166.090385" transform="rotate(-0 216.497663 166.090385)">60</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="169.773125" y="181.704135" transform="rotate(-0 169.773125 181.704135)">odour pattern rate (Hz)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <defs>
+       <path id="m549911afc2" d="M 0 0
+L -3.5 0
+" style="stroke: #aebec7; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m549911afc2" x="68.94649" y="41.492912" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="61.94649" y="46.051974" transform="rotate(-0 61.94649 46.051974)">mice</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m549911afc2" x="68.94649" y="111.479588" style="fill: #aebec7; stroke: #aebec7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(3.00024 110.231776)">electronic</text>
+      <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(33.36399 123.669151)">nose</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 68.94649 149.97226
+L 68.94649 3.00024
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 68.94649 149.97226
+L 270.59976 149.97226
+" style="fill: none; stroke: #33454e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="172.232311" y="45.080099" transform="rotate(-0 172.232311 45.080099)">40 Hz</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="221.416036" y="115.066776" transform="rotate(-0 221.416036 115.066776)">60 Hz</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2e5c868cc0">
+   <rect x="68.94649" y="3.00024" width="201.65327" height="146.97202"/>
+  </clipPath>
+ </defs>
+</svg>

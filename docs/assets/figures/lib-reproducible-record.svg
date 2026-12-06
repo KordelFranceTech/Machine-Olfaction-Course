@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="295.2pt" viewBox="0 0 720 295.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">What travels with a reproducible result</title>
+<desc id="figure-description">Diagram. Five boxes joined by arrows, each tied to items of the reproducibility checklist. Source: record, version, date, file hash, licence and citation (items 1 and 2). Data dictionary: every column with its unit and instrument (item 3). Split: made before any processing, with groups kept whole (items 4 and 5). Code: seeds, software versions and the commit (item 6). Result: a baseline, an interval and the cases that failed (item 7). A bar beneath all five: synthetic data labelled as synthetic and no personal data, on every file and figure (items 8 and 9).</desc>
+ <title>What travels with a reproducible result</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>What travels with a reproducible result</dc:title>
+    <dc:description>Diagram. Five boxes joined by arrows, each tied to items of the reproducibility checklist. Source: record, version, date, file hash, licence and citation (items 1 and 2). Data dictionary: every column with its unit and instrument (item 3). Split: made before any processing, with groups kept whole (items 4 and 5). Code: seeds, software versions and the commit (item 6). Result: a baseline, an interval and the cases that failed (item 7). A bar beneath all five: synthetic data labelled as synthetic and no personal data, on every file and figure (items 8 and 9).</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 295.2
+L 720 295.2
+L 720 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.852231 219.493393
+L 125.808157 219.493393
+Q 132.948153 219.493393 132.948153 213.059201
+L 132.948153 59.282017
+Q 132.948153 52.847825 125.808157 52.847825
+L 15.852231 52.847825
+Q 8.712236 52.847825 8.712236 59.282017
+L 8.712236 213.059201
+Q 8.712236 219.493393 15.852231 219.493393
+z
+" clip-path="url(#p703d280b51)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 135.662344 134.562061
+Q 143.120961 134.562061 148.567117 134.562061
+" clip-path="url(#p703d280b51)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 142.567117 131.562061
+L 148.567117 134.562061
+L 142.567117 137.562061
+z
+" clip-path="url(#p703d280b51)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 160.437134 219.493393
+L 270.39306 219.493393
+Q 277.533055 219.493393 277.533055 213.059201
+L 277.533055 59.282017
+Q 277.533055 52.847825 270.39306 52.847825
+L 160.437134 52.847825
+Q 153.297139 52.847825 153.297139 59.282017
+L 153.297139 213.059201
+Q 153.297139 219.493393 160.437134 219.493393
+z
+" clip-path="url(#p703d280b51)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 280.247247 134.562061
+Q 287.705864 134.562061 293.15202 134.562061
+" clip-path="url(#p703d280b51)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 287.15202 131.562061
+L 293.15202 134.562061
+L 287.15202 137.562061
+z
+" clip-path="url(#p703d280b51)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 305.022037 219.493393
+L 414.977963 219.493393
+Q 422.117958 219.493393 422.117958 213.059201
+L 422.117958 59.282017
+Q 422.117958 52.847825 414.977963 52.847825
+L 305.022037 52.847825
+Q 297.882042 52.847825 297.882042 59.282017
+L 297.882042 213.059201
+Q 297.882042 219.493393 305.022037 219.493393
+z
+" clip-path="url(#p703d280b51)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 424.83215 134.562061
+Q 432.290767 134.562061 437.736923 134.562061
+" clip-path="url(#p703d280b51)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 431.736923 131.562061
+L 437.736923 134.562061
+L 431.736923 137.562061
+z
+" clip-path="url(#p703d280b51)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 449.60694 219.493393
+L 559.562866 219.493393
+Q 566.702861 219.493393 566.702861 213.059201
+L 566.702861 59.282017
+Q 566.702861 52.847825 559.562866 52.847825
+L 449.60694 52.847825
+Q 442.466945 52.847825 442.466945 59.282017
+L 442.466945 213.059201
+Q 442.466945 219.493393 449.60694 219.493393
+z
+" clip-path="url(#p703d280b51)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 569.417053 134.562061
+Q 576.87567 134.562061 582.321826 134.562061
+" clip-path="url(#p703d280b51)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 576.321826 131.562061
+L 582.321826 134.562061
+L 576.321826 137.562061
+z
+" clip-path="url(#p703d280b51)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 594.191843 219.493393
+L 704.147769 219.493393
+Q 711.287764 219.493393 711.287764 213.059201
+L 711.287764 59.282017
+Q 711.287764 52.847825 704.147769 52.847825
+L 594.191843 52.847825
+Q 587.051847 52.847825 587.051847 59.282017
+L 587.051847 213.059201
+Q 587.051847 219.493393 594.191843 219.493393
+z
+" clip-path="url(#p703d280b51)" style="fill: #0c1419; stroke: #a6e36e; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 15.852231 283.835311
+L 704.147769 283.835311
+Q 711.287764 283.835311 711.287764 277.401119
+L 711.287764 242.656483
+Q 711.287764 236.222291 704.147769 236.222291
+L 15.852231 236.222291
+Q 8.712236 236.222291 8.712236 242.656483
+L 8.712236 277.401119
+Q 8.712236 283.835311 15.852231 283.835311
+z
+" clip-path="url(#p703d280b51)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="70.830194" y="81.390392" transform="rotate(-0 70.830194 81.390392)">Source</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(27.874335 128.755477)">record, version,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(29.852616 142.744727)">date, file hash,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(27.362148 156.733977)">licence, citation</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="70.830194" y="203.869549" transform="rotate(-0 70.830194 203.869549)">checklist 1–2</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #8dbdff; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="215.415097" y="81.341564" transform="rotate(-0 215.415097 81.341564)">Data dictionary</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(176.028222 128.755477)">every column:</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(184.366738 142.744727)">its unit and</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(176.95291 156.733977)">its instrument</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="215.415097" y="203.869549" transform="rotate(-0 215.415097 203.869549)">checklist 3</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="81.390392" transform="rotate(-0 360 81.390392)">Split</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(313.090156 128.755477)">made before any</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(307.924453 142.744727)">processing; groups</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(329.973437 156.733977)">kept whole</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="203.869549" transform="rotate(-0 360 203.869549)">checklist 4–5</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #c1a5ff; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="504.584903" y="81.390392" transform="rotate(-0 504.584903 81.390392)">Code</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(461.48209 128.755477)">seeds, software</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(469.479434 142.744727)">versions and</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(473.022637 156.733977)">the commit</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="504.584903" y="203.869549" transform="rotate(-0 504.584903 203.869549)">checklist 6</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #a6e36e; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="649.169806" y="81.390392" transform="rotate(-0 649.169806 81.390392)">Result</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(619.266134 128.755477)">a baseline,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(607.07504 142.744727)">an interval, the</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(603.757852 156.733977)">cases that failed</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="649.169806" y="203.869549" transform="rotate(-0 649.169806 203.869549)">checklist 7</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="263.064114" transform="rotate(-0 360 263.064114)">On every file and figure: synthetic data labelled as synthetic, and no personal data  ·  checklist 8–9</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">What travels with a result</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p703d280b51">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="263.801864"/>
+  </clipPath>
+ </defs>
+</svg>

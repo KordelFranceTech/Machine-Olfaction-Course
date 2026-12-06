@@ -130,6 +130,10 @@ The equation says four things.
 - **Proportional to $$DK$$.** Only the product, the film's permeability, can be found from a plateau. Both factors change with temperature and water content.
 - **Independent of flow, if the gas keeps up.** For oxygen it does. The film's resistance to transport, $$L/DK = 3.9\times10^{5}$$ s/m, is 8,000 times that of the gas layer, $$\delta/D_g = 50$$ s/m.
 
+[![Three panels: steady current against oxygen in the gas, a straight line reaching 27 µA in air; steady current in air against film thickness, falling as one over thickness; and the transport resistance of the film beside that of the still gas layer, 8,000 times smaller.](../assets/figures/m03-steady-current.svg)](../assets/figures/m03-steady-current.svg)
+
+*Calculated from the equation above with the worked example's values. The current is a straight line in concentration and falls as $$1/L$$. Flow does not enter, because the film resists transport 8,000 times more than the gas layer.*
+
 The electrode also leaves the sample almost untouched. It consumes $$i_\mathrm{ss}/nF = 2.8\times10^{-10}$$ mol/s, while 100 mL/min of air delivers $$1.4\times10^{-5}$$ mol/s of oxygen.
 
 

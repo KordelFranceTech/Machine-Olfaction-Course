@@ -54,6 +54,16 @@ Two numbers shape every design: how little gas, and how fast. In the table, both
 
 **Evidence so far.** Kernel maps from point readings ([Lilienthal et al. 2009](https://doi.org/10.1109/IROS.2009.5354304)); a microdrone estimating wind as it maps ([Neumann et al. 2012](https://doi.org/10.1109/MRA.2012.2184671)); remote methane tomography from a ground robot ([Arain et al. 2021](https://doi.org/10.1177/0278364920954907)). Review: [Burgués & Marco 2020](https://doi.org/10.1016/j.scitotenv.2020.141172).
 
+> **Did you know?**
+>
+> [![A small four-rotor craft seen from above, with an insect antenna at its front, facing into the wind towards the source of a plume.](assets/figures/fact-antenna-drone.svg){: .fact-art}](assets/figures/fact-antenna-drone.svg)
+>
+> In 2020 a palm-sized air vehicle flew with the antenna of an insect as its odour sensor, the first odour-sensing biohybrid robot to fly. It turned upwind and steered itself towards the source of a plume. That is the task of this case study, at the scale of a hand.
+>
+> Source: [Anderson et al. 2020](https://doi.org/10.1088/1748-3190/abbd81), *Bioinspiration & Biomimetics*.
+> {: .fact-source}
+{: .fact-box}
+
 > **Path A · Scentience ODK (recommended)**
 >
 > At [O6](odk-track.md#o6), sweep the kit past an instructor-approved benign source, logging pose separately. Build kernel mean and variance maps; compare each peak with the recorded source position. Release no fuel gas.
@@ -145,6 +155,10 @@ $$ C(t) = C_\mathrm{out} + (C_0 - C_\mathrm{out})\,e^{-\lambda t} $$
 
 **Capstone idea.** The $$\lambda$$ fitted on one evening predicts the next evening's decay within 20 %; a humidity-only model does not.
 
+[![Two charts of carbon dioxide in an emptied room at air-change rates of 0.5, 1 and 2 per hour: the level falling towards 426 ppm outdoors, and the excess over outdoors as straight lines on a logarithmic axis.](assets/figures/applications-co2-decay.svg)](assets/figures/applications-co2-decay.svg)
+
+*Calculated from the equation above for a room left at 1,500 ppm, at three example air-change rates. The level passes 1,000 ppm after 75, 38 and 19 minutes. The band is the capstone's ± 20 %.*
+
 ## 5 · Food freshness, ripening and spoilage
 {: #food}
 
@@ -191,6 +205,16 @@ $$ C(t) = C_\mathrm{out} + (C_0 - C_\mathrm{out})\,e^{-\lambda t} $$
 
 **Capstone idea.** In simulated breath on day 2, at most 2 of 10 blanks and at least 8 of 10 low samples exceed the day-1 critical value.
 
+> **Did you know?**
+>
+> [![A field of 1,488 small dots, one for each compound reported in the breath of healthy people.](assets/figures/fact-breath-compounds.svg){: .fact-art}](assets/figures/fact-breath-compounds.svg)
+>
+> A 2021 survey of the literature lists 1,488 volatile organic compounds reported in the breath of healthy people. Only a small fraction have been confirmed against standards. Reporting a compound is not yet measuring it, which is why this case stops at analytical validity.
+>
+> Source: [Drabińska et al. 2021](https://doi.org/10.1088/1752-7163/abf1d0), *Journal of Breath Research*.
+> {: .fact-source}
+{: .fact-box}
+
 ## 7 · Security screening and trace detection
 {: #trace-detection}
 
@@ -236,6 +260,10 @@ $$ C(t) = C_\mathrm{out} + (C_0 - C_\mathrm{out})\,e^{-\lambda t} $$
 {: .build-box}
 
 **Capstone idea.** A temperature-and-humidity correction fitted in week 1 keeps the week-2 baseline inside a pre-declared band.
+
+[![Two weeks of temperature and humidity above a sensor baseline that follows them; a correction fitted on week 1 holds the baseline inside a declared band in week 2.](assets/figures/applications-weather-baseline.svg)](assets/figures/applications-weather-baseline.svg)
+
+*Synthetic data. As logged, the baseline is inside the band for 31 % of week 2. The week-1 correction keeps it inside for 98 %, yet it creeps upward: drift that the weather does not explain.*
 
 ## 9 · Scene understanding for home and service robots
 {: #embodied-ai}
@@ -286,6 +314,12 @@ $$ C(t) = C_\mathrm{out} + (C_0 - C_\mathrm{out})\,e^{-\lambda t} $$
 ## Choosing a capstone
 
 Pick the case whose first experiment you can run this month, not the one with the largest promise.
+
+Each capstone idea sets its pass mark as a count, and a small count leaves a wide interval.
+
+[![Six counts, each drawn as a dot with its 95 % Wilson interval: 9 of 10, 8 of 10, 2 of 10, 17 of 20, 1 of 20 and, for scale, 90 of 100.](assets/figures/applications-pass-marks.svg)](assets/figures/applications-pass-marks.svg)
+
+*Calculated: 95 % Wilson intervals. With ten trials each, the intervals for blanks and for low samples in case 6 still overlap.*
 
 | You have | Start from | Write first |
 | --- | --- | --- |

@@ -60,6 +60,10 @@ Each value below is derived in the module listed and tested in the stage listed.
 | Array | Four elements: one redundant pair, one diverse pair | Rank and shared-error analysis | [13](modules/13-arrays-and-selectivity.md) · [B8](build/b8-four-element-array.md) |
 | On a robot | Two units; compare arrival times, then search | [Schmuker 2016](https://doi.org/10.1016/j.snb.2016.05.098); [Kowadlo & Russell 2008](https://doi.org/10.1177/0278364908095118) | [16](modules/16-olfaction-and-active-sampling.md), [17](modules/17-navigation-by-scent.md), [19](modules/19-multimodal-fusion.md) · [B9](build/b9-two-units-on-a-mobile-base.md) |
 
+[![Four panels of design values from the table: film thickness against film volume, 27 micrometres at 1 microlitre and 135 at 5; response time growing as thickness squared, 25 times longer at 5 microlitres; the simulated-breath window of temperature and humidity; and the four-element array as a redundant pair and a diverse pair.](assets/figures/device-design-values.svg)](assets/figures/device-design-values.svg)
+
+*Calculated from the table. Film thickness is volume over well area, and response time goes as thickness squared: five times the film is 25 times slower. Below: the test atmospheres and the four-element array.*
+
 ## Parts by class
 
 Buy by class, not by brand. Each stage page gives the specification that matters.

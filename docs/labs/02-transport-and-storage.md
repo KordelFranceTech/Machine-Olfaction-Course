@@ -50,6 +50,16 @@ Permeation is the passage of molecules through the wall material itself. Take it
 4. **Fit a holding time.** Fit the decay rate to the synthetic ethanol readings from the single-wall bag, with its standard error. *Hand in* the rate, the longest wait that keeps 95 % of the ethanol, and the new figure if the bag is filled to 1 L instead of 3 L.
 5. **Split the loss, then decide.** One decay gives only $$k_\mathrm{wall} + k_\mathrm{perm}$$. Use the bag with twice the wall thickness to separate them. Then find when a bag of dry air in a room at 50 % relative humidity passes 5 %. *Hand in* both rates with uncertainties, that time, the holding time you would write into the procedure, and the one change to the bag that lengthens it most.
 
+> **Did you know?**
+>
+> [![A single hump of airflow labelled one sniff, under 200 ms long, leading to a choice between two odours, A and B.](../assets/figures/fact-one-sniff.svg){: .fact-art}](../assets/figures/fact-one-sniff.svg)
+>
+> A rat needs one sniff, under 200 ms, to tell two similar odours apart at its best accuracy. This lab asks the same of a film: how fast can it answer, and what hides that speed?
+>
+> Source: [Uchida & Mainen 2003](https://doi.org/10.1038/nn1142), *Nature Neuroscience*.
+> {: .fact-source}
+{: .fact-box}
+
 ## What good work shows
 
 <details markdown="1">

@@ -44,6 +44,10 @@ Choose Path A to evaluate an ODK application, or Path B to evaluate the independ
 
 Use the [benchmark card](../benchmark-card.md) to distinguish the task from the sensor. Detecting an event, quantifying a calibrated concentration, classifying a recorded condition, localising a source and describing a scene require different references and metrics. A successful result for one is not automatically evidence for the others.
 
+[![Diagram: one declared change goes down Path A, an ODK application, or Path B, the reference build or a variant, and is compared with a baseline under the same conditions. Five tasks follow in order, each with what it hands in: choose and scope, write requirements, budget the variant, collect evidence, defend.](../assets/figures/lab08-capstone-path.svg)](../assets/figures/lab08-capstone-path.svg)
+
+*The capstone at a glance. Both paths meet at the same comparison, and each of the tasks below hands in what is named under its box.*
+
 ## Tasks
 
 1. **Choose and scope.** Pick one design variant, or an ODK application from the [projects](../projects/index.md). Write sections 1 and 2 of the dossier: the question, the decision its answer supports, the measurand, and what the reading is not. *Hand in* both sections, checked against Scope and safe use.

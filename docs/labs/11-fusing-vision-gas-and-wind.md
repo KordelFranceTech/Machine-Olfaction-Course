@@ -51,6 +51,16 @@ The notebook uses the seed behind Module 19's figure, so its ablation prints the
 3. **A wrong camera.** Put the source where the camera saw nothing. Compare no camera, a prior with the floor and a prior without it. Then sweep the floor from 0 to 1. *Hand in* the table, with how often the belief ends more than 90 % sure of a wrong cell, the plot, and the floor you would use if the camera misses one source in ten.
 4. **A late reading.** Log each hit 0, 1, 2, 4 and 6 readings late, which is 0 to 0.75 m along the path, and pair it with the pose at which it was logged. Then repair the pairing. *Hand in* the share found before and after the repair, and the speed you would choose for stage B9 if the lag could not be corrected.
 
+> **Did you know?**
+>
+> [![Three circles joined by arrows: smell, a carbon dioxide plume; sight, a visible shape; heat, close by. Smell switches on the search by sight, from far to near.](../assets/figures/fact-smell-switches-on-sight.svg){: .fact-art}](../assets/figures/fact-smell-switches-on-sight.svg)
+>
+> A mosquito fuses the same three kinds of cue in sequence. Detecting carbon dioxide makes it strongly attracted to visual features: the smell starts a visual search that brings it close enough to sense heat. Task 2 asks what your searcher loses when one of its senses is taken away.
+>
+> Source: [van Breugel et al. 2015](https://doi.org/10.1016/j.cub.2015.06.046), *Current Biology*.
+> {: .fact-source}
+{: .fact-box}
+
 ## What good work shows
 
 <details markdown="1">

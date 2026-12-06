@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="424.8pt" viewBox="0 0 792 424.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The three test paths of stage B5 and the two recoveries they give</title>
+<desc id="figure-description">Three rows of blocks joined by straight lines, each ending at the flow cell followed by the flow meter and pump. Direct: the bag feeds the cell. Filter with the dryer bypassed: bag, filter, bypass, cell. Filter and dryer: bag, filter, dryer, cell. Filter recovery is the filter plateau over the direct plateau and must be at least 0.95. Dryer recovery is the dryer plateau over the bypass plateau; a vapour below 0.90 is measured on bypass. Every run is 20 seconds of dry air, 120 seconds of the vapour and 180 seconds of dry air, and the plateau is the mean of the last 20 seconds of the exposure less the baseline.</desc>
+ <title>The three test paths of stage B5 and the two recoveries they give</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The three test paths of stage B5 and the two recoveries they give</dc:title>
+    <dc:description>Three rows of blocks joined by straight lines, each ending at the flow cell followed by the flow meter and pump. Direct: the bag feeds the cell. Filter with the dryer bypassed: bag, filter, bypass, cell. Filter and dryer: bag, filter, dryer, cell. Filter recovery is the filter plateau over the direct plateau and must be at least 0.95. Dryer recovery is the dryer plateau over the bypass plateau; a vapour below 0.90 is measured on bypass. Every run is 20 seconds of dry air, 120 seconds of the vapour and 180 seconds of dry air, and the plateau is the mean of the last 20 seconds of the exposure less the baseline.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.8
+L 792 424.8
+L 792 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 248.62509 93.964874
+L 658.963075 93.964874
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 248.62509 207.994399
+L 658.963075 207.994399
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 248.62509 322.023925
+L 658.963075 322.023925
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 166.557493 119.051369
+L 244.001563 119.051369
+Q 249.780972 119.051369 249.780972 113.349893
+L 249.780972 74.579854
+Q 249.780972 68.878378 244.001563 68.878378
+L 166.557493 68.878378
+Q 160.778085 68.878378 160.778085 74.579854
+L 160.778085 113.349893
+Q 160.778085 119.051369 166.557493 119.051369
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 542.219028 119.051369
+L 619.663099 119.051369
+Q 625.442507 119.051369 625.442507 113.349893
+L 625.442507 74.579854
+Q 625.442507 68.878378 619.663099 68.878378
+L 542.219028 68.878378
+Q 536.43962 68.878378 536.43962 74.579854
+L 536.43962 113.349893
+Q 536.43962 119.051369 542.219028 119.051369
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 663.586601 119.051369
+L 775.707121 119.051369
+Q 781.486529 119.051369 781.486529 113.349893
+L 781.486529 74.579854
+Q 781.486529 68.878378 775.707121 68.878378
+L 663.586601 68.878378
+Q 657.807193 68.878378 657.807193 74.579854
+L 657.807193 113.349893
+Q 657.807193 119.051369 663.586601 119.051369
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 626.287548 93.964874
+Q 641.048915 93.964874 653.574214 93.964874
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 647.574214 90.964874
+L 653.574214 93.964874
+L 647.574214 96.964874
+z
+" clip-path="url(#p790a70a884)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 166.557493 233.080895
+L 244.001563 233.080895
+Q 249.780972 233.080895 249.780972 227.379419
+L 249.780972 188.60938
+Q 249.780972 182.907904 244.001563 182.907904
+L 166.557493 182.907904
+Q 160.778085 182.907904 160.778085 188.60938
+L 160.778085 227.379419
+Q 160.778085 233.080895 166.557493 233.080895
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 287.925066 233.080895
+L 371.148545 233.080895
+Q 376.927953 233.080895 376.927953 227.379419
+L 376.927953 188.60938
+Q 376.927953 182.907904 371.148545 182.907904
+L 287.925066 182.907904
+Q 282.145658 182.907904 282.145658 188.60938
+L 282.145658 227.379419
+Q 282.145658 233.080895 287.925066 233.080895
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 542.219028 233.080895
+L 619.663099 233.080895
+Q 625.442507 233.080895 625.442507 227.379419
+L 625.442507 188.60938
+Q 625.442507 182.907904 619.663099 182.907904
+L 542.219028 182.907904
+Q 536.43962 182.907904 536.43962 188.60938
+L 536.43962 227.379419
+Q 536.43962 233.080895 542.219028 233.080895
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 663.586601 233.080895
+L 775.707121 233.080895
+Q 781.486529 233.080895 781.486529 227.379419
+L 781.486529 188.60938
+Q 781.486529 182.907904 775.707121 182.907904
+L 663.586601 182.907904
+Q 657.807193 182.907904 657.807193 188.60938
+L 657.807193 227.379419
+Q 657.807193 233.080895 663.586601 233.080895
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 626.287548 207.994399
+Q 641.048915 207.994399 653.574214 207.994399
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 647.574214 204.994399
+L 653.574214 207.994399
+L 647.574214 210.994399
+z
+" clip-path="url(#p790a70a884)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 166.557493 347.110421
+L 244.001563 347.110421
+Q 249.780972 347.110421 249.780972 341.408944
+L 249.780972 302.638906
+Q 249.780972 296.937429 244.001563 296.937429
+L 166.557493 296.937429
+Q 160.778085 296.937429 160.778085 302.638906
+L 160.778085 341.408944
+Q 160.778085 347.110421 166.557493 347.110421
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 287.925066 347.110421
+L 371.148545 347.110421
+Q 376.927953 347.110421 376.927953 341.408944
+L 376.927953 302.638906
+Q 376.927953 296.937429 371.148545 296.937429
+L 287.925066 296.937429
+Q 282.145658 296.937429 282.145658 302.638906
+L 282.145658 341.408944
+Q 282.145658 347.110421 287.925066 347.110421
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 415.072047 347.110421
+L 498.295526 347.110421
+Q 504.074934 347.110421 504.074934 341.408944
+L 504.074934 302.638906
+Q 504.074934 296.937429 498.295526 296.937429
+L 415.072047 296.937429
+Q 409.292639 296.937429 409.292639 302.638906
+L 409.292639 341.408944
+Q 409.292639 347.110421 415.072047 347.110421
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 542.219028 347.110421
+L 619.663099 347.110421
+Q 625.442507 347.110421 625.442507 341.408944
+L 625.442507 302.638906
+Q 625.442507 296.937429 619.663099 296.937429
+L 542.219028 296.937429
+Q 536.43962 296.937429 536.43962 302.638906
+L 536.43962 341.408944
+Q 536.43962 347.110421 542.219028 347.110421
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 663.586601 347.110421
+L 775.707121 347.110421
+Q 781.486529 347.110421 781.486529 341.408944
+L 781.486529 302.638906
+Q 781.486529 296.937429 775.707121 296.937429
+L 663.586601 296.937429
+Q 657.807193 296.937429 657.807193 302.638906
+L 657.807193 341.408944
+Q 657.807193 347.110421 663.586601 347.110421
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #aebec7; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 626.287548 322.023925
+Q 641.048915 322.023925 653.574214 322.023925
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 647.574214 319.023925
+L 653.574214 322.023925
+L 647.574214 325.023925
+z
+" clip-path="url(#p790a70a884)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="11.669352" y="97.276124" transform="rotate(-0 11.669352 97.276124)">Direct</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="205.279528" y="97.000186" transform="rotate(-0 205.279528 97.000186)">Bag</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="580.941064" y="97.000186" transform="rotate(-0 580.941064 97.000186)">Flow cell</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(688.801314 90.841389)">Flow meter</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(691.724908 103.158983)">and pump</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(11.669352 204.084181)">Filter,</text>
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(11.669352 218.433368)">dryer bypassed</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="205.279528" y="211.029712" transform="rotate(-0 205.279528 211.029712)">Bag</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="329.536805" y="211.029712" transform="rotate(-0 329.536805 211.029712)">Filter</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="580.941064" y="211.029712" transform="rotate(-0 580.941064 211.029712)">Flow cell</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(688.801314 204.870915)">Flow meter</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(691.724908 217.188509)">and pump</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="456.683786" y="197.346169" transform="rotate(-0 456.683786 197.346169)">bypass</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(11.669352 318.113706)">Filter</text>
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(11.669352 332.462894)">and dryer</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="205.279528" y="325.059237" transform="rotate(-0 205.279528 325.059237)">Bag</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="329.536805" y="325.059237" transform="rotate(-0 329.536805 325.059237)">Filter</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="456.683786" y="325.059237" transform="rotate(-0 456.683786 325.059237)">Dryer</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="580.941064" y="325.059237" transform="rotate(-0 580.941064 325.059237)">Flow cell</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(688.801314 318.900441)">Flow meter</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(691.724908 331.218034)">and pump</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #8dbdff; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="161.933966" y="154.290886" transform="rotate(-0 161.933966 154.290886)">Filter recovery = filter plateau ÷ direct plateau</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #8dbdff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="780.330648" y="154.014949" transform="rotate(-0 780.330648 154.014949)">pass: at least 0.95</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #c1a5ff; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="161.933966" y="268.320412" transform="rotate(-0 161.933966 268.320412)">Dryer recovery = dryer plateau ÷ bypass plateau</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #c1a5ff; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="780.330648" y="268.044475" transform="rotate(-0 780.330648 268.044475)">below 0.90: use the bypass</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="383.784443" transform="rotate(-0 396 383.784443)">Every run: 20 s of dry air, 120 s of the vapour, 180 s of dry air.</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="410.581382" transform="rotate(-0 396 410.581382)">Plateau: the mean of the last 20 s of the exposure, less the baseline.</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="14.397896" transform="rotate(-0 396 14.397896)">Three paths, two recoveries</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p790a70a884">
+   <rect x="3.00024" y="28.397896" width="785.99952" height="393.401864"/>
+  </clipPath>
+ </defs>
+</svg>

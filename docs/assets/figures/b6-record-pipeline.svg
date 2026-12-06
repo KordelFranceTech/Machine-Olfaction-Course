@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="424.8pt" viewBox="0 0 792 424.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The path of one sample in the stage B6 base, from timer to storage</title>
+<desc id="figure-description">A chain of six blocks. A hardware timer at 1 kilohertz starts each conversion and an interrupt puts the result in a buffer; these three never wait. The mean of each 100 conversions makes ten records a second. Each record is written to storage first and then copied by radio; these two run in the main loop, which may wait. Below, one record of 32 bytes as a strip of nine stamped fields: sample counter, unit clock, raw code, range, set potential, film temperature, supply voltage, cartridge identity and flag bits. Eight hours at ten records a second is 288,000 records, or 9.2 megabytes.</desc>
+ <title>The path of one sample in the stage B6 base, from timer to storage</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The path of one sample in the stage B6 base, from timer to storage</dc:title>
+    <dc:description>A chain of six blocks. A hardware timer at 1 kilohertz starts each conversion and an interrupt puts the result in a buffer; these three never wait. The mean of each 100 conversions makes ten records a second. Each record is written to storage first and then copied by radio; these two run in the main loop, which may wait. Below, one record of 32 bytes as a strip of nine stamped fields: sample counter, unit clock, raw code, range, set potential, film temperature, supply voltage, cartridge identity and flag bits. Eight hours at ten records a second is 288,000 records, or 9.2 megabytes.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.8
+L 792 424.8
+L 792 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.851695 183.478051
+L 128.413399 183.478051
+Q 134.192807 183.478051 134.192807 177.776575
+L 134.192807 135.58565
+Q 134.192807 129.884174 128.413399 129.884174
+L 27.851695 129.884174
+Q 22.072287 129.884174 22.072287 135.58565
+L 22.072287 177.776575
+Q 22.072287 183.478051 27.851695 183.478051
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 157.888381 183.478051
+L 238.222155 183.478051
+Q 244.001563 183.478051 244.001563 177.776575
+L 244.001563 135.58565
+Q 244.001563 129.884174 238.222155 129.884174
+L 157.888381 129.884174
+Q 152.108972 129.884174 152.108972 135.58565
+L 152.108972 177.776575
+Q 152.108972 183.478051 157.888381 183.478051
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 136.77167 156.681113
+Q 143.151419 156.681113 147.630509 156.681113
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 141.630509 153.681113
+L 147.630509 156.681113
+L 141.630509 159.681113
+z
+" clip-path="url(#p790a70a884)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 267.697137 183.478051
+L 376.927953 183.478051
+Q 382.707361 183.478051 382.707361 177.776575
+L 382.707361 135.58565
+Q 382.707361 129.884174 376.927953 129.884174
+L 267.697137 129.884174
+Q 261.917729 129.884174 261.917729 135.58565
+L 261.917729 177.776575
+Q 261.917729 183.478051 267.697137 183.478051
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 246.580427 156.681113
+Q 252.960175 156.681113 257.439266 156.681113
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 251.439266 153.681113
+L 257.439266 156.681113
+L 251.439266 159.681113
+z
+" clip-path="url(#p790a70a884)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 426.630864 183.478051
+L 544.530792 183.478051
+Q 550.3102 183.478051 550.3102 177.776575
+L 550.3102 135.58565
+Q 550.3102 129.884174 544.530792 129.884174
+L 426.630864 129.884174
+Q 420.851455 129.884174 420.851455 135.58565
+L 420.851455 177.776575
+Q 420.851455 183.478051 426.630864 183.478051
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 385.285519 156.681113
+Q 401.777968 156.681113 416.36976 156.681113
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 410.36976 153.681113
+L 416.36976 156.681113
+L 410.36976 159.681113
+z
+" clip-path="url(#p790a70a884)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 591.343998 183.478051
+L 665.898365 183.478051
+Q 671.677773 183.478051 671.677773 177.776575
+L 671.677773 135.58565
+Q 671.677773 129.884174 665.898365 129.884174
+L 591.343998 129.884174
+Q 585.56459 129.884174 585.56459 135.58565
+L 585.56459 177.776575
+Q 585.56459 183.478051 591.343998 183.478051
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 552.890263 156.681113
+Q 567.937403 156.681113 581.083885 156.681113
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 575.083885 153.681113
+L 581.083885 156.681113
+L 575.083885 159.681113
+z
+" clip-path="url(#p790a70a884)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 695.373347 183.478051
+L 767.038009 183.478051
+Q 772.817417 183.478051 772.817417 177.776575
+L 772.817417 135.58565
+Q 772.817417 129.884174 767.038009 129.884174
+L 695.373347 129.884174
+Q 689.593938 129.884174 689.593938 135.58565
+L 689.593938 177.776575
+Q 689.593938 183.478051 695.373347 183.478051
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 674.256636 156.681113
+Q 680.636385 156.681113 685.115475 156.681113
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 679.115475 153.681113
+L 685.115475 156.681113
+L 679.115475 159.681113
+z
+" clip-path="url(#p790a70a884)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 19.182583 197.731742
+L 385.597065 197.731742
+Q 394.266178 197.731742 394.266178 189.179528
+L 394.266178 81.421626
+Q 394.266178 72.869411 385.597065 72.869411
+L 19.182583 72.869411
+Q 10.513471 72.869411 10.513471 81.421626
+L 10.513471 189.179528
+Q 10.513471 197.731742 19.182583 197.731742
+L 19.182583 197.731742
+z
+" clip-path="url(#p790a70a884)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #56d9c9; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 582.674886 197.731742
+L 775.707121 197.731742
+Q 784.376233 197.731742 784.376233 189.179528
+L 784.376233 81.421626
+Q 784.376233 72.869411 775.707121 72.869411
+L 582.674886 72.869411
+Q 574.005774 72.869411 574.005774 81.421626
+L 574.005774 189.179528
+Q 574.005774 197.731742 582.674886 197.731742
+L 582.674886 197.731742
+z
+" clip-path="url(#p790a70a884)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #ffbe78; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 14.559056 339.128354
+L 99.323711 339.128354
+L 99.323711 282.113591
+L 14.559056 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 99.323711 339.128354
+L 184.088365 339.128354
+L 184.088365 282.113591
+L 99.323711 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 184.088365 339.128354
+L 268.853019 339.128354
+L 268.853019 282.113591
+L 184.088365 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 268.853019 339.128354
+L 353.617673 339.128354
+L 353.617673 282.113591
+L 268.853019 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 353.617673 339.128354
+L 438.382327 339.128354
+L 438.382327 282.113591
+L 353.617673 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 438.382327 339.128354
+L 523.146981 339.128354
+L 523.146981 282.113591
+L 438.382327 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 523.146981 339.128354
+L 607.911635 339.128354
+L 607.911635 282.113591
+L 523.146981 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 607.911635 339.128354
+L 692.676289 339.128354
+L 692.676289 282.113591
+L 607.911635 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 692.676289 339.128354
+L 777.440944 339.128354
+L 777.440944 282.113591
+L 692.676289 282.113591
+z
+" clip-path="url(#p790a70a884)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 485.580828 186.049875
+Q 485.580828 211.700796 485.580828 235.45106
+" clip-path="url(#p790a70a884)" style="fill: none; stroke: #c1a5ff; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 488.580828 229.45106
+L 485.580828 235.45106
+L 482.580828 229.45106
+z
+" clip-path="url(#p790a70a884)" style="fill: #c1a5ff; stroke: #c1a5ff; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(35.144891 153.557628)">Hardware timer</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(62.677547 165.875222)">1 kHz</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="198.055268" y="159.716425" transform="rotate(-0 198.055268 159.716425)">Conversion</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(296.251998 153.557628)">Interrupt:</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(281.243873 165.875222)">result to buffer</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(449.446687 153.557628)">Mean of 100:</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(429.919109 165.875222)">10 records a second</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(607.100713 153.557628)">Storage</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(617.874697 165.875222)">first</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(715.752396 153.557628)">Radio</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(718.069271 165.875222)">copy</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="23.228169" y="95.289743" transform="rotate(-0 23.228169 95.289743)">On the timer: a sample never waits</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="586.720472" y="95.289743" transform="rotate(-0 586.720472 95.289743)">Main loop: may wait</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(36.944587 307.288531)">sample</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(35.779274 320.024039)">counter</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(131.050647 307.288531)">unit</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(127.579631 320.024039)">clock</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(216.341239 307.288531)">raw</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(213.205379 320.024039)">code</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="311.235346" y="313.656285" transform="rotate(-0 311.235346 313.656285)">range</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(387.594453 307.288531)">set</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(371.534453 320.024039)">potential</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(470.415201 307.288531)">film</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(446.196295 320.024039)">temperature</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(547.411964 307.288531)">supply</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(544.978214 320.024039)">voltage</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(625.325681 307.288531)">cartridge</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(629.308884 320.024039)">identity</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(724.732366 307.288531)">flag</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(725.017679 320.024039)">bits</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #c1a5ff; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="14.559056" y="262.618936" transform="rotate(-0 14.559056 262.618936)">One record of 32 bytes: nine fields stamped on every mean</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="390.902152" transform="rotate(-0 396 390.902152)">8 h × 3,600 s × 10 records a second = 288,000 records × 32 bytes = 9.2 MB</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="14.397896" transform="rotate(-0 396 14.397896)">From a timer tick to a stored record</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p790a70a884">
+   <rect x="3.00024" y="28.397896" width="785.99952" height="393.401864"/>
+  </clipPath>
+ </defs>
+</svg>

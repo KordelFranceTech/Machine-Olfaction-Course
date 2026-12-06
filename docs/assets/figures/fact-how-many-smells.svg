@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">How many smells can people tell apart? The estimate is not settled</title>
+<desc id="figure-description">A point on an unmarked number line stands for the 2014 estimate of at least a trillion smells. A two-headed arrow through it, labelled fewer and more, stands for the 2015 reanalysis: the same data could give almost any number.</desc>
+ <title>How many smells can people tell apart? The estimate is not settled</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>How many smells can people tell apart? The estimate is not settled</dc:title>
+    <dc:description>A point on an unmarked number line stands for the 2014 estimate of at least a trillion smells. A two-headed arrow through it, labelled fewer and more, stands for the 2015 reanalysis: the same data could give almost any number.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 136.8 93.6
+L 136.8 46.035126
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #56d9c9; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <defs>
+     <path id="mb8ca6dd498" d="M 0 5.5
+C 1.458617 5.5 2.857689 4.920485 3.889087 3.889087
+C 4.920485 2.857689 5.5 1.458617 5.5 0
+C 5.5 -1.458617 4.920485 -2.857689 3.889087 -3.889087
+C 2.857689 -4.920485 1.458617 -5.5 0 -5.5
+C -1.458617 -5.5 -2.857689 -4.920485 -3.889087 -3.889087
+C -4.920485 -2.857689 -5.5 -1.458617 -5.5 0
+C -5.5 1.458617 -4.920485 2.857689 -3.889087 3.889087
+C -2.857689 4.920485 -1.458617 5.5 0 5.5
+z
+" style="stroke: #56d9c9"/>
+    </defs>
+    <g clip-path="url(#p7a3a284995)">
+     <use xlink:href="#mb8ca6dd498" x="136.8" y="93.6" style="fill: #56d9c9; stroke: #56d9c9"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="31.502362" transform="rotate(-0 136.8 31.502362)">2014: “at least a trillion”</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 254.764007 93.6
+Q 136.799251 93.6 18.834495 93.6
+" style="fill: none; stroke: #ffbe78; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 247.564007 90
+L 254.764007 93.6
+L 247.564007 97.2
+z
+" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 26.034495 97.2
+L 18.834495 93.6
+L 26.034495 90
+z
+" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ffbe78; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="38.680176" y="75.305276" transform="rotate(-0 38.680176 75.305276)">fewer?</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ffbe78; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="234.919824" y="75.305276" transform="rotate(-0 234.919824 75.305276)">more?</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #ffbe78; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="133.427092" transform="rotate(-0 136.8 133.427092)">2015: same data,</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ffbe78; font: 13px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="136.8" y="160.60702" transform="rotate(-0 136.8 160.60702)">almost any number</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a3a284995">
+   <rect x="3.00024" y="3.00024" width="267.59952" height="181.19952"/>
+  </clipPath>
+ </defs>
+</svg>

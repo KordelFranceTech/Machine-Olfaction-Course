@@ -124,6 +124,10 @@ A feature is one number computed from one exposure.
 
 Steady-state features need the stimulus to hold still for several $$\tau$$. In a plume it does not. Transient features arrive sooner, and [Muezzinoglu et al. (2009)](https://doi.org/10.1016/j.snb.2008.10.065) used them to speed up classification with chemical sensors.
 
+[![Top: the signal after a step in vapour, with the onset flagged at 0.4 s, the 90 percent point at 2.5 s and a settled window from about 5 s. Bottom: bars showing when onset time, peak slope, rise time and plateau are each ready.](../assets/figures/m14-feature-timeline.svg)](../assets/figures/m14-feature-timeline.svg)
+
+*Calculated from the first-order model with the 27 µm film's values, $$\tau = 1.0$$ s and $$t_d = 0.24$$ s, and $$\tau_f = 0.15$$ s. The transient features are ready in 0.4 s; the plateau needs a stimulus that holds still for about five seconds.*
+
 The slope carries more than speed. [Schmuker et al. (2016)](https://doi.org/10.1016/j.snb.2016.05.098) counted "bouts", events of large and consistent change in a metal-oxide signal. In a wind tunnel the bout rate predicted distance to the source, largely independent of concentration, on processing light enough for a microcontroller. [Module 16](16-olfaction-and-active-sampling.md) starts from that result.
 
 On a robot every feature must be causal. Four offline habits break the rule.

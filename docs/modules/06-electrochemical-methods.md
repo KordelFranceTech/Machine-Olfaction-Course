@@ -149,6 +149,10 @@ Three checks come before any fit. Halve the amplitude: $$Z$$ must not change. Re
 
 The first three hold a potential and read a current; the fourth reads the interface itself. [Banga et al. (2020)](https://doi.org/10.3390/s20041124), from Shalini Prasad’s group, add a useful comparison: square-wave voltammetry tests electrochemical activity under a different excitation. A peak, a current transient and an impedance change answer different questions. Reviews by [Silvester (2011)](https://doi.org/10.1039/C1AN15699C), [Rehman & Zeng (2012)](https://doi.org/10.1021/ar200330v) and [Silvester (2019)](https://doi.org/10.1016/j.coelec.2019.03.001) cover the field. The last names what is still missing: long-term operation in real air, at varying temperature and humidity.
 
+[![Four schematic panels of potential against time: a step that is then held, a sweep down and back, a small sine wave on a steady potential, and square pulses on a staircase.](../assets/figures/m06-excitations.svg)](../assets/figures/m06-excitations.svg)
+
+*Schematic waveforms, not data. The step, the sweep and the sine use the values of stages B2 and B3; the square-wave panel has no scale. Each excitation puts a different question to the same film.*
+
 
 > **Variants**
 >

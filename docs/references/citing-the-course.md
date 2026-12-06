@@ -15,6 +15,11 @@ The prepared **v2.0.0** edition credits **Kordel Kade France**, affiliated with 
 
 > France, K. K. (2026). *Foundations of Machine Olfaction* (Version 2.0.0) [Unpublished course materials]. Scentience.
 
+
+[![The course citation taken apart line by line: author, year, title in italics, version, status and affiliation, with a note to add the module, lab or figure title and the checksum when citing one part.](../assets/figures/lib-citation-anatomy.svg)](../assets/figures/lib-citation-anatomy.svg)
+
+*The citation above, piece by piece. Keep every piece; the status changes once an archived edition is published.*
+
 Add the specific module, lab or figure title and the package checksum when citing material from this prepared edition. The package's manifest identifies the exact files. Its base Git commit alone does not describe uncommitted changes included in the snapshot.
 
 The root `CITATION.cff` contains machine-readable author, affiliation, version and preferred course-citation metadata. The [course website](https://kordelfrancetech.github.io/Machine-Olfaction-Course/) is the reading copy; the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course) records revisions. Neither link by itself identifies this unpublished snapshot. Once an archived edition is published, cite its actual release date and version DOI, and update the citation metadata accordingly.

@@ -11,6 +11,10 @@ citation: false
 
 *Foundations of Machine Olfaction* is an open graduate course on how a machine measures a smell and acts on it. It follows one chain, from molecules through transport, an electrochemical measurement, calibration and statistical learning to a robot that searches by scent, in twenty modules and eleven computational labs.
 
+[![Five tiles: 20 modules in five parts, 11 labs each with a notebook, 2 practical paths, 10 application case studies and 14 milestones to share.](assets/figures/about-course-in-numbers.svg)](assets/figures/about-course-in-numbers.svg)
+
+*The course at a glance. Start with the [prerequisite check](getting-started.md) or go straight to [Path A](odk.md).*
+
 **Why it exists.** Cameras and microphones gave machines sight and hearing, and each came with a body of teaching that anyone could pick up. Smell has had no equivalent. This course sets out the principles, the components and the open questions of machine olfaction in one place, so that a graduate student can go from first principles to a working olfactory application, and so that results in the field can be compared.
 
 **Author.** The course is written by Kordel Kade France, affiliated with Scentience. The author's papers and preprints in this field are listed in the [library](references/olfaction-and-data.md#kordel-kade-france-and-collaborators-from-sensing-to-embodied-systems), each with its publication status.

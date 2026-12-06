@@ -27,6 +27,10 @@ description: "After this page you can see what is marked, how much each piece co
 
 The weights are a starting point; an instructor may move them. Choose **Path A · Scentience ODK (recommended)** or **Path B · Independent reference build** for the practical component. Dataset and simulation access use the same rubric while naming the physical checks that remain untested. The [teaching guide](../teaching-guide.md) says how to run each piece.
 
+[![A grid of the four kinds of marked evidence against the five parts of the course: the ODK checkpoints or build stages, the labs and the problems that belong to each part, with the design dossier and its defence in Part 5.](../assets/figures/assess-evidence-by-part.svg)](../assets/figures/assess-evidence-by-part.svg)
+
+*Every part of the course feeds three kinds of evidence at once: a practical checkpoint, a lab and a run of problems. The dossier comes last and draws on all of them.*
+
 ## Path B · Reference-build acceptance tests
 
 Each selected B stage counts equally. A stage earns its marks when the log shows four things.
@@ -61,6 +65,10 @@ Each lab counts equally and is marked on its hand-in items, against its own "Wha
 ## Problem set
 
 Each problem is marked out of four: two for the method, one for units and stated assumptions, one for the result. A correct number with no working earns one mark. Open questions, such as Problem 10, are marked on the alternatives considered and on whether each control could fail.
+
+[![Five bars showing how the marks divide inside each piece: the ODK portfolio by checkpoint, the build stages and the labs in equal shares, the four marks of one problem, and the seven headings of the dossier rubric.](../assets/figures/assess-marks-inside.svg)](../assets/figures/assess-marks-inside.svg)
+
+*How each piece divides. Build stages and labs count equally; half of each problem's marks are for the method; the dossier's largest shares are for requirements and evidence, under the rubric below.*
 
 ## Design dossier and defence
 {: #dossier}

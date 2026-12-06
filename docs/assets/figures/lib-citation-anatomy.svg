@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="352.8pt" viewBox="0 0 720 352.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The parts of the course citation</title>
+<desc id="figure-description">The course citation taken apart, one piece to a line. &quot;France, K. K.&quot; is the author: family name, then initials. &quot;(2026).&quot; is the year: of the edition you used. &quot;Foundations of Machine Olfaction&quot; is the title: set in italics. &quot;(Version 2.0.0)&quot; is the version: the one you read. &quot;[Unpublished course materials].&quot; is the status: no DOI or date assigned yet. &quot;Scentience.&quot; is the affiliation: of the author. When you cite one part of the course, add the module, lab or figure title and the package checksum.</desc>
+ <title>The parts of the course citation</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The parts of the course citation</dc:title>
+    <dc:description>The course citation taken apart, one piece to a line. "France, K. K." is the author: family name, then initials. "(2026)." is the year: of the edition you used. "Foundations of Machine Olfaction" is the title: set in italics. "(Version 2.0.0)" is the version: the one you read. "[Unpublished course materials]." is the status: no DOI or date assigned yet. "Scentience." is the affiliation: of the author. When you cite one part of the course, add the module, lab or figure title and the package checksum.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 352.8
+L 720 352.8
+L 720 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 17.28023 343.240538
+L 702.71977 343.240538
+Q 709.859765 343.240538 709.859765 336.681317
+L 709.859765 297.325986
+Q 709.859765 290.766765 702.71977 290.766765
+L 17.28023 290.766765
+Q 10.140235 290.766765 10.140235 297.325986
+L 10.140235 336.681317
+Q 10.140235 343.240538 17.28023 343.240538
+z
+" clip-path="url(#p4cc3aea27b)" style="fill: #0c1419; stroke: #33454e; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 342.150012 61.194005
+L 392.129978 61.194005
+" clip-path="url(#p4cc3aea27b)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #33454e; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 342.150012 100.549335
+L 392.129978 100.549335
+" clip-path="url(#p4cc3aea27b)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #33454e; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 342.150012 139.904665
+L 392.129978 139.904665
+" clip-path="url(#p4cc3aea27b)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #33454e; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 342.150012 179.259996
+L 392.129978 179.259996
+" clip-path="url(#p4cc3aea27b)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #33454e; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 342.150012 218.615326
+L 392.129978 218.615326
+" clip-path="url(#p4cc3aea27b)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #33454e; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 342.150012 257.970656
+L 392.129978 257.970656
+" clip-path="url(#p4cc3aea27b)" style="fill: none; stroke-dasharray: 1.3,2.145; stroke-dashoffset: 0; stroke: #33454e; stroke-width: 1.3"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.850228" y="64.919161" transform="rotate(-0 20.850228 64.919161)">France, K. K.</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #56d9c9; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="406.409969" y="64.643224" transform="rotate(-0 406.409969 64.643224)">Author</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="520.649892" y="64.367286" transform="rotate(-0 520.649892 64.367286)">family name, then initials</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #8dbdff; font: 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.850228" y="104.274491" transform="rotate(-0 20.850228 104.274491)">(2026).</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #8dbdff; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="406.409969" y="103.998554" transform="rotate(-0 406.409969 103.998554)">Year</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #aebec7; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="520.649892" y="103.722616" transform="rotate(-0 520.649892 103.722616)">of the edition you used</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #ffbe78; font: italic 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.850228" y="143.629822" transform="rotate(-0 20.850228 143.629822)">Foundations of Machine Olfaction</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffbe78; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="406.409969" y="143.353884" transform="rotate(-0 406.409969 143.353884)">Title</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #aebec7; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="520.649892" y="143.077947" transform="rotate(-0 520.649892 143.077947)">set in italics</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #c1a5ff; font: 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.850228" y="182.985152" transform="rotate(-0 20.850228 182.985152)">(Version 2.0.0)</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #c1a5ff; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="406.409969" y="182.709214" transform="rotate(-0 406.409969 182.709214)">Version</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #aebec7; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="520.649892" y="182.433277" transform="rotate(-0 520.649892 182.433277)">the one you read</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #ff8f8f; font: 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.850228" y="222.340482" transform="rotate(-0 20.850228 222.340482)">[Unpublished course materials].</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #ff8f8f; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="406.409969" y="222.064545" transform="rotate(-0 406.409969 222.064545)">Status</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #aebec7; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="520.649892" y="221.788607" transform="rotate(-0 520.649892 221.788607)">no DOI or date assigned yet</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #a6e36e; font: 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.850228" y="261.695812" transform="rotate(-0 20.850228 261.695812)">Scentience.</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #a6e36e; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="406.409969" y="261.419875" transform="rotate(-0 406.409969 261.419875)">Affiliation</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #aebec7; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="520.649892" y="261.143937" transform="rotate(-0 520.649892 261.143937)">of the author</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.850228" y="320.45287" transform="rotate(-0 20.850228 320.45287)">+ module, lab or figure title, and the checksum</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 700 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="406.409969" y="320.45287" transform="rotate(-0 406.409969 320.45287)">Add</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #aebec7; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="520.649892" y="320.176933" transform="rotate(-0 520.649892 320.176933)">when you cite one part</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="360" y="14.397896" transform="rotate(-0 360 14.397896)">The parts of the course citation</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4cc3aea27b">
+   <rect x="3.00024" y="28.397896" width="713.99952" height="321.401864"/>
+  </clipPath>
+ </defs>
+</svg>

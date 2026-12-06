@@ -19,6 +19,10 @@ A project starts from a working instrument, a characterised [ODK](../odk.md) on 
 | 5 | [Design dossier](../design-studio.md) | Question, requirements, design values with sources, tests, evidence and open risks on one page |
 | 6 | [Capstone lab](../labs/08-capstone-studio.md) | A defence of the dossier in front of reviewers |
 
+[![Left, four steps: a working instrument, change one thing, run the same test on both, report the difference with its spread. Right, six repeated response times for a baseline near 8 seconds and for a changed design near 5.7 seconds, each with its mean and standard deviation.](../assets/figures/projects-one-change.svg)](../assets/figures/projects-one-change.svg)
+
+*Synthetic data. A project is one controlled comparison: the same test, repeated on the baseline and on the changed design, with the difference reported beside its spread.*
+
 An ODK can supply recordings for the sampling, validation and robotics lessons through the [ODK integrations](../odk-track.md); its measurements have their own units and acceptance checks. Every stage of the build track also ships a synthetic dataset, and a variant can be studied on a model first. Say so in the dossier: a simulated result sits on the first rung of the [evidence ladder](../modules/20-system-design-and-evidence.md).
 
 ## ODK application projects

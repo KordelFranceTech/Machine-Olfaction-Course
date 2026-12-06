@@ -29,6 +29,10 @@ Each row gives creators, year, the persistent link, what the record holds, the l
 
 Read [Dennler et al. (2022)](olfaction-and-data.md#fast-and-neuromorphic-sensing) before you report a score on any of the three.
 
+[![A strip of 36 months with the ten batches of the drift record marked. The batches are uneven: batch 2 covers months 3, 4 and 8 to 10, batch 9 covers months 24 and 30, batch 10 is month 36 alone, and thirteen months have no recordings.](../assets/figures/lib-drift-batches.svg)](../assets/figures/lib-drift-batches.svg)
+
+*The first record above, month by month, from the batch table on its UCI page. The batches are uneven and in time order. Each one is a group: keep it whole on one side of a split.*
+
 ## Plumes and fast sensing
 
 | Record | Holds | Licence | Extends |
@@ -50,6 +54,16 @@ Read [Dennler et al. (2022)](olfaction-and-data.md#fast-and-neuromorphic-sensing
 A simulator's output is synthetic data. Label it so.
 
 ## Human ratings and paired images
+
+> **Did you know?**
+>
+> [![A number line with the 2014 estimate of at least a trillion smells marked, and an arrow in both directions for the 2015 reanalysis: the same data could give almost any number.](../assets/figures/fact-how-many-smells.svg){: .fact-art}](../assets/figures/fact-how-many-smells.svg)
+>
+> In 2014 a paper calculated that people can tell apart at least a trillion smells. A reanalysis a year later showed that the same data could give almost any number, and concluded that the figure is still unknown. A headline number rests on the analysis behind it, so publish the data and the code with yours.
+>
+> Source: [Bushdid et al. 2014](https://doi.org/10.1126/science.1249168), *Science*; [Gerkin & Castro 2015](https://doi.org/10.7554/eLife.08127), *eLife*.
+> {: .fact-source}
+{: .fact-box}
 
 | Record | Holds | Licence | Extends |
 | --- | --- | --- | --- |
@@ -82,3 +96,7 @@ Before you report a result, on a record above or on your own recording:
 7. Report a baseline, an interval and the cases that failed.
 8. Label synthetic data as synthetic, in the file and on every figure.
 9. Share no personal data: no names and no health details in any file.
+
+[![Five boxes joined by arrows, each tied to items of the checklist: source (items 1 and 2), data dictionary (3), split (4 and 5), code (6) and result (7). A bar beneath them carries items 8 and 9: synthetic data labelled as synthetic, and no personal data.](../assets/figures/lib-reproducible-record.svg)](../assets/figures/lib-reproducible-record.svg)
+
+*The checklist as one picture. A result can be reused when all five boxes travel with it.*

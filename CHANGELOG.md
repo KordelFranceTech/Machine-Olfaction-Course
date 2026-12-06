@@ -14,6 +14,7 @@ Prepared the current second edition as a versioned local release package. Added 
 - Added a case-study note to ten modules, each linking to its case on the applications page.
 - Added 45 original figures drawn by `tools/figures/coverage.py`, `applications.py`, `labs_gallery.py` and `course_maps.py`; every new reference was checked against its DOI record.
 - Added a search description to every page.
+- Added 81 further visuals to pages that were mostly text: diagrams and calculated or synthetic charts on the assessment, reference, glossary, syllabus, teaching, project, build-stage and ODK pages and in ten modules, and 18 "Did you know?" boxes, each a fact checked against its source with a small illustration (`tools/figures/spot.py`, `facts_core.py` and the `visuals_*.py` scripts). Every content page now has at least one visual.
 
 ## Graduate curriculum and research integration (5 December 2026)
 

@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="410.4pt" viewBox="0 0 792 410.4" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The four kinds of marked evidence against the five parts of the course</title>
+<desc id="figure-description">A grid with the five parts of the course as columns and the marked evidence as rows. Acceptance tests, 30 percent, on one path: Path A, the ODK checkpoints Part 1 O0–O1; Part 2 O2–O3; Part 3 O1–O3, O5; Part 4 O4; Part 5 O6–O7. Path B, the build stages Part 1 B0–B1; Part 2 B2–B3; Part 3 B4–B7; Part 4 B8; Part 5 B9. Labs, 25 percent: Part 1 lab 01; Part 2 lab 03; Part 3 lab 02 and 04; Part 4 lab 05 and 06; Part 5 lab 07 and 09 and 10 and 11. Problem set, 20 percent: Part 1 problems 1–4; Part 2 problems 5–10; Part 3 problems 11–14; Part 4 problems 15–17; Part 5 problems 18–24. Design dossier and defence, 25 percent: Lab 08, the capstone, in Part 5, drawing on evidence from every part.</desc>
+ <title>The four kinds of marked evidence against the five parts of the course</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The four kinds of marked evidence against the five parts of the course</dc:title>
+    <dc:description>A grid with the five parts of the course as columns and the marked evidence as rows. Acceptance tests, 30 percent, on one path: Path A, the ODK checkpoints Part 1 O0–O1; Part 2 O2–O3; Part 3 O1–O3, O5; Part 4 O4; Part 5 O6–O7. Path B, the build stages Part 1 B0–B1; Part 2 B2–B3; Part 3 B4–B7; Part 4 B8; Part 5 B9. Labs, 25 percent: Part 1 lab 01; Part 2 lab 03; Part 3 lab 02 and 04; Part 4 lab 05 and 06; Part 5 lab 07 and 09 and 10 and 11. Problem set, 20 percent: Part 1 problems 1–4; Part 2 problems 5–10; Part 3 problems 11–14; Part 4 problems 15–17; Part 5 problems 18–24. Design dossier and defence, 25 percent: Lab 08, the capstone, in Part 5, drawing on evidence from every part.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 410.4
+L 792 410.4
+L 792 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 211.781362 381.385756
+L 322.312545 381.385756
+L 322.312545 36.108973
+L 211.781362 36.108973
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #33454e; opacity: 0.22"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 326.733792 381.385756
+L 437.264975 381.385756
+L 437.264975 36.108973
+L 326.733792 36.108973
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #33454e; opacity: 0.22"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 441.686222 381.385756
+L 552.217405 381.385756
+L 552.217405 36.108973
+L 441.686222 36.108973
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #33454e; opacity: 0.22"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 556.638652 381.385756
+L 667.169834 381.385756
+L 667.169834 36.108973
+L 556.638652 36.108973
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #33454e; opacity: 0.22"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 671.591082 381.385756
+L 782.122264 381.385756
+L 782.122264 36.108973
+L 671.591082 36.108973
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #33454e; opacity: 0.22"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 220.623857 138.746044
+L 313.47005 138.746044
+Q 318.382547 138.746044 318.382547 134.016225
+L 318.382547 112.259058
+Q 318.382547 107.529239 313.47005 107.529239
+L 220.623857 107.529239
+Q 215.71136 107.529239 215.71136 112.259058
+L 215.71136 134.016225
+Q 215.71136 138.746044 220.623857 138.746044
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 220.623857 175.638632
+L 313.47005 175.638632
+Q 318.382547 175.638632 318.382547 170.908813
+L 318.382547 149.151645
+Q 318.382547 144.421827 313.47005 144.421827
+L 220.623857 144.421827
+Q 215.71136 144.421827 215.71136 149.151645
+L 215.71136 170.908813
+Q 215.71136 175.638632 220.623857 175.638632
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 335.576287 138.746044
+L 428.42248 138.746044
+Q 433.334977 138.746044 433.334977 134.016225
+L 433.334977 112.259058
+Q 433.334977 107.529239 428.42248 107.529239
+L 335.576287 107.529239
+Q 330.66379 107.529239 330.66379 112.259058
+L 330.66379 134.016225
+Q 330.66379 138.746044 335.576287 138.746044
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 335.576287 175.638632
+L 428.42248 175.638632
+Q 433.334977 175.638632 433.334977 170.908813
+L 433.334977 149.151645
+Q 433.334977 144.421827 428.42248 144.421827
+L 335.576287 144.421827
+Q 330.66379 144.421827 330.66379 149.151645
+L 330.66379 170.908813
+Q 330.66379 175.638632 335.576287 175.638632
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 450.528717 138.746044
+L 543.37491 138.746044
+Q 548.287407 138.746044 548.287407 134.016225
+L 548.287407 112.259058
+Q 548.287407 107.529239 543.37491 107.529239
+L 450.528717 107.529239
+Q 445.61622 107.529239 445.61622 112.259058
+L 445.61622 134.016225
+Q 445.61622 138.746044 450.528717 138.746044
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 450.528717 175.638632
+L 543.37491 175.638632
+Q 548.287407 175.638632 548.287407 170.908813
+L 548.287407 149.151645
+Q 548.287407 144.421827 543.37491 144.421827
+L 450.528717 144.421827
+Q 445.61622 144.421827 445.61622 149.151645
+L 445.61622 170.908813
+Q 445.61622 175.638632 450.528717 175.638632
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 565.481146 138.746044
+L 658.32734 138.746044
+Q 663.239837 138.746044 663.239837 134.016225
+L 663.239837 112.259058
+Q 663.239837 107.529239 658.32734 107.529239
+L 565.481146 107.529239
+Q 560.568649 107.529239 560.568649 112.259058
+L 560.568649 134.016225
+Q 560.568649 138.746044 565.481146 138.746044
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 565.481146 175.638632
+L 658.32734 175.638632
+Q 663.239837 175.638632 663.239837 170.908813
+L 663.239837 149.151645
+Q 663.239837 144.421827 658.32734 144.421827
+L 565.481146 144.421827
+Q 560.568649 144.421827 560.568649 149.151645
+L 560.568649 170.908813
+Q 560.568649 175.638632 565.481146 175.638632
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 680.433576 138.746044
+L 773.27977 138.746044
+Q 778.192267 138.746044 778.192267 134.016225
+L 778.192267 112.259058
+Q 778.192267 107.529239 773.27977 107.529239
+L 680.433576 107.529239
+Q 675.521079 107.529239 675.521079 112.259058
+L 675.521079 134.016225
+Q 675.521079 138.746044 680.433576 138.746044
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 680.433576 175.638632
+L 773.27977 175.638632
+Q 778.192267 175.638632 778.192267 170.908813
+L 778.192267 149.151645
+Q 778.192267 144.421827 773.27977 144.421827
+L 680.433576 144.421827
+Q 675.521079 144.421827 675.521079 149.151645
+L 675.521079 170.908813
+Q 675.521079 175.638632 680.433576 175.638632
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 220.623857 238.072242
+L 313.47005 238.072242
+Q 318.382547 238.072242 318.382547 233.342423
+L 318.382547 197.395799
+Q 318.382547 192.66598 313.47005 192.66598
+L 220.623857 192.66598
+Q 215.71136 192.66598 215.71136 197.395799
+L 215.71136 233.342423
+Q 215.71136 238.072242 220.623857 238.072242
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 335.576287 238.072242
+L 428.42248 238.072242
+Q 433.334977 238.072242 433.334977 233.342423
+L 433.334977 197.395799
+Q 433.334977 192.66598 428.42248 192.66598
+L 335.576287 192.66598
+Q 330.66379 192.66598 330.66379 197.395799
+L 330.66379 233.342423
+Q 330.66379 238.072242 335.576287 238.072242
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 450.528717 238.072242
+L 543.37491 238.072242
+Q 548.287407 238.072242 548.287407 233.342423
+L 548.287407 197.395799
+Q 548.287407 192.66598 543.37491 192.66598
+L 450.528717 192.66598
+Q 445.61622 192.66598 445.61622 197.395799
+L 445.61622 233.342423
+Q 445.61622 238.072242 450.528717 238.072242
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 565.481146 238.072242
+L 658.32734 238.072242
+Q 663.239837 238.072242 663.239837 233.342423
+L 663.239837 197.395799
+Q 663.239837 192.66598 658.32734 192.66598
+L 565.481146 192.66598
+Q 560.568649 192.66598 560.568649 197.395799
+L 560.568649 233.342423
+Q 560.568649 238.072242 565.481146 238.072242
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 680.433576 238.072242
+L 773.27977 238.072242
+Q 778.192267 238.072242 778.192267 233.342423
+L 778.192267 197.395799
+Q 778.192267 192.66598 773.27977 192.66598
+L 680.433576 192.66598
+Q 675.521079 192.66598 675.521079 197.395799
+L 675.521079 233.342423
+Q 675.521079 238.072242 680.433576 238.072242
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 220.623857 290.10025
+L 313.47005 290.10025
+Q 318.382547 290.10025 318.382547 285.370431
+L 318.382547 258.883445
+Q 318.382547 254.153626 313.47005 254.153626
+L 220.623857 254.153626
+Q 215.71136 254.153626 215.71136 258.883445
+L 215.71136 285.370431
+Q 215.71136 290.10025 220.623857 290.10025
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 335.576287 290.10025
+L 428.42248 290.10025
+Q 433.334977 290.10025 433.334977 285.370431
+L 433.334977 258.883445
+Q 433.334977 254.153626 428.42248 254.153626
+L 335.576287 254.153626
+Q 330.66379 254.153626 330.66379 258.883445
+L 330.66379 285.370431
+Q 330.66379 290.10025 335.576287 290.10025
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 450.528717 290.10025
+L 543.37491 290.10025
+Q 548.287407 290.10025 548.287407 285.370431
+L 548.287407 258.883445
+Q 548.287407 254.153626 543.37491 254.153626
+L 450.528717 254.153626
+Q 445.61622 254.153626 445.61622 258.883445
+L 445.61622 285.370431
+Q 445.61622 290.10025 450.528717 290.10025
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 565.481146 290.10025
+L 658.32734 290.10025
+Q 663.239837 290.10025 663.239837 285.370431
+L 663.239837 258.883445
+Q 663.239837 254.153626 658.32734 254.153626
+L 565.481146 254.153626
+Q 560.568649 254.153626 560.568649 258.883445
+L 560.568649 285.370431
+Q 560.568649 290.10025 565.481146 290.10025
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 680.433576 290.10025
+L 773.27977 290.10025
+Q 778.192267 290.10025 778.192267 285.370431
+L 778.192267 258.883445
+Q 778.192267 254.153626 773.27977 254.153626
+L 680.433576 254.153626
+Q 675.521079 254.153626 675.521079 258.883445
+L 675.521079 285.370431
+Q 675.521079 290.10025 680.433576 290.10025
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 680.433576 361.047534
+L 773.27977 361.047534
+Q 778.192267 361.047534 778.192267 356.317715
+L 778.192267 320.371091
+Q 778.192267 315.641272 773.27977 315.641272
+L 680.433576 315.641272
+Q 675.521079 315.641272 675.521079 320.371091
+L 675.521079 356.317715
+Q 675.521079 361.047534 680.433576 361.047534
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #0c1419; stroke: #ff8f8f; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 221.15307 345.912114
+Q 445.862824 345.912114 669.007332 345.912114
+" clip-path="url(#p3f74c6e77f)" style="fill: none; stroke: #ff8f8f; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 663.007332 342.912114
+L 669.007332 345.912114
+L 663.007332 348.912114
+z
+" clip-path="url(#p3f74c6e77f)" style="fill: #ff8f8f; stroke: #ff8f8f; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.912737" y="20.500947" transform="rotate(-0 7.912737 20.500947)">WHAT IS MARKED, AND THE PART OF THE COURSE IT COMES FROM</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="267.046954" y="55.974589" transform="rotate(-0 267.046954 55.974589)">Part 1</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="267.046954" y="83.131601" transform="rotate(-0 267.046954 83.131601)">Foundations</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="381.999384" y="55.974589" transform="rotate(-0 381.999384 55.974589)">Part 2</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(348.916884 77.390719)">The sensing</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(359.319618 88.872484)">element</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="496.951813" y="55.974589" transform="rotate(-0 496.951813 55.974589)">Part 3</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="496.951813" y="83.131601" transform="rotate(-0 496.951813 83.131601)">The instrument</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="611.904243" y="55.974589" transform="rotate(-0 611.904243 55.974589)">Part 4</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(584.874321 77.390719)">Signals to</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(587.801353 88.872484)">meaning</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="726.856673" y="55.974589" transform="rotate(-0 726.856673 55.974589)">Part 5</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(692.822845 77.390719)">Olfaction for</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(709.475814 88.872484)">robots</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.912737" y="145.722998" transform="rotate(-0 7.912737 145.722998)">30 %</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(66.862701 138.878365)">Acceptance</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(66.862701 150.36013)">tests</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="267.046954" y="126.172954" transform="rotate(-0 267.046954 126.172954)">O0–O1</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="267.046954" y="163.065542" transform="rotate(-0 267.046954 163.065542)">B0–B1</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="381.999384" y="126.172954" transform="rotate(-0 381.999384 126.172954)">O2–O3</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="381.999384" y="163.065542" transform="rotate(-0 381.999384 163.065542)">B2–B3</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="496.951813" y="126.172954" transform="rotate(-0 496.951813 126.172954)">O1–O3, O5</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="496.951813" y="163.065542" transform="rotate(-0 496.951813 163.065542)">B4–B7</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="611.904243" y="126.172954" transform="rotate(-0 611.904243 126.172954)">O4</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="611.904243" y="163.065542" transform="rotate(-0 611.904243 163.065542)">B8</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="726.856673" y="126.172954" transform="rotate(-0 726.856673 126.172954)">O6–O7</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="726.856673" y="163.065542" transform="rotate(-0 726.856673 163.065542)">B9</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #56d9c9; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="204.412617" y="126.172954" transform="rotate(-0 204.412617 126.172954)">A · ODK</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #ffbe78; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="204.412617" y="163.065542" transform="rotate(-0 204.412617 163.065542)">B · build</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #c1a5ff; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.912737" y="219.508173" transform="rotate(-0 7.912737 219.508173)">25 %</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="66.862701" y="218.404423" transform="rotate(-0 66.862701 218.404423)">Labs</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="267.046954" y="218.404423" transform="rotate(-0 267.046954 218.404423)">Lab 01</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="381.999384" y="218.404423" transform="rotate(-0 381.999384 218.404423)">Lab 03</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="496.951813" y="218.404423" transform="rotate(-0 496.951813 218.404423)">Labs 02, 04</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="611.904243" y="218.404423" transform="rotate(-0 611.904243 218.404423)">Labs 05, 06</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(693.075501 212.66354)">Labs 07, 09,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(709.363235 224.145306)">10, 11</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #8dbdff; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.912737" y="276.266001" transform="rotate(-0 7.912737 276.266001)">20 %</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="66.862701" y="275.162251" transform="rotate(-0 66.862701 275.162251)">Problem set</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="267.046954" y="275.162251" transform="rotate(-0 267.046954 275.162251)">Problems 1–4</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="381.999384" y="275.162251" transform="rotate(-0 381.999384 275.162251)">Problems 5–10</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="496.951813" y="275.162251" transform="rotate(-0 496.951813 275.162251)">Problems 11–14</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="611.904243" y="275.162251" transform="rotate(-0 611.904243 275.162251)">Problems 15–17</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="726.856673" y="275.162251" transform="rotate(-0 726.856673 275.162251)">Problems 18–24</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #ff8f8f; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.912737" y="342.483466" transform="rotate(-0 7.912737 342.483466)">25 %</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(66.862701 335.638833)">Design dossier</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(66.862701 347.120599)">and defence</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(706.435345 335.638833)">Lab 08,</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(690.939954 347.120599)">the capstone</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #ff8f8f; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="441.686222" y="334.757969" transform="rotate(-0 441.686222 334.757969)">evidence from every part goes into the dossier</text>
+   </g>
+   <g id="text_44">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="7.912737" y="400.975435" transform="rotate(-0 7.912737 400.975435)">Choose Path A or Path B for the 30 %. The other three pieces are the same on both.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3f74c6e77f">
+   <rect x="3.00024" y="3.00024" width="785.99952" height="404.39952"/>
+  </clipPath>
+ </defs>
+</svg>

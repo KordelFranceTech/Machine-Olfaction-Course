@@ -40,6 +40,10 @@ Terms as the course uses them. For formal wording see the [IUPAC Gold Book](http
 - **Critical value.** The net reading above which you report "detected". [Module 11](modules/11-calibration-and-uncertainty.md)
 - **Cyclic voltammetry.** Sweeping the potential there and back while recording current. [Module 06](modules/06-electrochemical-methods.md)
 
+[![A calibration line of net reading against reference value with five terms marked: blank readings scattered about zero, the calibration line, its slope as the sensitivity, the critical value as a dashed horizontal line and the detection limit as a dashed vertical line.](assets/figures/glossary-calibration.svg)](assets/figures/glossary-calibration.svg)
+
+*Synthetic data. Blank, calibration, critical value, detection limit and sensitivity on one plot. The blanks scatter by 0.20 nA and the slope is 0.10 nA/ppb, so the critical value is 0.33 nA and the detection limit 6.6 ppb.*
+
 ## D to H
 
 - **Dead volume.** A pocket beside the flow that exchanges by diffusion alone and causes slow tails. [Module 07](modules/07-sampling-and-fluidics.md)
@@ -55,6 +59,10 @@ Terms as the course uses them. For formal wording see the [IUPAC Gold Book](http
 - **Gas distribution map.** A map of mean concentration, and of its variance, built from point readings. [Module 17](modules/17-navigation-by-scent.md)
 - **Half-wave potential.** The potential at which the current is half its plateau. [Module 02](modules/02-thermodynamics-and-redox.md)
 - **Henry's law.** Dissolved concentration proportional to partial pressure; state the convention. [Module 03](modules/03-transport-and-partitioning.md)
+
+[![Left: a signal on a slowly drifting baseline rises while the analyte is present and reaches 90 percent of its final value after 23 seconds, the response time. Right: the same step on bypass and through a dryer, where it reaches 80 percent of the bypass response, a recovery of 0.80.](assets/figures/glossary-step-response.svg)](assets/figures/glossary-step-response.svg)
+
+*Synthetic data. Analyte, baseline, drift, response time and recovery on one step. Recovery compares two paths; it is not the return to baseline.*
 
 ## I to O
 
@@ -88,6 +96,10 @@ Terms as the course uses them. For formal wording see the [IUPAC Gold Book](http
 - **Response matrix.** Entry $$S_{ij}$$ is the response of element $$i$$ per unit of vapour $$j$$. [Module 13](modules/13-arrays-and-selectivity.md)
 - **Response time.** Time to reach 90 % of the final value after a step, $$t_{90}$$. [Module 03](modules/03-transport-and-partitioning.md)
 - **Reynolds number.** Inertia over viscous drag; tube flow is laminar below about 2,000. [Module 07](modules/07-sampling-and-fluidics.md)
+
+[![Left: seen from above, vapour leaves a source as thin wandering filaments inside a dashed cone, with a sensor marked. Right: the record at the sensor is a run of brief whiffs above a dashed threshold; it is above threshold 35 percent of the time.](assets/figures/glossary-plume.svg)](assets/figures/glossary-plume.svg)
+
+*Synthetic data. Plume, whiff and intermittency on one picture: nine whiffs in 20 s and an intermittency of 0.35.*
 
 ## S to Z
 

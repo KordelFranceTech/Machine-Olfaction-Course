@@ -129,6 +129,10 @@ for a, b in itertools.combinations(words, 2):
 
 The printed distances form a model matrix. Compare it with a panel matrix by the method of the next section, with the same ceiling and the same baselines. A model that returns fluent descriptors has made a prediction about people; it has not measured the air.
 
+[![Left: ratings of one stimulus on five descriptors by an invented panel of 20, scattered widely around the panel mean. Right: each rater's correlation with the mean of the other 19, from 0.30 to 0.70 with a median of 0.58, below a ceiling of 0.95.](../assets/figures/m18-rater-against-panel.svg)](../assets/figures/m18-rater-against-panel.svg)
+
+*Synthetic data: the invented panel of 20 used in the figures below, in which two raters correlate at 0.32. One rater agrees with the mean of the rest at about 0.58, and the formula above puts the ceiling at 0.95. Read a model's score between those two marks, not against 1.*
+
 
 ## Noses judged against noses
 
@@ -175,6 +179,10 @@ A high $$\rho_{SH}$$ says one thing: on these stimuli, at these concentrations, 
 5. **Baselines.** Score composition alone. Score the array again without E3, then without E4, to see whether diversity matters.
 
 A score without its ceiling and its baseline is not a result.
+
+[![Left: the contents of six bottles, three pure vapours and their three equal mixtures. Centre: the dissimilarity matrix of those contents, which takes only three values. Right: panel dissimilarity against composition distance for the 15 pairs, Spearman correlation 0.70.](../assets/figures/m18-composition-baseline.svg)](../assets/figures/m18-composition-baseline.svg)
+
+*Synthetic data: the same six stimuli and invented panel as above. The composition baseline uses no sensor at all, and it scores 0.70 against the panel where the array scored 0.67.*
 
 
 > **Variants**

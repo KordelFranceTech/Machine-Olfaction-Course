@@ -15,6 +15,16 @@ The reference build is a teaching instrument for benign vapours. Your institutio
 - **Not safety equipment.** Do not rely on it to warn of low oxygen, a leak or a fire.
 - **Benign analytes only.** Oxygen, carbon dioxide, water vapour, ethanol, acetone and isopropanol. Do not prepare or test toxic, explosive or narcotic vapours.
 
+> **Did you know?**
+>
+> [![A concentration scale for hydrogen sulfide: the smell is first noticed between 0.01 and 1.5 parts per million and is lost within minutes at 100.](assets/figures/fact-smell-switch-off.svg){: .fact-art}](assets/figures/fact-smell-switch-off.svg)
+>
+> A nose is not safety equipment either. Hydrogen sulfide smells of rotten eggs from about 0.01 ppm, yet at 100 ppm the sense of smell is lost within 2 to 15 minutes. The warning stops at the level where it matters most, which is why industry uses certified gas detectors and why this course never asks you to make the gas.
+>
+> Source: [OSHA, Hydrogen sulfide: hazards](https://www.osha.gov/hydrogen-sulfide/hazards).
+> {: .fact-source}
+{: .fact-box}
+
 ## If you use a kit
 
 The same limits hold on the [ODK route](odk.md). Begin with ordinary ambient observations and follow the supplied operating guidance. The ODK represents gases in the environment; it is not a laboratory analytical instrument, a medical device or safety equipment for this course. Its compound list is not an instruction to generate those gases.

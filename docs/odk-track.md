@@ -62,6 +62,10 @@ The checkpoints below assess your experiment, not a promised level of ODK perfor
 
 **Keep:** overlaid trials, a response/recovery summary, baseline drift and the cases where no stable response was measurable.
 
+[![Synthetic data: five repeated trials overlaid on a time axis that starts at the independently logged stimulus, with baseline, stimulus and recovery windows marked. Four trials rise together about 5 seconds after the logged start and recover; one has no stable response. Two small panels give the response and the drifting baseline for each trial.](assets/figures/odk-repeated-trials.svg)](assets/figures/odk-repeated-trials.svg)
+
+*Synthetic data, not a kit recording. Trial 4 is kept and marked, not dropped. The 5 s is the delay of the whole chain; the plot does not say which link caused it.*
+
 **Checkpoint:** report the observed delay of the complete chain. Attribute delivery, instrument or logging contributions only where independent measurements identify them; otherwise state what remains unresolved. Estimate a response time only when the step timing and plateau are defined. Compare a sampling-path change only under matched stimulus conditions.
 
 A liquid dose divided by a box volume gives a **nominal** concentration under assumptions about evaporation, mixing and losses. It does not by itself establish the concentration at the ODK. Absolute accuracy, selectivity and a detection limit require an independently characterised reference and an uncertainty budget. These are advanced extensions, not prerequisites for completing the track.
@@ -72,6 +76,10 @@ A liquid dose divided by a box volume gives a **nominal** concentration under as
 {: #o4}
 
 **Do:** define a modest application question, such as distinguishing two recorded settings. Collect repeated sessions on at least three days where possible. Reserve a complete day before choosing features; keep every event and its neighbouring samples together. Hold out whole devices only when testing transfer to unseen devices; a single kit can test transfer across days. Compare a simple baseline with a model using selected ODK channels. Also test an environment-only baseline to reveal temperature or humidity shortcuts.
+
+[![Two ways to split three days of recordings, three sessions a day. Left: rows shuffled, so every session has rows on both sides of the split. Right: days 1 and 2 used for training and the whole of day 3 held out for the test.](assets/figures/odk-held-out-day.svg)](assets/figures/odk-held-out-day.svg)
+
+*A concept picture with no scores. Shuffled rows put the neighbours of one event on both sides of the split. A reserved day asks the question this stage is named for.*
 
 **Keep:** the split manifest, training-only preprocessing, baseline scores, held-out results and failure examples. State the number of independent sessions, not just the number of rows.
 
@@ -96,6 +104,16 @@ A liquid dose divided by a box volume gives a **nominal** concentration under as
 **Do:** first compare search policies in [Lab 09](labs/09-search-strategies.md) or the [Scentience Isaac Sim / Isaac Lab integration](https://github.com/Scentience/scentience-isaacsim). Keep simulated ground truth separate from observations available to the policy. The documented [plume and navigation environments](https://scentience.github.io/docs-api/envs-overview) and the [UAV Sockets API](https://scentience.github.io/docs-api/sockets-uav-api) are the matching entry points for training and for a vehicle. Then, if a robot and approved test setup are available, mount the ODK securely with clear airflow and collect stationary trials before moving trials. Log pose, gas, wind if available, and event times separately.
 
 Choose speed using measured delay and the spatial smear $$d = v\tau$$. With two kits, identify each stream and measure clock offsets and response mismatch; sharing a receiver does not prove synchrony. Predefine success, time budget, start locations and failure conditions. Compare a simple search baseline across repeated trials.
+
+> **Did you know?**
+>
+> [![Two bars: mice discriminate odour patterns fluctuating at up to 40 hertz; a miniature electronic nose encoded patterns switching at up to 60 hertz.](assets/figures/fact-fast-odour-patterns.svg){: .fact-art}](assets/figures/fact-fast-odour-patterns.svg)
+>
+> Mice can discriminate odour patterns that fluctuate at up to 40 Hz. In 2024 a miniature electronic nose classified odour pulses tens of milliseconds long and encoded patterns switching at up to 60 Hz. A plume carries information in its timing, which is why this stage has you measure your own chain's delay before you choose a speed.
+>
+> Source: [Ackels et al. 2021](https://doi.org/10.1038/s41586-021-03514-2), *Nature*; [Dennler et al. 2024](https://doi.org/10.1126/sciadv.adp1764), *Science Advances*.
+> {: .fact-source}
+{: .fact-box}
 
 **Keep:** a map or trajectory, timing evidence, success/failure counts and a comparison with the baseline.
 

@@ -85,6 +85,10 @@ A *single-port* bag fills and empties through one valve. It has fewer leak paths
 
 **Two ways to deliver.** A pump downstream draws the sample at a metered flow while the bag collapses. Or a plate presses the bag: a force $$F$$ on a contact area $$A$$ raises the pressure by $$F/A$$, and the flow is that pressure over the path's resistance. The [Module 07](07-sampling-and-fluidics.md) path needs about 200 Pa for 100 mL/min. A 5 N press on 50 cm² gives 1 kPa, so 500 mL/min: five times the calibrated flow, and falling as the bag flattens and the contact area grows. A pressed sample therefore needs a restrictor that dominates the path's resistance, and a logged flow. The build draws with the pump.
 
+[![Left: flow through the path against the force on a press plate for three contact areas, with 5 newtons on 50 square centimetres giving 500 millilitres per minute against a pumped draw of 100. Right: at a constant force the pressed flow falls as the contact area grows, with or without a restrictor, while the pumped draw stays level.](../assets/figures/m09-pumped-or-pressed.svg)](../assets/figures/m09-pumped-or-pressed.svg)
+
+*Calculated from the numbers above: the path needs 200 Pa for 100 mL/min. The restrictor here brings the total resistance to five times the path, so the press starts at 100 mL/min. The flow still falls as the bag flattens, which is why it is logged.*
+
 ## The cartridge as an interface
 
 The sensing element is a consumable: films age, pick up contamination, and differ across an array. So the chip sits on a removable *cartridge*: a carrier with the electrode chip and its film on top, a rim around the film, and gold pads underneath that land on spring-loaded pins in the base. A gasket seals it under the flow lid.

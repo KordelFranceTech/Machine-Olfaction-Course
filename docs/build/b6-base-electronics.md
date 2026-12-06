@@ -45,6 +45,10 @@ description: "You make the base: a microcontroller with radio, a data log, a hea
 7. **Run eight hours** on battery with the oxygen element of B3 in dried room air, two ten-minute heater pulses scheduled, and nobody present. A computer records the radio copy with its own arrival times.
 8. **Audit the log from the data, not from the flags.** Check counter steps, clock steps, values against the range and supply against its limit. Only then compare with the flags.
 
+[![Chain of blocks from a 1 kilohertz hardware timer through conversion, interrupt and buffer to the mean of 100, then storage first and a radio copy; below, one 32-byte record as a strip of nine stamped fields, and the sum that gives 288,000 records and 9.2 megabytes in eight hours.](../assets/figures/b6-record-pipeline.svg)](../assets/figures/b6-record-pipeline.svg)
+
+*Steps 1 to 3 in order. Sampling sits on the timer, so a slow write or a radio pause cannot move a sample. The storage sum is the one in the parts table.*
+
 ## Test the decision and recovery workflow
 
 Implement the acquisition states in [Module 10](../modules/10-electronics-and-embedded-systems.md#acquisition-and-decisions-are-separate-state-machines): check, flush/settle, measure, recover, cool/recheck. Add the acquisition state, its exit reason and the separate decision state to each record. Keep the original raw value and quality flags. A visible event indicator may report the decision, but the data record remains the evidence.
@@ -62,6 +66,10 @@ Before any exposure, write the on/off thresholds, dwell times, timeout rules and
 | Restart or cartridge replacement | Return to identity and self-test checks before measuring |
 
 For a decreasing response, reverse the threshold comparisons. Use the unit's acquisition time for the dwell and compare the emitted transitions against the expected sequence. A long radio pause must not be mistaken for sustained chemical evidence. After the replay passes, report false-event rate, missed-event count and invalid time on independent test recordings. Threshold tuning after viewing those recordings requires a new held-out test.
+
+[![Synthetic replay stream against an on-threshold and an off-threshold, with the decision drawn as a strip below: a brief crossing gives no event, a sustained crossing gives an event after the dwell, the event holds between the thresholds and is released below the lower one, and a gap makes the decision invalid at once.](../assets/figures/b6-decision-replay.svg)](../assets/figures/b6-decision-replay.svg)
+
+*Synthetic data. An invented stream with invented thresholds and a 5 s dwell, timed on the unit's clock. Draw the strip you expect first, then compare it with what the firmware emits.*
 
 The heater also needs a **restoration test**, beyond reaching its temperature safely. Record a blank and a repeatable reference response, run the recovery procedure, cool to the original measurement conditions, then repeat both measurements. Do at least three cycles and include an otherwise matched no-heat recovery. Set the allowed baseline and reference-response changes from repeat runs before comparing the procedures. A restored baseline with a changed reference response fails: sensitivity may have changed. A failure requires investigation and, if the cartridge is retained, a new calibration. The firmware must keep the result invalid while cooling or while these checks fail.
 

@@ -28,6 +28,10 @@ These problems use the public reference build and stated hypothetical cases; the
 
 **4 · Two clocks.** A 2 µL film in the 37 mm² well is read by impedance for a vapour with $$D = 3\times10^{-10}$$ m²/s. The gas reaches it through the 5 mL dryer at 100 mL/min. (a) Find $$t_{90}$$ of the film alone and of the dryer alone. (b) On bypass the largest volume is the 0.5 mL filter housing. Find its $$t_{90}$$. (c) Why is the response time of the chain not the sum of the 90 % times? ([Module 03](../modules/03-transport-and-partitioning.md), [Module 07](../modules/07-sampling-and-fluidics.md))
 
+[![A block diagram for Problem 4: a vapour step passes a 0.5 mL filter housing, a 5 mL dryer or its bypass, and a flow cell holding a film on a chip, drawn by a pump at 100 mL/min. One clock is marked on the gas path and one on the film.](../assets/figures/ps-two-clocks.svg)](../assets/figures/ps-two-clocks.svg)
+
+*The scene for Problem 4. The gas path and the film each delay the reading; the problem asks for both delays and for how they combine.*
+
 ## Part 2 · The sensing element
 {: #part-2}
 
@@ -38,6 +42,10 @@ These problems use the public reference build and stated hypothetical cases; the
 **7 · Thickness series.** Load the synthetic file [`b2-humidity-step.csv`](../assets/data/build/b2-humidity-step.csv). For each of the four films find the $$t_{90}$$ of the fall in series resistance. Fit $$\log t_{90}$$ against $$\log L$$. Does the slope pass stage B2? What diffusion coefficient for water in the film do the four values give? ([stage B2](../build/b2-electrode-and-film.md))
 
 **8 · Constant-phase element.** The good film of stage B2 fits $$Z = R_s + 1/(Q(j\omega)^{\alpha})$$ with $$R_s = 11.1$$ Ω, $$Q = 4.5\times10^{-7}$$ S·s<sup>0.9</sup> and $$\alpha = 0.90$$. (a) Find the magnitude and phase at 1 Hz. Does the film pass the −75° check? (b) At what frequency has the element fallen to $$R_s$$? (c) Find $$\lvert Z\rvert$$ at 100 kHz. Why is that not the film resistance? ([Module 06](../modules/06-electrochemical-methods.md))
+
+[![Left: a side view of an ionic-liquid film on a chip with two gold electrodes. Right: the series circuit a fit returns, with a resistance for contacts and leads, a resistance for the film and a constant-phase element for the charged layers at the gold. Below: a frequency ruler from 1 Hz to 100 kHz marking the three frequencies of Problem 8.](../assets/figures/ps-film-circuit.svg)](../assets/figures/ps-film-circuit.svg)
+
+*The scene for Problems 6, 8 and 10. A fit returns circuit elements, not parts of the chip: the series resistance holds the contacts and the film together.*
 
 **9 · Operating potential.** In the synthetic data of stage B3 the half-wave is at −1.00 V in dry air and −0.90 V in humid air. The humid trace has fallen 1 µA below its plateau at −1.43 V. (a) Apply the two 150 mV rules. (b) At the chosen potential the slope is 1.28 µA per percent, and single blank samples scatter by 0.10 µA once drift is removed. Find the critical value and the detection limit in percent oxygen. (c) Humid air reads 40 µA where dry air reads 27 µA. What does an uncompensated instrument report in humid air? ([Module 06](../modules/06-electrochemical-methods.md), [Module 11](../modules/11-calibration-and-uncertainty.md))
 
@@ -54,6 +62,10 @@ These problems use the public reference build and stated hypothetical cases; the
 
 **14 · Readout.** The oxygen current reaches 40 µA in humid air. The amplifier output can swing 1 V, and a 16-bit converter spans 2.5 V. (a) Choose $$R_f$$ from 10 kΩ, 100 kΩ and 1 MΩ. (b) What is one code worth in current and in percent oxygen? (c) In a 5 Hz bandwidth, compare the thermal noise of $$R_f$$, the shot noise of 27 µA and the noise of the converter's step. Which limits resolution? (d) Someone fits 100 kΩ. What must the firmware do? ([Module 10](../modules/10-electronics-and-embedded-systems.md))
 
+[![Seven blocks in a row, from a sample of simulated breath through the inlet tube, filter, dryer and flow cell to the amplifier and converter, with brackets showing which of Problems 11 to 14 covers which block.](../assets/figures/ps-part3-chain.svg)](../assets/figures/ps-part3-chain.svg)
+
+*Problems 11 to 14 in one picture. Each takes one link of the path from the sample to a stored number.*
+
 ## Part 4 · Signals to meaning
 {: #part-4}
 
@@ -67,6 +79,16 @@ These problems use the public reference build and stated hypothetical cases; the
 {: #part-5}
 
 **18 · Smear and speed.** A robot drives at 0.2 m/s with the 27 µm film, $$t_{90} = 2.5$$ s, through a plume of half-width 0.3 m. (a) Find the smear. (b) What speed keeps the smear to half the half-width? (c) What film thickness and dose would allow 0.2 m/s at that smear? What happens to the steady current? (d) A filament 4 cm wide passes in a 0.5 m/s wind. How long is the whiff, and what fraction of its height does the 27 µm film report? The film's impulse response peaks at $$1.85\,D/L^2$$, with $$D = 3\times10^{-10}$$ m²/s. ([Module 16](../modules/16-olfaction-and-active-sampling.md), [Module 17](../modules/17-navigation-by-scent.md))
+
+> **Did you know?**
+>
+> [![Two traces against time: an odour reaches the left nostril 50 ms before the right.](../assets/figures/fact-stereo-smell.svg){: .fact-art}](../assets/figures/fact-stereo-smell.svg)
+>
+> Rats smell in stereo. They locate which side an odour comes from in one or two sniffs, using differences between the two nostrils in intensity and in timing as short as 50 ms. Problem 18 asks how much of a brief whiff a slow film can report.
+>
+> Source: [Rajan, Clement & Bhalla 2006](https://doi.org/10.1126/science.1122096), *Science*.
+> {: .fact-source}
+{: .fact-box}
 
 **19 · A map by hand.** *Invented readings.* A robot on a line reads 120, 480 and 60 ppm at $$x = 0.0$$, 0.5 and 1.5 m. Use Kernel DM+V with $$\sigma = 0.4$$ m and $$\sigma_\Omega = 1.0$$. (a) Find the weights, $$\Omega$$, $$\alpha$$ and the map value at $$x = 0.6$$ m. (b) Repeat at $$x = 3.0$$ m. (c) Say in one sentence what $$\alpha$$ did. ([Module 17](../modules/17-navigation-by-scent.md))
 
@@ -82,6 +104,10 @@ These problems use the public reference build and stated hypothetical cases; the
 (a) Check the EA entry of the array: scale the ethanol and acetone columns of Problem 16 to unit length and find their distance. (b) Rank each row and find the Spearman correlation. (c) Relabel the stimuli of one matrix in all 24 ways and rescore. Two relabellings, the true one included, score at least as high. What is the p-value? What is the smallest that any test on four stimuli can give? (d) Split-half correlations are 0.85 for the array and 0.70 for the panel. Find the ceiling. (e) What does the score show? ([Module 18](../modules/18-human-machine-alignment.md))
 
 **22 · A belief update.** A camera gives three candidate sources with priors 0.6, 0.3 and 0.1 for A, B and C. The robot records a hit. A is 1.0 m straight upwind of it. B is 3.0 m upwind and 0.5 m to the side. C is downwind. Use the hit model of Module 19 with its parameters. (a) Find the three likelihoods. (b) Find the posterior. (c) The next reading, at the same place, is a miss. Update again. ([Module 19](../modules/19-multimodal-fusion.md))
+
+[![A plan view for Problem 22 with the wind blowing from right to left: the robot at the origin, candidate A 1.0 m straight upwind with prior 0.6, candidate B 3.0 m upwind and 0.5 m to the side with prior 0.3, and candidate C somewhere downwind with prior 0.1.](../assets/figures/ps-belief-scene.svg)](../assets/figures/ps-belief-scene.svg)
+
+*The scene for Problems 22 and 23, drawn to scale apart from C, whose distance is not given. Before you calculate, decide which candidate a hit should favour.*
 
 **23 · Where fusion fails.** Continue from Problem 22. (a) Both units log the same whiff and each is entered as an independent hit. What does the probability of A become, against the value for one update? (b) The robot drives at 0.25 m/s with a lag of 2.5 s over cells of 0.25 m. By how many cells is an unshifted reading misfiled? What speed keeps the error to one cell? (c) The camera misses the true source, which sits in an empty cell. With no floor, what is that cell's posterior after any number of hits? What is its prior with $$\epsilon = 0.1$$ on a 100-cell grid? ([Module 19](../modules/19-multimodal-fusion.md))
 

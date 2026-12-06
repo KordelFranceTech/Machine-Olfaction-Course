@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.6pt" height="187.2pt" viewBox="0 0 273.6 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">An odour reaches one nostril 50 milliseconds before the other</title>
+<desc id="figure-description">Two traces against time, one for each nostril. The odour arrives at the left nostril first and at the right nostril 50 milliseconds later, a difference a rat can use to tell which side the odour comes from.</desc>
+ <title>An odour reaches one nostril 50 milliseconds before the other</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>An odour reaches one nostril 50 milliseconds before the other</dc:title>
+    <dc:description>Two traces against time, one for each nostril. The odour arrives at the left nostril first and at the right nostril 50 milliseconds later, a difference a rat can use to tell which side the odour comes from.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.2
+L 273.6 187.2
+L 273.6 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 95.87656 80.010036
+Q 121.190335 80.010036 146.504111 80.010036
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #e5edf0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 100.67656 82.410036
+L 95.87656 80.010036
+L 100.67656 77.610036
+z
+" clip-path="url(#p7a3a284995)" style="fill: #e5edf0; stroke: #e5edf0; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 141.704111 77.610036
+L 146.504111 80.010036
+L 141.704111 82.410036
+z
+" clip-path="url(#p7a3a284995)" style="fill: #e5edf0; stroke: #e5edf0; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 225.766551 165.17381
+Q 240.492976 165.17381 253.765957 165.17381
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #aebec7; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 247.765957 162.17381
+L 253.765957 165.17381
+L 247.765957 168.17381
+z
+" clip-path="url(#p7a3a284995)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 16.380216 59.62509
+L 73.569545 59.538316
+L 77.596962 59.311959
+L 80.013413 58.953318
+L 81.62438 58.514485
+L 83.235347 57.804655
+L 84.846314 56.681778
+L 85.651797 55.910165
+L 86.457281 54.966634
+L 87.262764 53.82936
+L 88.873731 50.918403
+L 90.484698 47.190548
+L 95.317599 34.797018
+L 96.928567 31.77457
+L 97.73405 30.584097
+L 98.539534 29.592276
+L 100.150501 28.118672
+L 101.761468 27.168079
+L 103.372435 26.57283
+L 104.983402 26.207005
+L 107.399852 25.909254
+L 111.42727 25.721891
+L 119.482105 25.655624
+L 195.197554 25.65018
+L 257.219784 25.65018
+L 257.219784 25.65018
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #56d9c9; stroke-width: 2.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 16.380216 141.164874
+L 131.564357 141.077685
+L 135.591775 140.850257
+L 138.008225 140.489949
+L 139.619192 140.049125
+L 141.230159 139.33619
+L 142.841126 138.208693
+L 143.64661 137.434111
+L 144.452093 136.487179
+L 145.257577 135.346141
+L 146.868544 132.427213
+L 148.479511 128.692642
+L 153.312412 116.304901
+L 154.923379 113.290405
+L 155.728862 112.103765
+L 156.534346 111.115441
+L 158.145313 109.647541
+L 159.75628 108.700949
+L 161.367247 108.108335
+L 162.978214 107.744178
+L 165.394664 107.447812
+L 169.422082 107.261334
+L 178.282401 107.19415
+L 257.219784 107.189964
+L 257.219784 107.189964
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke: #ffbe78; stroke-width: 2.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 92.20008 157.019832
+L 92.20008 14.32521
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #aebec7; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 150.179976 157.019832
+L 150.179976 14.32521
+" clip-path="url(#p7a3a284995)" style="fill: none; stroke-dasharray: 2.2,2.2; stroke-dashoffset: 0; stroke: #aebec7; stroke-width: 1.1"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="16.380216" y="45.860354" transform="rotate(-0 16.380216 45.860354)">left nostril</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ffbe78; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="16.380216" y="127.400138" transform="rotate(-0 16.380216 127.400138)">right nostril</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 700 13.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="121.190028" y="98.684153" transform="rotate(-0 121.190028 98.684153)">50 ms</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #aebec7; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="203.69988" y="168.48506" transform="rotate(-0 203.69988 168.48506)">time</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a3a284995">
+   <rect x="3.00024" y="3.00024" width="267.59952" height="181.19952"/>
+  </clipPath>
+ </defs>
+</svg>

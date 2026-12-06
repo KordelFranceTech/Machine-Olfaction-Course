@@ -105,6 +105,10 @@ Run four films in one flow cell: two identical and two different. Show which vap
 
 Mount two calibrated units on a slow ground robot in a fan-driven plume of a benign vapour. Compare arrival times, then run the surge-and-cast search from [Module 17](modules/17-navigation-by-scent.md). [Full stage page](build/b9-two-units-on-a-mobile-base.md).
 
+[![Ten cards, one for each build stage, each with one number from its acceptance test: a factor of two at B0, 2 percent at B1, 15 percent at B2, three blanks at B3, twenty insertions at B4, two paths at B5, eight hours at B6, two days at B7, four films at B8 and two units at B9.](assets/figures/build-pass-marks.svg)](assets/figures/build-pass-marks.svg)
+
+*One number from each stage's test, taken from the summaries above. The stage pages give the full tests.*
+
 ## ODK route
 
 The [ODK route](odk.md) connects the same scientific questions to a ready-made instrument. Its [eight experiment stages](odk-track.md) begin with app recording, then cover data quality, environmental effects, repeatability, held-out validation, programming, robotics and OVLM evaluation. The [course plan](curriculum.md#odk-alongside-the-course) maps them alongside B0–B9 and the modules.

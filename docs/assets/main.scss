@@ -312,3 +312,13 @@ img.part-banner {
 .case-box > :last-child { margin-bottom: 0; }
 .case-box > p:first-child > strong:first-child { display: block; margin-bottom: .35rem; color: #ffd166; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
 @media print { .page-content .case-box { background: #fff; color: #000; border-color: #555; break-inside: avoid; } }
+// "Did you know?" asides: a verified fact with a small illustration, placed to break up long text.
+.page-content .fact-box { margin: 1.8rem 0; padding: 1.05rem 1.3rem; border: 1px solid #33454e; border-left: 3px solid #ff9ecf; border-radius: 0 8px 8px 0; background: #0c1419; color: #d4dfe0; font-size: 1rem; font-style: normal; }
+.fact-box::after { content: ""; display: block; clear: both; }
+.fact-box p { margin-bottom: .6rem; }
+.fact-box > :last-child { margin-bottom: 0; }
+.fact-box > p:first-child > strong:first-child { display: block; margin-bottom: .35rem; color: #ff9ecf; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.page-content .fact-box img.fact-art { float: right; width: 44%; max-width: 320px; height: auto; margin: .1rem 0 .6rem 1.2rem; border: 1px solid #33454e; border-radius: 6px; }
+.fact-box .fact-source { color: #aebec7; font-size: .9rem; }
+@media (max-width: 560px) { .page-content .fact-box img.fact-art { float: none; display: block; width: 100%; max-width: 340px; margin: 0 auto .8rem; } }
+@media print { .page-content .fact-box { background: #fff; color: #000; border-color: #555; break-inside: avoid; } }

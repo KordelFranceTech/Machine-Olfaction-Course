@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="835.2pt" height="432pt" viewBox="0 0 835.2 432" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">The capstone: one change, two paths, five tasks</title>
+<desc id="figure-description">Diagram. One declared change is carried along Path A, an ODK application, or Path B, the reference build or a variant, and compared with a baseline under the same conditions; complete one capstone, not both. Five tasks follow in order: choose and scope, handing in dossier sections 1 and 2; write requirements, sections 3 and 5, one of them a refusal; budget the variant, section 4, every value with a source; collect evidence, sections 6 and 7 and the benchmark card; defend before two reviewers and hand in their three strongest objections. Evidence can be measured, replayed or simulated, and must say which.</desc>
+ <title>The capstone: one change, two paths, five tasks</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>The capstone: one change, two paths, five tasks</dc:title>
+    <dc:description>Diagram. One declared change is carried along Path A, an ODK application, or Path B, the reference build or a variant, and compared with a baseline under the same conditions; complete one capstone, not both. Five tasks follow in order: choose and scope, handing in dossier sections 1 and 2; write requirements, sections 3 and 5, one of them a refusal; budget the variant, section 4, every value with a source; collect evidence, sections 6 and 7 and the benchmark card; defend before two reviewers and hand in their three strongest objections. Evidence can be measured, replayed or simulated, and must say which.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432
+L 835.2 432
+L 835.2 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.803227 147.306703
+L 177.132139 147.306703
+Q 184.042135 147.306703 184.042135 140.947944
+L 184.042135 81.175602
+Q 184.042135 74.816842 177.132139 74.816842
+L 25.803227 74.816842
+Q 18.893231 74.816842 18.893231 81.175602
+L 18.893231 140.947944
+Q 18.893231 147.306703 25.803227 147.306703
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 253.833095 105.974765
+L 522.631939 105.974765
+Q 529.541935 105.974765 529.541935 99.616005
+L 529.541935 58.919943
+Q 529.541935 52.561183 522.631939 52.561183
+L 253.833095 52.561183
+Q 246.923099 52.561183 246.923099 58.919943
+L 246.923099 99.616005
+Q 246.923099 105.974765 253.833095 105.974765
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #a6e36e; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 253.833095 169.562363
+L 522.631939 169.562363
+Q 529.541935 169.562363 529.541935 163.203603
+L 529.541935 122.50754
+Q 529.541935 116.148781 522.631939 116.148781
+L 253.833095 116.148781
+Q 246.923099 116.148781 246.923099 122.50754
+L 246.923099 163.203603
+Q 246.923099 169.562363 253.833095 169.562363
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 599.332895 147.306703
+L 809.396773 147.306703
+Q 816.306769 147.306703 816.306769 140.947944
+L 816.306769 81.175602
+Q 816.306769 74.816842 809.396773 74.816842
+L 599.332895 74.816842
+Q 592.422899 74.816842 592.422899 81.175602
+L 592.422899 140.947944
+Q 592.422899 147.306703 599.332895 147.306703
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #e5edf0; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 187.982866 100.815919
+Q 215.481075 90.396388 241.097393 80.689938
+" clip-path="url(#p9a47a4b8f3)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 234.423678 80.010573
+L 241.097393 80.689938
+L 236.549673 85.621291
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 187.982866 121.307627
+Q 215.481075 131.727158 241.097393 141.433608
+" clip-path="url(#p9a47a4b8f3)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 236.549673 136.502255
+L 241.097393 141.433608
+L 234.423678 142.112972
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 533.482666 79.975689
+Q 560.980875 90.39522 586.597193 100.10167
+" clip-path="url(#p9a47a4b8f3)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 582.049473 95.170317
+L 586.597193 100.10167
+L 579.923478 100.781034
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 533.482666 142.147857
+Q 560.980875 131.728326 586.597193 122.021876
+" clip-path="url(#p9a47a4b8f3)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 579.923478 121.342512
+L 586.597193 122.021876
+L 582.049473 126.953229
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 25.803227 318.993216
+L 152.947153 318.993216
+Q 159.857149 318.993216 159.857149 312.634457
+L 159.857149 236.965216
+Q 159.857149 230.606456 152.947153 230.606456
+L 25.803227 230.606456
+Q 18.893231 230.606456 18.893231 236.965216
+L 18.893231 312.634457
+Q 18.893231 318.993216 25.803227 318.993216
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 162.546244 274.799836
+Q 170.219421 274.799836 175.880136 274.799836
+" clip-path="url(#p9a47a4b8f3)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 169.880136 271.799836
+L 175.880136 274.799836
+L 169.880136 277.799836
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 187.497133 318.993216
+L 314.64106 318.993216
+Q 321.551056 318.993216 321.551056 312.634457
+L 321.551056 236.965216
+Q 321.551056 230.606456 314.64106 230.606456
+L 187.497133 230.606456
+Q 180.587137 230.606456 180.587137 236.965216
+L 180.587137 312.634457
+Q 180.587137 318.993216 187.497133 318.993216
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 324.240151 274.799836
+Q 331.913327 274.799836 337.574043 274.799836
+" clip-path="url(#p9a47a4b8f3)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 331.574043 271.799836
+L 337.574043 274.799836
+L 331.574043 277.799836
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 349.19104 318.993216
+L 476.334966 318.993216
+Q 483.244962 318.993216 483.244962 312.634457
+L 483.244962 236.965216
+Q 483.244962 230.606456 476.334966 230.606456
+L 349.19104 230.606456
+Q 342.281044 230.606456 342.281044 236.965216
+L 342.281044 312.634457
+Q 342.281044 318.993216 349.19104 318.993216
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 485.934057 274.799836
+Q 493.607234 274.799836 499.267949 274.799836
+" clip-path="url(#p9a47a4b8f3)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 493.267949 271.799836
+L 499.267949 274.799836
+L 493.267949 277.799836
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 510.884946 318.993216
+L 638.028872 318.993216
+Q 644.938868 318.993216 644.938868 312.634457
+L 644.938868 236.965216
+Q 644.938868 230.606456 638.028872 230.606456
+L 510.884946 230.606456
+Q 503.97495 230.606456 503.97495 236.965216
+L 503.97495 312.634457
+Q 503.97495 318.993216 510.884946 318.993216
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 647.627964 274.799836
+Q 655.30114 274.799836 660.961856 274.799836
+" clip-path="url(#p9a47a4b8f3)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 654.961856 271.799836
+L 660.961856 274.799836
+L 654.961856 277.799836
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 672.578852 318.993216
+L 799.722779 318.993216
+Q 806.632775 318.993216 806.632775 312.634457
+L 806.632775 236.965216
+Q 806.632775 230.606456 799.722779 230.606456
+L 672.578852 230.606456
+Q 665.668856 230.606456 665.668856 236.965216
+L 665.668856 312.634457
+Q 665.668856 318.993216 672.578852 318.993216
+z
+" clip-path="url(#p9a47a4b8f3)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(59.696199 107.512359)">One declared</text>
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(78.46573 121.509624)">change</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="388.232517" y="82.579224" transform="rotate(-0 388.232517 82.579224)">Path A · an ODK application</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="388.232517" y="146.166822" transform="rotate(-0 388.232517 146.166822)">Path B · the reference build or a variant</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(626.083584 107.654335)">Compared with a baseline</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(624.019209 121.09171)">under the same conditions</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #aebec7; font: 11.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="388.578017" y="206.43707" transform="rotate(-0 388.578017 206.43707)">Complete one capstone, not both</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #8dbdff; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="41.005218" y="255.09355" transform="rotate(-0 41.005218 255.09355)">1</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(74.59199 274.74774)">Choose</text>
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(65.59199 288.745006)">and scope</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(69.614721 346.391779)">dossier</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(54.458784 358.709373)">sections 1, 2</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #8dbdff; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="202.699124" y="255.09355" transform="rotate(-0 202.699124 255.09355)">2</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(242.861092 274.74774)">Write</text>
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(217.546638 288.745006)">requirements</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(214.299878 346.391779)">sections 3, 5;</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(209.119565 358.709373)">one is a refusal</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #8dbdff; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="364.393031" y="255.09355" transform="rotate(-0 364.393031 255.09355)">3</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(398.574529 274.74774)">Budget</text>
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(386.735662 288.745006)">the variant</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(368.566206 346.391779)">section 4; every</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(361.142065 358.709373)">value has a source</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ffbe78; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="526.086937" y="255.09355" transform="rotate(-0 526.086937 255.09355)">4</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(561.35535 274.74774)">Collect</text>
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(554.411014 288.745006)">evidence</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(527.4448 346.391779)">sections 6, 7 and</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(518.839019 358.709373)">the benchmark card</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #c1a5ff; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="687.780844" y="255.09355" transform="rotate(-0 687.780844 255.09355)">5</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e5edf0; font: 12.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="744.442811" y="281.746373" transform="rotate(-0 744.442811 281.746373)">Defend</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(695.833237 346.391779)">two reviewers;</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(691.661831 358.709373)">three objections</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf0; font: 700 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.27523" y="220.924249" transform="rotate(-0 20.27523 220.924249)">TASKS</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="20.27523" y="413.234731" transform="rotate(-0 20.27523 413.234731)">Evidence can be measured, replayed or simulated. State which.</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="417.6" y="14.397896" transform="rotate(-0 417.6 14.397896)">The capstone: one change, five tasks</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9a47a4b8f3">
+   <rect x="3.00024" y="28.397896" width="829.19952" height="400.601864"/>
+  </clipPath>
+ </defs>
+</svg>

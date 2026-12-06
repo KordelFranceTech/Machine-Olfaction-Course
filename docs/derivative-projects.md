@@ -62,6 +62,10 @@ The numbered examples supply starting points, not promised performance. The [mod
 
 **First test.** B2 impedance on the gel, and again after an hour on its edge. Then the B3 oxygen calibration beside a neat film. Lee et al. used tetrafluoroborate liquids; start with [EMIM][NTf₂], and never heat a wet [BF₄]⁻ gel.
 
+[![Side-view sketch of a film on a flat chip: a neat ionic liquid and an ionogel look alike lying flat; on edge the neat liquid gathers at the lower end and the gel keeps its even thickness.](assets/figures/proj-gel-on-edge.svg)](assets/figures/proj-gel-on-edge.svg)
+
+*Sketch, not to scale. The first test asks whether the film on its edge is still the film you measured flat.*
+
 ## 3 · Porous-framework composites
 
 **Changes.** The film becomes a purchased porous powder, such as a metal–organic framework, loaded with ionic liquid and pressed into the well.
@@ -100,6 +104,10 @@ The numbered examples supply starting points, not promised performance. The [mod
 
 **Why.** Viscosity falls on warming, so diffusion and response speed up, and the liquid does not evaporate. [Module 10](modules/10-electronics-and-embedded-systems.md) estimates a 2.3-fold gain at 50 °C. [Jin et al. (2006)](https://doi.org/10.1021/ac0608669) ran seven ionic liquids on quartz microbalances at 120 °C and still saw reversible, proportional responses to organic vapours.
 
+[![Curve of the estimated speed of diffusion in a warmed film relative to 25 °C: 1.4 times at 35 °C, 2.0 times at 45 °C and 2.3 times at the 50 °C limit.](assets/figures/proj-warm-speed.svg)](assets/figures/proj-warm-speed.svg)
+
+*Calculated from the two viscosities in Module 10, joined by an Arrhenius curve, with diffusion taken as proportional to temperature over viscosity. An estimate to test, not a measurement.*
+
 **First test.** Response time and signal at 25, 35 and 45 °C with an [NTf₂]⁻ film. Vapours dissolve less in a warm film, so check that the speed gained exceeds the signal lost. Repeat the B3 blanks at temperature. Never warm a tetrafluoroborate film, and stay under the 50 °C limit in [Scope and safe use](responsible-innovation.md).
 
 ## 8 · Active sniffing on a robot
@@ -137,6 +145,10 @@ The numbered examples supply starting points, not promised performance. The [mod
 ## 11 · A network of known sampling positions
 
 **Changes.** Use two or more complete independent units at surveyed positions, or replay recordings with known positions into a shared map. Keep each unit's identity, calibration, clock and response-time estimate.
+
+[![Position against time: three fixed units are vertical lines, one moving unit is a zigzag across the site, and three short events are caught by one design, by the other, or by neither.](assets/figures/proj-network-space-time.svg)](assets/figures/proj-network-space-time.svg)
+
+*Schematic. A fixed unit samples one place at all times; a moving unit samples every place, each at a different time. A short event is caught only where a line passes through it.*
 
 **Why.** A network observes several places at once, while a moving instrument samples them at different times. Distributed mapping methods address this aggregation problem ([Zhu et al. 2019](https://doi.org/10.3390/s19071524)). A gas map and chemical identification are separate inference tasks ([Hernandez Bennetts et al. 2014](https://doi.org/10.3390/s140917331)).
 
