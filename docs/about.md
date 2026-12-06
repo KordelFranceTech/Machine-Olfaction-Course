@@ -25,7 +25,7 @@ citation: false
 
 **Two practical paths.** [Path A](odk.md) uses the Scentience ODK and is recommended. [Path B](build-ladder.md) builds an independent reference instrument. Public data, replay and labelled synthetic datasets support laptop-only study.
 
-**Cite it.** Use the [citation guide](references/citing-the-course.md). Version 2.0.0 is unpublished and has no DOI.
+**Cite it.** Use the [citation guide](references/citing-the-course.md). Version {{ site.course.version }} is unpublished and has no DOI.
 
 **Report an error.** Open an issue in the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course/issues) with the erratum template: what the page says, what it should say, and how you know.
 

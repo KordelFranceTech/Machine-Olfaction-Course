@@ -1,0 +1,34 @@
+{
+  "title": "Foundations of Machine Olfaction",
+  "version": "2.0.0-preview.1",
+  "upload_type": "lesson",
+  "description": "<p>A graduate course connecting chemical transport, electrochemical sensing, calibration, statistical learning and olfactory robotics. Twenty modules, eleven computational labs, original teaching visuals and labelled synthetic datasets support a recommended Scentience ODK path and an independent reference-build path.</p><p>Preview edition: under peer review and pilot study.</p>",
+  "creators": [
+    {
+      "name": "France, Kordel Kade",
+      "affiliation": "Scentience"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-sa-4.0",
+  "language": "eng",
+  "keywords": [
+    "machine olfaction",
+    "electronic nose",
+    "electrochemical sensing",
+    "gas sensors",
+    "calibration and uncertainty",
+    "olfactory robotics",
+    "odour source localisation",
+    "graduate education",
+    "Scentience ODK"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://kordelfrancetech.github.io/Machine-Olfaction-Course/",
+      "relation": "isVariantFormOf",
+      "resource_type": "lesson"
+    }
+  ],
+  "notes": "Licences apply by component: course text, figures and datasets use CC BY-NC-SA 4.0; code (tools/, notebooks and site scripts) uses MIT. See LICENSE.md."
+}

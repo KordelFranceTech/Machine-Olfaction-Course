@@ -28,6 +28,9 @@
   "url": {{ home_url | jsonify }},
   "image": {{ '/assets/social-card.png' | absolute_url | jsonify }},
   "version": {{ course.version | jsonify }},
+  {%- if site.preview %}
+  "creativeWorkStatus": "Preview",
+  {%- endif %}
   "inLanguage": {{ lang | jsonify }},
   "educationalLevel": {{ course.level | jsonify }},
   "isAccessibleForFree": true,

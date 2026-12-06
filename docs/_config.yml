@@ -22,8 +22,16 @@ relative_links:
 # The edition is unpublished: there is no DOI and no publication date to add here.
 author:
   name: "Kordel Kade France"
+
+# Preview release. While this block is present, every page shows a banner with a
+# feedback link (_includes/preview-banner.html). Delete the block when the course
+# goes live, and set course.version below to "2.0.0" (and in CITATION.cff and .zenodo.json).
+preview:
+  label: "Preview: under peer review and pilot study."
+  feedback_template: "preview-feedback.yml"
+
 course:
-  version: "2.0.0"
+  version: "2.0.0-preview.1"
   year: 2026
   author_given: "Kordel Kade"
   author_family: "France"

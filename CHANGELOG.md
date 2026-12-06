@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.0.0-preview.1 — preview (5 December 2026)
+
+Preview edition of v2.0.0 for peer review and a pilot study. Course content is unchanged from the prepared v2.0.0.
+
+- Every page carries a banner, "Preview: under peer review and pilot study.", with a link that opens a feedback issue for that page (`.github/ISSUE_TEMPLATE/preview-feedback.yml`). The banner is controlled by the `preview:` block in `docs/_config.yml`.
+- Version set to 2.0.0-preview.1 in `CITATION.cff`, the site configuration and the citation guide; the citation guide and About page now read the version from the site configuration.
+- Added `.zenodo.json` archive metadata.
+
 ## v2.0.0 — prepared, unpublished (5 December 2026)
 
 Prepared the current second edition as a versioned local release package. Added author/affiliation citation metadata, pinned direct computational dependencies, a file manifest and checksums. No DOI, publication date, Git release tag or public release has been assigned. The curriculum changes included in this edition are listed below.

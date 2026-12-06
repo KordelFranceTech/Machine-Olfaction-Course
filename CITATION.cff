@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: >-
-  Cite the course using the preferred-citation below. Version 2.0.0 is a
-  prepared, unpublished edition; no archival DOI or release date is assigned.
+  Cite the course using the preferred-citation below. Version 2.0.0-preview.1
+  is a preview edition under peer review and pilot study; no archival DOI or
+  release date is assigned.
   Licences apply by component: course text, figures and datasets use
   CC BY-NC-SA 4.0; code uses MIT. See LICENSE.md in this package or
   https://github.com/KordelFranceTech/Machine-Olfaction-Course/blob/HEAD/LICENSE.md.
@@ -10,7 +11,7 @@ authors:
   - family-names: "France"
     given-names: "Kordel Kade"
     affiliation: "Scentience"
-version: "2.0.0"
+version: "2.0.0-preview.1"
 repository-code: "https://github.com/KordelFranceTech/Machine-Olfaction-Course"
 url: "https://kordelfrancetech.github.io/Machine-Olfaction-Course/"
 abstract: >-
@@ -32,7 +33,7 @@ preferred-citation:
     - family-names: "France"
       given-names: "Kordel Kade"
       affiliation: "Scentience"
-  version: "2.0.0"
+  version: "2.0.0-preview.1"
   year: 2026
   status: in-preparation
   url: "https://kordelfrancetech.github.io/Machine-Olfaction-Course/"

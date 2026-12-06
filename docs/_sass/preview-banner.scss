@@ -1,0 +1,13 @@
+// Preview banner (see _includes/preview-banner.html). Imported by assets/main.scss
+// only while `preview:` is set in _config.yml. Teal is the site's link colour;
+// black on #008b8b has a contrast ratio of about 5:1.
+.preview-banner { background: #008b8b; color: #000; border-bottom: 1px solid #000; }
+.preview-banner-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .3rem 1.4rem; padding-top: .6rem; padding-bottom: .6rem; text-align: center; font-size: .95rem; line-height: 1.4; }
+.preview-banner strong { color: #000; font-weight: 700; letter-spacing: .01em; }
+.preview-banner a, .preview-banner a:visited, .preview-banner a:active { color: #000; font-weight: 600; text-decoration: underline; text-underline-offset: .17em; }
+.preview-banner a:hover { color: #fff; }
+.preview-banner a:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
+@media print {
+  .preview-banner { background: #fff; border: 1px solid #000; }
+  .preview-feedback { display: none; }
+}

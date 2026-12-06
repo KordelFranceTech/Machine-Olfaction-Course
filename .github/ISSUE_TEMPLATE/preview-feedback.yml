@@ -1,0 +1,66 @@
+name: Preview feedback
+description: Peer review or pilot-study feedback on a page of the preview edition
+title: "Feedback: "
+labels: ["preview-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing the preview of Foundations of Machine Olfaction. One page per issue helps. For a factual error, the Erratum template asks for the same evidence.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Address or file path. Filled in for you when you use the link in the page banner.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: You are reading as
+      options:
+        - Peer reviewer
+        - Pilot-study learner
+        - Instructor
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: path
+    attributes:
+      label: Path followed
+      options:
+        - "Path A · Scentience ODK"
+        - "Path B · Reference build"
+        - Data only (no hardware)
+        - Not applicable
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of feedback
+      options:
+        - Scientific or numerical error
+        - Unclear explanation
+        - Missing material or prerequisite
+        - Broken link, figure, dataset or notebook
+        - Pace or difficulty
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What you found
+      description: Quote the passage or name the figure, equation or cell.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change, and how you know
+      description: A derivation, a paper with its DOI, or a measurement, where relevant.
+  - type: input
+    id: time
+    attributes:
+      label: Time spent on this page (optional)
+      description: For pilot-study learners, e.g. "90 minutes including the lab".
