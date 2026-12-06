@@ -3,11 +3,21 @@ layout: course
 title: "Electronics and embedded systems"
 section: modules
 kicker: "Module 10 · Part 3: the instrument"
-meta: "Entry-level graduate · about 4 hours · needs Modules 04 and 06"
+meta: "Graduate · about 4 hours · needs Modules 04 and 06"
 math: true
 ---
 
 **After this module you can** draw a potentiostat as two amplifiers, budget its noise from picoamps to microamps, choose a range, a sampling rate and a filter, and specify the record, flags and heater limit that make an unattended log trustworthy.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Audit an exported recording at [O1](../odk-track.md#o1), then repeat through a documented SDK at [O5](../odk-track.md#o5). Identify timestamp units and clock meaning, calculate the distribution of record intervals and list missing or invalid fields. Record the power source and software versions. Inspect battery or fault fields only if your interface exposes them. Packet interval, measurement time and chemical response time are different quantities.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B1](../build/b1-potentiostat-check.md) proves the potentiostat on a dummy cell and records its noise floor. [Stage B6](../build/b6-base-electronics.md) adds microcontroller, radio, storage, heater and battery, then runs eight hours unattended. Oxygen is read on the 100 µA range, each stored reading is the mean of 100 conversions, and the heater stops at 50 °C.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -88,11 +98,15 @@ which is zero at every multiple of $$1/T$$. A 0.1 s window removes both 50 Hz an
 
 ## Time, records and flags
 
-A sample has three times: requested, acquired, and received by another device. Only the second belongs with the data, because radio arrival jitters by tens of milliseconds. Stamp each sample with a counter and with the unit's own clock. A 20 ppm crystal, a common datasheet figure, drifts 0.58 s in eight hours.
+A sample can have separate request, acquisition, receipt and display times. Use acquisition time for physical alignment, while retaining receipt time to diagnose transport latency. Measure jitter for your interface. In the reference build, stamp each sample with a counter and the unit's own clock. A clock error of 20 ppm accumulates to 0.58 s in eight hours.
 
-Keep both stamps. A counter that skips means records were lost. A clock that jumps while the counter does not means sampling stopped.
+Keep the available timestamps and document their meaning. A skipped counter can indicate dropped records; a clock jump can indicate a reset, clock adjustment or acquisition pause. Resolve the cause from the event log. An ODK interface may expose only some of these fields; record that limit.
 
-Each record carries counter, time, raw code, range, set potential, film temperature, supply voltage, cartridge identity, firmware and calibration versions, and flags. Write it to local storage first; the radio sends a copy.
+[![An invented acquisition schedule places source, receipt and display times on different rows and leaves one lost record missing.](../assets/figures/m10-observation-clocks.svg)](../assets/figures/m10-observation-clocks.svg)
+
+*Invented timing example: source, receipt and display times differ, and a missing record remains missing. [Plotted data](../assets/data/learning/m10-observation-clocks.csv).*
+
+For the Path B reference build, each record carries counter, time, raw code, range, set potential, film temperature, supply voltage, cartridge identity, firmware and calibration versions, and flags. Write it to local storage first; the radio sends a copy.
 
 | Flag | Raised when | Because |
 | --- | --- | --- |
@@ -104,6 +118,28 @@ Each record carries counter, time, raw code, range, set potential, film temperat
 | Reset | First record after a restart | The clock started again |
 
 Keep the measurement, its validity and any decision drawn from it as three separate outputs. A fault is never a zero and never "no vapour".
+
+## Acquisition and decisions are separate state machines
+
+A valid voltage is not yet a valid chemical decision. Use one state machine to schedule the experiment and another to report what the measurements support. The following is a teaching design to implement and test, not a manufacturer specification.
+
+[![An acquisition cycle checks, settles, measures, recovers and rechecks. A separate decision is invalid, ready or event; predefined thresholds and dwell times control event transitions.](../assets/figures/build-acquisition-decision-states.svg)](../assets/figures/build-acquisition-decision-states.svg)
+
+| Acquisition state | Work | Condition for leaving it |
+| --- | --- | --- |
+| Check | Verify cartridge identity, allowed settings, contacts and supply | Self-test passes and the required calibration is available |
+| Flush and settle | Deliver the reference condition; log flow, temperature and baseline | The predeclared settling checks pass before a timeout |
+| Measure | Acquire, time-stamp and store observations | The trial ends or a quality check fails |
+| Purge and recover | Deliver clean reference gas; use heat only for an allowed cartridge | The chosen recovery procedure ends within its limits |
+| Cool and recheck | Return to measurement conditions; repeat blank and reference | Both checks pass; otherwise return a fault |
+
+Every state has a timeout and a recorded exit reason. A fault interrupts the normal cycle and disables heating; the instrument retains the samples and fault history that explain what happened. After replacement or restart, enter **Check** again. Firmware settings for an unfamiliar cartridge must not be inherited from the last one.
+
+The separate decision output is **INVALID** while warming, settling, missing data or failing a quality check; **READY** for valid measurements with no event; and **EVENT** when a predefined condition is met. An event indicator is a classroom experiment, not a certified warning system.
+
+For a response that increases with the target, choose an on-threshold $$h_\mathrm{on}$$ and a lower off-threshold $$h_\mathrm{off}$$. Require the condition to persist for a declared dwell time. This hysteresis prevents a value near one threshold from switching the indicator on every sample. Reverse the inequalities for a decreasing response. Choose the thresholds, dwell and baseline rule on training/reference runs, freeze them, and report false events per recording time and missed events on held-out trials. Dwell time uses acquisition timestamps, not a count of received packets. An invalid interval breaks the dwell; it never counts as evidence that the target disappeared.
+
+[Stage B6](../build/b6-base-electronics.md#test-the-decision-and-recovery-workflow) checks the states by replaying threshold crossings, gaps and faults before attaching a gas sample. [Module 11](11-calibration-and-uncertainty.md) explains the distinction between a decision threshold and a detection limit.
 
 ## Heat and power
 
@@ -122,15 +158,6 @@ With $$R_\mathrm{th}$$ = 100 K/W, a design value to confirm by measurement, 25 K
 
 Heater, pump and radio share one battery. Unless you stagger them their peaks coincide, and the supply sags.
 
-> **In the build**
->
-> [Stage B1](../build/b1-potentiostat-check.md) proves the potentiostat on a dummy cell and records its noise floor. [Stage B6](../build/b6-base-electronics.md) adds microcontroller, radio, storage, heater and battery, then runs eight hours unattended. Oxygen is read on the 100 µA range, each stored reading is the mean of 100 conversions, and the heater stops at 50 °C.
-{: .build-box}
-
-> **With the ODK**
->
-> A kit is finished electronics: it samples, stamps, stores and transmits. Measure what this module designs. From an hour's log, find the sampling interval and its jitter, count the missing records, and plot the battery keys against time. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

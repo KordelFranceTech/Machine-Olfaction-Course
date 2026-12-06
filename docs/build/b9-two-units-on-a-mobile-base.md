@@ -10,6 +10,11 @@ math: true
 
 **You make** a slow wheeled robot carrying two calibrated units and a wind sensor. **You prove** that the two units agree on when vapour arrives, and that the robot reaches a dish of solvent in a fan-driven plume in repeated trials.
 
+> **ODK route**
+>
+> Follow [O6](../odk-track.md#o6) with an ODK and a separately recorded robot pose. If two kits are available, verify that the chosen app or SDK can record both, retain each identity, and check clock offsets, delivery jitter and response lag before comparing arrival times. A shared timestamp field does not prove synchrony. Use the kit’s measured response to set speed and report the spatial smear; the reference film’s 2.5 s is not an ODK response specification.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -94,11 +99,6 @@ Ten successes in ten trials still allow a true success rate as low as 72 % (95 %
 - [`b9-trials.csv`](../assets/data/build/b9-trials.csv) and [`b9-trajectories.csv`](../assets/data/build/b9-trajectories.csv): 100 search trials and their paths. Compute each condition's success rate with an interval, path length against speed, and explain the arrivals with the dish capped.
 
 The generator is `tools/datasets/b9.py`; the reference analysis is in `tools/figures/part5a.py`.
-
-> **With the ODK**
->
-> Mount two kits on the boom. One connection reads both: `UID` tells them apart and `TIMESTAMP` aligns them with the pose log. Do the common-step check to measure each kit's lag, then the parked records, then the trials. The kit's response time, not the film's 2.5 s, now sets the speed: the smear is still $$v\tau$$. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

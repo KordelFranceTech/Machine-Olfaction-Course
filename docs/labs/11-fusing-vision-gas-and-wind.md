@@ -9,6 +9,11 @@ math: true
 
 **Question.** A camera proposes where a source could be, a gas reading says that vapour was here, and the wind says where it came from. What does each add to a belief about the source, and what happens when one of them is missing, wrong or late?
 
+> **ODK application · O6–O7 · gas, vision and model comparison**
+>
+> Use one ODK with separately logged camera, pose and wind data, if available. Document each clock and its uncertainty before joining records; keep unmatched observations missing. Compare gas-only, vision-only and combined decisions on held-out trials. For OVLM, record the interface, model version when available, inputs, prompt and output; use the app's edge model or an explicitly chosen cloud endpoint with a key. Cloud requests send their inputs off the device. Do not assume a response contains calibrated source probabilities or the grid fields used by this notebook. **Hand in:** the ablation, latency and failure cases. See [O6](../odk-track.md#o6) and [O7](../odk-track.md#o7).
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -88,11 +93,6 @@ Half a cell costs one point; three cells cost 37. At 0.05 m/s the reference buil
 >
 > [Stage B9](../build/b9-two-units-on-a-mobile-base.md) logs two gas units, a wind sensor and position on one clock, and measures the lag that Task 4 corrects. It fuses them by a rule. To try the belief instead, export a lane session in the notebook's format: one row per reading, with position, wind direction and hit. A camera is a variant at that stage; its scores are the prior here.
 {: .build-box}
-
-> **With the ODK**
->
-> Two kits on one connection, told apart by `UID` and aligned by `TIMESTAMP`, with a wind sensor and a camera, give real lane data in the notebook's format. Measure the kits' lag first and shift the gas record. The client's scoring of image regions as the source of a smell can serve as the camera prior: test it in Tasks 2 and 3. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

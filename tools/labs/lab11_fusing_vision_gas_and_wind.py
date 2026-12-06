@@ -10,6 +10,10 @@
 # The notebook builds the grid belief of Module 19 on the 5 m by 3 m lane of stage B9, with the same model
 # and the same random seed as that module's figures, so its ablation prints the numbers shown there.
 # Lines marked `# TASK` are yours to change.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 import warnings
@@ -310,8 +314,13 @@ print(lag.to_string(index=False))
 # speed you would choose for stage B9 if the lag could not be corrected.
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O6–O7 · gas, vision and model comparison
 #
-# The same code runs on a recorded lane session. Point `readings` at a CSV with columns `x_m`, `y_m`,
-# `wind_deg` and `hit`, one row per reading after pooling the two units and shifting the gas record by
-# its measured lag, and `camera` at a table of `object`, `x_m`, `y_m` and `score`. Then call `run_trial`.
+# Use one ODK with separately logged camera, pose and wind data, if available. Document each clock and
+# its uncertainty before joining records; keep unmatched observations missing. Compare gas-only,
+# vision-only and combined decisions on held-out trials. For OVLM, record the interface, model version
+# when available, inputs, prompt and output; use the app's edge model or an explicitly chosen cloud
+# endpoint with a key. Cloud requests send their inputs off the device. Do not assume a response
+# contains calibrated source probabilities or the grid fields used by this notebook. **Hand in:** the
+# ablation, latency and failure cases. See [O6](../../odk-track.md#o6) and
+# [O7](../../odk-track.md#o7).

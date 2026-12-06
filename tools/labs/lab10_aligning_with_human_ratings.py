@@ -11,6 +11,10 @@
 #
 # The notebook carries out the six-stimulus test of Module 18 and starts from the same random seed, so its
 # first numbers are the ones printed there. Lines marked `# TASK` are yours to change.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 import itertools
@@ -310,9 +314,12 @@ print(by_stimuli.round(3).to_string(index=False))
 # require before reporting an alignment score, and what would you report with it?
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O7 · what an olfactory representation means
 #
-# The array side can come from your own recording. Build `raw_runs`, with shape (runs, stimuli, channels),
-# from a CSV that has one row per run, a `stimulus` column and one column per gas channel holding that
-# channel's baseline-corrected response. Pass your channel numbers as `elements` and rerun from section 2.
-# The panel side stays synthetic unless published ratings cover your stimuli.
+# Use the synthetic exercise to learn how to compare representations and account for noise. An ODK
+# extension needs repeated recordings of permitted stimuli and a compatible public ratings dataset
+# with the same stimulus identities and conditions; unmatched labels cannot establish perceptual
+# agreement. **Hand in:** the stimulus match, baselines and noise ceiling, or a clear statement that
+# the comparison remains synthetic. The app's OVLM can be evaluated in [O7](../../odk-track.md#o7),
+# but its descriptions are predictions rather than human ratings or chemical ground truth. This lab
+# does not ask students to expose a human panel.

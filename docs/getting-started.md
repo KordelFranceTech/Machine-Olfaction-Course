@@ -2,11 +2,13 @@
 layout: course
 title: "Prerequisite check"
 kicker: "Start here · Ten questions and a route"
-meta: "About 30 minutes · the course assumes calculus, linear algebra, probability and basic programming"
+meta: "About 30 minutes · undergraduate STEM foundations · graduate study of machine olfaction"
 math: true
 ---
 
-**After this check you know** which gaps to close before Module 01, and which of the three routes through the course suits what you have.
+You can make your [first ODK recording](odk.md) before completing this diagnostic.
+
+**After this check you know** which gaps to close before Module 01, and which practical path suits what you have.
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -18,7 +20,7 @@ math: true
 
 ## What is assumed
 
-Questions 1 to 7 cover what the course assumes. Miss more than two and you should close the gap first; each answer names a bridge. Questions 8 to 10 cover chemistry and circuits, which the course does not assume. A miss there only tells you which module to read slowly.
+The course assumes undergraduate linear algebra, calculus, probability, basic chemistry, physics and computer science, including programming. These ten questions check that shared foundation; the links are refreshers. Graduate work begins with coupled transport and transduction, identifiable measurements, uncertainty, generalisation and active sensing. If several answers are unfamiliar, complete the relevant refreshers before the associated module.
 
 Work each question on paper before you open its answer.
 
@@ -110,12 +112,11 @@ Work each question on paper before you open its answer.
 
 The [glossary](glossary.md) defines every term once. The [mathematics reference](math-reference.md) lists every equation with its assumptions.
 
-## Choose a route
+## Choose a practical path
 
-| Route | You need | You do |
+| Path | You need | You do |
 | --- | --- | --- |
-| [Bench build](build-ladder.md) | A bench, a potentiostat, about a semester | Every stage in hardware |
-| [ODK](odk.md) | A ready-made kit, the Scentience Olfactory Development Kit; a computer with Bluetooth | Stages B5 to B9 on your own recordings; B1 to B4 on synthetic data |
-| Data only | A laptop | Every stage on its synthetic dataset |
+| **A · Scentience ODK (recommended)** | A ready-to-use kit and mobile app; a laptop for analysis | [O0–O7](odk-track.md) alongside the modules; use supplied data for fabrication-specific theory |
+| **B · Independent reference build** | A bench, a potentiostat and about a semester | [B0–B9](build-ladder.md), including fabrication and instrument validation |
 
-All three read the same twenty [modules](modules/index.md) and do the same eleven [labs](labs/index.md). The [course plan](curriculum.md) schedules each route. Then start with [what you will build](the-device.md).
+Both paths read the same twenty [modules](modules/index.md) and do the same eleven [labs](labs/index.md). Public data, replay and labelled synthetic datasets provide a laptop-only access mode for either path. The [course plan](curriculum.md) schedules one practical workload. The kit needs no programming for a first recording; later ODK activities add data analysis, SDKs and robotics. Then start with [what you will build](the-device.md).

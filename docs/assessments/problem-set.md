@@ -6,7 +6,7 @@ meta: "State units and assumptions · equations and constants are in the mathema
 math: true
 ---
 
-Every number comes from the module or stage named after the problem; invented values are marked. Take 25 °C and 101.325 kPa unless told otherwise. The [mathematics reference](../math-reference.md) lists the equations. Attempt each problem before you open the [solutions](solutions.md).
+These problems use the public reference build and stated hypothetical cases; their numerical values are not ODK specifications. The practical ODK work is assessed in the [ODK portfolio](index.md#odk-evidence). Every number comes from the module or stage named after the problem; invented values are marked. Take 25 °C and 101.325 kPa unless told otherwise. The [mathematics reference](../math-reference.md) lists the equations. Attempt each problem before you open the [solutions](solutions.md).
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -19,7 +19,7 @@ Every number comes from the module or stage named after the problem; invented va
 ## Part 1 · Foundations
 {: #part-1}
 
-**1 · Amounts.** Ethanol headspace (46.07 g/mol) is diluted to 2,000 ppm at 22 °C and 98.0 kPa. (a) Find its partial pressure, amount concentration and mass concentration. (b) The room warms to 30 °C at the same pressure. Which of the three change, and by how much? (c) *Kit variant.* You inject 30 µL of liquid ethanol (0.789 g/mL) into a closed 25 L box at 22 °C and 98.0 kPa. What amount fraction results? Is it inside the 2,000 ppm limit of the [ODK route](../odk.md)? ([Module 01](../modules/01-molecules-and-measurement.md))
+**1 · Amounts.** Ethanol headspace (46.07 g/mol) is diluted to 2,000 ppm at 22 °C and 98.0 kPa. (a) Find its partial pressure, amount concentration and mass concentration. (b) The room warms to 30 °C at the same pressure. Which of the three change, and by how much? (c) *Paper calculation only.* Suppose 30 µL of liquid ethanol (0.789 g/mL) evaporates completely into 25 L of gas at 22 °C and 98.0 kPa, with no wall loss. What nominal amount fraction follows? Why does this calculation alone neither establish the concentration at an ODK nor validate its response? ([Module 01](../modules/01-molecules-and-measurement.md))
 
 **2 · Potential.** A fast one-electron oxygen wave has $$E_{1/2} = -1.00$$ V. (a) By how much does an equilibrium potential move when $$a_\mathrm{Ox}/a_\mathrm{Red}$$ rises from 1 to 50? (b) What fraction of the plateau flows at −1.10 V and at −1.15 V? (c) The reference drifts by 10 mV. By what percentage of the plateau does the current change at −1.10 V, and at the half-wave? ([Module 02](../modules/02-thermodynamics-and-redox.md))
 

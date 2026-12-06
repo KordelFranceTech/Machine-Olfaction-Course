@@ -3,11 +3,21 @@ layout: course
 title: "Humidity, filtration and conditioning"
 section: modules
 kicker: "Module 08 · Part 3: the instrument"
-meta: "Entry-level graduate · about 4 hours · needs Modules 05 and 07"
+meta: "Graduate · about 4 hours · needs Modules 05 and 07"
 math: true
 ---
 
 **After this module you can** turn a humidity reading into water content and dew point, predict where a humid sample will condense, place a filter and a dryer, and design the test that shows what a dryer removes besides water.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Use the ODK’s temperature and relative-humidity readings at [O2](../odk-track.md#o2) to plot environmental conditions beside the compound channels and estimate dew point. Start with ordinary ambient recordings. A correlation with humidity suggests a confounder; it does not prove a water-only response. A controlled humidity comparison requires a supervised setup within the device’s documented conditions, with condensation avoided.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> The order is inlet, 1 µm PTFE filter, silica-gel dryer with a bypass, flow cell. Nothing upstream of the dryer may be colder than the sample's dew point; on bypass that includes the cell. [Stage B5](../build/b5-sampling-path.md) measures the recovery of ethanol, acetone, isopropanol and carbon dioxide through filter and dryer, logs humidity before and after the dryer until it is spent, and runs one deliberate case of condensation.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -137,15 +147,6 @@ Gas that bubbles through water at $$T_d$$ leaves saturated at $$T_d$$. Warmed to
 
 The European Respiratory Society's technical standard sets out how breath should be collected and what must be reported ([Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016)). The build borrows its discipline, not its subjects.
 
-> **In the build**
->
-> The order is inlet, 1 µm PTFE filter, silica-gel dryer with a bypass, flow cell. Nothing upstream of the dryer may be colder than the sample's dew point; on bypass that includes the cell. [Stage B5](../build/b5-sampling-path.md) measures the recovery of ethanol, acetone, isopropanol and carbon dioxide through filter and dryer, logs humidity before and after the dryer until it is spent, and runs one deliberate case of condensation.
-{: .build-box}
-
-> **With the ODK**
->
-> Every kit record carries relative humidity and temperature. Compute your room's dew point from them. Then hold the kit over saturated-salt jars at two humidities, with no vapour, and record how far each gas channel moves. That is the water response you must separate later. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

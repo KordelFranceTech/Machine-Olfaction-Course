@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="460.8pt" viewBox="0 0 864 460.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Split whole recording groups and fit preprocessing on training data</title>
+<desc id="figure-description">A conceptual workflow assigns complete recording groups A and B to training, C to validation and D to final testing. A group represents the day, device or site whose transfer is under study. The pipeline fits scaling, feature selection and model parameters only on training data, chooses settings using validation, then freezes before scoring the test groups. The diagram contains no accuracy results.</desc>
+ <title>Split whole recording groups and fit preprocessing on training data</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Split whole recording groups and fit preprocessing on training data</dc:title>
+    <dc:description>A conceptual workflow assigns complete recording groups A and B to training, C to validation and D to final testing. A group represents the day, device or site whose transfer is under study. The pipeline fits scaling, feature selection and model parameters only on training data, chooses settings using validation, then freezes before scoring the test groups. The diagram contains no accuracy results.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 460.8 
+L 864 460.8 
+L 864 0 
+L 0 0 
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.595227 151.933509 
+L 336.905053 151.933509 
+Q 344.055049 151.933509 344.055049 145.327327 
+L 344.055049 99.744667 
+Q 344.055049 93.138485 336.905053 93.138485 
+L 26.595227 93.138485 
+Q 19.445231 93.138485 19.445231 99.744667 
+L 19.445231 145.327327 
+Q 19.445231 151.933509 26.595227 151.933509 
+z
+" clip-path="url(#p761346475c)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 26.595227 227.904608 
+L 336.905053 227.904608 
+Q 344.055049 227.904608 344.055049 221.298426 
+L 344.055049 175.715766 
+Q 344.055049 169.109584 336.905053 169.109584 
+L 26.595227 169.109584 
+Q 19.445231 169.109584 19.445231 175.715766 
+L 19.445231 221.298426 
+Q 19.445231 227.904608 26.595227 227.904608 
+z
+" clip-path="url(#p761346475c)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 26.595227 303.875707 
+L 336.905053 303.875707 
+Q 344.055049 303.875707 344.055049 297.269525 
+L 344.055049 251.686865 
+Q 344.055049 245.080683 336.905053 245.080683 
+L 26.595227 245.080683 
+Q 19.445231 245.080683 19.445231 251.686865 
+L 19.445231 297.269525 
+Q 19.445231 303.875707 26.595227 303.875707 
+z
+" clip-path="url(#p761346475c)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 26.595227 379.846806 
+L 336.905053 379.846806 
+Q 344.055049 379.846806 344.055049 373.240624 
+L 344.055049 327.657964 
+Q 344.055049 321.051782 336.905053 321.051782 
+L 26.595227 321.051782 
+Q 19.445231 321.051782 19.445231 327.657964 
+L 19.445231 373.240624 
+Q 19.445231 379.846806 26.595227 379.846806 
+z
+" clip-path="url(#p761346475c)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 444.869993 135.418053 
+L 812.379787 135.418053 
+Q 819.529783 135.418053 819.529783 128.811871 
+L 819.529783 76.623029 
+Q 819.529783 70.016846 812.379787 70.016846 
+L 444.869993 70.016846 
+Q 437.719997 70.016846 437.719997 76.623029 
+L 437.719997 128.811871 
+Q 437.719997 135.418053 444.869993 135.418053 
+z
+" clip-path="url(#p761346475c)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 444.869993 231.2077 
+L 812.379787 231.2077 
+Q 819.529783 231.2077 819.529783 224.601517 
+L 819.529783 172.412675 
+Q 819.529783 165.806493 812.379787 165.806493 
+L 444.869993 165.806493 
+Q 437.719997 165.806493 437.719997 172.412675 
+L 437.719997 224.601517 
+Q 437.719997 231.2077 444.869993 231.2077 
+z
+" clip-path="url(#p761346475c)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 444.869993 326.997346 
+L 812.379787 326.997346 
+Q 819.529783 326.997346 819.529783 320.391164 
+L 819.529783 268.202322 
+Q 819.529783 261.596139 812.379787 261.596139 
+L 444.869993 261.596139 
+Q 437.719997 261.596139 437.719997 268.202322 
+L 437.719997 320.391164 
+Q 437.719997 326.997346 444.869993 326.997346 
+z
+" clip-path="url(#p761346475c)" style="fill: #0c1419; stroke: #c1a5ff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 444.869993 422.786993 
+L 812.379787 422.786993 
+Q 819.529783 422.786993 819.529783 416.18081 
+L 819.529783 363.991968 
+Q 819.529783 357.385786 812.379787 357.385786 
+L 444.869993 357.385786 
+Q 437.719997 357.385786 437.719997 363.991968 
+L 437.719997 416.18081 
+Q 437.719997 422.786993 444.869993 422.786993 
+z
+" clip-path="url(#p761346475c)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 628.62489 136.100767 
+Q 628.62489 150.612462 628.62489 163.111696 
+" clip-path="url(#p761346475c)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 631.62489 157.111696 
+L 628.62489 163.111696 
+L 625.62489 157.111696 
+z
+" clip-path="url(#p761346475c)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 628.62489 231.890414 
+Q 628.62489 246.402109 628.62489 258.901342 
+" clip-path="url(#p761346475c)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 631.62489 252.901342 
+L 628.62489 258.901342 
+L 625.62489 252.901342 
+z
+" clip-path="url(#p761346475c)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 628.62489 327.68006 
+Q 628.62489 342.191755 628.62489 354.690989 
+" clip-path="url(#p761346475c)" style="fill: none; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 631.62489 348.690989 
+L 628.62489 354.690989 
+L 625.62489 348.690989 
+z
+" clip-path="url(#p761346475c)" style="fill: #aebec7; stroke: #aebec7; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 389.100024 437.981212 
+L 389.100024 74.641174 
+" clip-path="url(#p761346475c)" style="fill: none; stroke: #33454e; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="181.75014" y="54.822626" transform="rotate(-0 181.75014 54.822626)">A. WHOLE GROUPS STAY TOGETHER</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="625.049892" y="54.822626" transform="rotate(-0 625.049892 54.822626)">B. PREPROCESSING IS PART OF THE MODEL</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="181.75014" y="125.847247" transform="rotate(-0 181.75014 125.847247)">Group A  →  TRAIN</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="181.75014" y="201.818346" transform="rotate(-0 181.75014 201.818346)">Group B  →  TRAIN</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="181.75014" y="277.789445" transform="rotate(-0 181.75014 277.789445)">Group C  →  VALIDATION</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="181.75014" y="353.760544" transform="rotate(-0 181.75014 353.760544)">Group D  →  TEST</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(90.868656 415.754345)">A group is the day, device or site</text>
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(88.223499 428.071939)">whose transfer you intend to test.</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(577.746765 99.310012)">Fit on TRAIN only</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(530.039265 112.747387)">scaler · feature selection · model</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(528.35739 195.099659)">Choose settings with VALIDATION</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(534.366765 208.537034)">apply training-fitted transforms</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(541.653952 290.889305)">Freeze the complete pipeline</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(560.875515 304.32668)">before looking at TEST</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(569.207077 386.678952)">Evaluate TEST once</text>
+    <text style="fill: #e5edf0; font: 12px 'DejaVu Sans', Arial, sans-serif" transform="translate(547.614577 400.116327)">report each held-out group</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="432" y="14.397896" transform="rotate(-0 432 14.397896)">Separate the recording groups before learning anything</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p761346475c">
+   <rect x="3.00024" y="28.397896" width="857.99952" height="429.401864"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -11,13 +11,14 @@ title: 'Foundations of Machine Olfaction'
 
 ![A ripple across a liquid surface becomes an electrical signal.](assets/scenes/hero.webp){: width="1600" height="901"}
 
-A camera receives light and a microphone receives pressure. A chemical sensor has to bring molecules to a material, let them react, and measure the change. This course follows that chain by building one instrument, an ionic-liquid electrochemical vapour sensor, and then putting it on a robot. It is written for first-year graduate students in mathematics, computer science, engineering and the physical sciences.
+A camera receives light and a microphone receives pressure. A chemical sensor has to bring molecules to a material, let them react, and measure the change. This course follows that chain by building one instrument, an ionic-liquid electrochemical vapour sensor, and then putting it on a robot. The Scentience ODK route adds ready-to-use hardware for the same questions about sampling, measurement, inference and robotics. It is written for first-year graduate students in mathematics, computer science, engineering and the physical sciences.
 
 | Start here | What you will find |
 | --- | --- |
 | [What you will build](the-device.md) | The instrument, its design values and its parts |
 | [Build track](build-ladder.md) | Ten stages, each with an acceptance test and a synthetic dataset |
-| [ODK route](odk.md) | The same experiments on a ready-made kit, with no sensor to build |
+| [ODK route](odk.md) | App setup, capabilities and interfaces; [eight experiment stages](odk-track.md) alongside the course |
+| [Your first ODK dataset](odk-data.md) | A local export-inspection notebook and labelled practice data |
 | [Modules](modules/index.md) | The reasoning behind every stage, in five parts |
 | [Labs](labs/index.md) | Eleven notebooks, one for each stage and theme |
 | [Prerequisite check](getting-started.md) | A short diagnostic and a bridge for your background |
@@ -27,6 +28,8 @@ A camera receives light and a microphone receives pressure. A chemical sensor ha
 [![Block diagram of the reference build from sample inlet to calibrated reading, each block labelled with its build stage.](assets/figures/device-signal-chain.svg)](assets/figures/device-signal-chain.svg)
 
 A thin film of ionic liquid on a gold electrode absorbs vapour. A potentiostat reads the film by current and by impedance. Everything else in the instrument exists to deliver an unaltered sample to that film and to turn its response into a number with an uncertainty.
+
+The reference build illustrates public electrochemical methods. Its materials and numerical targets do not describe the ODK's internal design. With the kit, apply the same experimental reasoning to its documented outputs and measure its behaviour.
 
 ## Five parts
 
@@ -40,22 +43,26 @@ A thin film of ionic liquid on a gold electrode absorbs vapour. A potentiostat r
 
 ![A walking robot follows a trail of vapour across a forest floor.](assets/scenes/robot-field-explorer.webp){: loading="lazy" decoding="async" width="1600" height="901"}
 
-## Three ways through
+## Two practical paths
 
 | You have | Route |
 | --- | --- |
-| A bench, a potentiostat and about a semester | Follow the [build track](build-ladder.md), reading each module before its stage |
-| A Scentience Olfactory Development Kit | Skip the sensor build. Follow the [ODK route](odk.md): record with the kit from stage B5 on, and in the labs |
-| A laptop | Read the modules and do each stage's analysis on its synthetic dataset; add the [labs](labs/index.md) |
-| A seminar to run | Use the [teaching guide](teaching-guide.md) and the [course plan](curriculum.md) |
+| A Scentience Olfactory Development Kit | **Path A (recommended):** start with the [app](odk.md), then use [O0–O7](odk-track.md) for repeatable experiments, integration and robotics |
+| A bench, a potentiostat and about a semester | **Path B:** follow the [independent reference build](build-ladder.md), reading each module before its stage |
+
+Both paths share twenty modules and eleven labs. Public data, replay and labelled synthetic datasets support laptop-only study. For a seminar, use the [teaching guide](teaching-guide.md) and [course plan](curriculum.md). Undergraduate mathematics, chemistry, physics and computer science are assumed.
 
 ## How the course treats evidence
 
 Every design value is traced to a paper, a datasheet or a derivation on the page. Where no independent source exists, the value is marked as one to confirm by measurement. Synthetic data are labelled as synthetic. The build is not a medical device and is never tested on people.
 
-Every stage, module and lab carries a green **With the ODK** note that says what to do with a kit at that point.
+Every module identifies both paths. Each stage, module and lab carries a green ODK note that connects the same scientific question to a kit experiment or a supporting synthetic exercise. The [course plan](curriculum.md#odk-alongside-the-course) maps these activities to the existing progression.
 
-Sources checked: 4 December 2026.
+The ODK is a general olfactory sensor rather than a laboratory analytical instrument. Its route uses documented interfaces and student measurements; Scentience-specific materials recipes, internal design, manufacturing methods and proprietary calibration data remain outside the course.
+
+Use the [benchmark card](benchmark-card.md) to make an experiment reproducible and the [citation guide](references/citing-the-course.md) to credit the course and its scientific sources.
+
+Scientific references updated: 5 December 2026. ODK integration updated from Scentience onboarding information: 5 December 2026.
 
 ---
 

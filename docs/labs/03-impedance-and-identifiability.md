@@ -9,6 +9,11 @@ math: true
 
 **Question.** A fit to an impedance spectrum always returns numbers. Which of them did the measured band fix, which did it only seem to fix, and which films of stage B2 pass on numbers you can trust?
 
+> **ODK application · What a fit can identify**
+>
+> Complete the synthetic impedance tasks below. The ODK course route uses documented exported readings; it does not require access to impedance spectra or internal electrode parameters. **Hand in:** the existing fit results and one example of a claim an ODK output alone cannot establish. Apply that distinction to [O2](../odk-track.md#o2).
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -77,11 +82,6 @@ The Jacobian assumes independent, equal noise on the two parts, and matches the 
 >
 > [Stage B2](../build/b2-electrode-and-film.md) accepts a film on its fitted resistance and its phase at 1 Hz. This lab shows why the fit needs the whole band to 100 kHz, why the contact resistance must come from the shorting chip of [stage B1](../build/b1-potentiostat-check.md), and why [stage B4](../build/b4-cartridge-and-contacts.md) tests insulation with a direct current instead of a spectrum.
 {: .build-box}
-
-> **With the ODK**
->
-> A kit exposes no impedance spectrum, so this lab stays on its synthetic data on every route. The lesson transfers: before you trust a number a kit reports, ask what the measurement behind it could and could not have fixed. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

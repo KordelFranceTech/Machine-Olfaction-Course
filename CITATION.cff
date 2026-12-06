@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: >-
+  Cite the course using the preferred-citation below. Version 2.0.0 is a
+  prepared, unpublished edition; no archival DOI or release date is assigned.
+  Licences apply by component: course text, figures and datasets use
+  CC BY-NC-SA 4.0; code uses MIT. See LICENSE.md in this package or
+  https://github.com/KordelFranceTech/Machine-Olfaction-Course/blob/HEAD/LICENSE.md.
+title: "Foundations of Machine Olfaction"
+authors:
+  - family-names: "France"
+    given-names: "Kordel Kade"
+    affiliation: "Scentience"
+version: "2.0.0"
+repository-code: "https://github.com/KordelFranceTech/Machine-Olfaction-Course"
+url: "https://kordelfrancetech.github.io/Machine-Olfaction-Course/"
+abstract: >-
+  A graduate course connecting chemical transport, electrochemical sensing,
+  calibration, statistical learning and olfactory robotics. Twenty modules,
+  eleven computational labs, original teaching visuals and labelled synthetic
+  datasets support a recommended Scentience ODK path and an independent
+  reference-build path.
+keywords:
+  - "machine olfaction"
+  - "electrochemical sensing"
+  - "olfactory robotics"
+  - "graduate education"
+  - "Scentience ODK"
+preferred-citation:
+  type: manual
+  title: "Foundations of Machine Olfaction"
+  authors:
+    - family-names: "France"
+      given-names: "Kordel Kade"
+      affiliation: "Scentience"
+  version: "2.0.0"
+  year: 2026
+  status: in-preparation
+  url: "https://kordelfrancetech.github.io/Machine-Olfaction-Course/"
+  notes: >-
+    Unpublished course materials, prepared 5 December 2026. No archival DOI
+    has been assigned. Identify a local copy by its package checksum and
+    snapshot manifest; the live website is not a fixed version identifier.
+    Component-specific licences are recorded in the accompanying LICENSE.md:
+    CC BY-NC-SA 4.0 for course text, figures and datasets; MIT for code.

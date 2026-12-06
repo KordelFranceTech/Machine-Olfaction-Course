@@ -8,6 +8,10 @@
 # The spectra are SYNTHETIC teaching data shipped with the course (`b2-impedance.csv` and
 # `b1-impedance.csv`). Nothing here is a measurement.
 # Lines marked `# TASK` are yours to change; the code runs as it stands.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 from pathlib import Path
@@ -312,3 +316,11 @@ print(f'dry film with a leak (alpha fixed at 0.90): rms residual {100 * rms_leak
 assert rms_leak > 5 * rms_wet
 # TASK 5: which explanation do the data support? Name the independent measurement that separates
 #         contacts from film, and the one that would confirm water in the film.
+
+# %% [markdown]
+# ## ODK application · What a fit can identify
+#
+# Complete the synthetic impedance tasks above. The ODK course route uses documented exported
+# readings; it does not require access to impedance spectra or internal electrode parameters. **Hand
+# in:** the existing fit results and one example of a claim an ODK output alone cannot establish.
+# Apply that distinction to [O2](../../odk-track.md#o2).

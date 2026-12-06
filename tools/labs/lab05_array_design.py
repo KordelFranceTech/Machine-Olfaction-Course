@@ -7,6 +7,10 @@
 #
 # The matrix holds the design values of Module 13 and the data file is synthetic. Nothing here is a
 # measurement. Lines marked `# TASK` are yours to change; the code runs as it stands.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 from pathlib import Path
@@ -324,9 +328,13 @@ for n in (1, 2, 4, 8):
 #         cell-temperature reading that removes the shared error (set sigma_shared to zero). Decide.
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O4 · information across ODK outputs
 #
-# Sections 2, 3, 6 and 7 run on your own recording. Reduce each step to one number per gas channel
-# (mean of a read window minus the mean of the baseline before it) and build a table shaped like
-# `features`: your channel columns in place of `y_e1_pct` to `y_e4_pct`, plus `day`, `role`, `vapour`
-# and `level` from your notes. Then set `y_cols`, `VAPOURS` and `UNIT` to match.
+# Build one feature vector per repeat from the channels actually exported by your ODK, retaining their
+# units and the temperature and humidity context. Fit any scaling on training sessions only, then
+# inspect correlations and singular values. Label trials by the condition you arranged; an ambient
+# recording is not a labelled gas mixture. **Hand in:** your feature map, singular values and a
+# held-out comparison with a temperature-and-humidity-only baseline. Multiple named compound outputs
+# do not establish independent physical sensing elements. The concentration-unmixing tasks above
+# remain synthetic unless independent reference concentrations are available. See
+# [O4](../../odk-track.md#o4).

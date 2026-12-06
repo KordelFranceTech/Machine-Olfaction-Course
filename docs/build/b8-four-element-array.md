@@ -10,6 +10,11 @@ math: true
 
 **You make** four films on one flat carrier and a six-day record of ethanol, acetone and humidity steps. **You prove** that the array separates the two vapours from humidity on a day the model has not seen.
 
+> **ODK route**
+>
+> Use the documented ODK channel vector at [O4](../odk-track.md#o4), retaining environmental channels and session labels. Repeat the same planned conditions across days, inspect correlations and matrix rank, and evaluate on whole held-out sessions. Compound labels do not establish independent sensing elements, so do not impose the reference array’s four-element redundancy test or treat its numerical acceptance targets as kit specifications.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -96,11 +101,6 @@ Expect less on a bench. The synthetic drift is mostly gain, and real films chang
 - [`b8-mixtures.csv`](../assets/data/build/b8-mixtures.csv): eight runs in which a vapour arrives with a humidity change. Unmix them by least squares with $$S$$. Then drop E4 and explain why runs 6 and 7 can no longer be told apart.
 
 `tools/figures/part4a.py` holds a reference solution.
-
-> **With the ODK**
->
-> A kit's gas channels are an array with no carrier or switch to build. Give it the same steps on at least three days: two vapours and a humidity change, with a reference step to open and close each day. Build the response matrix from the channels, read its singular values, and score leave-one-day-out. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

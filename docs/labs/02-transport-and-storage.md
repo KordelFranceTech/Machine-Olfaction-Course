@@ -9,6 +9,11 @@ math: true
 
 **Question.** How fast can a film of thickness $$L$$ answer a change in the gas, what can hide that speed, and how long can a test atmosphere wait in a bag before it stops being the sample you made?
 
+> **ODK application · O3 · response and recovery**
+>
+> Use a repeated recording from [O3](../odk-track.md#o3) to compare response and recovery between sessions, alongside temperature and humidity. Keep the storage-loss tasks below on their synthetic data unless a supervised experiment also measures the inlet concentration and has controls for leaks, adsorption and instrument drift. A declining ODK output in a box alone cannot identify sample loss. **Hand in:** the observed time course, repeatability and at least two competing explanations.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -67,11 +72,6 @@ The slope passes up to about 0.6 s. Behind the 5 mL dryer (3 s) the thinnest fil
 >
 > [Stage B0](../build/b0-model-and-parts.md) uses $$L^2/D$$ to choose 1 µL. [Stage B2](../build/b2-electrode-and-film.md) tests the slope of 2 with a humidity step, which must be faster than the thinnest film. [Stage B5](../build/b5-sampling-path.md) makes each test atmosphere in a 3 L bag, keeps a blank bag beside it and uses both the same day. The rates in this lab are invented. Your own bag needs its own recovery curve.
 {: .build-box}
-
-> **With the ODK**
->
-> Measure what Tasks 4 and 5 simulate. Seal a kit in a closed box at a known ethanol level ([ODK route](../odk.md)), log for a day, and fit the decay rate with its standard error. Your rate replaces the invented one.
-{: .odk-box}
 
 ## Going further
 

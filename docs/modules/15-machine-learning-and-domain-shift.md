@@ -3,11 +3,21 @@ layout: course
 title: "Machine learning and domain shift"
 section: modules
 kicker: "Module 15 · Part 4: signals to meaning"
-meta: "Entry-level graduate · about 4 hours · needs Modules 11, 13 and 14"
+meta: "Graduate · about 4 hours · needs Modules 11, 13 and 14"
 math: true
 ---
 
 **After this module you can** split sensor data so that the test matches the claim, recognise drift as a change in the input distribution, restore a model with a few transfer standards, and decide when a classifier should answer "unknown".
+
+> **Path A · Scentience ODK (recommended)**
+>
+> At [O4](../odk-track.md#o4), record the same planned conditions across sessions and days. Train preprocessing and a simple model on whole training sessions, then score a later held-out session. Compare with a random row split to expose leakage. Record firmware, app or SDK version and channel availability: an update can change the input representation. Evaluate the labels you established experimentally, and include an unknown condition where practical.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B8](../build/b8-four-element-array.md) passes only on a day the model has not seen; make it a later day. It randomises the order of vapours within each day and opens and closes the day with a reference step, which is its transfer standard. If that correction is not enough, add one standard of each vapour at the start of the day, the stage's second variant. The stage's classifier has no "unknown" class: with four features, add one at $$D^2 = 13.3$$ and report coverage. [Lab 06](../labs/06-drift-and-validation.md) practises the splits.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -73,6 +83,8 @@ That works because the synthetic drift scales every vapour alike on a given elem
 
 A blank is not a transfer standard. It corrects an offset and leaves the slope wrong. Nor are the model's own predictions: updating on them reinforces its errors.
 
+**Continual learning.** [France & Daescu (2026)](https://arxiv.org/abs/2605.25170) propose grow–prune–freeze adaptation for olfactory navigation in a workshop contribution. Evaluate adaptation and retention separately: compare with a frozen policy on the new environment, then revisit old environments to measure forgetting. State exactly when new observations or labels become available.
+
 ## Unknown inputs and abstention
 
 A model trained on three classes will label anything as one of them. Give it two ways to decline. With class means $$\boldsymbol\mu_k$$ and a pooled covariance $$\Sigma$$, the squared distance of a feature vector to class $$k$$ is
@@ -96,6 +108,10 @@ Robots meet unknowns routinely. For emergency response, where the gases cannot b
 
 A second public dataset shows how a benchmark fails: [72 metal-oxide sensors in a wind tunnel](https://doi.org/10.24432/C5JP5N), ten gases, recorded over 16 months ([Vergara et al. 2013](https://doi.org/10.1016/j.snb.2013.05.027)). [Dennler et al. (2022)](https://doi.org/10.1016/j.snb.2022.131668) read the time stamps and found that the gases were recorded in clusters in time. The sensor response *before* the gas was released often sufficed to predict which gas would come. Subtracting that offset did not remove the leak. On a subset with little drift, accuracy was substantially lower.
 
+[![Whole recording groups are separated into training, validation and test sets; preprocessing is fitted on training data only.](../assets/figures/m15-grouped-evaluation.svg)](../assets/figures/m15-grouped-evaluation.svg)
+
+*Keep recording groups intact and fit preprocessing on training data before evaluating held-out groups.*
+
 Five rules follow.
 
 1. Randomise the order of classes within every session, and record time stamps.
@@ -104,15 +120,6 @@ Five rules follow.
 4. Report the number of independent test groups and an interval, not the number of rows.
 5. Say what any adaptive method was allowed to see: future inputs, future labels, or neither.
 
-> **In the build**
->
-> [Stage B8](../build/b8-four-element-array.md) passes only on a day the model has not seen; make it a later day. It randomises the order of vapours within each day and opens and closes the day with a reference step, which is its transfer standard. If that correction is not enough, add one standard of each vapour at the start of the day, the stage's second variant. The stage's classifier has no "unknown" class: with four features, add one at $$D^2 = 13.3$$ and report coverage. [Lab 06](../labs/06-drift-and-validation.md) practises the splits.
-{: .build-box}
-
-> **With the ODK**
->
-> Record the same exposures with a kit on three days. Train on two and test on the third, then compare with a random split of all three. The gap between the two scores is this module's domain shift, measured on your own instrument. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >
@@ -157,4 +164,5 @@ Five rules follow.
 > - Moreno-Torres, Raeder, Alaiz-Rodríguez, Chawla & Herrera (2012), [A unifying view on dataset shift in classification](https://doi.org/10.1016/j.patcog.2011.06.019), *Pattern Recognit.* 45, 521–530.
 > - Chow (1970), [On optimum recognition error and reject tradeoff](https://doi.org/10.1109/TIT.1970.1054406), *IEEE Trans. Inf. Theory* 16, 41–46.
 > - Fan, Schaffernicht & Lilienthal (2022), [Ensemble learning-based approach for gas detection using an electronic nose in robotic applications](https://doi.org/10.3389/fchem.2022.863838), *Front. Chem.* 10, 863838.
+> - France & Daescu (2026), [Grow-Prune-Freeze Networks: Adaptive & Continual Learning Technique for Olfactory Navigation](https://arxiv.org/abs/2605.25170), Accepted RLC 2026 Reinforcement Learning in Big Worlds Workshop poster, per the arXiv record.
 {: .key-papers}

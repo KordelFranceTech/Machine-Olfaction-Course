@@ -6,7 +6,9 @@ meta: "One instrument, ten stages. Every module explains one decision in it."
 math: true
 ---
 
-The course is organised around one instrument, the **reference build**: a hand-held electrochemical vapour sensor that you assemble and test in ten stages. No bench? Every stage ships a synthetic dataset, so you can do the same analysis without hardware. No wish to build a sensor? Use a ready-made kit for the experiments: see the [ODK route](odk.md).
+The course is organised around one instrument, the **reference build**: a hand-held electrochemical vapour sensor that you assemble and test in ten stages. No bench? Every stage ships a synthetic dataset, so you can do the same analysis without hardware. Prefer ready-to-use hardware? The [ODK route](odk.md) integrates app recording, data analysis and robotic applications with the same scientific progression.
+
+The reference build below teaches generic electrochemical methods. Its materials, geometry, operating settings and numerical targets do not describe the ODK's internal design. Use the [ODK experiment checkpoints](odk-track.md) to evaluate your kit recordings.
 
 [![Block diagram of the reference build from sample inlet to calibrated reading, each block labelled with its build stage.](assets/figures/device-signal-chain.svg)](assets/figures/device-signal-chain.svg)
 
@@ -30,6 +32,8 @@ where $$n$$ is electrons per molecule, $$F$$ the Faraday constant, $$D$$ the dif
 
 **Impedance.** Apply a small alternating voltage and track the film's resistance and the capacitance at the gold surface. Any vapour that changes the film responds, electroactive or not. Selectivity then has to come from somewhere else: the film chemistry, an array, or timing.
 
+Separate what happens at the interface from what a recorded pattern lets you conclude. [Module 04](modules/04-electrode-interfaces.md#four-claims-that-need-different-tests) gives a test for each step: interfacial rearrangement, uptake, charge transfer and classification. None of these is established merely by observing the others.
+
 [![Cross-section: gold fingers on a substrate under an ionic-liquid film held by a rim; vapour partitions in, diffuses down and reacts.](assets/figures/device-sensing-element.svg)](assets/figures/device-sensing-element.svg)
 
 ## Design values and where they come from
@@ -45,8 +49,10 @@ Each value below is derived in the module listed and tested in the stage listed.
 | Readout | Chronoamperometry and impedance, picoamps to microamps | Commercial module, or an open design: [DStat](https://doi.org/10.1371/journal.pone.0140349), [CheapStat](https://doi.org/10.1371/journal.pone.0023783), [KickStat](https://doi.org/10.3390/s20082407), [ABE-Stat](https://doi.org/10.1149/2.0061909jes) | [10](modules/10-electronics-and-embedded-systems.md) · [B1](build/b1-potentiostat-check.md) |
 | Sensor module | Removable cartridge on spring contacts; a rim retains the film | Contact resistance, leakage and capillary retention, worked from first principles | [09](modules/09-sample-storage-and-modularity.md) · [B4](build/b4-cartridge-and-contacts.md) |
 | Gas path | Inlet, particle filter (about 1 µm), dryer with bypass, straight-through flow cell | [Horváth 2017](https://doi.org/10.1183/13993003.00965-2016); recovery measured, not assumed | [07](modules/07-sampling-and-fluidics.md), [08](modules/08-humidity-filtration-and-conditioning.md) · [B5](build/b5-sampling-path.md) |
+| Stored sample | Purchased low-pressure sampling bag with identified ports, closures and a complete sample history | Material, humidity and fill fraction affect storage; test a matched blank and fresh references | [09](modules/09-sample-storage-and-modularity.md#from-capture-to-replay) · [B5](build/b5-sampling-path.md#stored-sample-check) |
 | Test atmospheres | Dry gas, humid air, and simulated breath: 4–6 % CO₂, 42–91 % relative humidity, 31–35 °C | [Mansour 2020](https://doi.org/10.1016/j.snb.2019.127371) for humidity and temperature; clinical capnography for CO₂ | [08](modules/08-humidity-filtration-and-conditioning.md), [12](modules/12-breath-sensing-and-clinical-evidence.md) · [B5](build/b5-sampling-path.md) |
 | Base | Microcontroller, radio, data log, low-power heater to speed film recovery | Datasheets | [10](modules/10-electronics-and-embedded-systems.md) · [B6](build/b6-base-electronics.md) |
+| Decision output | Separate acquisition, validity and event states; thresholds fixed before evaluation | Timestamped replay, held-out event counts and recovery checks | [10](modules/10-electronics-and-embedded-systems.md#acquisition-and-decisions-are-separate-state-machines) · [B6](build/b6-base-electronics.md#test-the-decision-and-recovery-workflow) |
 | Calibration | Blanks and low-level replicates; detection limit from the blank distribution | [Burgués 2018](https://doi.org/10.1016/j.aca.2018.01.062) | [11](modules/11-calibration-and-uncertainty.md) · [B7](build/b7-calibration.md) |
 | Array | Four elements: one redundant pair, one diverse pair | Rank and shared-error analysis | [13](modules/13-arrays-and-selectivity.md) · [B8](build/b8-four-element-array.md) |
 | On a robot | Two units; compare arrival times, then search | [Schmuker 2016](https://doi.org/10.1016/j.snb.2016.05.098); [Kowadlo & Russell 2008](https://doi.org/10.1177/0278364908095118) | [16](modules/16-olfaction-and-active-sampling.md), [17](modules/17-navigation-by-scent.md), [19](modules/19-multimodal-fusion.md) · [B9](build/b9-two-units-on-a-mobile-base.md) |
@@ -63,6 +69,7 @@ Buy by class, not by brand. Each stage page gives the specification that matters
 | Potentiostat | Current ranges from nanoamps to 100 µA; impedance to at least 100 kHz | B1 |
 | Cartridge and cell | Printed or machined carrier, gasket, spring-loaded pins, flow lid with one straight channel | B4 |
 | Gas handling | Diaphragm pump, flow meter, PTFE tubing, particle filter, silica-gel dryer, humidity and temperature sensor | B5 |
+| Sample storage | Purchased gas-sampling bags, compatible rated closures and valves, sample labels | B5 |
 | Electronics | Microcontroller with radio, heater driver, battery and charger | B6 |
 | Test gases | Dry nitrogen, dry air, a CO₂ blend, saturated-salt humidity jars; ethanol, acetone and isopropanol headspace | B3–B7 |
 

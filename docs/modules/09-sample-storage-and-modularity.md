@@ -3,11 +3,21 @@ layout: course
 title: "Sample storage and the cartridge"
 section: modules
 kicker: "Module 09 · Part 3: the instrument"
-meta: "Entry-level graduate · about 4 hours · needs Modules 05, 07 and 08"
+meta: "Graduate · about 4 hours · needs Modules 05, 07 and 08"
 math: true
 ---
 
 **After this module you can** set a holding time for a stored gas sample, budget the contact resistance and leakage of a removable sensor cartridge, and say when a liquid film will stay where you put it.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Preserve the original export, session notes and configuration at [O1](../odk-track.md#o1). Compare a stationary baseline with a separate handling session at [O2](../odk-track.md#o2), recording changes in position and airflow. If you later study a stored sample, a falling ODK signal alone cannot distinguish storage loss from drift, temperature, humidity or sensor recovery. Use an independent reference and controls before assigning a loss rate.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> The cartridge is a printed or machined carrier holding a purchased chip, with a rim at least 0.3 mm high around the 37 mm² well and gold pads on spring-loaded pins. [Stage B4](../build/b4-cartridge-and-contacts.md) inserts it twenty times: contact resistance must stay within 0.5 Ω of its first value, insulation between adjacent pins above 1 GΩ, and the gasket must not leak.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -39,6 +49,20 @@ $$ \frac{dc}{dt} = -k\,c + b, \qquad c(t) = c_0\,e^{-kt} + \frac{b}{k}\left(1 - 
 A steady reading therefore proves nothing. Only a blank bag stored beside the sample separates $$b$$ from $$k$$.
 
 Measured rates depend on the compound and the bag. [Beauchamp et al. (2008)](https://doi.org/10.1088/1752-7155/2/4/046001) found compound-dependent losses, and changes in humidity, in Tedlar bags. [Mochalski et al. (2013)](https://doi.org/10.1039/C2AN36193K) compared three bag materials for 41 breath compounds and found that stability depended on the material and on how the bag was filled. There is no universal holding time. In the build, make a test atmosphere and use it in the same session.
+
+## From capture to replay
+
+A detachable sampler lets you collect in one place and measure in another. Use a purchased gas-sampling bag with documented gas compatibility, closures and pressure limits. A compliant bag supplies volume without requiring a pressure vessel. Its material, fill fraction and humidity still affect the result; those effects were measured in the bag comparisons above.
+
+[![Three stages for a stored sample: fill through the inlet, seal both ports and log storage, then draw the sample through the cell with a downstream pump. A matched blank and fresh reference distinguish background, storage change and drift.](../assets/figures/build-sample-fill-seal-replay.svg)](../assets/figures/build-sample-fill-seal-replay.svg)
+
+There are three clocks: **fill time**, **time in storage**, and **time of delivery to the sensor**. They belong to the sample record alongside its identifier, bag material, fill volume, temperature, humidity and every withdrawal. A sample identifier and a cartridge identifier describe different things; record both.
+
+For a two-port sampler, label the inlet and outlet and record the direction of each check valve. During filling the outlet is closed. During storage both ports are sealed. During analysis the inlet stays closed and the downstream pump draws through the outlet, cell and flow meter. Verify the valves and closures with the manufacturer's low-pressure test method before introducing a sample. A check valve's nominal direction does not guarantee a leak-tight storage seal.
+
+Keep a blank bag with the same history. Measure a fresh reference immediately before and after the stored sample, at matched flow and environmental conditions. A declining sample response with an unchanged reference suggests a sample-path effect; a changing reference requires the instrument to be investigated too. Neither comparison identifies the lost compound without a suitable analytical measurement.
+
+[Stage B5](../build/b5-sampling-path.md#stored-sample-check) turns this into a fill, seal, reconnect and replay acceptance test with prepared test gas. In this course, simulated breath comes from the gas-handling setup; no person supplies a sample. Use separate, equally filled bags for different holding times when withdrawing from one bag would materially change its fill fraction.
 
 ## The cartridge as an interface
 
@@ -123,15 +147,6 @@ Report carry-over as the response to the blank divided by the response to the sa
 
 A cartridge also carries an identity: chip and liquid lot, deposition date, cell constant, calibration. Two cartridges that fit the same socket are not interchangeable until their calibrations say so. Changing the cartridge must change the coefficients.
 
-> **In the build**
->
-> The cartridge is a printed or machined carrier holding a purchased chip, with a rim at least 0.3 mm high around the 37 mm² well and gold pads on spring-loaded pins. [Stage B4](../build/b4-cartridge-and-contacts.md) inserts it twenty times: contact resistance must stay within 0.5 Ω of its first value, insulation between adjacent pins above 1 GΩ, and the gasket must not leak.
-{: .build-box}
-
-> **With the ODK**
->
-> Seal a kit in a closed box at 500 ppm ethanol ([ODK route](../odk.md)) and log for a day. The slow fall of the plateau is this module's storage loss, measured. Fit its time constant, then change the box material and repeat.
-{: .odk-box}
 
 > **Variants**
 >

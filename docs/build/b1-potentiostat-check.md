@@ -10,6 +10,11 @@ math: true
 
 **You make** a potentiostat you can trust, with its current ranges checked and its noise floor on record. **You prove** that it recovers a known resistor and capacitor within 2 %, by a potential step and by impedance, before any chemistry is involved.
 
+> **ODK route**
+>
+> Use this stage’s synthetic resistor and capacitor data to understand a generic readout. For the ODK, record baseline scatter and drift at [O2](../odk-track.md#o2), with units and averaging time stated. That measures the complete reported channel in your environment; it does not expose or isolate the kit’s internal electronics noise.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -101,11 +106,6 @@ This number bounds every detection limit that follows. With the 1.28 µA per per
 - [`b1-impedance.csv`](../assets/data/build/b1-impedance.csv): two spectra of the dummy cell and one of the shorting chip. Fit the first two; read the contact resistance from the third.
 - [`b1-noise.csv`](../assets/data/build/b1-noise.csv): four noise records. Compute each RMS value and spectrum, then average into 0.2 s bins and compute the RMS again.
 - [`b1-range-check.csv`](../assets/data/build/b1-range-check.csv): three readings on each of four ranges. Find each gain and offset. One range fails.
-
-> **With the ODK**
->
-> Nothing to build: a kit's readout is finished and sealed. Work `b1-step.csv` and `b1-noise.csv` to learn what its makers had to prove. Then measure the one number you can: the standard deviation of each channel over ten minutes of clean, still air. That is your noise floor. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

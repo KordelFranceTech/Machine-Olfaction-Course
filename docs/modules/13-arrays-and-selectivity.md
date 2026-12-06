@@ -3,11 +3,21 @@ layout: course
 title: "Arrays and selectivity"
 section: modules
 kicker: "Module 13 · Part 4: signals to meaning"
-meta: "Entry-level graduate · about 4 hours · needs Modules 05 and 11"
+meta: "Graduate · about 4 hours · needs Modules 05 and 11"
 math: true
 ---
 
 **After this module you can** write the response matrix of a sensor array, tell from its rank and condition number which mixtures it can identify, and say what a redundant element adds and what it cannot.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> At [O4](../odk-track.md#o4), form a feature matrix from documented ODK channels and examine correlations, singular values and held-out performance. Eleven compound labels do not establish eleven independent sensing elements or eleven independently identifiable causes. Preserve temperature and humidity as possible confounders, and use known experimental conditions as labels rather than treating the device’s predictions as ground truth.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B8](../build/b8-four-element-array.md) sets four films side by side under one straight channel: two 27 µm [EMIM][NTf₂] films, one 27 µm [EMIM][BF₄] film and one 135 µm [EMIM][NTf₂] film. You measure $$S$$, its rank and $$\kappa$$, flag every run in which E1 and E2 disagree, and test a classifier on a day it has not seen.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -51,6 +61,8 @@ Entries are percentage changes in conductance. They are placeholders, the values
 [![Arrows for the array's response to ethanol, acetone and water in two planes: thin films only, where an ethanol mixture lands on acetone, and with the thick film, where it does not.](../assets/figures/m13-response-directions.svg)](../assets/figures/m13-response-directions.svg)
 
 *Synthetic data. Design values, not measurements. Three arrows in one plane cannot be independent; the thick film lifts them out of it.*
+
+**A biological comparison.** [Singh, Murphy, Balasubramanian & Mainland (2019)](https://doi.org/10.1073/pnas.1813230116) model nonlinear receptor responses through competitive binding. This is a reason to test mixture additivity, not a mechanism to assume for an electrochemical film. Compare measured mixture responses with the sum predicted by the linear model before trusting its inversion.
 
 ## Rank and conditioning
 
@@ -101,15 +113,6 @@ What the twins share is the problem. All four elements sit in one gas stream, at
 
 *Synthetic data. Both panels are the formulas above with illustrative numbers.*
 
-> **In the build**
->
-> [Stage B8](../build/b8-four-element-array.md) sets four films side by side under one straight channel: two 27 µm [EMIM][NTf₂] films, one 27 µm [EMIM][BF₄] film and one 135 µm [EMIM][NTf₂] film. You measure $$S$$, its rank and $$\kappa$$, flag every run in which E1 and E2 disagree, and test a classifier on a day it has not seen.
-{: .build-box}
-
-> **With the ODK**
->
-> A kit's gas channels are an array you did not have to build. Expose it to two vapours and a humidity change, form the response matrix (channels by causes), and compute its singular values and condition number. How many causes can it tell apart? See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

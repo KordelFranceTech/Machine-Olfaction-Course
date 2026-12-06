@@ -1,0 +1,13 @@
+{
+  "time": "elapsed_s",
+  "time_format": "seconds",
+  "device": "device",
+  "session": "session",
+  "channel": "example_ethanol",
+  "channel_unit": "synthetic arbitrary units",
+  "temperature": "temperature_c",
+  "temperature_unit": "C",
+  "humidity": "relative_humidity_percent",
+  "humidity_unit": "percent",
+  "expected_interval_seconds": 1
+}

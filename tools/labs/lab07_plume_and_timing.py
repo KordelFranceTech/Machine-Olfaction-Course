@@ -8,6 +8,10 @@
 #
 # Every record here is synthetic: the stage's files, and the plume this notebook makes. Nothing is
 # a measurement. Lines marked `# TASK` are yours to change; the code runs as it stands.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 from pathlib import Path
@@ -446,11 +450,11 @@ for j, d in enumerate((1.0, 2.0)):
 #         Does the fast sensor's count depend less on source strength? Does the film gain a distance cue?
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O6 · clocks and response delay
 #
-# For the bout count, pass one gas channel of a kit recording (for example the `C2H5OH` column) to
-# `bout_onsets`, with the time step taken from `TIMESTAMP` and `MIN_RISE` set to five times that
-# channel's own noise. For the timing, record two kits on one connection, split the rows by `UID`,
-# put both on one time grid, and pass the two channels in place of `unit_a` and `unit_b`. Measure
-# each kit's response on a common step first. `unit_step` is the reference build's film; replace it
-# with the response you measured.
+# Begin with one ODK recording and the timing audit from [O1](../../odk-track.md#o1). Distinguish the
+# observed sample interval from the chemical response time. For an optional two-kit trial, verify
+# device identities, clock offsets and drift, and characterise each unit's response to a common change
+# before estimating transit time. Two timestamp fields alone do not establish synchronisation. **Hand
+# in:** the timing budget, gaps and repeated lag estimates, or the synthetic analysis if no suitable
+# supervised plume experiment is available. See [O6](../../odk-track.md#o6).

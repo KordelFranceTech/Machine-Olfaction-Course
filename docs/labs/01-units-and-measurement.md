@@ -9,6 +9,11 @@ math: true
 
 **Question.** Air is 21 % oxygen. How many oxygen molecules reach the film each second, what current should they give, and which input decides how far that prediction can be trusted?
 
+> **ODK application · O1 · units and exported fields**
+>
+> Inspect one app export using the [ODK data guide](../odk-data.md). List the compound labels and their documented units beside temperature and relative humidity. Redo Task 1 only for a channel whose amount-fraction unit is confirmed; use an independently measured pressure, or label 101.325 kPa as an assumption. Pressure is not required to be present in an ODK record. **Hand in:** the field map, a unit conversion and the effect of the assumed pressure. Continue at [O1](../odk-track.md#o1).
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -76,11 +81,6 @@ Supply exceeds demand by four to eight orders of magnitude. The film sets the cu
 >
 > [Stage B0](../build/b0-model-and-parts.md) files this prediction and its interval before anything is bought, and uses it to choose the film volume and the 100 µA range. [Stage B3](../build/b3-choose-the-potential.md) measures the plateau in dry air and closes the factor-of-two test. From then on the measured product $$DK$$ replaces the two inputs that carry 97 % of the variance.
 {: .build-box}
-
-> **With the ODK**
->
-> Print one kit record and redo Task 1 with its measured pressure, temperature and humidity in place of 25 °C and 101.325 kPa. The size of the change is the error you avoid by logging conditions. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

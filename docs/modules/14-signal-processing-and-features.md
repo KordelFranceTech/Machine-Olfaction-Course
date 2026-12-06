@@ -3,11 +3,21 @@ layout: course
 title: "Signal processing and features"
 section: modules
 kicker: "Module 14 · Part 4: signals to meaning"
-meta: "Entry-level graduate · about 4 hours · needs Modules 05, 10 and 11"
+meta: "Graduate · about 4 hours · needs Modules 05, 10 and 11"
 math: true
 ---
 
 **After this module you can** remove a drifting baseline, choose a causal filter and state the delay it adds, deconvolve a slow film response and say what that costs, and compute features that never use a sample from the future.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Use an original ODK export from [O1](../odk-track.md#o1) or the repeat sessions from [O3](../odk-track.md#o3). Retain timestamps and missing-data flags while comparing baseline subtraction and causal filters. Report the extra processing delay and check whether onsets survive. Keep the unmodified export so another reader can rerun every step; an arrival timestamp alone does not establish when molecules reached the sensor.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B2](../build/b2-electrode-and-film.md) measures $$t_{90}$$, and so $$\tau$$. The oxygen steps of [stage B3](../build/b3-choose-the-potential.md) carry a drift and a switch-on transient to practise on. [Stage B6](../build/b6-base-electronics.md) should log raw, time-stamped samples so that any filter can be re-run. [Stage B8](../build/b8-four-element-array.md) reduces each exposure to a few features per element. [Stage B9](../build/b9-two-units-on-a-mobile-base.md) compares onset times at two units: give both the same film and the same filter.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -75,6 +85,10 @@ It delays by about $$\tau_f$$. With $$\alpha = 2/(M+1)$$ it leaves the same nois
 - **Centred and forward–backward filters use the future.** Offline they are fine. In real time every output arrives half a window late; declare that latency.
 - **Filter before you sample.** Interference at 60 Hz sampled at 50 Hz reappears at 10 Hz, and no digital filter removes it afterwards.
 
+[![The windows of a causal and a centered smoother show which observations are available at the reporting time.](../assets/figures/m14-causal-and-centered.svg)](../assets/figures/m14-causal-and-centered.svg)
+
+*Synthetic example: a centered 21-sample mean at 10 Hz uses one second of future data. [Plotted data](../assets/data/learning/m14-causal-and-centered.csv).*
+
 ## Undoing the film
 
 The lag can be inverted. Rearranging the first-order model,
@@ -120,15 +134,6 @@ On a robot every feature must be causal. Four offline habits break the rule.
 | Detrending the whole trace | Its end | Baseline tracked up to the last blank |
 | Scaling with whole-dataset statistics | The test data | Constants fitted on training data only ([Module 15](15-machine-learning-and-domain-shift.md)) |
 
-> **In the build**
->
-> [Stage B2](../build/b2-electrode-and-film.md) measures $$t_{90}$$, and so $$\tau$$. The oxygen steps of [stage B3](../build/b3-choose-the-potential.md) carry a drift and a switch-on transient to practise on. [Stage B6](../build/b6-base-electronics.md) should log raw, time-stamped samples so that any filter can be re-run. [Stage B8](../build/b8-four-element-array.md) reduces each exposure to a few features per element. [Stage B9](../build/b9-two-units-on-a-mobile-base.md) compares onset times at two units: give both the same film and the same filter.
-{: .build-box}
-
-> **With the ODK**
->
-> Stream a kit while you pass a vapour source under it a few times. Practise on that record: subtract the baseline, filter without smearing the onsets, and take the rise time and peak of each pass. Keep the raw file, so that every filter can be re-run. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

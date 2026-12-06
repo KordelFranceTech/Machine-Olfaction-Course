@@ -9,6 +9,11 @@ math: true
 
 **Question.** Three rules search the same plume with the same sensor. Which of them reach the source, at what cost in distance, and how fast may the robot drive before the sensor's response time undoes the search?
 
+> **ODK application · O6 · from simulation to a robot**
+>
+> After the simulation, integrate one ODK on a slow mobile base using a documented interface. Audit time alignment with pose, measure end-to-end response under a supervised test, and choose speed from the resulting delay budget. Keep commanded pose, measured pose and chemical measurements distinct. **Hand in:** repeated trial outcomes and a Wilson interval, with simulation and physical trials labelled separately. The [ODK track](../odk-track.md#o6) links the Isaac Sim/Isaac Lab route; success in a simulator does not establish physical plume navigation.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -71,11 +76,6 @@ The onset rule arrives in all 60 trials, and in every trial of the sweep. Its me
 >
 > [Stage B9](../build/b9-two-units-on-a-mobile-base.md) drives at 0.05 m/s and counts a hit only when a reading rises. This lab is the argument for both choices. The stage's own synthetic trials, [`b9-trials.csv`](../assets/data/build/b9-trials.csv), add what this simulator leaves out: baseline drift and a control with the source capped.
 {: .build-box}
-
-> **With the ODK**
->
-> After the simulation, put a kit on a slow base. Measure its response time from a step, take the speed that Task 2 allows for that $$\tau$$, and apply the onset rule of Task 3 to its stream. Count the trials and report a Wilson interval, as in Task 1. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

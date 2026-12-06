@@ -6,7 +6,19 @@ kicker: "Five parts, each ending in a build stage"
 meta: "Read a module, then do its stage on the bench, with a ready-made kit, or on the synthetic dataset"
 ---
 
-Start with [what you will build](../the-device.md). Each part below supplies the reasoning for one group of stages on the [build track](../build-ladder.md). For scheduling, see the [course plan](../curriculum.md). Not building a sensor? Each module has a green **With the ODK** note that says what to do with a Scentience Olfactory Development Kit at that point ([ODK route](../odk.md)).
+Each module opens with two practical paths: **Path A · Scentience ODK (recommended)** uses a ready-to-use instrument for the experiment; **Path B · Independent reference build** develops the teaching instrument through [B0–B9](../build-ladder.md). Begin with the [ODK setup](../odk.md) or [what you will build](../the-device.md), then follow the same scientific progression below. The [course plan](../curriculum.md) schedules one practical workload. Public data, replay and labelled synthetic datasets support either path when hardware is unavailable.
+
+## ODK integration across the five parts
+
+The ODK provides a ready-to-use instrument for practising the same measurement, uncertainty, learning and robotics methods. The reference build continues to teach electrochemistry from first principles; its design values describe that teaching instrument, not the ODK’s internal design. Keep each result labelled by its source: reference build, ODK, public recording or synthetic data.
+
+| Course part | ODK application | Experiment stages |
+| --- | --- | --- |
+| Foundations | Define the measurand and inspect an exported recording | [O0](../odk-track.md#o0), [O1](../odk-track.md#o1) |
+| The sensing element | Connect the public material and readout examples to observed baseline, response and recovery | [O2](../odk-track.md#o2), [O3](../odk-track.md#o3) |
+| The instrument | Record environmental conditions, examine sampling effects and audit timing through a documented interface | [O1–O3](../odk-track.md#o1), [O5](../odk-track.md#o5) |
+| Signals to meaning | Build features from documented channels and evaluate on whole held-out sessions | [O4](../odk-track.md#o4) |
+| Olfaction for robots | Integrate measured channels with pose or images and compare a bounded robotics or OVLM task with a baseline | [O6](../odk-track.md#o6), [O7](../odk-track.md#o7) |
 
 ## Part 1 · Foundations
 

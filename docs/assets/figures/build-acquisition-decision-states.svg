@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="828pt" height="432pt" viewBox="0 0 828 432" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Separate acquisition states from a recorded event indicator</title>
+<desc id="figure-description">The acquisition cycle checks identity, flushes and settles, measures, purges or regenerates only when allowed, then cools and rechecks a blank and reference before repeating. Every record retains its acquisition state. A separate decision is invalid or warming whenever quality checks fail, ready for valid measurements without the on-condition, or event when a predefined threshold and dwell are met. A lower off threshold and its dwell return the decision to ready. This is a classroom indicator, not a safety alarm.</desc>
+ <title>Separate acquisition states from a recorded event indicator</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Separate acquisition states from a recorded event indicator</dc:title>
+    <dc:description>The acquisition cycle checks identity, flushes and settles, measures, purges or regenerates only when allowed, then cools and rechecks a blank and reference before repeating. Every record retains its acquisition state. A separate decision is invalid or warming whenever quality checks fail, ready for valid measurements without the on-condition, or event when a predefined threshold and dwell are met. A lower off threshold and its dwell return the decision to ready. This is a classroom indicator, not a safety alarm.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432
+L 828 432
+L 828 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.004993 159.055735
+L 144.566824 159.055735
+Q 151.09063 159.055735 151.09063 152.892629
+L 151.09063 91.877884
+Q 151.09063 85.714778 144.566824 85.714778
+L 18.004993 85.714778
+Q 11.481187 85.714778 11.481187 91.877884
+L 11.481187 152.892629
+Q 11.481187 159.055735 18.004993 159.055735
+z
+" clip-path="url(#p422a3482cf)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 155.046244 122.385257
+Q 164.462873 122.385257 171.86704 122.385257
+" clip-path="url(#p422a3482cf)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 165.86704 119.385257
+L 171.86704 122.385257
+L 165.86704 125.385257
+z
+" clip-path="url(#p422a3482cf)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 184.362039 159.055735
+L 310.92387 159.055735
+Q 317.447675 159.055735 317.447675 152.892629
+L 317.447675 91.877884
+Q 317.447675 85.714778 310.92387 85.714778
+L 184.362039 85.714778
+Q 177.838233 85.714778 177.838233 91.877884
+L 177.838233 152.892629
+Q 177.838233 159.055735 184.362039 159.055735
+z
+" clip-path="url(#p422a3482cf)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 321.40329 122.385257
+Q 330.819919 122.385257 338.224086 122.385257
+" clip-path="url(#p422a3482cf)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 332.224086 119.385257
+L 338.224086 122.385257
+L 332.224086 125.385257
+z
+" clip-path="url(#p422a3482cf)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 350.719085 159.055735
+L 477.280915 159.055735
+Q 483.804721 159.055735 483.804721 152.892629
+L 483.804721 91.877884
+Q 483.804721 85.714778 477.280915 85.714778
+L 350.719085 85.714778
+Q 344.195279 85.714778 344.195279 91.877884
+L 344.195279 152.892629
+Q 344.195279 159.055735 350.719085 159.055735
+z
+" clip-path="url(#p422a3482cf)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 487.760336 122.385257
+Q 497.176964 122.385257 504.581132 122.385257
+" clip-path="url(#p422a3482cf)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 498.581132 119.385257
+L 504.581132 122.385257
+L 498.581132 125.385257
+z
+" clip-path="url(#p422a3482cf)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 517.07613 159.055735
+L 643.637961 159.055735
+Q 650.161767 159.055735 650.161767 152.892629
+L 650.161767 91.877884
+Q 650.161767 85.714778 643.637961 85.714778
+L 517.07613 85.714778
+Q 510.552325 85.714778 510.552325 91.877884
+L 510.552325 152.892629
+Q 510.552325 159.055735 517.07613 159.055735
+z
+" clip-path="url(#p422a3482cf)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 654.117382 122.385257
+Q 663.53401 122.385257 670.938177 122.385257
+" clip-path="url(#p422a3482cf)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 664.938177 119.385257
+L 670.938177 122.385257
+L 664.938177 125.385257
+z
+" clip-path="url(#p422a3482cf)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 683.433176 159.055735
+L 809.995007 159.055735
+Q 816.518813 159.055735 816.518813 152.892629
+L 816.518813 91.877884
+Q 816.518813 85.714778 809.995007 85.714778
+L 683.433176 85.714778
+Q 676.90937 85.714778 676.90937 91.877884
+L 676.90937 152.892629
+Q 676.90937 159.055735 683.433176 159.055735
+z
+" clip-path="url(#p422a3482cf)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 18.004993 347.030456
+L 206.542978 347.030456
+Q 213.066784 347.030456 213.066784 340.86735
+L 213.066784 276.771052
+Q 213.066784 270.607946 206.542978 270.607946
+L 18.004993 270.607946
+Q 11.481187 270.607946 11.481187 276.771052
+L 11.481187 340.86735
+Q 11.481187 347.030456 18.004993 347.030456
+z
+" clip-path="url(#p422a3482cf)" style="fill: #0c1419; stroke: #ff8f8f; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 275.695319 347.030456
+L 464.233304 347.030456
+Q 470.75711 347.030456 470.75711 340.86735
+L 470.75711 276.771052
+Q 470.75711 270.607946 464.233304 270.607946
+L 275.695319 270.607946
+Q 269.171513 270.607946 269.171513 276.771052
+L 269.171513 340.86735
+Q 269.171513 347.030456 275.695319 347.030456
+z
+" clip-path="url(#p422a3482cf)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 618.195119 347.030456
+L 806.733104 347.030456
+Q 813.25691 347.030456 813.25691 340.86735
+L 813.25691 276.771052
+Q 813.25691 270.607946 806.733104 270.607946
+L 618.195119 270.607946
+Q 611.671313 270.607946 611.671313 276.771052
+L 611.671313 340.86735
+Q 611.671313 347.030456 618.195119 347.030456
+z
+" clip-path="url(#p422a3482cf)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 476.673689 293.411437
+Q 541.217273 293.411437 603.748396 293.411437
+" clip-path="url(#p422a3482cf)" style="fill: none; stroke: #ffbe78; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 597.748396 290.411437
+L 603.748396 293.411437
+L 597.748396 296.411437
+z
+" clip-path="url(#p422a3482cf)" style="fill: #ffbe78; stroke: #ffbe78; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 605.754734 330.39007
+Q 541.21115 330.39007 478.680027 330.39007
+" clip-path="url(#p422a3482cf)" style="fill: none; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 484.680027 333.39007
+L 478.680027 330.39007
+L 484.680027 327.39007
+z
+" clip-path="url(#p422a3482cf)" style="fill: #8dbdff; stroke: #8dbdff; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #56d9c9; font: 700 12px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="12.785949" y="59.396246" transform="rotate(-0 12.785949 59.396246)">ACQUISITION  ·  Log the state with every record</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(65.135596 119.403749)">Check</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(32.559346 131.161452)">identity + self-test</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(211.268657 119.403749)">Flush + settle</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(193.901821 131.161452)">reference conditions</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(391.689961 119.403749)">Measure</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(365.972344 131.161452)">valid observations</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(540.355327 119.403749)">Purge / recover</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(528.902944 131.161452)">heat only if allowed</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(706.787021 119.403749)">Cool + recheck</text>
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(699.53792 131.161452)">blank + reference</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #aebec7; font: 10.8px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="414" y="188.537214" transform="rotate(-0 414 188.537214)">Recheck passes → next measurement cycle. Any fault → invalidate the chemical decision.</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #ffbe78; font: 700 11.7px 'DejaVu Sans', Arial, sans-serif; text-anchor: start" x="12.785949" y="231.881594" transform="rotate(-0 12.785949 231.881594)">DECISION  ·  A classroom indicator, separate from measurement validity</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(57.628048 299.53692)">INVALID / WARMING</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(53.924142 311.854513)">No chemical decision</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(67.552111 324.172107)">Keep the reason</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(351.613218 299.53692)">READY</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(313.72939 311.854513)">Valid measurements</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(311.334311 324.172107)">On-condition not met</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(694.277158 299.53692)">EVENT</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(656.22919 311.854513)">Valid measurements</text>
+    <text style="fill: #e5edf0; font: 11px 'DejaVu Sans', Arial, sans-serif" transform="translate(664.58919 324.172107)">On-condition met</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ffbe78; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="541.214211" y="278.003673" transform="rotate(-0 541.214211 278.003673)">on threshold + dwell</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #8dbdff; font: 9.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="541.214211" y="351.344629" transform="rotate(-0 541.214211 351.344629)">off threshold + dwell</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf0; font: 10.7px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="414" y="399.287832" transform="rotate(-0 414 399.287832)">Freeze thresholds before evaluation. Count false events, missed events and invalid periods.</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="414" y="14.397896" transform="rotate(-0 414 14.397896)">Acquisition and event decisions are separate states</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p422a3482cf">
+   <rect x="3.00024" y="28.397896" width="821.99952" height="400.601864"/>
+  </clipPath>
+ </defs>
+</svg>

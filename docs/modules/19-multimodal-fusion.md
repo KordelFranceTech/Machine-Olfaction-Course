@@ -3,11 +3,21 @@ layout: course
 title: "Multimodal fusion"
 section: modules
 kicker: "Module 19 · Part 5: olfaction for robots"
-meta: "Entry-level graduate · about 5 hours · needs Modules 16 and 17"
+meta: "Graduate · about 5 hours · needs Modules 16 and 17"
 math: true
 ---
 
 **After this module you can** say what wind, vision and position each add to a gas reading, write a Bayesian update of a source-location belief that uses all of them, work one step by hand, and design a test that shows whether fusion helped.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> At [O6](../odk-track.md#o6), combine the ODK with separately measured pose, wind or images as available, retaining the source and clock of every input. Multiple devices need identity, clock-offset and lag checks before their records can be aligned. At [O7](../odk-track.md#o7), compare a documented OVLM workflow with gas-only and vision-only baselines on the same held-out cases. Record whether inference was on the app’s edge model or the optional cloud service; use only outputs the selected interface actually returns.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B9](../build/b9-two-units-on-a-mobile-base.md) already carries three senses on one clock: two gas units, a wind sensor and logged position. It fuses them with a rule, surge upwind after a bout, and measures the lag that a belief update needs. A camera is a variant there. [Lab 11](../labs/11-fusing-vision-gas-and-wind.md) builds the grid belief on synthetic lane data, adds a camera prior and runs the ablation.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -95,7 +105,17 @@ One hit moved B from 0.30 to 0.77. A miss at the same place would have lowered i
 | A confident wrong prior | A cell with prior zero stays at zero whatever the gas says | Keep the floor $$\epsilon$$; add candidates as they are seen ([Monroy et al. 2018](https://doi.org/10.3390/s18124174)) |
 | Wind that is not the wind | The wind at the robot differs from the wind along the plume's path | Propagate local gas and wind estimates through the map's geometry, with no straight-plume model ([Ojeda et al. 2021](https://doi.org/10.1109/LRA.2021.3057290)) |
 
+## Olfaction, vision and language
+
+[France’s COLIP-2 (2026)](https://arxiv.org/abs/2607.17559) is a preprint/model card proposing a shared representation of molecular structure, sensor readings, images and language. It provides a research example for asking whether olfactory input improves scene interpretation. A coherent description is still a model prediction; chemical identity needs independent evidence.
+
+For Path A, [O7](../odk-track.md#o7) evaluates the documented Scentience OVLM interface. Record the deployed model and inference mode; the paper does not establish which version your app runs. Hold out complete sessions, compare each input alone and together, and include misleading or missing visual context. Measure the benefit of the gas input rather than assuming it.
+
 ## Testing fusion honestly
+
+[![Gas and vision feed a frozen model, while independent reference evidence feeds the evaluator. Separate gas, vision and fusion comparisons share test sessions.](../assets/figures/m19-independent-evaluation.svg)](../assets/figures/m19-independent-evaluation.svg)
+
+*Evaluate predictions against independent reference evidence and compare gas-only, vision-only and fused models.*
 
 A fused system has to beat its parts. Run the same trials with each sense removed, then with each sense wrong.
 
@@ -107,15 +127,6 @@ A fused system has to beat its parts. Run the same trials with each sense remove
 - **Gas without wind has no bearing.** It never localises the source, and does worse than the camera's best guess.
 - **A wrong prior costs more than no prior.** When the camera has not seen the source, the fused robot succeeds in 16 % of trials and the robot with no camera in 23 %. Without the floor it never succeeds.
 
-> **In the build**
->
-> [Stage B9](../build/b9-two-units-on-a-mobile-base.md) already carries three senses on one clock: two gas units, a wind sensor and logged position. It fuses them with a rule, surge upwind after a bout, and measures the lag that a belief update needs. A camera is a variant there. [Lab 11](../labs/11-fusing-vision-gas-and-wind.md) builds the grid belief on synthetic lane data, adds a camera prior and runs the ablation.
-{: .build-box}
-
-> **With the ODK**
->
-> Two kits, a wind sensor and a camera supply every sense in this module. Each kit record carries a device identifier and a timestamp, which pooling the two units and correcting the lag both need. The kit's Python client also reaches a hosted model that scores regions of an image as the source of a smell. Use it as a prior, and run the ablation. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >
@@ -162,4 +173,5 @@ A fused system has to beat its parts. Run the same trials with each sense remove
 > - Yamada et al. (2021), [Multisensory-motor integration in olfactory navigation of silkmoth, Bombyx mori, using virtual reality system](https://doi.org/10.7554/eLife.72001), *eLife* 10, e72001.
 > - Shigaki et al. (2023), [Robust moth-inspired algorithm for odor source localization using multimodal information](https://doi.org/10.3390/s23031475), *Sensors* 23, 1475.
 > - Hassan, Wang & Mahmud (2024), [Robotic odor source localization via vision and olfaction fusion navigation algorithm](https://doi.org/10.3390/s24072309), *Sensors* 24, 2309.
+> - France, K. K. (2026), [COLIP-2: Olfaction-Vision-Language Embeddings](https://arxiv.org/abs/2607.17559), preprint/model card.
 {: .key-papers}

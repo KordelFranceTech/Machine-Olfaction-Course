@@ -8,6 +8,10 @@
 # The readings are SYNTHETIC teaching data shipped with the course (`b7-oxygen.csv`), and the
 # repeated experiments in section 4 are simulated from them. Nothing here is a measurement.
 # Lines marked `# TASK` are yours to change; the code runs as it stands.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 from pathlib import Path
@@ -30,7 +34,7 @@ def data_dir():
     raise FileNotFoundError('Run this from a copy of the course repository so the data folder can be found.')
 
 
-LEVEL, ZERO, SAMPLE = 'oxygen_percent', 'zero_ua', 'sample_ua'      # column names; see "With a kit" at the end
+LEVEL, ZERO, SAMPLE = 'oxygen_percent', 'zero_ua', 'sample_ua'      # synthetic reference-build columns; see the ODK application at the end
 data = pd.read_csv(data_dir() / 'build' / 'b7-oxygen.csv', comment='#')
 data['net'] = data[SAMPLE] - data[ZERO]          # one reading: sample minus its own zero
 day1, day2 = data[data['day'] == 1], data[data['day'] == 2]
@@ -230,10 +234,12 @@ assert max(fail_by_chance.values()) < 0.02 and abs(weak - 0.41) < 0.01
 #         passes at least 95 % of the time and an 80 % instrument passes at most 10 % of the time.
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O2–O3 · repeatability before calibration
 #
-# The same analysis runs on your own recording. Build a table with one row per exposure and the
-# columns `day`, `run`, `kind` (`blank`, `cal`, `low` or `check`), a level, a zero reading and a
-# sample reading, and point `data` at it; set `LEVEL`, `ZERO` and `SAMPLE` to your column names.
-# In section 5, replace the flow-meter term by the uncertainty of your own levels and the 21 in it
-# by whatever sets them.
+# First estimate baseline scatter and repeatability in the original ODK output units, using
+# [O2](../../odk-track.md#o2) and [O3](../../odk-track.md#o3). Complete the calibration tasks above on
+# the labelled synthetic data. A measured ODK concentration calibration additionally needs
+# independently known reference levels, blanks, interferent checks and a held-out day. Nominal liquid
+# additions to a box are not verified gas standards. **Hand in:** separate tables for the measured
+# repeatability and synthetic calibration; leave the measured detection limit unestablished when no
+# reference exists. Do not put ODK readings into columns labelled oxygen percent or microamps.

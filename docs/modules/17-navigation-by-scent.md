@@ -3,11 +3,21 @@ layout: course
 title: "Navigation by scent"
 section: modules
 kicker: "Module 17 · Part 5: olfaction for robots"
-meta: "Entry-level graduate · about 5 hours · needs Modules 03, 14 and 16"
+meta: "Graduate · about 5 hours · needs Modules 03, 14 and 16"
 math: true
 ---
 
 **After this module you can** split an odour-search problem into its sub-tasks, choose a strategy that the plume and the sensor allow, build a gas distribution map from point readings, and judge a published localisation result.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> At [O6](../odk-track.md#o6), combine an ODK stream with an independently recorded robot pose. First use [Lab 09](../labs/09-search-strategies.md) to compare strategies in simulation; then choose a strategy supported by the sensors actually available. Wind-driven search needs wind information, and two-unit timing needs a second device and clock checks. Set speed from measured response and allowable spatial smear, and count failed trials as well as successful ones.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> Stage B9 mounts two calibrated units on a slow ground robot in a fan-driven plume of a benign vapour. First compare arrival times at the two units and see when that comparison misleads. Then run surge-and-cast at a speed chosen from $$d = v\tau$$.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -72,6 +82,10 @@ The first term rewards going where the source probably is. The second rewards go
 
 **Learned.** Agents trained by reinforcement learning in simulated plumes rediscover surging and casting without being told to ([Singh et al. 2023](https://doi.org/10.1038/s42256-022-00599-w)). They inherit every assumption of the simulator.
 
+[![Observation updates a belief, a policy chooses movement and movement changes the next observation.](../assets/figures/m17-active-sensing-loop.svg)](../assets/figures/m17-active-sensing-loop.svg)
+
+*Active sensing closes the observation–belief–action loop; movement can pursue a source or resolve uncertainty.*
+
 ## Map instead of seek
 
 For a leak survey you often want the whole distribution, not one point. The Kernel DM+V algorithm builds it from readings $$r_i$$ taken at positions $$\mathbf x_i$$ ([Lilienthal et al. 2009](https://doi.org/10.1109/IROS.2009.5354304)). For each map cell $$k$$:
@@ -87,6 +101,21 @@ The kernel width $$\sigma$$ sets how far one reading speaks, and $$\sigma_\Omega
 *Synthetic data. One sweep through a meandering plume gives a patchy mean map. The variance map peaks at the source, because that is where readings fluctuate most.*
 
 Mapping has been combined with gas discrimination for emergency response ([Fan et al. 2019](https://doi.org/10.3390/s19030685)). For open sites such as landfills, [Hernandez Bennetts et al. (2012)](https://doi.org/10.3389/fneng.2011.00020) argue that it is a more dependable choice than a bio-inspired search.
+
+<details markdown="1">
+<summary>Research comparison: navigation, transfer and stopping</summary>
+
+Kordel Kade France and collaborators connect three questions that a deployed searcher must answer:
+
+| Question | Reading | Compare in your experiment |
+| --- | --- | --- |
+| How does scent inform motion? | [France & Daescu (2025), *Olfactory Inertial Odometry*](https://arxiv.org/abs/2506.02373), preprint | What the reported robot-arm setting establishes, and what would require a mobile field test |
+| Does the policy transfer? | [France, Daescu, Khan & Peddi (2026), *Chasing Ghosts*](https://arxiv.org/abs/2602.19577), preprint | Simulation and physical results separately; vision removed under the same trial conditions |
+| When should search stop? | [France (2026), *The German Tank Problem & Navigating by Scent*](https://arxiv.org/abs/2610.34583), preprint | Assumptions behind the proposed bound; empirical false declarations and timeouts |
+
+Use these as research proposals to evaluate against the established search baselines above. A source declaration needs its own evidence, even when the path looks plausible.
+
+</details>
 
 ## The platform changes the problem
 
@@ -109,15 +138,6 @@ $$ d = v\,\tau $$
 
 There are three ways out: drive slower; thin the film, since $$\tau \propto L^2$$; or recover the fast signal in software by detecting onsets in the derivative rather than levels ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098); [Drix & Schmuker 2021](https://doi.org/10.1021/acssensors.0c02006)).
 
-> **In the build**
->
-> Stage B9 mounts two calibrated units on a slow ground robot in a fan-driven plume of a benign vapour. First compare arrival times at the two units and see when that comparison misleads. Then run surge-and-cast at a speed chosen from $$d = v\tau$$.
-{: .build-box}
-
-> **With the ODK**
->
-> A kit on a slow wheeled base is enough to try every strategy here. Measure its response time first, set the speed from $$d = v\tau$$, and log pose beside the stream. [Lab 09](../labs/09-search-strategies.md) compares the strategies in simulation before you spend an afternoon on one. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

@@ -3,11 +3,21 @@ layout: course
 title: "Breath sensing and clinical evidence"
 section: modules
 kicker: "Module 12 · Part 4: signals to meaning"
-meta: "Entry-level graduate · about 4 hours · needs Modules 08 and 11"
+meta: "Graduate · about 4 hours · needs Modules 08 and 11"
 math: true
 ---
 
 **After this module you can** say why exhaled breath is a hard sample, work out the resolution a breath sensor needs from published cut points, and find three common flaws in a study that claims a sensor detects a condition.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Use this module to distinguish a recorded compound channel from a clinical claim. The ODK is a general olfactory sensor, not a laboratory analytical instrument; the course’s ODK exercises do not involve testing people or diagnosing conditions. At [O7](../odk-track.md#o7), state what your application has actually demonstrated, and practise the evidence checks below on the published and synthetic examples.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> The reference build is never tested on people and makes no diagnostic claim. Its breath work ends at analytical validity: [stage B5](../build/b5-sampling-path.md) tests the sampling path with simulated breath (4–6 % CO₂, 42–91 % relative humidity, 31–35 °C), and [stage B7](../build/b7-calibration.md) gives the detection limit. [Stage B8](../build/b8-four-element-array.md) applies the remedies for traps 2 and 3: a fault rule written before any label is read, and a test day the model has never seen.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -59,6 +69,15 @@ where $$\Phi$$ is the standard normal distribution function. Keeping $$P$$ below
 
 As a current, that is very little. In stage B3, 21 % oxygen gives 27 µA, and 25 ppb is $$1.2\times10^{-7}$$ of that fraction. If nitric oxide behaved in the film as oxygen does, which no source shows, 25 ppb would give about 3 pA and 3 ppb about 0.4 pA: the bottom of the potentiostat's range, beside an oxygen current eight million times larger.
 
+**Published case.** [Banga, Paul, France et al. (2022)](https://doi.org/10.1038/s41598-022-08321-x) report an electrochemical breath-sensing prototype and a human pilot study. Read the analytical experiment and the clinical comparison as separate evidence. A group difference motivates validation; it does not by itself establish diagnostic usefulness. This is a reading exercise, not a human-participant lab.
+
+<details markdown="1">
+<summary>Follow the published evidence: France, Prasad and collaborators</summary>
+
+[Banga, France, Paul & Prasad (2024)](https://doi.org/10.1021/acsmeasuresciau.4c00020) study a restricted light/non-smoker cohort; [Paul, France et al. (2025)](https://doi.org/10.1016/j.sbsr.2025.100815) study thoracic malignancy screening with a GC–MS comparison. For each, identify the intended population, independent reference and validation split. These are distinct published studies, not validation of the current ODK. Full records are in the [library](../references/systems-and-validation.md#breath-and-clinical-evidence).
+
+</details>
+
 ## What a study must show
 
 A reading becomes a clinical claim in three steps. Each needs its own evidence.
@@ -99,15 +118,6 @@ $$ \text{PPV} = \frac{\text{sens}\cdot\pi}{\text{sens}\cdot\pi + (1-\text{spec})
 
 Even an honest count is an estimate. Ninety correct out of 100 is 90 %, with a 95 % Wilson interval of 82.6 to 94.5 %.
 
-> **In the build**
->
-> The reference build is never tested on people and makes no diagnostic claim. Its breath work ends at analytical validity: [stage B5](../build/b5-sampling-path.md) tests the sampling path with simulated breath (4–6 % CO₂, 42–91 % relative humidity, 31–35 °C), and [stage B7](../build/b7-calibration.md) gives the detection limit. [Stage B8](../build/b8-four-element-array.md) applies the remedies for traps 2 and 3: a fault rule written before any label is read, and a test day the model has never seen.
-{: .build-box}
-
-> **With the ODK**
->
-> A kit changes nothing here. It is sold for research use, and in this course it is never used on people: the same rule as for the reference build. This module is about evidence, and its three traps wait for any sensor. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >
@@ -146,6 +156,7 @@ Even an honest count is an estimate. Ninety correct out of 100 is 90 %, with a 9
 
 > **Key papers**
 >
+> - Banga, Paul, France, Micklich, Cardwell, Micklich & Prasad (2022), [E.Co.Tech-electrochemical handheld breathalyzer COVID sensing technology](https://doi.org/10.1038/s41598-022-08321-x), *Scientific Reports* 12, 4370.
 > - Horváth et al. (2017), [A European Respiratory Society technical standard: exhaled biomarkers in lung disease](https://doi.org/10.1183/13993003.00965-2016), *Eur. Respir. J.* 49, 1600965.
 > - Dweik et al. (2011), [An official ATS clinical practice guideline: interpretation of exhaled nitric oxide levels (FENO) for clinical applications](https://doi.org/10.1164/rccm.9120-11ST), *Am. J. Respir. Crit. Care Med.* 184, 602–615.
 > - Travers et al. (2007), [Reference ranges for exhaled nitric oxide derived from a random community survey of adults](https://doi.org/10.1164/rccm.200609-1346OC), *Am. J. Respir. Crit. Care Med.* 176, 238–242.

@@ -19,7 +19,7 @@ Answers to the [problem set](problem-set.md). Where a question is open, the answ
 ## Part 1 · Foundations
 {: #part-1}
 
-**1 · Amounts.** (a) $$p = 2000\times10^{-6} \times 98\,000 = 196$$ Pa. $$c = 196/(8.314 \times 295.15) = 0.0799$$ mol/m³. $$\rho = 0.0799 \times 46.07 = 3.68$$ g/m³. (b) The fraction and the partial pressure stay. Both concentrations fall as $$1/T$$, by 2.6 %, to 0.0778 mol/m³. (c) 30 µL is 23.7 mg, or $$5.14\times10^{-4}$$ mol. The box holds $$PV/RT = 0.998$$ mol of gas, so the fraction is 515 ppm: inside the limit.
+**1 · Amounts.** (a) $$p = 2000\times10^{-6} \times 98\,000 = 196$$ Pa. $$c = 196/(8.314 \times 295.15) = 0.0799$$ mol/m³. $$\rho = 0.0799 \times 46.07 = 3.68$$ g/m³. (b) The fraction and the partial pressure stay. Both concentrations fall as $$1/T$$, by 2.6 %, to 0.0778 mol/m³. (c) 30 µL is 23.7 mg, or $$5.14\times10^{-4}$$ mol. The box holds $$PV/RT = 0.998$$ mol of gas, so the nominal fraction is about 515 ppm. This assumes complete evaporation, homogeneous mixing and no loss. It is not a measured headspace concentration, a safe-exposure limit or an ODK calibration. Independent concentration reference measurements, blanks, repeats and environmental controls would be needed to validate the response.
 
 **2 · Potential.** (a) $$25.69 \times \ln 50 = 100.5$$ mV. (b) $$1/(1 + e^{-100/25.69}) = 98.0$$ % and $$1/(1 + e^{-150/25.69}) = 99.7$$ %. (c) The slope is $$(F/RT)\,f(1-f)$$. At −1.10 V it is $$38.9 \times 0.980 \times 0.020 = 0.76$$ per volt, so 10 mV moves the current by 0.76 % of the plateau. At the half-wave, $$38.9 \times 0.25 = 9.7$$ per volt: 9.7 %.
 

@@ -3,11 +3,21 @@ layout: course
 title: "Ionic liquids for the sensing film"
 section: modules
 kicker: "Module 05 · Part 2: the sensing element"
-meta: "Entry-level graduate · about 4 hours · needs Modules 03 and 04"
+meta: "Graduate · about 4 hours · needs Modules 03 and 04"
 math: true
 ---
 
 **After this module you can** choose an ionic liquid for a vapour-sensing film from property data, size the film, predict its response time, and say what water will do to it.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Treat material selection as foundational science for the reference build. With the ODK, compare recorded channels across repeat sessions and temperature or humidity changes at [O2](../odk-track.md#o2) and [O4](../odk-track.md#o4). The comparison tests how your complete instrument behaves; it does not identify the kit’s sensing materials or provide a Scentience functionalisation recipe.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> First film: 1 µL of [EMIM][NTf₂] in a 37 mm² well, 27 µm thick. Second film for the array: [EMIM][BF₄], stored dry and never heated. [Stage B2](../build/b2-electrode-and-film.md) deposits the film, checks its resistance against $$K_\mathrm{cell}/\kappa$$ and measures response time against thickness.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -26,6 +36,8 @@ An ionic liquid is a salt that melts below 100 °C. A *room-temperature* ionic l
 3. **A film that stays.** Its vapour pressure is negligible, so a layer tens of micrometres thick does not dry out as water or an organic solvent would. That is why [ionic-liquid gas sensors can work without a membrane](https://doi.org/10.1021/ac040042w).
 
 These are separate properties. A liquid can conduct well and still dissolve the target poorly. A fourth property, how the ions arrange themselves at the charged gold surface, is the subject of [Module 04](04-electrode-interfaces.md).
+
+A useful materials comparison holds the measurement question fixed while changing the liquid. [Banga, Paul, Muthukumar & Prasad (2020)](https://doi.org/10.3390/s20041124) compare electrochemical behaviour across ionic liquids using nitro compounds. Read this as a published materials study; its response ordering does not establish a universal best film or an ODK specification.
 
 ## Four candidates and one impostor
 
@@ -105,15 +117,6 @@ Diffusion slows roughly in proportion to viscosity, so expect [BMIM][BF₄] to b
 
 Ohmic drop is rarely the limit. An interdigitated electrode with cell constant 8.16 m⁻¹ under [EMIM][NTf₂] ($$\kappa = 0.91$$ S/m) has a film resistance of $$8.16/0.91 = 9.0$$ Ω. At 30 µA that is 0.27 mV.
 
-> **In the build**
->
-> First film: 1 µL of [EMIM][NTf₂] in a 37 mm² well, 27 µm thick. Second film for the array: [EMIM][BF₄], stored dry and never heated. [Stage B2](../build/b2-electrode-and-film.md) deposits the film, checks its resistance against $$K_\mathrm{cell}/\kappa$$ and measures response time against thickness.
-{: .build-box}
-
-> **With the ODK**
->
-> A kit's sensing materials are fixed, so there is no film to choose. Read this module to learn why one material answers one vapour more than another. Then compare the kit's channels on ethanol and on water vapour at [stage B8](../build/b8-four-element-array.md). See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >
@@ -153,6 +156,7 @@ Ohmic drop is rarely the limit. An interdigitated electrode with cell constant 8
 
 > **Key papers**
 >
+> - Banga, Paul, Muthukumar & Prasad (2020), [Characterization of room-temperature ionic liquids to study the electrochemical activity of nitro compounds](https://doi.org/10.3390/s20041124), *Sensors* 20, 1124.
 > - Buzzeo, Hardacre & Compton (2004), [Use of room temperature ionic liquids in gas sensor design](https://doi.org/10.1021/ac040042w), *Anal. Chem.* 76, 4583–4588.
 > - O'Mahony, Silvester, Aldous, Hardacre & Compton (2008), [Effect of water on the electrochemical window and potential limits of room-temperature ionic liquids](https://doi.org/10.1021/je800678e), *J. Chem. Eng. Data* 53, 2884–2891.
 > - Freire, Neves, Marrucho, Coutinho & Fernandes (2010), [Hydrolysis of tetrafluoroborate and hexafluorophosphate counter ions in imidazolium-based ionic liquids](https://doi.org/10.1021/jp903292n), *J. Phys. Chem. A* 114, 3744–3749.

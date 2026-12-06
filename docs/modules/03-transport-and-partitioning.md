@@ -3,11 +3,21 @@ layout: course
 title: "Transport and partitioning"
 section: modules
 kicker: "Module 03 · Part 1: foundations"
-meta: "Entry-level graduate · about 4 hours · needs Modules 01 and 02"
+meta: "Graduate · about 4 hours · needs Modules 01 and 02"
 math: true
 ---
 
 **After this module you can** follow a molecule from the gas stream to the electrode, estimate how long each step takes, turn a Henry's law constant into a partition coefficient, and derive the steady current of a thin film.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> At [O3 · Response and recovery](../odk-track.md#o3), measure the time course of a repeatable, supervised change in the sample, including recovery. Keep the exposure timing separate from the arrival of records. The observed response includes sample delivery and device processing; the film model below is a comparison for the reference build, not a prediction of ODK chemistry or speed. Without a controlled step, report an observed transition time rather than an intrinsic sensor time constant.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B0](../build/b0-model-and-parts.md) turns $$i_\mathrm{ss}$$ and $$L^2/D$$ into code and predicts 27 µA before anything is bought. [Stage B2](../build/b2-electrode-and-film.md) checks that the response time grows as thickness squared. [Stage B3](../build/b3-choose-the-potential.md) measures the oxygen plateau. [Stage B5](../build/b5-sampling-path.md) measures how much of each polar vapour the filter and dryer take.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -70,6 +80,10 @@ $$ i(t) = nFAc\,\sqrt{\frac{D}{\pi t}} $$
 
 It decays as $$t^{-1/2}$$ until about $$L^2/\pi D$$, 0.3 s for oxygen in the build's film, and then levels off at the steady value derived below.
 
+[![An input pulse, a delayed transport response and the response after a second sensor filter show distinct delays and recovery tails.](../assets/figures/m03-transport-cascade.svg)](../assets/figures/m03-transport-cascade.svg)
+
+*Synthetic first-order cascade: transport and sensor dynamics contribute separate delays and recovery tails. [Plotted data](../assets/data/learning/m03-transport-cascade.csv).*
+
 ## Partitioning: how much gets in
 
 At equilibrium a gas at partial pressure $$p$$ dissolves in a liquid to a concentration given by Henry's law. In one common convention:
@@ -117,15 +131,6 @@ The equation says four things.
 
 The electrode also leaves the sample almost untouched. It consumes $$i_\mathrm{ss}/nF = 2.8\times10^{-10}$$ mol/s, while 100 mL/min of air delivers $$1.4\times10^{-5}$$ mol/s of oxygen.
 
-> **In the build**
->
-> [Stage B0](../build/b0-model-and-parts.md) turns $$i_\mathrm{ss}$$ and $$L^2/D$$ into code and predicts 27 µA before anything is bought. [Stage B2](../build/b2-electrode-and-film.md) checks that the response time grows as thickness squared. [Stage B3](../build/b3-choose-the-potential.md) measures the oxygen plateau. [Stage B5](../build/b5-sampling-path.md) measures how much of each polar vapour the filter and dryer take.
-{: .build-box}
-
-> **With the ODK**
->
-> Time a step. Hold a vial of ethanol under a kit, then take it away, and read $$t_{90}$$ for the rise and for the fall. Compare with the 2.5 s derived here for a 27 µm film. The slower of the sensor and the air path to it sets what you can resolve. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

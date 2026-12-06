@@ -3,11 +3,21 @@ layout: course
 title: "Molecules and measurement"
 section: modules
 kicker: "Module 01 · Part 1: foundations"
-meta: "Entry-level graduate · about 3 hours · no prerequisites"
+meta: "Graduate · about 3 hours · undergraduate STEM foundations"
 math: true
 ---
 
 **After this module you can** state exactly what a gas sensor is asked to measure, convert between amount fraction, partial pressure and concentration, and place any sensing technology, including the reference build, on a map of what it responds to, how fast, and at what cost in power.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Open one ODK export and write the measurand for a labelled compound channel: quantity, documented unit, location, averaging time and conditions. Keep temperature and relative humidity beside it. For a concentration conversion, use pressure only if it is available and documented; otherwise record an independently measured value or label the assumed value. A channel label does not independently establish the composition of a mixture. Start at [O1 · Understand the record](../odk-track.md#o1).
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> [Stage B0](../build/b0-model-and-parts.md) uses $$c = xP/RT$$ to turn 21 % oxygen into 8.58 mol/m³, the input of the current prediction. [Stage B5](../build/b5-sampling-path.md) measures what the filter and dryer remove between inlet and film. [Stage B7](../build/b7-calibration.md) ties the reported value back to the inlet, with pressure, temperature and humidity recorded.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -89,7 +99,7 @@ Six families cover almost every gas sensor you will meet ([Röck et al. 2008](ht
 | Photoionisation | Ion current after an ultraviolet lamp ionises the gas | Molecules that a 10.6 eV photon can ionise: most organic vapours; not oxygen, carbon dioxide or water | No selectivity; humidity lowers the signal; the lamp window fouls |
 | Optical absorption | Infrared light absorbed at wavelengths set by the molecule | Molecules with an infrared band, such as carbon dioxide; not oxygen or nitrogen | Sensitivity needs path length, hence size |
 | Mass-sensitive | Frequency of a coated quartz or surface-wave resonator | Any vapour that the coating absorbs | The coating sets selectivity, and ages |
-| Biological | Voltage from receptors, cells or an insect antenna | What the receptors bind | Lives for hours ([Anderson et al. 2020](https://doi.org/10.1088/1748-3190/abbd81)) |
+| Biological | Electrical or optical response from receptors, cells or tissue | Odorants that interact with the biological preparation | Stability and reproducibility depend on the preparation ([Deng & Nakamoto 2023](https://doi.org/10.3390/bios13121000)) |
 
 Do not call every electrical gas sensor electrochemical. The resistance of a hot oxide and a current across an electrode–electrolyte interface obey different physics.
 
@@ -112,15 +122,6 @@ The reference build is electrochemical: a film of ionic liquid, a salt that is l
 
 It is faster than a commercial electrochemical cell, because an ionic-liquid film needs no membrane over it ([Buzzeo et al. 2004](https://doi.org/10.1021/ac040042w)), and it draws less than a thousandth of the power of a heated oxide. It is slower than a photoionisation detector or a well-driven metal-oxide sensor, which matters once it rides on a robot ([Module 16](16-olfaction-and-active-sampling.md)). Impedance responds to everything that enters the film, so selectivity has to come from the film chemistry, an array or timing ([Module 13](13-arrays-and-selectivity.md)).
 
-> **In the build**
->
-> [Stage B0](../build/b0-model-and-parts.md) uses $$c = xP/RT$$ to turn 21 % oxygen into 8.58 mol/m³, the input of the current prediction. [Stage B5](../build/b5-sampling-path.md) measures what the filter and dryer remove between inlet and film. [Stage B7](../build/b7-calibration.md) ties the reported value back to the inlet, with pressure, temperature and humidity recorded.
-{: .build-box}
-
-> **With the ODK**
->
-> Print one record from a kit. It carries pressure, temperature and humidity beside every gas channel: the conditions without which, this module says, a concentration means little. Convert one reading between amount fraction and mass concentration at the logged conditions. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >
@@ -158,6 +159,7 @@ It is faster than a commercial electrochemical cell, because an ionic-liquid fil
 
 > **Key papers**
 >
+> - Deng & Nakamoto (2023), [Biosensors for odor detection: a review](https://doi.org/10.3390/bios13121000), *Biosensors* 13, 1000. Compare organ, cell and receptor approaches.
 > - Persaud & Dodd (1982), [Analysis of discrimination mechanisms in the mammalian olfactory system using a model nose](https://doi.org/10.1038/299352a0), *Nature* 299, 352–355.
 > - Röck, Barsan & Weimar (2008), [Electronic nose: current status and future trends](https://doi.org/10.1021/cr068121q), *Chem. Rev.* 108, 705–725.
 > - Burgués, Jiménez-Soto & Marco (2018), [Estimation of the limit of detection in semiconductor gas sensors through linearized calibration models](https://doi.org/10.1016/j.aca.2018.01.062), *Anal. Chim. Acta* 1013, 13–25.

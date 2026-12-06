@@ -8,6 +8,10 @@
 # The film calculations use the design values of the course. The stored-sample readings are
 # SYNTHETIC: generated below from invented rate constants plus noise. Nothing is a measurement.
 # Lines marked `# TASK` are yours to change; the code runs as it stands.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 import warnings
@@ -262,8 +266,10 @@ assert abs(t_wet - 2.1) < 0.05
 #         that would lengthen it most: thicker wall, different lining, or a fuller bag?
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O3 · response and recovery
 #
-# Sections 4 and 5 run on your own recording of a closed box. Make a table with the columns
-# `hold_h` (hours since the level was set) and `recovery` (the channel reading divided by its first
-# plateau value), and pass it to `fit_rate()`. Subtract the reading of a blank box first.
+# Use a repeated recording from [O3](../../odk-track.md#o3) to compare response and recovery between
+# sessions, alongside temperature and humidity. Keep the storage-loss tasks above on their synthetic
+# data unless a supervised experiment also measures the inlet concentration and has controls for
+# leaks, adsorption and instrument drift. A declining ODK output in a box alone cannot identify sample
+# loss. **Hand in:** the observed time course, repeatability and at least two competing explanations.

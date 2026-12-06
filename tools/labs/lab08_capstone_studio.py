@@ -9,6 +9,10 @@
 # Every input is a design value or comes from a synthetic record. Nothing here is a measurement,
 # so every result stands on rung 1 of the evidence ladder: a model. Lines marked `# TASK` are yours
 # to change; the code runs as it stands.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 import warnings
@@ -274,9 +278,12 @@ print(EVIDENCE.to_string(index=False))
 #         earlier labs and stages. A simulated or synthetic result is rung 1, whatever its size.
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O7 · an ODK application with evidence
 #
-# A kit-based design uses the same requirements, checks and evidence table. Leave the film rows out:
-# they describe the reference build. Take `blank_sd` and `slope` from your own blank and calibration
-# of one gas channel and call `detection_limit`. Compare the 90 % time you measured on a step
-# directly with the limit of R1.
+# Build the capstone around a local recording workflow, a held-out condition classifier, a robot
+# integration, or a comparison with the app's edge OVLM. Use the [design dossier](../../design-studio.md)
+# and [O7](../../odk-track.md#o7). **Hand in:** versioned inputs, a simple baseline, held-out results,
+# one tested failure path and your limits of interpretation. The calculator above models the optional
+# reference build; its film dimensions, microamp values and detection limits are not ODK parameters.
+# Use a separate budget in your actual units. A measured concentration detection limit remains
+# unestablished without reference standards.

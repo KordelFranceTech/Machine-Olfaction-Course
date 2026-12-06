@@ -7,6 +7,10 @@
 #
 # Every number here is computed from the design values of the course. Nothing is a measurement.
 # Lines marked `# TASK` are yours to change; the code runs as it stands.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 from pathlib import Path
@@ -274,8 +278,11 @@ total = np.sqrt((sigma ** 2).sum())
 print(f'90 % interval: {i_nominal * np.exp(-1.645 * total):.0f} to {i_nominal * np.exp(1.645 * total):.0f} uA')
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O1 · units and exported fields
 #
-# Print one record from the kit and read its pressure, temperature and humidity. Convert them to
-# Pa, K and a fraction, pass the first two to `state()` in place of `P0` and `T0`, and use the third
-# in the water row. Check the units of those keys in your own record before you convert.
+# Inspect one app export using the [ODK data guide](../../odk-data.md). List the compound labels and
+# their documented units beside temperature and relative humidity. Redo Task 1 only for a channel
+# whose amount-fraction unit is confirmed; use an independently measured pressure, or label 101.325
+# kPa as an assumption. Pressure is not required to be present in an ODK record. **Hand in:** the
+# field map, a unit conversion and the effect of the assumed pressure. Continue at
+# [O1](../../odk-track.md#o1).

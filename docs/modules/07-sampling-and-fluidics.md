@@ -3,11 +3,21 @@ layout: course
 title: "Sampling and fluidics"
 section: modules
 kicker: "Module 07 · Part 3: the instrument"
-meta: "Entry-level graduate · about 4 hours · needs Modules 03 and 06"
+meta: "Graduate · about 4 hours · needs Modules 03 and 06"
 math: true
 ---
 
 **After this module you can** size a gas path for flow, delay and pressure drop, predict how a mixing volume blunts a step or a pulse, and trace a slow tail to the part of the path that causes it.
+
+> **Path A · Scentience ODK (recommended)**
+>
+> At [O3](../odk-track.md#o3), describe where air reaches the ODK and record any enclosure or external sampling path. A supervised comparison can change one path component at a time while holding the source and flow conditions fixed. Use the volume-over-flow calculations below as predictions to test. A changed time course can include delivery, mixing and device response; do not assign the whole change to the sensor.
+{: .odk-box}
+
+> **Path B · Independent reference build**
+>
+> Flow is 100 mL/min through 0.2 m of 2 mm PTFE tube, a 1 µm particle filter, a dryer with a bypass, and one straight channel over the film; flow meter and pump come last. The path adds 0.8 s on bypass and 3.8 s through the dryer, against about 2.5 s for the film. [Stage B4](../build/b4-cartridge-and-contacts.md) builds and leak-tests the cell. [Stage B5](../build/b5-sampling-path.md) measures delay and recovery, element by element.
+{: .build-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -131,15 +141,6 @@ The gas above the film is renewed, and vapour crosses it, about twenty-five time
 
 The geometry is the reason. With inlet and outlet at opposite ends of one channel, every part of the volume lies on a path from one to the other and is swept by the flow. A pocket beside the stream is not. It exchanges by diffusion alone, in a time $$\ell^2/D$$: about 10 s for a pocket 10 mm deep, a hundred transit times. In the signal that is a slow tail, easily mistaken for sensor memory. Such dead volumes hide in tees, unused ports, oversized fittings and recessed sensor mounts.
 
-> **In the build**
->
-> Flow is 100 mL/min through 0.2 m of 2 mm PTFE tube, a 1 µm particle filter, a dryer with a bypass, and one straight channel over the film; flow meter and pump come last. The path adds 0.8 s on bypass and 3.8 s through the dryer, against about 2.5 s for the film. [Stage B4](../build/b4-cartridge-and-contacts.md) builds and leak-tests the cell. [Stage B5](../build/b5-sampling-path.md) measures delay and recovery, element by element.
-{: .build-box}
-
-> **With the ODK**
->
-> With a small pump, draw air through a tube into a closed box that holds a kit. Repeat one step with 0.2 m of tube, then 2 m. The added delay should be the tube's volume over the flow, and the smear the box's volume over the flow. Check both. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

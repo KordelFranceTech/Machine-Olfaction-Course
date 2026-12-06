@@ -9,6 +9,11 @@ math: true
 
 **Question.** An array and a panel describe the same six stimuli in spaces that share no axes. Does the array order the differences between them as the panel does, and how much of the answer is noise, baseline and luck?
 
+> **ODK application · O7 · what an olfactory representation means**
+>
+> Use the synthetic exercise to learn how to compare representations and account for noise. An ODK extension needs repeated recordings of permitted stimuli and a compatible public ratings dataset with the same stimulus identities and conditions; unmatched labels cannot establish perceptual agreement. **Hand in:** the stimulus match, baselines and noise ceiling, or a clear statement that the comparison remains synthetic. The app's OVLM can be evaluated in [O7](../odk-track.md#o7), but its descriptions are predictions rather than human ratings or chemical ground truth. This lab does not ask students to expose a human panel.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -84,11 +89,6 @@ A defensible rule: all six stimuli and at least 20 raters, with the score report
 >
 > [Stage B8](../build/b8-four-element-array.md) already produces the array side: four numbers per run, scaled to unit length, with the twins flagging bad runs. To run the test on the bench, add isopropanol and the three mixtures to the stage's run list, six runs each over two days, and load the features in place of `raw_runs`. Task 3 shows why the stage builds a diverse pair.
 {: .build-box}
-
-> **With the ODK**
->
-> A kit's gas channels are the machine side, with no array to build: record the six stimuli, six runs each, and load the responses as `raw_runs`. The kit's Python client also reaches pretrained models that predict odour descriptors from a molecule's structure. Score one against a panel exactly as Task 3 scores composition. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

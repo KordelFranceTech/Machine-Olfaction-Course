@@ -7,6 +7,10 @@
 #
 # The record is synthetic, and so are the isopropanol runs made in section 5. Nothing here is a
 # measurement. Lines marked `# TASK` are yours to change; the code runs as it stands.
+#
+# For an ODK integration, read the application at the end and the
+# [ODK data guide](../../odk-data.md). The synthetic values here are not ODK specifications.
+
 
 # %%
 from pathlib import Path
@@ -297,9 +301,12 @@ plt.show()
 #         when it answers, and isopropanol rejected. Which of the three numbers would you give up?
 
 # %% [markdown]
-# ## With a kit
+# ## ODK application · O4 · a session the model has not seen
 #
-# Record the same steps on three or more days and reduce each step to one number per gas channel.
-# Build a table like `features` with your channel columns in place of `y_e1_pct` to `y_e4_pct`, plus
-# `day`, `role`, `vapour` and `level`, and set `Y_COLS` and `CLASSES` to match. The pair rule and the
-# two ratios assume twins; with a kit, drop the rule and use each channel divided by the largest.
+# Record the same permitted conditions on at least three days, retaining baseline periods,
+# temperature, humidity and session labels. Use your own named features rather than relabelling them
+# as the notebook's four film-conductance columns. Fit baseline correction, scaling and model choices
+# on the training days, then test the held-out day. **Hand in:** random-split and leave-one-day-out
+# scores, a temperature-and-humidity-only baseline and a record of rejected or missing samples. Treat
+# performance as discrimination of these recorded conditions, not identification of arbitrary gases.
+# See [O4](../../odk-track.md#o4).

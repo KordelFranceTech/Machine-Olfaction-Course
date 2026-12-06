@@ -10,6 +10,11 @@ math: true
 
 **You make** a calibration for oxygen by amperometry and for ethanol by impedance, each with a critical value and a detection limit. **You prove** that both limits come from blanks, and that they hold on a different day with freshly prepared standards.
 
+> **ODK route**
+>
+> The core ODK exercise at [O3](../odk-track.md#o3) is repeatability and recovery. Extending it to calibration requires independently established concentrations at the sensor and the blank, replicate and second-day checks below. A liquid dose in a closed box is only a nominal preparation calculation until evaporation, mixing, losses and concentration are verified. Without that reference, use this stage’s synthetic datasets for detection-limit calculations and do not claim an ODK detection limit.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -105,11 +110,6 @@ The synthetic set gives:
 
 - [`b7-oxygen.csv`](../assets/data/build/b7-oxygen.csv): both days for the oxygen element. Compute $$y_C$$ and $$c_D$$ from the day-1 blanks, fit the calibration, and apply every row of the acceptance test.
 - [`b7-ethanol.csv`](../assets/data/build/b7-ethanol.csv): the same for ethanol. Repeat the day-2 test with a threshold on `r_sample_ohm` alone and see what pairing bought.
-
-> **With the ODK**
->
-> Run this stage unchanged on one gas channel. Set the levels by injecting microlitres of ethanol into a closed box: no cylinders, no flow meters ([ODK route](../odk.md)). Twenty blanks, five levels three times, the detection limit, then day 2 with fresh injections. Pair each reading with the zero before it.
-{: .odk-box}
 
 > **Variants**
 >

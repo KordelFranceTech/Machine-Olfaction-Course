@@ -10,6 +10,11 @@ math: true
 
 **You make** a gold interdigitated electrode carrying an ionic-liquid film of known thickness. **You prove** that its resistance and its response time match what [Module 05](../modules/05-ionic-liquids-and-materials.md) predicts.
 
+> **ODK route**
+>
+> The ODK needs no film fabrication. Work this stage on its datasets to understand the thickness experiment. At [O3](../odk-track.md#o3), measure the kit’s observed response and recovery with a documented sample change. The 27 µm film and its predicted time below describe only the reference build, not the kit.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -82,11 +87,6 @@ Two synthetic files stand in for the measurements.
 
 - [`b2-impedance.csv`](../assets/data/build/b2-impedance.csv): spectra of five films. Fit each and decide which pass.
 - [`b2-humidity-step.csv`](../assets/data/build/b2-humidity-step.csv): the step response of four thicknesses. Find each $$t_{90}$$, the slope, and $$D$$.
-
-> **With the ODK**
->
-> Nothing to build: a kit's sensing elements are sealed. Work this stage's datasets. One experiment carries over: time the kit's rise after a step in vapour, and compare it with the 2.5 s predicted here for a 27 µm film. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Safety**
 >

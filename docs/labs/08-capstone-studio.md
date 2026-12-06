@@ -7,7 +7,12 @@ meta: "Three to five weeks · needs Module 20 and your earlier labs"
 math: true
 ---
 
-**Question.** You change one thing in the reference build. Which requirements does the change put at risk, what evidence would show that it worked, and can you defend that evidence in front of reviewers?
+**Question.** You change one thing in a sensing system or its application. Which requirements does the change put at risk, what evidence would show that it worked, and can you defend that evidence in front of reviewers?
+
+> **Path A · Scentience ODK (recommended)**
+>
+> Build the capstone around a local recording workflow, a held-out condition classifier, a robot integration, or a comparison with the app's edge OVLM. Use the [design dossier](../design-studio.md) and [O7](../odk-track.md#o7). **Hand in:** versioned inputs, a simple baseline, held-out results, one tested failure path and your limits of interpretation. The calculator below models the reference build; its film dimensions, microamp values and detection limits are not ODK parameters. Use a separate budget in your actual units. A measured concentration detection limit remains unestablished without reference standards.
+{: .odk-box}
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -20,7 +25,7 @@ math: true
 ## What you need
 
 - The notebook [`lab08-capstone-studio.ipynb`](../assets/notebooks/lab08-capstone-studio.ipynb), a budget calculator. It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab08_capstone_studio.py`.
-- A copy of the [design dossier](../design-studio.md), the list of [design variants](../derivative-projects.md), and [Scope and safe use](../responsible-innovation.md).
+- A copy of the [design dossier](../design-studio.md) and [benchmark card](../benchmark-card.md), the list of [design variants](../derivative-projects.md), and [Scope and safe use](../responsible-innovation.md).
 - Your results from the earlier labs and stages.
 - Three relations from [Module 20](../modules/20-system-design-and-evidence.md): the noise of a $$T$$-second average, the detection limit over a slope $$b$$, and the response time as a sum of delays.
 
@@ -28,12 +33,18 @@ $$ \sigma(T) = \sqrt{\sigma_s^2\,\frac{\Delta t}{T} + \frac{(rT)^2}{2}}, \qquad 
 
 The calculator reads a design as a table of values with sources. Every result it gives is a model. Lines marked `# TASK` are the ones you change.
 
+## One capstone, two paths
+
+Choose Path A to evaluate an ODK application, or Path B to evaluate the independent reference build or one of its design variants. Both paths must compare a declared change with a baseline under the same conditions. The evidence can be measured, replayed or simulated; state which, and do not claim that replay verifies physical hardware. Complete one capstone, not both.
+
+Use the [benchmark card](../benchmark-card.md) to distinguish the task from the sensor. Detecting an event, quantifying a calibrated concentration, classifying a recorded condition, localising a source and describing a scene require different references and metrics. A successful result for one is not automatically evidence for the others.
+
 ## Tasks
 
-1. **Choose and scope.** Pick one design variant, or a system built on a kit. Write sections 1 and 2 of the dossier: the question, the decision its answer supports, the measurand, and what the reading is not. *Hand in* both sections, checked against Scope and safe use.
+1. **Choose and scope.** Pick one design variant, or an ODK application from the [projects](../projects/index.md). Write sections 1 and 2 of the dossier: the question, the decision its answer supports, the measurand, and what the reading is not. *Hand in* both sections, checked against Scope and safe use.
 2. **Write requirements.** Write three to five. Each names a quantity, a limit, the conditions and a test that can fail. One must be a refusal: a fault that raises a flag instead of a number. Enter them in the notebook's `REQUIREMENTS` table. *Hand in* sections 3 and 5, with the date on which each limit was fixed.
-3. **Budget the variant.** Enter your variant in `VARIANTS` as changed rows. Give each a source: a paper, a datasheet, a derivation, an earlier lab, or "to confirm by measurement". Run the calculator. *Hand in* section 4; the signal, detection limit, response time, error and running time beside the reference; the verdict on each requirement; and the tolerance on the input behind your narrowest margin.
-4. **Collect evidence.** Fill section 6 from your labs and stages: one row per test, pass or fail, with its rung on the evidence ladder, the devices and days, and the data file. Keep predicted and measured values in separate columns. *Hand in* sections 6 and 7, with the next test for each open risk.
+3. **Budget the variant.** Enter your variant in `VARIANTS` as changed rows. Give each a source: a paper, a datasheet, a derivation, an earlier lab, or "to confirm by measurement". Run the calculator. *Hand in* section 4; the signal, detection limit, response time, error and running time beside the reference; the verdict on each requirement; and the tolerance on the input behind your narrowest margin. For an ODK application, use a separate table of measured sampling intervals, gaps, response or processing delays, runtime and validation errors in their actual units; mark unknowns explicitly. Use the calculator only for quantities its model represents, and claim a concentration detection limit only with reference-based calibration.
+4. **Collect evidence.** Complete the benchmark card before evaluating: task and context, reference independent of predictions, session split, simple and environmental baselines, metric, uncertainty and failure policy. Fill section 6 from your labs and stages: one row per test, pass or fail, with its rung on the evidence ladder, the devices and days, and the data file. Keep predicted and measured values in separate columns. *Hand in* sections 6 and 7 and the benchmark card, with the next test for each open risk and [citations](../references/citing-the-course.md) for the methods, data and software used.
 5. **Defend.** Present the dossier to two reviewers in ten minutes and answer questions for ten more. Reviewers ask the questions in Module 20's box "How to read a claim". *Hand in* their three strongest objections and what you changed.
 
 ## What good work shows
@@ -41,7 +52,7 @@ The calculator reads a design as a table of values with sources. Every result it
 <details markdown="1">
 <summary>Show</summary>
 
-**Task 3.** The notebook ships with the reference build and three example variants.
+**Task 3.** The notebook ships with the reference build and three example variants. The numbers below belong to that model. For an ODK application, good work instead shows relevant measured timings and validation errors beside dated requirements, and keeps unknown calibration quantities unknown.
 
 | Quantity | Reference | Through the dryer | Gel film, 6 µm | Warm film, 50 °C |
 | --- | --- | --- | --- | --- |
@@ -66,22 +77,17 @@ For the reference build, the 6 s limit leaves 4.2 s for the film. That allows a 
 - Every design value has a source, or says "to confirm by measurement".
 - The budgets add up, in consistent units, and the binding requirement is named.
 - Every result has a rung, and no simulated number sits in a measured column.
-- A refusal has been tested.
+- A refusal has been tested, and failures, missing records and abstentions have a declared scoring policy.
 - Each open risk names its next test.
 
 A negative result from a sound test earns full marks. Marking follows the [assessment rubrics](../assessments/index.md).
 
 </details>
 
-> **In the build**
+> **Path B · Independent reference build**
 >
 > Write the requirement table and the budgets before [stage B0](../build/b0-model-and-parts.md). After [stage B7](../build/b7-calibration.md), replace each design value with the measured one and run the calculator again. A pass at [stage B9](../build/b9-two-units-on-a-mobile-base.md) is rung 4 at best, so report it as that.
 {: .build-box}
-
-> **With the ODK**
->
-> A kit-based system is an allowed capstone: same dossier, same evidence ladder. Its design values are the ones you measure: slope, blank scatter and response time of each gas channel you use. Enter them in section 4 and in the notebook's `detection_limit`. A purchased sensor moves no claim up a rung. See the [ODK route](../odk.md).
-{: .odk-box}
 
 ## Going further
 

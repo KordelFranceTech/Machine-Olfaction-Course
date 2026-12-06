@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="417.6pt" viewBox="0 0 792 417.6" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Fill, seal, store and replay a test-gas sample</title>
+<desc id="figure-description">Three stages for a purchased low-pressure sampling bag. Fill with controlled test gas through its inlet while the outlet is closed, recording time and volume. Seal both ports, retain a sample identifier, and log storage duration and conditions. Reconnect with inlet closed and outlet open; a downstream pump draws the sample through the cell and flow meter. Verify valve directions and ratings. A matched blank and fresh references before and after the sample distinguish background, storage change and instrument drift.</desc>
+ <title>Fill, seal, store and replay a test-gas sample</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Fill, seal, store and replay a test-gas sample</dc:title>
+    <dc:description>Three stages for a purchased low-pressure sampling bag. Fill with controlled test gas through its inlet while the outlet is closed, recording time and volume. Seal both ports, retain a sample identifier, and log storage duration and conditions. Reconnect with inlet closed and outlet open; a downstream pump draws the sample through the cell and flow meter. Verify valve directions and ratings. A matched blank and fresh references before and after the sample distinguish background, storage change and instrument drift.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original curriculum teaching figure</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 417.6
+L 792 417.6
+L 792 0
+L 0 0
+z
+" style="fill: #0c1419"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.065231 193.821028
+L 243.385093 193.821028
+Q 249.935089 193.821028 249.935089 187.38433
+L 249.935089 91.477534
+Q 249.935089 85.040836 243.385093 85.040836
+L 18.065231 85.040836
+Q 11.515235 85.040836 11.515235 91.477534
+L 11.515235 187.38433
+Q 11.515235 193.821028 18.065231 193.821028
+z
+" clip-path="url(#p81af7577a4)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 283.340069 193.821028
+L 508.659931 193.821028
+Q 515.209927 193.821028 515.209927 187.38433
+L 515.209927 91.477534
+Q 515.209927 85.040836 508.659931 85.040836
+L 283.340069 85.040836
+Q 276.790073 85.040836 276.790073 91.477534
+L 276.790073 187.38433
+Q 276.790073 193.821028 283.340069 193.821028
+z
+" clip-path="url(#p81af7577a4)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 548.614907 193.821028
+L 773.934769 193.821028
+Q 780.484765 193.821028 780.484765 187.38433
+L 780.484765 91.477534
+Q 780.484765 85.040836 773.934769 85.040836
+L 548.614907 85.040836
+Q 542.064911 85.040836 542.064911 91.477534
+L 542.064911 187.38433
+Q 542.064911 193.821028 548.614907 193.821028
+z
+" clip-path="url(#p81af7577a4)" style="fill: #0c1419; stroke: #56d9c9; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 255.207868 139.109097
+Q 263.362531 139.109097 269.504732 139.109097
+" clip-path="url(#p81af7577a4)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 263.504732 136.109097
+L 269.504732 139.109097
+L 263.504732 142.109097
+z
+" clip-path="url(#p81af7577a4)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 520.482706 139.109097
+Q 528.637369 139.109097 534.77957 139.109097
+" clip-path="url(#p81af7577a4)" style="fill: none; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 528.77957 136.109097
+L 534.77957 139.109097
+L 528.77957 142.109097
+z
+" clip-path="url(#p81af7577a4)" style="fill: #56d9c9; stroke: #56d9c9; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 37.715219 354.738471
+L 348.185029 354.738471
+Q 354.735025 354.738471 354.735025 348.301773
+L 354.735025 278.141768
+Q 354.735025 271.70507 348.185029 271.70507
+L 37.715219 271.70507
+Q 31.165223 271.70507 31.165223 278.141768
+L 31.165223 348.301773
+Q 31.165223 354.738471 37.715219 354.738471
+z
+" clip-path="url(#p81af7577a4)" style="fill: #0c1419; stroke: #8dbdff; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 443.814971 354.738471
+L 754.284781 354.738471
+Q 760.834777 354.738471 760.834777 348.301773
+L 760.834777 278.141768
+Q 760.834777 271.70507 754.284781 271.70507
+L 443.814971 271.70507
+Q 437.264975 271.70507 437.264975 278.141768
+L 437.264975 348.301773
+Q 437.264975 354.738471 443.814971 354.738471
+z
+" clip-path="url(#p81af7577a4)" style="fill: #0c1419; stroke: #ffbe78; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(119.51256 123.568734)">FILL</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(56.500935 136.222262)">Controlled test gas → inlet</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(93.285084 148.87579)">Outlet closed</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(52.99617 161.529318)">Record fill time and volume</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(354.52282 123.568734)">SEAL + STORE</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(346.614586 136.222262)">Both ports closed</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(323.637625 148.87579)">Keep the same sample ID</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(307.618992 161.529318)">Record duration and conditions</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(596.584104 123.568734)">RECONNECT + REPLAY</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(592.720916 136.222262)">Inlet closed; outlet open</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(582.397307 148.87579)">Bag → cell → meter → pump</text>
+    <text style="fill: #e5edf0; font: 11.3px 'DejaVu Sans', Arial, sans-serif" transform="translate(567.026658 161.529318)">Record delivery and reading time</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #aebec7; font: 11px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="230.970838" transform="rotate(-0 396 230.970838)">Use rated closures and valves; verify their direction before sampling.</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(143.815476 309.95631)">MATCHED BLANK</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(62.667702 322.833794)">Same bag type, fill volume, storage and path</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(544.164329 309.95631)">FRESH REFERENCE</text>
+    <text style="fill: #e5edf0; font: 11.5px 'DejaVu Sans', Arial, sans-serif" transform="translate(468.542845 322.833794)">Measured before and after the stored sample</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf0; font: 10.5px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="394.968662" transform="rotate(-0 396 394.968662)">Compare blank, reference and sample: storage loss, background and drift are different questions.</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e5edf0; font: 700 15px 'DejaVu Sans', Arial, sans-serif; text-anchor: middle" x="396" y="14.397896" transform="rotate(-0 396 14.397896)">A stored sample needs its own history</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p81af7577a4">
+   <rect x="3.00024" y="28.397896" width="785.99952" height="386.201864"/>
+  </clipPath>
+ </defs>
+</svg>

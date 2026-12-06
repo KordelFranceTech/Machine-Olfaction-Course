@@ -10,6 +10,11 @@ math: true
 
 **You make** the gas path: inlet, particle filter, dryer with bypass, flow cell, flow meter and pump. **You prove**, with a number for each of four benign vapours, what the filter and the dryer keep, and that nothing condenses on the way.
 
+> **ODK route**
+>
+> At [O3](../odk-track.md#o3), compare the ODK’s observed response with and without an external path component, using a supervised controlled sample change and unchanged settings. Preserve the temperature and humidity readings. State whether the test measures timing, repeatability or independently referenced analyte recovery; a change in channel amplitude alone does not establish a recovery fraction.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -44,6 +49,20 @@ math: true
 7. **Check for condensation.** Switch to bypass with the inlet, filter and cell at 37 °C and repeat the ethanol step in simulated breath. Watch the humidity at the filter.
 
 Step 4 uses dry air on purpose. The humidity at the film is then the same on every path, so a difference between paths is the element and not the water.
+
+## Stored-sample check
+
+This extension validates a detachable sample as part of the path. Use the purchased gas-sampling bags already in the parts list, with a documented inlet, outlet and compatible closures. Add commercial low-pressure check valves only if their cracking pressure and flow range suit the bag and pump. Follow the bag's rated filling method; never connect an unregulated compressed-gas supply or force a rigid volume into a full bag.
+
+1. **Document the sampler.** Give each bag an identifier; draw the inlet, outlet, valve directions and closures. Record bag material, useful fill volume and manufacturer pressure limits. Check forward flow and reverse sealing by the supplier's procedure using clean test gas. A loose bag must not be subjected to the rigid flow cell's 2 kPa leak-down unless its rating explicitly allows it.
+2. **Fill and seal.** Fill from the prepared test atmosphere with the outlet closed. Close the inlet, isolate both ports and record fill time, volume, temperature and humidity. Prepare a matched blank with the same bag type and history. Start with a short holding time and declare the maximum time you intend to use before measuring the result.
+3. **Reconnect and deliver.** Keep the inlet closed. Connect the outlet to the same conditioned measurement path used for the fresh sample, with the pump downstream. Open the outlet and record actual flow, delivery start, cartridge identity and measurement time. Let the bag collapse as gas is withdrawn; squeezing it by hand would create a different flow history.
+4. **Bracket the measurement.** Run a fresh reference, stored sample, matched blank and another fresh reference. Keep flow, humidity and temperature matched at the sensor. Use a fresh bag for each holding time where repeated withdrawals would change fill fraction appreciably.
+5. **Test reuse separately.** After the specified cleaning procedure, fill the used sampler with clean test gas and compare it with a new blank. Retain a sampler only if its carry-over meets the declared blank criterion; do not conceal carry-over by adjusting the baseline after seeing the sample.
+
+Compare baseline-corrected signals first. Call their ratio a concentration recovery only within an independently established calibration and under matched conditions. If the fresh references disagree beyond their repeatability, the storage result is unresolved until instrument drift is addressed. Bag materials, water and fill fraction can all affect sample stability ([Mochalski et al. 2013](https://doi.org/10.1039/C2AN36193K)); no single holding time applies to every gas.
+
+**Sampler checkpoint:** the closures and flow-direction checks pass within component ratings; the sample history is complete; the matched blank and reused-bag blank meet a limit set before the test; and the fresh references agree within their declared repeatability. Report recovery with uncertainty over the intended holding time. If storage preservation fails the application's stated requirement, shorten the hold or change the sampler and repeat. [Module 09](../modules/09-sample-storage-and-modularity.md#from-capture-to-replay) shows the workflow.
 
 ## Acceptance test
 
@@ -93,11 +112,6 @@ The thresholds are starting points. The requirement that does not move is that e
 - [`b5-step-responses.csv`](../assets/data/build/b5-step-responses.csv): four vapours on three paths. For each, find filter and dryer recovery, $$t_{90}$$, the fraction left at 280–300 s and the ratio of areas. Assign each vapour to a path.
 - [`b5-humidity.csv`](../assets/data/build/b5-humidity.csv): ten hours on simulated breath. Convert both sensors to water partial pressure and dew point. Find when the dew point after the dryer passes 12 °C, and the mass of water the 8 g bed had taken up by then. Explain why the reading after the dryer levels at 100 %.
 - [`b5-condensation.csv`](../assets/data/build/b5-condensation.csv): the ethanol step with a warm and a cold inlet. Find the water lost before the filter, the ethanol recovery, and the time constant of the tail. From $$K = 4700$$, estimate the volume of liquid in the line.
-
-> **With the ODK**
->
-> Step a kit between clean air and ethanol headspace and measure its $$t_{90}$$ bare. Repeat with each tube, filter or enclosure ahead of it: the difference is the path. The humidity and temperature in every record stand in for this stage's humidity sensor. See the [ODK route](../odk.md).
-{: .odk-box}
 
 > **Variants**
 >

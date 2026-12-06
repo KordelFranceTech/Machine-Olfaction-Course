@@ -9,6 +9,11 @@ math: true
 
 **Question.** A calibration line with $$R^2 = 0.99996$$ looks finished. What does it establish, and what does it leave open: the smallest level you can detect, the uncertainty of a reported value, and whether either holds tomorrow?
 
+> **ODK application · O2–O3 · repeatability before calibration**
+>
+> First estimate baseline scatter and repeatability in the original ODK output units, using [O2](../odk-track.md#o2) and [O3](../odk-track.md#o3). Complete the calibration tasks below on the labelled synthetic data. A measured ODK concentration calibration additionally needs independently known reference levels, blanks, interferent checks and a held-out day. Nominal liquid additions to a box are not verified gas standards. **Hand in:** separate tables for the measured repeatability and synthetic calibration; leave the measured detection limit unestablished when no reference exists. Do not put ODK readings into columns labelled oxygen percent or microamps.
+{: .odk-box}
+
 <details markdown="1">
 <summary>On this page</summary>
 
@@ -69,11 +74,6 @@ All in percent oxygen. At 10 % the sensitivity shift dominates, and nine reading
 >
 > [Stage B7](../build/b7-calibration.md) runs this protocol on the oxygen element and on the ethanol element: twenty blanks, fifteen calibration readings and twenty low-level readings on day 1, then fresh standards on day 2. The numbers in this lab are those of its synthetic oxygen file. Your instrument's limits come from your own blanks.
 {: .build-box}
-
-> **With the ODK**
->
-> Run the same protocol on one kit channel, with ethanol levels set by microlitre injections into a closed box ([ODK route](../odk.md)). Build a table with the columns of `b7-oxygen.csv`: the injected level for `oxygen_percent`, the channel's mean before the injection for `zero_ua`, and its plateau mean for `sample_ua`. Day, run and kind come from your notes.
-{: .odk-box}
 
 ## Going further
 

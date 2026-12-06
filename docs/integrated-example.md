@@ -7,7 +7,7 @@ meta: "About 1 hour · Python standard library only · goes with stages B0 and B
 math: true
 ---
 
-**You follow** one reading through the reference build: gas with 10 % oxygen goes in, and "10.0 ± 0.3 % oxygen" comes out. Every input is a design value from [stage B3](build/b3-choose-the-potential.md). Nothing here is a measurement.
+**You follow** one synthetic reading through the reference build: gas with 10 % oxygen goes in, and "10.0 ± 0.3 % oxygen" comes out. Every input is a design value from [stage B3](build/b3-choose-the-potential.md). Nothing here is a measurement or an ODK performance specification. For an ODK integration, the [data guide](odk-data.md) follows an unchanged export into an auditable analysis.
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -157,7 +157,7 @@ The limit of 0.26 % is for one 0.2 s sample, as in stage B3. [Module 20](modules
 
 > **With the ODK**
 >
-> Run the same chain on your own numbers. Replace `levels` with the ethanol levels you made in a closed box and `means` with the kit's mean reading at each, replace `blank` with your blank readings, and keep the fit, the limit and `report` as they are. See the [ODK route](odk.md).
+> The transferable chain is export → field and unit audit → baseline → repeated trials → held-out decision → qualified report. Use the [ODK data guide](odk-data.md) and your actual output units. Do not substitute kit outputs into the code's oxygen-percent or microamp columns. A separate concentration calibration requires independently known standards and an appropriate uncertainty model; nominal liquid additions to a box do not supply that evidence. Without standards, report observed response and repeatability, leaving concentration accuracy and detection limits unestablished.
 {: .odk-box}
 
 Then write your own chain into a [design dossier](design-studio.md), one row per step, each with its source.
