@@ -30,7 +30,7 @@ These problems use the public reference build and stated hypothetical cases; the
 
 [![A block diagram for Problem 4: a vapour step passes a 0.5 mL filter housing, a 5 mL dryer or its bypass, and a flow cell holding a film on a chip, drawn by a pump at 100 mL/min. One clock is marked on the gas path and one on the film.](../assets/figures/ps-two-clocks.svg)](../assets/figures/ps-two-clocks.svg)
 
-*The scene for Problem 4. The gas path and the film each delay the reading; the problem asks for both delays and for how they combine.*
+*The setup for Problem 4.*
 
 ## Part 2 · The sensing element
 {: #part-2}
@@ -45,7 +45,7 @@ These problems use the public reference build and stated hypothetical cases; the
 
 [![Left: a side view of an ionic-liquid film on a chip with two gold electrodes. Right: the series circuit a fit returns, with a resistance for contacts and leads, a resistance for the film and a constant-phase element for the charged layers at the gold. Below: a frequency ruler from 1 Hz to 100 kHz marking the three frequencies of Problem 8.](../assets/figures/ps-film-circuit.svg)](../assets/figures/ps-film-circuit.svg)
 
-*The scene for Problems 6, 8 and 10. A fit returns circuit elements, not parts of the chip: the series resistance holds the contacts and the film together.*
+*The setup for Problems 6, 8 and 10.*
 
 **9 · Operating potential.** In the synthetic data of stage B3 the half-wave is at −1.00 V in dry air and −0.90 V in humid air. The humid trace has fallen 1 µA below its plateau at −1.43 V. (a) Apply the two 150 mV rules. (b) At the chosen potential the slope is 1.28 µA per percent, and single blank samples scatter by 0.10 µA once drift is removed. Find the critical value and the detection limit in percent oxygen. (c) Humid air reads 40 µA where dry air reads 27 µA. What does an uncompensated instrument report in humid air? ([Module 06](../modules/06-electrochemical-methods.md), [Module 11](../modules/11-calibration-and-uncertainty.md))
 
@@ -64,7 +64,7 @@ These problems use the public reference build and stated hypothetical cases; the
 
 [![Seven blocks in a row, from a sample of simulated breath through the inlet tube, filter, dryer and flow cell to the amplifier and converter, with brackets showing which of Problems 11 to 14 covers which block.](../assets/figures/ps-part3-chain.svg)](../assets/figures/ps-part3-chain.svg)
 
-*Problems 11 to 14 in one picture. Each takes one link of the path from the sample to a stored number.*
+*The setup for Problems 11 to 14.*
 
 ## Part 4 · Signals to meaning
 {: #part-4}
@@ -107,7 +107,7 @@ These problems use the public reference build and stated hypothetical cases; the
 
 [![A plan view for Problem 22 with the wind blowing from right to left: the robot at the origin, candidate A 1.0 m straight upwind with prior 0.6, candidate B 3.0 m upwind and 0.5 m to the side with prior 0.3, and candidate C somewhere downwind with prior 0.1.](../assets/figures/ps-belief-scene.svg)](../assets/figures/ps-belief-scene.svg)
 
-*The scene for Problems 22 and 23, drawn to scale apart from C, whose distance is not given. Before you calculate, decide which candidate a hit should favour.*
+*The setup for Problems 22 and 23, to scale except for C.*
 
 **23 · Where fusion fails.** Continue from Problem 22. (a) Both units log the same whiff and each is entered as an independent hit. What does the probability of A become, against the value for one update? (b) The robot drives at 0.25 m/s with a lag of 2.5 s over cells of 0.25 m. By how many cells is an unshifted reading misfiled? What speed keeps the error to one cell? (c) The camera misses the true source, which sits in an empty cell. With no floor, what is that cell's posterior after any number of hits? What is its prior with $$\epsilon = 0.1$$ on a 100-cell grid? ([Module 19](../modules/19-multimodal-fusion.md))
 

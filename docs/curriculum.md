@@ -42,7 +42,7 @@ Read a module before the stage that uses it. Stage B1 is the one exception: it c
 
 [![A fourteen-week timeline of the course: the five parts, the modules read and the labs done each week in the middle, the ODK checkpoints O0 to O7 of Path A above, and the build stages B0 to B9 of Path B below.](assets/figures/course-map.svg)](assets/figures/course-map.svg)
 
-*Both paths share the reading and the labs week by week; only the practical row differs. Part 5 and the capstone take the last four weeks on either path.*
+*The fourteen-week course map.*
 
 ## Two practical paths
 
@@ -88,7 +88,7 @@ One three-hour bench session a week, except where the table says otherwise. The 
 
 [![Left: bench sessions in each of the fourteen weeks on Path B: one a week from week 2 to week 7, two in weeks 8, 9 and 13 and three in weeks 10 and 11, nineteen in all. Right: about 83 hours of reading, 30 of labs and 60 at the bench.](assets/figures/curriculum-bench-load.svg)](assets/figures/curriculum-bench-load.svg)
 
-*The bench load is uneven: ten of the nineteen sessions fall in weeks 8 to 11. Reading still takes more hours than the bench.*
+*Bench sessions per week on Path B.*
 
 ## ODK alongside the course
 
@@ -132,7 +132,7 @@ Part 5 takes four of the ten weeks. That is deliberate: search, alignment and fu
 
 [![A ten-week timeline for the data-only plan: the five parts, the modules read, the stage datasets B0 to B9 and the labs in each week, with the capstone lab across weeks 8 to 10.](assets/figures/curriculum-ten-weeks.svg)](assets/figures/curriculum-ten-weeks.svg)
 
-*The ten-week plan in the same layout as the course map above. Weeks 2 and 3 each carry three modules and two or three stage datasets; Part 5 has four weeks.*
+*The ten-week data-only plan.*
 
 ## Mixing routes
 

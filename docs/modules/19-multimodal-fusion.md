@@ -127,7 +127,7 @@ The hosted grounding call in [Add a model](../odk.md#add-a-model) returns scored
 
 [![Gas and vision feed a frozen model, while independent reference evidence feeds the evaluator. Separate gas, vision and fusion comparisons share test sessions.](../assets/figures/m19-independent-evaluation.svg)](../assets/figures/m19-independent-evaluation.svg)
 
-*Evaluate predictions against independent reference evidence and compare gas-only, vision-only and fused models.*
+*Evaluating fusion against independent reference evidence.*
 
 A fused system has to beat its parts. Run the same trials with each sense removed, then with each sense wrong.
 

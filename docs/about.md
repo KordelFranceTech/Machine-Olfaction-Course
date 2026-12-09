@@ -13,7 +13,7 @@ citation: false
 
 [![Five tiles: 20 modules in five parts, 11 labs each with a notebook, 2 practical paths, 10 application case studies and 14 milestones to share.](assets/figures/about-course-in-numbers.svg)](assets/figures/about-course-in-numbers.svg)
 
-*The course at a glance. Start with the [prerequisite check](getting-started.md) or go straight to [Path A](odk.md).*
+*The course at a glance.*
 
 **Why it exists.** Cameras and microphones gave machines sight and hearing, and each came with a body of teaching that anyone could pick up. Smell has had no equivalent. This course sets out the principles, the components and the open questions of machine olfaction in one place, so that a graduate student can go from first principles to a working olfactory application, and so that results in the field can be compared.
 
@@ -25,7 +25,7 @@ citation: false
 
 **Two practical paths.** [Path A](odk.md) uses the Scentience ODK and is recommended. [Path B](build-ladder.md) builds an independent reference instrument. Public data, replay and labelled synthetic datasets support laptop-only study.
 
-**Cite it.** Use the [citation guide](references/citing-the-course.md). Version 2.0.0 is unpublished and has no DOI.
+**Cite it.** Use the [citation guide](references/citing-the-course.md). Version {{ site.course.version }} is unpublished and has no DOI.
 
 **Report an error.** Open an issue in the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course/issues) with the erratum template: what the page says, what it should say, and how you know.
 

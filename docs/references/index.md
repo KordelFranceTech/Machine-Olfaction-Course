@@ -30,7 +30,7 @@ Each entry gives authors, year, title, venue and a persistent link, then one lin
 
 [![A timeline of twelve publications from 1961 to 2026, coloured by strand: instruments, biology, robots and search, and models of smell. It runs from an instrument for classifying odours in 1961, through an electronic nose of broadly tuned sensors in 1982 and infotaxis in 2007, to a fast miniature electronic nose in 2024 and an olfaction-vision-language model in 2026.](../assets/figures/lib-timeline.svg)](../assets/figures/lib-timeline.svg)
 
-*Twelve dates that mark the strands these lists follow. It is a sample, not a ranking; the 2026 entry is a preprint.*
+*Twelve landmark publications, by strand. A sample, not a ranking.*
 
 <details markdown="1">
 <summary>Sources for the timeline</summary>

@@ -42,7 +42,7 @@ The build sweeps once a session to find its potential, then holds that potential
 
 [![A comparison of the controlled variable, observation and unresolved questions for cyclic voltammetry, amperometry and impedance.](../assets/figures/m06-measurement-choice.svg)](../assets/figures/m06-measurement-choice.svg)
 
-*The controlled variable determines the observation; each method leaves different questions unresolved.*
+*What each electrochemical method controls and observes.*
 
 ## Chronoamperometry: step and hold
 
@@ -151,7 +151,7 @@ The first three hold a potential and read a current; the fourth reads the interf
 
 [![Four schematic panels of potential against time: a step that is then held, a sweep down and back, a small sine wave on a steady potential, and square pulses on a staircase.](../assets/figures/m06-excitations.svg)](../assets/figures/m06-excitations.svg)
 
-*Schematic waveforms, not data. The step, the sweep and the sine use the values of stages B2 and B3; the square-wave panel has no scale. Each excitation puts a different question to the same film.*
+*Four excitation waveforms. Schematic, not data.*
 
 
 > **Variants**

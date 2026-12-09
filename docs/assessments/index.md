@@ -29,7 +29,7 @@ The weights are a starting point; an instructor may move them. Choose **Path A Â
 
 [![A grid of the four kinds of marked evidence against the five parts of the course: the ODK checkpoints or build stages, the labs and the problems that belong to each part, with the design dossier and its defence in Part 5.](../assets/figures/assess-evidence-by-part.svg)](../assets/figures/assess-evidence-by-part.svg)
 
-*Every part of the course feeds three kinds of evidence at once: a practical checkpoint, a lab and a run of problems. The dossier comes last and draws on all of them.*
+*The evidence each part of the course produces.*
 
 ## Path B Â· Reference-build acceptance tests
 
@@ -68,7 +68,7 @@ Each problem is marked out of four: two for the method, one for units and stated
 
 [![Five bars showing how the marks divide inside each piece: the ODK portfolio by checkpoint, the build stages and the labs in equal shares, the four marks of one problem, and the seven headings of the dossier rubric.](../assets/figures/assess-marks-inside.svg)](../assets/figures/assess-marks-inside.svg)
 
-*How each piece divides. Build stages and labs count equally; half of each problem's marks are for the method; the dossier's largest shares are for requirements and evidence, under the rubric below.*
+*How the marks divide within each assessed piece.*
 
 ## Design dossier and defence
 {: #dossier}

@@ -99,4 +99,4 @@ Before you report a result, on a record above or on your own recording:
 
 [![Five boxes joined by arrows, each tied to items of the checklist: source (items 1 and 2), data dictionary (3), split (4 and 5), code (6) and result (7). A bar beneath them carries items 8 and 9: synthetic data labelled as synthetic, and no personal data.](../assets/figures/lib-reproducible-record.svg)](../assets/figures/lib-reproducible-record.svg)
 
-*The checklist as one picture. A result can be reused when all five boxes travel with it.*
+*The reproducibility checklist as one picture.*

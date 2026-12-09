@@ -11,14 +11,14 @@ Cite the course when you reuse an explanation, exercise, original teaching figur
 
 ## Cite the version you used
 
-The prepared **v2.0.0** edition credits **Kordel Kade France**, affiliated with **Scentience**. It has not been published as an archived release, and no DOI or publication date is assigned. For this local edition, use:
+The prepared **v{{ site.course.version }}** edition credits **Kordel Kade France**, affiliated with **Scentience**. It has not been published as an archived release, and no DOI or publication date is assigned. For this local edition, use:
 
-> France, K. K. (2026). *Foundations of Machine Olfaction* (Version 2.0.0) [Unpublished course materials]. Scentience.
+> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials]. Scentience.
 
 
 [![The course citation taken apart line by line: author, year, title in italics, version, status and affiliation, with a note to add the module, lab or figure title and the checksum when citing one part.](../assets/figures/lib-citation-anatomy.svg)](../assets/figures/lib-citation-anatomy.svg)
 
-*The citation above, piece by piece. Keep every piece; the status changes once an archived edition is published.*
+*The course citation, piece by piece.*
 
 Add the specific module, lab or figure title and the package checksum when citing material from this prepared edition. The package's manifest identifies the exact files. Its base Git commit alone does not describe uncommitted changes included in the snapshot.
 
@@ -37,7 +37,7 @@ These entries match the root `CITATION.cff`. They carry no DOI and no publicatio
   author       = {France, Kordel Kade},
   title        = {Foundations of Machine Olfaction},
   year         = {2026},
-  version      = {2.0.0},
+  version      = { {{- site.course.version -}} },
   organization = {Scentience},
   howpublished = {\url{https://kordelfrancetech.github.io/Machine-Olfaction-Course/}},
   url          = {https://kordelfrancetech.github.io/Machine-Olfaction-Course/},
@@ -47,15 +47,15 @@ These entries match the root `CITATION.cff`. They carry no DOI and no publicatio
 
 **APA**
 
-> France, K. K. (2026). *Foundations of Machine Olfaction* (Version 2.0.0) [Unpublished course materials; no DOI assigned]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/
+> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials; no DOI assigned]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/
 
 ### Cite a single page
 
 Give the page title, the course title, the page's own address and the date you read it, because the reading copy can change.
 
-> **Pattern:** France, K. K. (2026). *Page title*. In *Foundations of Machine Olfaction* (Version 2.0.0) [Unpublished course materials]. Scentience. *Page address* (accessed *date*).
+> **Pattern:** France, K. K. (2026). *Page title*. In *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials]. Scentience. *Page address* (accessed *date*).
 >
-> **Example:** France, K. K. (2026). *Calibration and uncertainty*. In *Foundations of Machine Olfaction* (Version 2.0.0) [Unpublished course materials]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/modules/11-calibration-and-uncertainty.html (accessed 5 December 2026).
+> **Example:** France, K. K. (2026). *Calibration and uncertainty*. In *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/modules/11-calibration-and-uncertainty.html (accessed 5 December 2026).
 
 Each course page also carries this record as citation metadata in its header, for reference managers that read it.
 

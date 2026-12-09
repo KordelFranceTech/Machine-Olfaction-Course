@@ -46,7 +46,7 @@ Use the [benchmark card](../benchmark-card.md) to distinguish the task from the 
 
 [![Diagram: one declared change goes down Path A, an ODK application, or Path B, the reference build or a variant, and is compared with a baseline under the same conditions. Five tasks follow in order, each with what it hands in: choose and scope, write requirements, budget the variant, collect evidence, defend.](../assets/figures/lab08-capstone-path.svg)](../assets/figures/lab08-capstone-path.svg)
 
-*The capstone at a glance. Both paths meet at the same comparison, and each of the tasks below hands in what is named under its box.*
+*The capstone at a glance.*
 
 ## Tasks
 

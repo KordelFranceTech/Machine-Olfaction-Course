@@ -13,6 +13,7 @@ $grey-color-dark: #c0c0c0;
 $content-width: 980px;
 
 @import "minima";
+{% if site.preview %}@import "preview-banner";{% endif %}
 
 // A dark reading surface with the supplied type, link, and code treatment.
 * { box-sizing: border-box; }

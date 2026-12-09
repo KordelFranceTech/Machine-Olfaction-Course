@@ -19,7 +19,7 @@ Change one thing at a time, and only after the stage it touches has passed. The 
 
 [![Grid of the eight variants against the part of the build each one changes, with the stage to repeat first.](assets/figures/proj-variant-map.svg)](assets/figures/proj-variant-map.svg)
 
-*The figure maps Variants 1–8. Variants 9–13 below extend sample collection, packaging, distributed measurement, a breath inlet and self-checking nodes.*
+*Variants 1–8 and the part of the build each one changes.*
 
 > **Path A · With the Scentience ODK**
 >
@@ -64,7 +64,7 @@ The numbered examples supply starting points, not promised performance. The [mod
 
 [![Side-view sketch of a film on a flat chip: a neat ionic liquid and an ionogel look alike lying flat; on edge the neat liquid gathers at the lower end and the gel keeps its even thickness.](assets/figures/proj-gel-on-edge.svg)](assets/figures/proj-gel-on-edge.svg)
 
-*Sketch, not to scale. The first test asks whether the film on its edge is still the film you measured flat.*
+*A neat liquid film and an ionogel, flat and on edge. Sketch, not to scale.*
 
 ## 3 · Porous-framework composites
 
@@ -148,7 +148,7 @@ The numbered examples supply starting points, not promised performance. The [mod
 
 [![Position against time: three fixed units are vertical lines, one moving unit is a zigzag across the site, and three short events are caught by one design, by the other, or by neither.](assets/figures/proj-network-space-time.svg)](assets/figures/proj-network-space-time.svg)
 
-*Schematic. A fixed unit samples one place at all times; a moving unit samples every place, each at a different time. A short event is caught only where a line passes through it.*
+*Fixed and moving units in space and time. Schematic.*
 
 **Why.** A network observes several places at once, while a moving instrument samples them at different times. Distributed mapping methods address this aggregation problem ([Zhu et al. 2019](https://doi.org/10.3390/s19071524)). A gas map and chemical identification are separate inference tasks ([Hernandez Bennetts et al. 2014](https://doi.org/10.3390/s140917331)).
 

@@ -47,7 +47,7 @@ description: "You make the base: a microcontroller with radio, a data log, a hea
 
 [![Chain of blocks from a 1 kilohertz hardware timer through conversion, interrupt and buffer to the mean of 100, then storage first and a radio copy; below, one 32-byte record as a strip of nine stamped fields, and the sum that gives 288,000 records and 9.2 megabytes in eight hours.](../assets/figures/b6-record-pipeline.svg)](../assets/figures/b6-record-pipeline.svg)
 
-*Steps 1 to 3 in order. Sampling sits on the timer, so a slow write or a radio pause cannot move a sample. The storage sum is the one in the parts table.*
+*From timer to stored record: steps 1 to 3.*
 
 ## Test the decision and recovery workflow
 
