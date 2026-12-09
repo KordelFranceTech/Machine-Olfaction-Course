@@ -29,7 +29,7 @@ description: "Lab 6: test a gas classifier on a day it has not seen, measure wha
 
 ## What you need
 
-- The notebook [`lab06-drift-and-validation.ipynb`](../assets/notebooks/lab06-drift-and-validation.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab06_drift_and_validation.py`.
+- The notebook [`lab06-drift-and-validation.ipynb`](../assets/notebooks/lab06-drift-and-validation.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab06_drift_and_validation.py`. {% include colab-badge.html notebook="lab06-drift-and-validation.ipynb" %}
 - [`b8-array-features.csv`](../assets/data/build/b8-array-features.csv): the six-day record of [stage B8](../build/b8-four-element-array.md), 174 runs. It is synthetic. Each day opens and closes with a reference step of +20 % relative humidity (RH).
 - Two relations from [Module 15](../modules/15-machine-learning-and-domain-shift.md), the correction of element $$j$$ on day $$d$$ by its reference response and the squared distance of a pattern $$\mathbf x$$ to class $$k$$:
 

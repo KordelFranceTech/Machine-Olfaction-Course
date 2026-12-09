@@ -29,7 +29,7 @@ description: "Lab 11: fuse a camera's candidate sources with gas readings and wi
 
 ## What you need
 
-- The notebook [`lab11-fusing-vision-gas-and-wind.ipynb`](../assets/notebooks/lab11-fusing-vision-gas-and-wind.ipynb). It uses numpy, pandas and matplotlib, generates its own data from fixed seeds and runs offline in seconds. The same code is in the repository as `tools/labs/lab11_fusing_vision_gas_and_wind.py`.
+- The notebook [`lab11-fusing-vision-gas-and-wind.ipynb`](../assets/notebooks/lab11-fusing-vision-gas-and-wind.ipynb). It uses numpy, pandas and matplotlib, generates its own data from fixed seeds and runs offline in seconds. The same code is in the repository as `tools/labs/lab11_fusing_vision_gas_and_wind.py`. {% include colab-badge.html notebook="lab11-fusing-vision-gas-and-wind.ipynb" %}
 - [Module 19](../modules/19-multimodal-fusion.md), for the belief on a grid, the prior with its floor $$\epsilon$$ and the hit model.
 
 Everything is synthetic. The lane, the camera's scores and every reading come from a toy model with invented parameters.

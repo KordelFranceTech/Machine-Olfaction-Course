@@ -29,7 +29,7 @@ description: "Lab 7: recover the transit time between two sensing units in a win
 
 ## What you need
 
-- The notebook [`lab07-plume-and-timing.ipynb`](../assets/notebooks/lab07-plume-and-timing.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab07_plume_and_timing.py`.
+- The notebook [`lab07-plume-and-timing.ipynb`](../assets/notebooks/lab07-plume-and-timing.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab07_plume_and_timing.py`. {% include colab-badge.html notebook="lab07-plume-and-timing.ipynb" %}
 - [`b9-common-step.csv`](../assets/data/build/b9-common-step.csv) and [`b9-tandem.csv`](../assets/data/build/b9-tandem.csv): the bench step and the parked-robot records of [stage B9](../build/b9-two-units-on-a-mobile-base.md). They are synthetic. The notebook also makes a toy plume with a known transit time.
 - The film as a filter, from [Module 14](../modules/14-signal-processing-and-features.md) and [Module 16](../modules/16-olfaction-and-active-sampling.md), and the one line behind lag matching:
 

@@ -11,6 +11,9 @@ The **Scentience Olfactory Development Kit (ODK)** adds a ready-to-use instrumen
 
 The ODK is a general olfactory sensor that quantifies representations of gases in the environment. It is not a laboratory analytical instrument. A labelled channel is an instrument output to investigate: its name alone does not establish the identity or concentration of every component of a mixture.
 
+*Disclosure: Dr. Kordel K. France is founder of Scentience, which makes the ODK recommended on Path A. Path B and the data-only route need no Scentience product.*
+{: .disclosure}
+
 <details markdown="1">
 <summary>On this page</summary>
 

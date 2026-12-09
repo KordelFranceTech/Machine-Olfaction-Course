@@ -19,7 +19,6 @@ relative_links:
 # GitHub Pages supplies the publishing URL. Set url/baseurl only for a custom host.
 
 # Author and course record. These mirror CITATION.cff; change both together.
-# The edition is unpublished: there is no DOI and no publication date to add here.
 author:
   name: "Kordel Kade France"
 
@@ -28,10 +27,13 @@ author:
 # goes live, and set course.version below to "2.0.0" (and in CITATION.cff and .zenodo.json).
 preview:
   label: "Preview: under peer review and pilot study."
-  feedback_template: "preview-feedback.yml"
+  feedback_url: "https://scentience.ai/course-feedback"
 
 course:
   version: "2.0.0-preview.1"
+  # Zenodo DOI of this version, e.g. "10.5281/zenodo.1234567". Leave empty until it is reserved.
+  # Filling it switches the citation guide, About page and citation metadata to the archived wording.
+  doi:
   year: 2026
   author_given: "Kordel Kade"
   author_family: "France"

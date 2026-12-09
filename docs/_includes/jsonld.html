@@ -28,6 +28,9 @@
   "url": {{ home_url | jsonify }},
   "image": {{ '/assets/social-card.png' | absolute_url | jsonify }},
   "version": {{ course.version | jsonify }},
+  {%- if course.doi %}
+  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ course.doi | jsonify }}, "url": {{ course.doi | prepend: "https://doi.org/" | jsonify }}},
+  {%- endif %}
   {%- if site.preview %}
   "creativeWorkStatus": "Preview",
   {%- endif %}

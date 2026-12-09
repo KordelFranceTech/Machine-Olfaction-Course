@@ -29,7 +29,7 @@ description: "Lab 9: compare three odour-source search rules in the same plume: 
 
 ## What you need
 
-- The notebook [`lab09-search-strategies.ipynb`](../assets/notebooks/lab09-search-strategies.ipynb). It uses numpy, scipy, pandas and matplotlib, generates its own data from fixed seeds and runs offline in under a minute. The same code is in the repository as `tools/labs/lab09_search_strategies.py`.
+- The notebook [`lab09-search-strategies.ipynb`](../assets/notebooks/lab09-search-strategies.ipynb). It uses numpy, scipy, pandas and matplotlib, generates its own data from fixed seeds and runs offline in under a minute. The same code is in the repository as `tools/labs/lab09_search_strategies.py`. {% include colab-badge.html notebook="lab09-search-strategies.ipynb" %}
 - [Module 17](../modules/17-navigation-by-scent.md), for the three sub-tasks of a search and the smear $$d = v\tau$$.
 
 Everything in the notebook is synthetic: a toy plume, a toy sensor and point robots. No result is a measurement.

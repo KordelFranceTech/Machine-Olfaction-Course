@@ -29,7 +29,7 @@ description: "Lab 2: find how fast a sensing film can answer a change in the gas
 
 ## What you need
 
-- The notebook [`lab02-transport-and-storage.ipynb`](../assets/notebooks/lab02-transport-and-storage.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab02_transport_and_storage.py`.
+- The notebook [`lab02-transport-and-storage.ipynb`](../assets/notebooks/lab02-transport-and-storage.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab02_transport_and_storage.py`. {% include colab-badge.html notebook="lab02-transport-and-storage.ipynb" %}
 - No data file. The film is computed from the design values of [stage B0](../build/b0-model-and-parts.md). The stored-sample readings are synthetic: the notebook generates them from invented rate constants with a fixed seed.
 
 Two models carry the lab. Inside the film, with the gold at $$x = 0$$ and the gas at $$x = L$$:

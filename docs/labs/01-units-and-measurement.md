@@ -29,7 +29,7 @@ description: "Lab 1: count the oxygen molecules that reach a sensing film each s
 
 ## What you need
 
-- The notebook [`lab01-units-and-measurement.ipynb`](../assets/notebooks/lab01-units-and-measurement.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab01_units_and_measurement.py`.
+- The notebook [`lab01-units-and-measurement.ipynb`](../assets/notebooks/lab01-units-and-measurement.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab01_units_and_measurement.py`. {% include colab-badge.html notebook="lab01-units-and-measurement.ipynb" %}
 - [`b0-inputs.csv`](../assets/data/build/b0-inputs.csv): the design values of [stage B0](../build/b0-model-and-parts.md), each with a range. The ranges are judgements, not measurements.
 - Three relations from [Module 01](../modules/01-molecules-and-measurement.md) and [Module 03](../modules/03-transport-and-partitioning.md):
 

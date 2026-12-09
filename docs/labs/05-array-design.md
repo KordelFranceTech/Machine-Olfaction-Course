@@ -29,7 +29,7 @@ description: "Lab 5: design a four-element sensor array that separates ethanol, 
 
 ## What you need
 
-- The notebook [`lab05-array-design.ipynb`](../assets/notebooks/lab05-array-design.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab05_array_design.py`.
+- The notebook [`lab05-array-design.ipynb`](../assets/notebooks/lab05-array-design.ipynb). It uses numpy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab05_array_design.py`. {% include colab-badge.html notebook="lab05-array-design.ipynb" %}
 - [`b8-array-features.csv`](../assets/data/build/b8-array-features.csv): the six-day record of [stage B8](../build/b8-four-element-array.md). It is synthetic.
 - The response matrix $$S$$ of [Module 13](../modules/13-arrays-and-selectivity.md), in percent of conductance per 1000 ppm of ethanol, per 1000 ppm of acetone and per 10 % of relative humidity (RH), and two relations:
 

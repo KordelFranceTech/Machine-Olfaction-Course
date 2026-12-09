@@ -32,6 +32,15 @@ def data_dir():
         for cand in (base / 'docs' / 'assets' / 'data', base / 'data'):
             if cand.is_dir():
                 return cand
+    import sys
+    if 'google.colab' in sys.modules:                # on Colab: fetch only the course data, once
+        import subprocess
+        repo = Path('/content/Machine-Olfaction-Course')
+        if not repo.is_dir():
+            subprocess.run(['git', 'clone', '--quiet', '--depth', '1', '--filter=blob:none', '--sparse',
+                            'https://github.com/KordelFranceTech/Machine-Olfaction-Course.git', str(repo)], check=True)
+            subprocess.run(['git', '-C', str(repo), 'sparse-checkout', 'set', 'docs/assets/data'], check=True)
+        return repo / 'docs' / 'assets' / 'data'
     raise FileNotFoundError('Run this from a copy of the course repository so the data folder can be found.')
 
 
