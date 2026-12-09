@@ -29,7 +29,7 @@ description: "Lab 10: test whether a sensor array orders the differences between
 
 ## What you need
 
-- The notebook [`lab10-aligning-with-human-ratings.ipynb`](../assets/notebooks/lab10-aligning-with-human-ratings.ipynb). It uses numpy, scipy, pandas and matplotlib, generates its own data from fixed seeds and runs offline in seconds. The same code is in the repository as `tools/labs/lab10_aligning_with_human_ratings.py`.
+- The notebook [`lab10-aligning-with-human-ratings.ipynb`](../assets/notebooks/lab10-aligning-with-human-ratings.ipynb). It uses numpy, scipy, pandas and matplotlib, generates its own data from fixed seeds and runs offline in seconds. The same code is in the repository as `tools/labs/lab10_aligning_with_human_ratings.py`. {% include colab-badge.html notebook="lab10-aligning-with-human-ratings.ipynb" %}
 - [Module 18](../modules/18-human-machine-alignment.md), for the five steps of representational similarity analysis ([Nili et al. 2014](https://doi.org/10.1371/journal.pcbi.1003553)).
 
 The data are invented. The "panel" is a random-number generator working from made-up profiles. Nothing here says how ethanol, acetone or isopropanol smell to anyone, or what a real array does.

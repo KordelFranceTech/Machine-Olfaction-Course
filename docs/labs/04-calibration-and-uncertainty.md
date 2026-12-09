@@ -29,7 +29,7 @@ description: "Lab 4: take a calibration line that looks finished and work out th
 
 ## What you need
 
-- The notebook [`lab04-calibration-and-uncertainty.ipynb`](../assets/notebooks/lab04-calibration-and-uncertainty.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab04_calibration_and_uncertainty.py`.
+- The notebook [`lab04-calibration-and-uncertainty.ipynb`](../assets/notebooks/lab04-calibration-and-uncertainty.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab04_calibration_and_uncertainty.py`. {% include colab-badge.html notebook="lab04-calibration-and-uncertainty.ipynb" %}
 - [`b7-oxygen.csv`](../assets/data/build/b7-oxygen.csv): two days of the oxygen element of [stage B7](../build/b7-calibration.md). Each row is one exposure, with the current in the zero gas and in the sample. Synthetic.
 
 A *reading* is sample minus its own zero. From $$n$$ blank readings with mean $$\bar y_B$$ and standard deviation $$s_B$$, and a calibration slope $$s$$, [Module 11](../modules/11-calibration-and-uncertainty.md) gives the critical value and the detection limit:

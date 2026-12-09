@@ -19,14 +19,22 @@ citation: false
 
 **Author.** The course is written by Kordel Kade France, affiliated with Scentience. The author's papers and preprints in this field are listed in the [library](references/olfaction-and-data.md#kordel-kade-france-and-collaborators-from-sensing-to-embodied-systems), each with its publication status.
 
+**Disclosure:** Dr. Kordel K. France is founder of Scentience, which makes the ODK recommended on Path A. Path B and the data-only route need no Scentience product.
+
 **Scentience.** Scentience develops olfactory hardware, software and models for robotics and artificial intelligence: the Olfactory Development Kit used on Path A, its apps and programming interfaces, simulation environments and olfaction–vision–language models. Its [developer documentation](https://scentience.github.io/docs-api/) is the reference for all of them, and the [ODK guide](odk.md) is where the course begins to use them.
 
 **Who it is for.** First-year graduate students in mathematics, computer science, engineering and the physical sciences. Undergraduate mathematics, chemistry, physics and programming are assumed; the [prerequisite check](getting-started.md) shows what to refresh.
 
 **Two practical paths.** [Path A](odk.md) uses the Scentience ODK and is recommended. [Path B](build-ladder.md) builds an independent reference instrument. Public data, replay and labelled synthetic datasets support laptop-only study.
 
-**Cite it.** Use the [citation guide](references/citing-the-course.md). Version {{ site.course.version }} is unpublished and has no DOI.
+**Cite it.** Use the [citation guide](references/citing-the-course.md). {% if site.course.doi %}Version {{ site.course.version }} is archived on Zenodo: [doi.org/{{ site.course.doi }}](https://doi.org/{{ site.course.doi }}).{% else %}Version {{ site.course.version }} is unpublished and has no DOI.{% endif %}
+
+**Give feedback.** Use the [course feedback form](https://scentience.ai/course-feedback), which the banner on every page also links to. Reviewers with a GitHub account may open an issue in the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course/issues) instead.
 
 **Report an error.** Open an issue in the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course/issues) with the erratum template: what the page says, what it should say, and how you know.
 
 **Licence.** Text, figures and datasets: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Code: MIT. See the repository's [licence file](https://github.com/KordelFranceTech/Machine-Olfaction-Course/blob/HEAD/LICENSE.md).
+
+## Reviewers and contributors
+
+Reviewers and contributors to be listed here...

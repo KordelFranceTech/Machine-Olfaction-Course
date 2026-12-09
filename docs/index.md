@@ -54,7 +54,7 @@ The reference build illustrates public electrochemical methods. Its materials an
 | 2 · The sensing element | What happens in the film and at the electrode? | [04](modules/04-electrode-interfaces.md)–[06](modules/06-electrochemical-methods.md) | [O2](odk-track.md#o2)–[O3](odk-track.md#o3) | [B2](build/b2-electrode-and-film.md)–[B3](build/b3-choose-the-potential.md) |
 | 3 · The instrument | How does a sample reach the sensor unchanged? | [07](modules/07-sampling-and-fluidics.md)–[11](modules/11-calibration-and-uncertainty.md) | [O3](odk-track.md#o3), [O5](odk-track.md#o5) | [B4](build/b4-cartridge-and-contacts.md)–[B7](build/b7-calibration.md) |
 | 4 · Signals to meaning | What can an array and a model legitimately claim? | [12](modules/12-breath-sensing-and-clinical-evidence.md)–[15](modules/15-machine-learning-and-domain-shift.md) | [O4](odk-track.md#o4) | [B8](build/b8-four-element-array.md) |
-| 5 · Olfaction for robots | How does a machine find a smell, agree with people about it, and combine it with other senses? | [16](modules/16-olfaction-and-active-sampling.md)–[20](modules/20-system-design-and-evidence.md) | [O6](odk-track.md#o6)–[O7](odk-track.md#o7) | [B9](build/b9-two-units-on-a-mobile-base.md) |
+| 5 · Olfaction for robots | How does a machine find a smell, agree with people about it, and combine it with other senses? | [16](modules/16-olfaction-and-active-sampling.md)–[20](modules/20-system-design-and-evidence.md), [21](modules/21-continual-learning.md) (coming soon) | [O6](odk-track.md#o6)–[O7](odk-track.md#o7) | [B9](build/b9-two-units-on-a-mobile-base.md) |
 
 ![A walking robot follows a trail of vapour across a forest floor.](assets/scenes/robot-field-explorer.webp){: loading="lazy" decoding="async" width="1600" height="901"}
 

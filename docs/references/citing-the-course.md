@@ -11,24 +11,28 @@ Cite the course when you reuse an explanation, exercise, original teaching figur
 
 ## Cite the version you used
 
-The prepared **v{{ site.course.version }}** edition credits **Kordel Kade France**, affiliated with **Scentience**. It has not been published as an archived release, and no DOI or publication date is assigned. For this local edition, use:
+{% assign doi = site.course.doi %}{% if doi %}The **v{{ site.course.version }}** edition credits **Kordel Kade France**, affiliated with **Scentience**. It is archived on Zenodo with the DOI [{{ doi }}](https://doi.org/{{ doi }}). Use:
+
+> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Course materials]. Scentience. https://doi.org/{{ doi }}
+{% else %}The prepared **v{{ site.course.version }}** edition credits **Kordel Kade France**, affiliated with **Scentience**. It has not been published as an archived release, and no DOI or publication date is assigned. For this local edition, use:
 
 > France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials]. Scentience.
+{% endif %}
 
 
 [![The course citation taken apart line by line: author, year, title in italics, version, status and affiliation, with a note to add the module, lab or figure title and the checksum when citing one part.](../assets/figures/lib-citation-anatomy.svg)](../assets/figures/lib-citation-anatomy.svg)
 
 *The course citation, piece by piece.*
 
-Add the specific module, lab or figure title and the package checksum when citing material from this prepared edition. The package's manifest identifies the exact files. Its base Git commit alone does not describe uncommitted changes included in the snapshot.
+{% if doi %}Add the specific module, lab or figure title when citing one part. The DOI identifies the exact archived files of this version.{% else %}Add the specific module, lab or figure title and the package checksum when citing material from this prepared edition. The package's manifest identifies the exact files. Its base Git commit alone does not describe uncommitted changes included in the snapshot.{% endif %}
 
-The root `CITATION.cff` contains machine-readable author, affiliation, version and preferred course-citation metadata. The [course website](https://kordelfrancetech.github.io/Machine-Olfaction-Course/) is the reading copy; the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course) records revisions. Neither link by itself identifies this unpublished snapshot. Once an archived edition is published, cite its actual release date and version DOI, and update the citation metadata accordingly.
+The root `CITATION.cff` contains machine-readable author, affiliation, version and preferred course-citation metadata. The [course website](https://kordelfrancetech.github.io/Machine-Olfaction-Course/) is the reading copy; the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course) records revisions. {% if doi %}Both can change; the DOI cannot. Each new version receives its own DOI, so cite the one you read.{% else %}Neither link by itself identifies this unpublished snapshot. Once an archived edition is published, cite its actual release date and version DOI, and update the citation metadata accordingly.{% endif %}
 
 For a paper, put the short citation in the text and the full record in its bibliography. Include the specific module or figure rather than citing only the home page. Preserve attribution and the applicable text, figure, data or code licence listed in the repository.
 
 ## Copy a citation
 
-These entries match the root `CITATION.cff`. They carry no DOI and no publication date because none has been assigned; do not add either.
+{% if doi %}These entries match the root `CITATION.cff`.{% else %}These entries match the root `CITATION.cff`. They carry no DOI and no publication date because none has been assigned; do not add either.{% endif %}
 
 **BibTeX**
 
@@ -41,21 +45,22 @@ These entries match the root `CITATION.cff`. They carry no DOI and no publicatio
   organization = {Scentience},
   howpublished = {\url{https://kordelfrancetech.github.io/Machine-Olfaction-Course/}},
   url          = {https://kordelfrancetech.github.io/Machine-Olfaction-Course/},
-  note         = {Unpublished course materials; no DOI assigned}
+{% if doi %}  doi          = { {{- doi -}} },
+  note         = {Course materials}{% else %}  note         = {Unpublished course materials; no DOI assigned}{% endif %}
 }
 ```
 
 **APA**
 
-> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials; no DOI assigned]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/
+{% if doi %}> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Course materials]. Scentience. https://doi.org/{{ doi }}{% else %}> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials; no DOI assigned]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/{% endif %}
 
 ### Cite a single page
 
 Give the page title, the course title, the page's own address and the date you read it, because the reading copy can change.
 
-> **Pattern:** France, K. K. (2026). *Page title*. In *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials]. Scentience. *Page address* (accessed *date*).
+> **Pattern:** France, K. K. (2026). *Page title*. In *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [{% if doi %}Course materials{% else %}Unpublished course materials{% endif %}]. Scentience. *Page address* (accessed *date*).
 >
-> **Example:** France, K. K. (2026). *Calibration and uncertainty*. In *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/modules/11-calibration-and-uncertainty.html (accessed 5 December 2026).
+> **Example:** France, K. K. (2026). *Calibration and uncertainty*. In *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [{% if doi %}Course materials{% else %}Unpublished course materials{% endif %}]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/modules/11-calibration-and-uncertainty.html (accessed 5 December 2026).
 
 Each course page also carries this record as citation metadata in its header, for reference managers that read it.
 

@@ -29,7 +29,7 @@ description: "Lab 3: fit an impedance spectrum and decide which parameters the m
 
 ## What you need
 
-- The notebook [`lab03-impedance-and-identifiability.ipynb`](../assets/notebooks/lab03-impedance-and-identifiability.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab03_impedance_and_identifiability.py`.
+- The notebook [`lab03-impedance-and-identifiability.ipynb`](../assets/notebooks/lab03-impedance-and-identifiability.ipynb). It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab03_impedance_and_identifiability.py`. {% include colab-badge.html notebook="lab03-impedance-and-identifiability.ipynb" %}
 - [`b2-impedance.csv`](../assets/data/build/b2-impedance.csv): spectra of five films, 41 frequencies from 1 Hz to 100 kHz. Synthetic.
 - [`b1-impedance.csv`](../assets/data/build/b1-impedance.csv): its `shorting_chip` rows give the contact resistance. Synthetic.
 

@@ -48,6 +48,7 @@ modules:
   - { url: /modules/18-human-machine-alignment.html, title: "18 · Human–machine alignment in scent", short: "18" }
   - { url: /modules/19-multimodal-fusion.html, title: "19 · Multimodal fusion", short: "19" }
   - { url: /modules/20-system-design-and-evidence.html, title: "20 · System design and evidence", short: "20" }
+  - { url: /modules/21-continual-learning.html, title: "21 · Continual learning (coming soon)", short: "21" }
   - { url: /derivative-projects.html, title: "Design variants" }
 
 labs:

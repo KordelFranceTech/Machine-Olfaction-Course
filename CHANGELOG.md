@@ -7,6 +7,13 @@ Preview edition of v2.0.0 for peer review and a pilot study. Course content is u
 - Every page carries a banner, "Preview: under peer review and pilot study.", with a link that opens a feedback issue for that page (`.github/ISSUE_TEMPLATE/preview-feedback.yml`). The banner is controlled by the `preview:` block in `docs/_config.yml`.
 - Version set to 2.0.0-preview.1 in `CITATION.cff`, the site configuration and the citation guide; the citation guide and About page now read the version from the site configuration.
 - Added `.zenodo.json` archive metadata.
+- Added a competing-interest disclosure to the About and Path A pages, a "Sponsored by Scentience" line with the Scentience mark in the footer, and the Scentience mark as the site icon.
+- The banner's feedback link now opens the course feedback form at scentience.ai; GitHub issues remain open for reviewers who prefer them.
+- Added a "Reviewers and contributors" section to the About page, a branded "page not found" page, and a one-line privacy note in the footer.
+- Added "Open in Colab" badges to the eleven labs. On Colab, the six notebooks that read course data fetch only the data folder from the repository; elsewhere they run offline as before.
+- Added Module 21, Continual learning, as a "coming soon" page.
+- Added `tools/make_pdf.py`, which prints the site to a PDF edition with a cover, contents, bookmarks and page numbers.
+- A `doi` setting in the site configuration switches the citation guide, About page and citation metadata to the archived wording once a DOI is assigned.
 
 ## v2.0.0 — prepared, unpublished (5 December 2026)
 

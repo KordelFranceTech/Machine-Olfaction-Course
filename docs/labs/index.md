@@ -13,17 +13,17 @@ A lab asks one question about the device and answers it with a calculation you c
 
 | Lab | Goes with stage | Needs modules | Notebook |
 | --- | --- | --- | --- |
-| [01 · Units and measurement](01-units-and-measurement.md) | [B0](../build/b0-model-and-parts.md) | 01 to 03 | [lab01](../assets/notebooks/lab01-units-and-measurement.ipynb) |
-| [02 · Transport and storage](02-transport-and-storage.md) | [B0](../build/b0-model-and-parts.md), [B5](../build/b5-sampling-path.md) | 03, 07, 09 | [lab02](../assets/notebooks/lab02-transport-and-storage.ipynb) |
-| [03 · Impedance and identifiability](03-impedance-and-identifiability.md) | [B2](../build/b2-electrode-and-film.md) | 04 to 06 | [lab03](../assets/notebooks/lab03-impedance-and-identifiability.ipynb) |
-| [04 · Calibration and uncertainty](04-calibration-and-uncertainty.md) | [B7](../build/b7-calibration.md) | 11 | [lab04](../assets/notebooks/lab04-calibration-and-uncertainty.ipynb) |
-| [05 · Array design](05-array-design.md) | [B8](../build/b8-four-element-array.md) | 13, 14 | [lab05](../assets/notebooks/lab05-array-design.ipynb) |
-| [06 · Drift and validation](06-drift-and-validation.md) | [B8](../build/b8-four-element-array.md) | 13, 15 | [lab06](../assets/notebooks/lab06-drift-and-validation.ipynb) |
-| [07 · Plume and timing](07-plume-and-timing.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 14, 16 | [lab07](../assets/notebooks/lab07-plume-and-timing.ipynb) |
-| [08 · Capstone studio](08-capstone-studio.md) | All ten | 20 | [lab08](../assets/notebooks/lab08-capstone-studio.ipynb) |
-| [09 · Search strategies](09-search-strategies.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 16, 17 | [lab09](../assets/notebooks/lab09-search-strategies.ipynb) |
-| [10 · Aligning with human ratings](10-aligning-with-human-ratings.md) | [B8](../build/b8-four-element-array.md) | 13, 18 | [lab10](../assets/notebooks/lab10-aligning-with-human-ratings.ipynb) |
-| [11 · Fusing vision, gas and wind](11-fusing-vision-gas-and-wind.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 17, 19 | [lab11](../assets/notebooks/lab11-fusing-vision-gas-and-wind.ipynb) |
+| [01 · Units and measurement](01-units-and-measurement.md) | [B0](../build/b0-model-and-parts.md) | 01 to 03 | [lab01](../assets/notebooks/lab01-units-and-measurement.ipynb) {% include colab-badge.html notebook="lab01-units-and-measurement.ipynb" %} |
+| [02 · Transport and storage](02-transport-and-storage.md) | [B0](../build/b0-model-and-parts.md), [B5](../build/b5-sampling-path.md) | 03, 07, 09 | [lab02](../assets/notebooks/lab02-transport-and-storage.ipynb) {% include colab-badge.html notebook="lab02-transport-and-storage.ipynb" %} |
+| [03 · Impedance and identifiability](03-impedance-and-identifiability.md) | [B2](../build/b2-electrode-and-film.md) | 04 to 06 | [lab03](../assets/notebooks/lab03-impedance-and-identifiability.ipynb) {% include colab-badge.html notebook="lab03-impedance-and-identifiability.ipynb" %} |
+| [04 · Calibration and uncertainty](04-calibration-and-uncertainty.md) | [B7](../build/b7-calibration.md) | 11 | [lab04](../assets/notebooks/lab04-calibration-and-uncertainty.ipynb) {% include colab-badge.html notebook="lab04-calibration-and-uncertainty.ipynb" %} |
+| [05 · Array design](05-array-design.md) | [B8](../build/b8-four-element-array.md) | 13, 14 | [lab05](../assets/notebooks/lab05-array-design.ipynb) {% include colab-badge.html notebook="lab05-array-design.ipynb" %} |
+| [06 · Drift and validation](06-drift-and-validation.md) | [B8](../build/b8-four-element-array.md) | 13, 15 | [lab06](../assets/notebooks/lab06-drift-and-validation.ipynb) {% include colab-badge.html notebook="lab06-drift-and-validation.ipynb" %} |
+| [07 · Plume and timing](07-plume-and-timing.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 14, 16 | [lab07](../assets/notebooks/lab07-plume-and-timing.ipynb) {% include colab-badge.html notebook="lab07-plume-and-timing.ipynb" %} |
+| [08 · Capstone studio](08-capstone-studio.md) | All ten | 20 | [lab08](../assets/notebooks/lab08-capstone-studio.ipynb) {% include colab-badge.html notebook="lab08-capstone-studio.ipynb" %} |
+| [09 · Search strategies](09-search-strategies.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 16, 17 | [lab09](../assets/notebooks/lab09-search-strategies.ipynb) {% include colab-badge.html notebook="lab09-search-strategies.ipynb" %} |
+| [10 · Aligning with human ratings](10-aligning-with-human-ratings.md) | [B8](../build/b8-four-element-array.md) | 13, 18 | [lab10](../assets/notebooks/lab10-aligning-with-human-ratings.ipynb) {% include colab-badge.html notebook="lab10-aligning-with-human-ratings.ipynb" %} |
+| [11 · Fusing vision, gas and wind](11-fusing-vision-gas-and-wind.md) | [B9](../build/b9-two-units-on-a-mobile-base.md) | 17, 19 | [lab11](../assets/notebooks/lab11-fusing-vision-gas-and-wind.ipynb) {% include colab-badge.html notebook="lab11-fusing-vision-gas-and-wind.ipynb" %} |
 
 Do a lab when you reach its stage on the [build track](../build-ladder.md). Lab 08 comes last: it defends the whole [design dossier](../design-studio.md).
 

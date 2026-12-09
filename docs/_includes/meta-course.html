@@ -1,8 +1,7 @@
 {%- comment -%}
   Search, sharing and citation metadata that jekyll-seo-tag does not write.
   The course record (author, publisher, year, licence, keywords) is `course:` in _config.yml,
-  which mirrors CITATION.cff. The edition is unpublished: there is no DOI and no publication
-  date, so neither is printed here.
+  which mirrors CITATION.cff. The DOI tags are printed only once `course.doi` is set.
 
   Front matter a page may set:
     image, image_alt   share image and its text alternative (default: the course card)
@@ -61,6 +60,9 @@
   <meta name="citation_publication_date" content="{{ course.year }}">
   <meta name="citation_language" content="{{ site.lang | default: 'en' }}">
   <meta name="citation_public_url" content="{{ page_url }}">
+  {%- if course.doi %}
+  <meta name="citation_doi" content="{{ course.doi }}">
+  {%- endif %}
   <meta name="citation_abstract_html_url" content="{{ page_url }}">
   <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
   <link rel="schema.DCTERMS" href="http://purl.org/dc/terms/">
@@ -72,6 +74,9 @@
   <meta name="DC.format" content="text/html">
   <meta name="DC.language" content="{{ site.lang | default: 'en' }}">
   <meta name="DC.identifier" content="{{ page_url }}">
+  {%- if course.doi %}
+  <meta name="DC.identifier" content="https://doi.org/{{ course.doi }}">
+  {%- endif %}
   <meta name="DC.subject" content="{{ keywords | replace: ', ', '; ' | escape }}">
   {%- if cite_description %}
   <meta name="DC.description" content="{{ cite_description | strip_html | normalize_whitespace | escape }}">

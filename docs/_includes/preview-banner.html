@@ -5,15 +5,13 @@
     1. Delete the `preview:` block in _config.yml. The banner, its styles and the
        "Preview" status in the structured data disappear on the next build.
     2. Optionally tidy up: delete this file, docs/_sass/preview-banner.scss,
-       .github/ISSUE_TEMPLATE/preview-feedback.yml, the one-line include in
+       the one-line include in
        _includes/header.html, the import line in assets/main.scss and the
        `creativeWorkStatus` line in _includes/jsonld.html.
 {%- endcomment -%}
-{%- assign preview_page_url = page.url | replace: 'index.html', '' | absolute_url -%}
-{%- capture preview_issue_title -%}Feedback: {{ page.short_title | default: page.title | default: site.title }}{%- endcapture -%}
 <div class="preview-banner" role="note" aria-label="Preview notice">
   <div class="wrapper preview-banner-inner">
     <strong>{{ site.preview.label }}</strong>
-    <a class="preview-feedback" href="{{ site.course.repository }}/issues/new?template={{ site.preview.feedback_template }}&amp;title={{ preview_issue_title | url_encode }}&amp;page={{ preview_page_url | url_encode }}">Give feedback on this page</a>
+    <a class="preview-feedback" href="{{ site.preview.feedback_url }}">Give feedback</a>
   </div>
 </div>

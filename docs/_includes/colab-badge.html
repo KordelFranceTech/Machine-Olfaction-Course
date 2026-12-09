@@ -1,0 +1,6 @@
+{%- comment -%}
+  "Open in Colab" badge for a lab notebook. Usage: {% include colab-badge.html notebook="lab01-units-and-measurement.ipynb" %}
+  Colab opens the notebook from the repository's main branch. The badge image is served locally,
+  so showing it sends no request to a third party.
+{%- endcomment -%}
+<a class="colab-badge" href="https://colab.research.google.com/github/KordelFranceTech/Machine-Olfaction-Course/blob/main/docs/assets/notebooks/{{ include.notebook }}"><img src="{{ '/assets/icons/open-in-colab.svg' | relative_url }}" alt="Open {{ include.notebook }} in Google Colab" width="117" height="20"></a>

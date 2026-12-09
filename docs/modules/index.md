@@ -88,6 +88,7 @@ How does a machine find a smell, agree with people about it, and combine it with
 18. [Human–machine alignment in scent](18-human-machine-alignment.md): does a machine's description of a smell agree with what people perceive?
 19. [Multimodal fusion](19-multimodal-fusion.md): combining smell with wind, vision and position.
 20. [System design and evidence](20-system-design-and-evidence.md): requirements, budgets, verification, and how to weigh published claims.
+21. [Continual learning](21-continual-learning.md) · *Coming soon*: keeping a deployed model accurate as sensors age and environments change, without forgetting what it already knows.
 {: start="16"}
 
 **Build:** [B9 two units on a mobile base](../build/b9-two-units-on-a-mobile-base.md). **Labs:** [07 timing](../labs/07-plume-and-timing.md), [09 search](../labs/09-search-strategies.md), [10 alignment](../labs/10-aligning-with-human-ratings.md), [11 fusion](../labs/11-fusing-vision-gas-and-wind.md), [08 capstone](../labs/08-capstone-studio.md).

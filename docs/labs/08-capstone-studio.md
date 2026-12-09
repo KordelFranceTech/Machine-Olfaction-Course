@@ -29,7 +29,7 @@ description: "Lab 8, the capstone studio: change one thing in a sensing system, 
 
 ## What you need
 
-- The notebook [`lab08-capstone-studio.ipynb`](../assets/notebooks/lab08-capstone-studio.ipynb), a budget calculator. It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab08_capstone_studio.py`.
+- The notebook [`lab08-capstone-studio.ipynb`](../assets/notebooks/lab08-capstone-studio.ipynb), a budget calculator. It uses numpy, scipy, pandas and matplotlib and runs offline. The same code is in the repository as `tools/labs/lab08_capstone_studio.py`. {% include colab-badge.html notebook="lab08-capstone-studio.ipynb" %}
 - A copy of the [design dossier](../design-studio.md) and [benchmark card](../benchmark-card.md), the list of [design variants](../derivative-projects.md), and [Scope and safe use](../responsible-innovation.md).
 - Your results from the earlier labs and stages.
 - Three relations from [Module 20](../modules/20-system-design-and-evidence.md): the noise of a $$T$$-second average, the detection limit over a slope $$b$$, and the response time as a sum of delays.
