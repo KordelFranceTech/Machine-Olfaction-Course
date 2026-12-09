@@ -118,7 +118,7 @@ A second public dataset shows how a benchmark fails: [72 metal-oxide sensors in 
 
 [![Whole recording groups are separated into training, validation and test sets; preprocessing is fitted on training data only.](../assets/figures/m15-grouped-evaluation.svg)](../assets/figures/m15-grouped-evaluation.svg)
 
-*Keep recording groups intact and fit preprocessing on training data before evaluating held-out groups.*
+*Keeping recording groups whole across the split.*
 
 Five rules follow.
 

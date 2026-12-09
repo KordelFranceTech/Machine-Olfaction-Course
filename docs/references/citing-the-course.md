@@ -18,7 +18,7 @@ The prepared **v{{ site.course.version }}** edition credits **Kordel Kade France
 
 [![The course citation taken apart line by line: author, year, title in italics, version, status and affiliation, with a note to add the module, lab or figure title and the checksum when citing one part.](../assets/figures/lib-citation-anatomy.svg)](../assets/figures/lib-citation-anatomy.svg)
 
-*The citation above, piece by piece. Keep every piece; the status changes once an archived edition is published.*
+*The course citation, piece by piece.*
 
 Add the specific module, lab or figure title and the package checksum when citing material from this prepared edition. The package's manifest identifies the exact files. Its base Git commit alone does not describe uncommitted changes included in the snapshot.
 

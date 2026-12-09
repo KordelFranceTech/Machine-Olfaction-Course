@@ -53,7 +53,7 @@ Step 4 uses dry air on purpose. The humidity at the film is then the same on eve
 
 [![Three test paths drawn as straight rows of blocks ending at the flow cell, flow meter and pump: bag direct to the cell; bag, filter and bypass; bag, filter and dryer. Filter recovery is the filter plateau over the direct one, and dryer recovery is the dryer plateau over the bypass one.](../assets/figures/b5-three-routes.svg)](../assets/figures/b5-three-routes.svg)
 
-*Each ratio compares two paths that differ by one element. The limits are the starting points of the acceptance test below.*
+*The three test paths of stage B5.*
 
 ## Stored-sample check
 

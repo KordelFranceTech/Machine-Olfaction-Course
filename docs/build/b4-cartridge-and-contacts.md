@@ -50,7 +50,7 @@ description: "You make a removable cartridge that seats on spring-loaded pins un
 
 [![Four panels, one for each check of stage B4: a shorting cartridge isolates the contacts, a blank cartridge isolates the insulation, the film cartridge checks the film, and a capped cell with a syringe and gauge isolates the gasket seal. Each panel gives its pass limit.](../assets/figures/b4-four-checks.svg)](../assets/figures/b4-four-checks.svg)
 
-*Each test piece leaves one fault in the circuit, so a failure names its cause. The limits are those of the acceptance test below.*
+*The four checks of stage B4.*
 
 ## Make replacement repeatable
 

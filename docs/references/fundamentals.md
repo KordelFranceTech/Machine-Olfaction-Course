@@ -39,7 +39,7 @@ Look things up here; do not read them through.
 
 [![A grid of the 21 readings on this page against Modules 01 to 11, build stages B0, B3 and B7, and Labs 01 and 03. Filled cells cluster in Modules 01 to 06; the two oxygen papers of Part 1 also feed stages B0 and B3.](../assets/figures/lib-fundamentals-map.svg)](../assets/figures/lib-fundamentals-map.svg)
 
-*Each row is a reading on this page. A filled cell marks a module, build stage or lab that cites it; read down a column to see what stands behind one module.*
+*The readings on this page and where the course uses them.*
 
 ## Part 2: the interface
 

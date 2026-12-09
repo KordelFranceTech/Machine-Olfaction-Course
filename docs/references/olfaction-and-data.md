@@ -19,7 +19,7 @@ Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within 
 
 [![Grid of fourteen research groups against five course themes, each filled cell naming the work the library lists: for example Kordel K. France and Daescu under all five themes, Schmuker and Dennler under plumes and fast sensing, Lilienthal's group under navigation, Mainland, Keller and Vosshall, and Parma, under human–machine alignment.](../assets/figures/lib-research-map.svg)](../assets/figures/lib-research-map.svg)
 
-*Each filled cell names work listed below. An empty cell means only that this page lists nothing from that group there. This list is by no means comprehensive, but meant to be a starting point to acquaint the student with the current state of the art. This list will be updated frequently to accommodate growing research in the field.*
+*Research groups and the course themes their work informs. A starting point, not a complete list; it will be updated as the field grows.*
 
 ## Arrays, features and drift
 
@@ -33,7 +33,7 @@ Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within 
 
 [![Left: four odorants against eight receptors; each odorant excites several receptors and most receptors answer to several odorants. Right: three broadly tuned sensors give a different bar pattern for ethanol, acetone and isopropanol.](../assets/figures/lib-combinatorial-code.svg)](../assets/figures/lib-combinatorial-code.svg)
 
-*Schematic: the patterns are invented. Malnic and colleagues found this kind of code in receptors; Persaud and Dodd built one from sensors.*
+*A combinatorial odour code. Schematic; the patterns are invented.*
 
 ## Fast and neuromorphic sensing
 
@@ -55,7 +55,7 @@ Reading for arrays, fast sensing, plumes and the three themes of Part 5. Within 
 
 [![Two rows of boxes. Top: a benchmark, Vergara and colleagues 2012, leads to its audit, Dennler and colleagues 2022. Bottom: a claim, Imam and Cleland 2020, leads to the critique by Dennler, van Schaik and Schmuker 2024 and then to the reply by Moyal, Imam and Cleland 2024.](../assets/figures/lib-claim-and-check.svg)](../assets/figures/lib-claim-and-check.svg)
 
-*Two places on this page where a result is listed with its check. Read each set as one item.*
+*Two results listed with their checks.*
 
 ## Plume physics and search theory
 
@@ -111,7 +111,7 @@ Their detection-limit paper is under [calibration](systems-and-validation.md#cal
 
 [![Three tiles with small four-rotor craft: one of 27 grams that maps an ethanol source in three dimensions in under 3 minutes; three of 37.5 grams each that seek a gas source together; and one that carries a moth antenna as its sensor.](../assets/figures/lib-small-searchers.svg)](../assets/figures/lib-small-searchers.svg)
 
-*Three small craft from this section, with the figures their entries give: Burgués above, Duisterhof and Anderson below.*
+*Three small aerial robots that search for odour sources.*
 
 ### Shigaki and colleagues
 

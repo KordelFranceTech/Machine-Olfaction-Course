@@ -41,7 +41,7 @@ Two numbers shape every design: how little gas, and how fast. In the table, both
 
 [![Six boxes in sequence, requirement, sampling, sensing, inference, action and evidence, each with the modules, ODK checkpoints and reference-build stages that cover it, and an arrow returning from evidence to requirement.](assets/figures/applications-loop.svg)](assets/figures/applications-loop.svg)
 
-*Every case study walks this loop once. The numbers refer to the [modules](modules/index.md), the [ODK track](odk-track.md) and the [build track](build-ladder.md).*
+*The loop every case study follows.*
 
 ## 1 · Gas-leak localisation and mapping
 {: #leak-localisation}

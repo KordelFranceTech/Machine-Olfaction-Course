@@ -52,7 +52,7 @@ An ionic liquid has no solvent. Every neighbour of an ion is another ion, and th
 
 [![A negatively charged gold surface against a dilute electrolyte, an ionic liquid at small voltage and an ionic liquid at large voltage, with the net charge of each layer of ions.](../assets/figures/m04-ion-layering.svg)](../assets/figures/m04-ion-layering.svg)
 
-*Schematic after Bazant, Storey & Kornyshev (2011). The ion counts are illustrative.*
+*Ion layers at a charged electrode. Schematic after Bazant, Storey & Kornyshev (2011).*
 
 No independent source gives the capacitance of your liquid on your chip. Measure it.
 

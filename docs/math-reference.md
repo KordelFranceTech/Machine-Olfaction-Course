@@ -94,7 +94,7 @@ Constants: $$R = 8.314$$ J/(mol·K), $$F = 96\,485$$ C/mol, $$k_B = 1.381\times1
 
 [![A chain of six quantities from amount fraction to reported value, with the name of the equation that makes each step: gas amounts, Henry's law, steady current, transimpedance and calibration, and beneath them the rows that limit each step.](assets/figures/math-chain.svg)](assets/figures/math-chain.svg)
 
-*Where the rows of Parts 1 and 3 sit along the instrument. Five equations carry an amount in the gas to a reported number; the rows beneath say how fast, how noisy and how uncertain each step is.*
+*From an amount in the gas to a reported value.*
 
 ## Part 4 · Signals to meaning
 {: #part-4}

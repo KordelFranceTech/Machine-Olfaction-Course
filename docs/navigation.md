@@ -18,7 +18,7 @@ For a guided sequence, start with [Path A, the Scentience ODK](odk.md), or with 
 
 [![A diagram of the site in four tiers: the start pages; Path A, the Scentience ODK, and Path B, the independent reference build; the twenty modules in five parts and the eleven labs that both paths share; and the projects, assessments and library.](assets/figures/site-map.svg)](assets/figures/site-map.svg)
 
-*The whole site on one page. Choose one practical path; the modules, labs, projects, assessments and library are the same for both.*
+*The whole site on one page.*
 
 ## Start
 

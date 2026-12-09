@@ -25,7 +25,7 @@ The course assumes undergraduate linear algebra, calculus, probability, basic ch
 
 [![Six undergraduate foundations, each with the diagnostic questions that check it, joined by arrows to the modules that use them: chemistry to Modules 01 and 02, calculus to 03, 07 and 14, circuits to 06 and 10, linear algebra to 13, probability to 12, 13 and 19, and programming to the labs.](assets/figures/prereq-map.svg)](assets/figures/prereq-map.svg)
 
-*Close a gap before the first module that uses it. Chemistry and calculus are needed in Part 1, circuits in Part 2, and probability and linear algebra by Part 4.*
+*Undergraduate foundations and the modules that use them.*
 
 Work each question on paper before you open its answer.
 

@@ -53,7 +53,7 @@ Keep a build log. For each session record the date, electrode and liquid lot num
 
 [![The ten build stages B0 to B9 in order, each with what is made and its acceptance test, joined by arrows; dashed links show that the B3 result checks the B0 prediction and that the B1 noise floor bounds the detection limit at B7.](assets/figures/build-dependency.svg)](assets/figures/build-dependency.svg)
 
-*Each stage must pass before the next starts. Two results reach across the ladder: B3 checks the prediction made at B0, and the noise floor recorded at B1 bounds the detection limit at B7.*
+*The ten build stages and how they depend on each other.*
 
 ## B0 · Model and parts
 {: #b0}
@@ -107,7 +107,7 @@ Mount two calibrated units on a slow ground robot in a fan-driven plume of a ben
 
 [![Ten cards, one for each build stage, each with one number from its acceptance test: a factor of two at B0, 2 percent at B1, 15 percent at B2, three blanks at B3, twenty insertions at B4, two paths at B5, eight hours at B6, two days at B7, four films at B8 and two units at B9.](assets/figures/build-pass-marks.svg)](assets/figures/build-pass-marks.svg)
 
-*One number from each stage's test, taken from the summaries above. The stage pages give the full tests.*
+*One pass mark from each build stage.*
 
 ## ODK route
 

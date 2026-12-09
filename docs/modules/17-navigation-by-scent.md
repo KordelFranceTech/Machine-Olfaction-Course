@@ -87,7 +87,7 @@ The first term rewards going where the source probably is. The second rewards go
 
 [![Observation updates a belief, a policy chooses movement and movement changes the next observation.](../assets/figures/m17-active-sensing-loop.svg)](../assets/figures/m17-active-sensing-loop.svg)
 
-*Active sensing closes the observation–belief–action loop; movement can pursue a source or resolve uncertainty.*
+*The active sensing loop.*
 
 ## Map instead of seek
 

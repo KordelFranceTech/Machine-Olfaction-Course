@@ -79,7 +79,7 @@ A liquid dose divided by a box volume gives a **nominal** concentration under as
 
 [![Two ways to split three days of recordings, three sessions a day. Left: rows shuffled, so every session has rows on both sides of the split. Right: days 1 and 2 used for training and the whole of day 3 held out for the test.](assets/figures/odk-held-out-day.svg)](assets/figures/odk-held-out-day.svg)
 
-*A concept picture with no scores. Shuffled rows put the neighbours of one event on both sides of the split. A reserved day asks the question this stage is named for.*
+*Shuffled rows versus a held-out day.*
 
 **Keep:** the split manifest, training-only preprocessing, baseline scores, held-out results and failure examples. State the number of independent sessions, not just the number of rows.
 

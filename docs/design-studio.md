@@ -11,7 +11,7 @@ Copy this page, delete the examples in italics, and fill in your own. State **Pa
 
 [![The seven sections of the dossier in a row: question, measurand, requirements, design values and their sources, and acceptance tests are written and dated before the first build or measurement; evidence collected and open risks are filled in afterwards. A benchmark card is attached before evaluating, and the finished dossier goes to the capstone lab.](assets/figures/dossier-sequence.svg)](assets/figures/dossier-sequence.svg)
 
-*Sections 1 to 5 are fixed and dated before any data exist. Sections 6 and 7 record what the tests then showed, failures included.*
+*The seven sections of the design dossier.*
 
 ## 1 · Question
 

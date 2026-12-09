@@ -29,7 +29,7 @@ Do a lab when you reach its stage on the [build track](../build-ladder.md). Lab 
 
 [![A grid of the eleven labs against the twenty modules, the ten build stages B0 to B9 and the eight ODK checkpoints O0 to O7, with a filled cell where a lab needs a module, goes with a stage or applies at a checkpoint.](../assets/figures/labs-map.svg)](../assets/figures/labs-map.svg)
 
-*Each lab draws on a few modules and meets one or two practical checkpoints on either path. Lab 08 is the exception: it goes with all ten stages.*
+*The modules and checkpoints each lab draws on.*
 
 ## ODK integration
 
@@ -71,7 +71,7 @@ Each baseline ends in a plot of its own.
 
 [![Eleven thumbnail sketches, one for each lab, from bars of four rates in Lab 01 to a belief on a grid in Lab 11.](../assets/figures/labs-plot-gallery.svg)](../assets/figures/labs-plot-gallery.svg)
 
-*Sketches, not data: the shape of the main plot in each lab. The plots themselves, with their numbers, are on the lab pages.*
+*The main plot of each lab, sketched.*
 
 No Jupyter? The same code is a plain script in `tools/labs/`. From the top folder of the repository:
 

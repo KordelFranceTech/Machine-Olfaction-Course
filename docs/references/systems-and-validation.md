@@ -57,7 +57,7 @@ Vendor datasheets and application notes are sources too. Read the conditions att
 
 [![A chain of five links, one for each section of this page: sampling, humidity and storage; electronics; calibration and uncertainty; breath and clinical evidence; system design and evidence. Each link carries the question its readings answer and the reading to start with.](../assets/figures/lib-evidence-chain.svg)](../assets/figures/lib-evidence-chain.svg)
 
-*The five sections of this page as one chain. The first three links make a reading; the last two decide what it may claim.*
+*The five sections of this page as one chain.*
 
 ## Breath and clinical evidence
 

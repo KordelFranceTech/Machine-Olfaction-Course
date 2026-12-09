@@ -157,7 +157,7 @@ print("accuracy on the held-out day:", model.score(test[channels], test.label))
 
 [![Two ways to split three days of recordings, three sessions a day. Left: rows shuffled, so every session has rows on both sides of the split. Right: days 1 and 2 used for training and the whole of day 3 held out for the test.](assets/figures/odk-held-out-day.svg)](assets/figures/odk-held-out-day.svg)
 
-*Hold out a whole day. Shuffled rows let the model recognise the day, not the smell.*
+*Shuffled rows versus a held-out day.*
 
 Run it again with only temperature and humidity as inputs. If that scores as well, the model has learned the kettle and not the coffee. Drop any channel that is missing from some recordings.
 
@@ -293,7 +293,7 @@ print([d["descriptor"] for d in result["descriptors"]])
 
 [![One molecule read two ways. Left: receptors, brain and words. Right: four families of transducer giving a resistance, a time course, a frequency or spectrum, and a colour or absorbed wavelength. A learned map joins the two, tested by held-out agreement.](assets/figures/m18-two-readers.svg)](assets/figures/m18-two-readers.svg)
 
-*From [Module 18](modules/18-human-machine-alignment.md). The models on this page are learned maps of the kind in the bottom box.*
+*One molecule, two readers. From [Module 18](modules/18-human-machine-alignment.md).*
 
 A model's answer is a prediction to score, not the truth about the air. The package marks the route from live kit readings to the hosted model as experimental.
 

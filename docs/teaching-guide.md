@@ -54,7 +54,7 @@ Do not let a group start a stage until the one before it passes. A fault left at
 
 [![Left: a group of three with rotating roles around one potentiostat, the chips and films to order first, and the equipment a class shares. Right: the number of three-hour sessions each build stage needs, from none for B0 to six for B8.](assets/figures/teaching-build-lab.svg)](assets/figures/teaching-build-lab.svg)
 
-*Staffing, stock and time for Path B at a glance. Stage B8 alone takes six of the eighteen or nineteen sessions.*
+*Path B in a teaching lab: staffing, stock and time.*
 
 ## The ODK in a teaching lab
 
@@ -81,7 +81,7 @@ For model work, keep the app's edge OVLM and an optional keyed cloud request dis
 
 [![Three bands for Path A: four checks before the first session, three rotating roles in a session, and the eight ODK checkpoints O0 to O7 with the teaching activity at each.](assets/figures/teaching-odk-session.svg)](assets/figures/teaching-odk-session.svg)
 
-*Path A in a teaching lab: prepare once, keep the same three roles in every session, and collect evidence one checkpoint at a time.*
+*Path A in a teaching lab.*
 
 ## Mixing routes
 
@@ -115,7 +115,7 @@ In the capstone, swap cards between groups. Ask the second group to reproduce on
 
 [![Top: a benchmark card written before the validation recordings, the evidence a group collects in each of the five parts, and the capstone in which cards are swapped and one result is reproduced. Bottom: the split of marks: 30 % acceptance tests, 25 % labs, 20 % problem set, 25 % design dossier and defence.](assets/figures/teaching-evidence-and-marks.svg)](assets/figures/teaching-evidence-and-marks.svg)
 
-*Evidence accumulates part by part and is tested when another group reproduces a result. No single component carries more than 30 % of the marks.*
+*How evidence and marks build up across the course.*
 
 ## Sticking points by part
 

@@ -39,7 +39,7 @@ For a fixed test set, archive the predictions and exclusions before interpreting
 
 [![Left: a benchmark card drawn as one page with its thirteen fields, from question and decision to sources and reuse. Right: the order of work in five steps, with a dashed line between freezing every choice and running the sealed test.](assets/figures/benchmark-card-layout.svg)](assets/figures/benchmark-card-layout.svg)
 
-*The card and the order of work. Everything above the dashed line is done before the test results are opened; later amendments are retained.*
+*The benchmark card and the order of work.*
 
 ## Example: a comparison plan on synthetic data
 

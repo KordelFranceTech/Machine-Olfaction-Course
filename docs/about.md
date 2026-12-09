@@ -13,7 +13,7 @@ citation: false
 
 [![Five tiles: 20 modules in five parts, 11 labs each with a notebook, 2 practical paths, 10 application case studies and 14 milestones to share.](assets/figures/about-course-in-numbers.svg)](assets/figures/about-course-in-numbers.svg)
 
-*The course at a glance. Start with the [prerequisite check](getting-started.md) or go straight to [Path A](odk.md).*
+*The course at a glance.*
 
 **Why it exists.** Cameras and microphones gave machines sight and hearing, and each came with a body of teaching that anyone could pick up. Smell has had no equivalent. This course sets out the principles, the components and the open questions of machine olfaction in one place, so that a graduate student can go from first principles to a working olfactory application, and so that results in the field can be compared.
 
