@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: >-
   Cite the course using the preferred-citation below. Version 2.0.0-preview.1
-  is a preview edition under peer review and pilot study; no archival DOI or
-  release date is assigned.
+  is a preview edition under peer review and pilot study, archived on Zenodo
+  with the DOI 10.5281/zenodo.25050635.
   Licences apply by component: course text, figures and datasets use
   CC BY-NC-SA 4.0; code uses MIT. See LICENSE.md in this package or
   https://github.com/KordelFranceTech/Machine-Olfaction-Course/blob/HEAD/LICENSE.md.
@@ -12,6 +12,7 @@ authors:
     given-names: "Kordel Kade"
     affiliation: "Scentience"
 version: "2.0.0-preview.1"
+doi: "10.5281/zenodo.25050635"
 repository-code: "https://github.com/KordelFranceTech/Machine-Olfaction-Course"
 url: "https://kordelfrancetech.github.io/Machine-Olfaction-Course/"
 abstract: >-
@@ -35,11 +36,11 @@ preferred-citation:
       affiliation: "Scentience"
   version: "2.0.0-preview.1"
   year: 2026
-  status: in-preparation
+  doi: "10.5281/zenodo.25050635"
   url: "https://kordelfrancetech.github.io/Machine-Olfaction-Course/"
   notes: >-
-    Unpublished course materials, prepared 5 December 2026. No archival DOI
-    has been assigned. Identify a local copy by its package checksum and
-    snapshot manifest; the live website is not a fixed version identifier.
+    Course materials, preview edition under peer review and pilot study.
+    The DOI identifies the archived files of this version; the live website
+    is not a fixed version identifier.
     Component-specific licences are recorded in the accompanying LICENSE.md:
     CC BY-NC-SA 4.0 for course text, figures and datasets; MIT for code.

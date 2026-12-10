@@ -30,7 +30,7 @@ The build is not a medical device and is never tested on people. Synthetic data 
 
 ## Prepared release
 
-Version **2.0.0-preview.1** (preview: under peer review and pilot study) is prepared for local review and has not been published or assigned a DOI. Author: **Kordel Kade France**, affiliation **Scentience**. [CITATION.cff](CITATION.cff) records the proposed citation. The release package records its working-tree snapshot and file hashes; its base Git commit alone does not identify the full prepared edition.
+Version **2.0.0-preview.1** (preview: under peer review and pilot study) is archived on Zenodo with the DOI [10.5281/zenodo.25050635](https://doi.org/10.5281/zenodo.25050635). Author: **Kordel Kade France**, affiliation **Scentience**. [CITATION.cff](CITATION.cff) records the citation.
 
 ## Run the site on your own machine
 

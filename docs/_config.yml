@@ -31,9 +31,9 @@ preview:
 
 course:
   version: "2.0.0-preview.1"
-  # Zenodo DOI of this version, e.g. "10.5281/zenodo.1234567". Leave empty until it is reserved.
-  # Filling it switches the citation guide, About page and citation metadata to the archived wording.
-  doi:
+  # Zenodo DOI of this version. Setting it switches the citation guide, About page and
+  # citation metadata to the archived wording. Each new version gets its own DOI.
+  doi: "10.5281/zenodo.25050635"
   year: 2026
   author_given: "Kordel Kade"
   author_family: "France"

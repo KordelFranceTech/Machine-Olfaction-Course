@@ -13,6 +13,7 @@ Preview edition of v2.0.0 for peer review and a pilot study. Course content is u
 - Added "Open in Colab" badges to the eleven labs. On Colab, the six notebooks that read course data fetch only the data folder from the repository; elsewhere they run offline as before.
 - Added Module 21, Continual learning, as a "coming soon" page.
 - Added `tools/make_pdf.py`, which prints the site to a PDF edition with a cover, contents, bookmarks and page numbers.
+- Archived on Zenodo with the DOI 10.5281/zenodo.25050635, set in the site configuration, `CITATION.cff` and the README; the PDF edition carries it on its cover.
 - A `doi` setting in the site configuration switches the citation guide, About page and citation metadata to the archived wording once a DOI is assigned.
 
 ## v2.0.0 — prepared, unpublished (5 December 2026)
