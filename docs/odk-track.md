@@ -14,6 +14,8 @@ The checkpoints below assess your experiment, not a promised level of ODK perfor
 
 [![Two practical paths share scientific foundations: Path A uses the Scentience ODK; Path B builds an independent teaching instrument. Public data, replay and simulation support either path.](assets/figures/odk-routes.svg)](assets/figures/odk-routes.svg)
 
+{% include odk-purchase.md %}
+
 <details markdown="1">
 <summary>On this page</summary>
 

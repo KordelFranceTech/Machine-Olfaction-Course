@@ -22,6 +22,8 @@ This page is a shortcut, and it stands apart from the course. Everything on it n
 
 </div>
 
+{% include odk-purchase.md %}
+
 <details markdown="1">
 <summary>On this page</summary>
 

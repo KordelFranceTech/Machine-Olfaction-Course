@@ -14,6 +14,8 @@ The ODK is a general olfactory sensor that quantifies representations of gases i
 *Disclosure: Dr. Kordel K. France is founder of Scentience, which makes the ODK recommended on Path A. Path B and the data-only route need no Scentience product.*
 {: .disclosure}
 
+{% include odk-purchase.md %}
+
 <details markdown="1">
 <summary>On this page</summary>
 
