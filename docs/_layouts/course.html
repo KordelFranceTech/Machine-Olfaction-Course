@@ -11,6 +11,8 @@ layout: default
     Previous/next links and the jump strip come from _data/order.yml, so the
     reading order lives in one place. prev_url/prev_title and next_url/next_title
     in front matter are used only for a page that no track lists.
+    page_class:  optional class on a wrapper around the whole page column, for a
+                 page with its own width or type, e.g. "field-guide-page"
 {%- endcomment -%}
 {%- assign sections = "odk|ODK experiments|/odk-track.html,modules|Modules|/modules/,build|Build track|/build-ladder.html,labs|Labs|/labs/,projects|Projects|/projects/,library|Library|/references/,milestones|Milestones|/milestones.html" | split: "," -%}
 
@@ -49,6 +51,7 @@ layout: default
 {%- if prev_item -%}{%- assign prev_url = prev_item.url -%}{%- assign prev_title = prev_item.title -%}{%- endif -%}
 {%- if next_item -%}{%- assign next_url = next_item.url -%}{%- assign next_title = next_item.title -%}{%- endif -%}
 
+{%- if page.page_class -%}<div class="{{ page.page_class | escape }}">{%- endif -%}
 <a id="page-top"></a>
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="{{ '/' | relative_url }}">Course home</a>
@@ -110,3 +113,6 @@ layout: default
 {%- endif %}
 
 <p class="page-foot"><a href="#page-top">Back to top</a> · <a href="{{ '/search.html' | relative_url }}">Search</a> · <a href="{{ '/navigation.html' | relative_url }}">Site map</a> · <a href="{{ '/' | relative_url }}">Course home</a> · Text and figures <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></p>
+{%- if page.page_class %}
+</div>
+{%- endif %}

@@ -1,0 +1,127 @@
+# Each phase traces an SVG path in the 600 × 300 teaching figure. The paths,
+# contact states and captions are scripted together, independent of Lab 09.
+- id: cast
+  title: Surge and cast
+  question: Does the robot turn as soon as it loses contact?
+  phases:
+    - name: Surge
+      signal: Contact
+      path: M546 174 H435
+      action: A whiff triggers a run against the wind.
+    - name: Persist
+      signal: Blank
+      path: M435 174 H365
+      action: The reading drops below threshold. The robot holds its heading through a short gap.
+    - name: Cast
+      signal: Blank
+      path: M365 174 V207 Q365 222 350 222 Q335 222 335 207 V104 Q335 89 320 89 Q305 89 305 104 V246 Q305 261 290 261 Q275 261 275 246 V129
+      action: The gap persists. The robot turns across the wind and widens each sweep.
+    - name: Reacquire
+      signal: Contact
+      path: M275 129 H106
+      action: A fresh hit ends the sweep and starts another upwind run. A wrong wind estimate would send it off course.
+
+- id: spiral
+  title: Surge and spiral
+  question: What if the robot loses its wind reference during a blank?
+  phases:
+    - name: Surge
+      signal: Contact
+      path: M546 174 H366
+      action: The robot travels upwind and records the position of its last hit.
+    - name: Spiral
+      signal: Blank
+      path: M366 174 c-12 0 -12 -18 0 -18 c25 0 25 36 0 36 c-48 0 -48 -72 0 -72 c72 0 72 108 0 108 c-96 0 -96 -144 0 -144 c120 0 120 180 0 180 q-108 0 -108 -108
+      action: The robot spirals out from the last contact. It can make this turn without knowing which way is crosswind.
+    - name: Reacquire
+      signal: Contact
+      path: M258 156 C222 145 180 149 106 149
+      action: Contact and a reliable wind estimate return. A plume that moved away faster than the spiral grew would escape this search.
+
+- id: taxis
+  title: Following a local gradient
+  question: Does the strongest signal mark the emitter?
+  phases:
+    - name: Compare
+      signal: Contact
+      path: M546 174 Q502 174 475 142
+      action: Two inlets sample at once. The robot turns towards the stronger reading.
+    - name: Climb
+      signal: Contact
+      path: M475 142 Q446 113 402 123
+      action: Repeated comparisons lead towards a patch with a higher concentration.
+    - name: Lose the cue
+      signal: Blank
+      path: M402 123 L346 136
+      action: Both readings fall below threshold. Here the robot coasts along the previous heading.
+    - name: Reacquire
+      signal: Contact
+      path: M346 136 Q300 143 292 191
+      action: A new left–right difference steers the robot towards a second patch.
+    - name: Local peak
+      signal: Contact
+      path: M292 191 Q283 227 248 215
+      action: The robot found a local peak. Even perfectly matched sensors could lead it to this pocket, far from the source.
+
+- id: infotaxis
+  title: Infotaxis
+  question: Which move could distinguish two possible sources?
+  phases:
+    - name: Update
+      signal: Contact
+      path: M546 174 Q477 138 418 134
+      action: A hit leaves two plausible source regions, sketched in violet.
+    - name: Reweight
+      signal: Blank
+      path: M418 134 Q385 117 354 81
+      action: The upper candidate predicted a hit here. This valid blank reduces its weight.
+    - name: Probe
+      signal: Blank
+      path: M354 81 Q357 176 279 223
+      action: The robot samples across the plume where the two candidates predict different outcomes.
+    - name: Update again
+      signal: Contact
+      path: M279 223 Q224 224 139 174
+      action: A hit shifts support towards the remaining region. A poor wind model could make the robot confident in the wrong place.
+
+- id: oio
+  title: Olfactory inertial odometry
+  question: Where was the robot when it took the sample?
+  phases:
+    - name: Align
+      signal: Contact
+      path: M546 174 Q472 164 421 132
+      action: Pair each hit with the pose at sampling time. Small rings mark earlier contacts along the path.
+    - name: Propagate
+      signal: Blank
+      path: M421 132 Q372 99 327 129
+      action: The robot continues estimating its motion. The last positive observation stays at the pose where it was acquired.
+    - name: Add evidence
+      signal: Contact
+      path: M327 129 Q284 148 241 175
+      action: The robot registers new hits along its path. The distance travelled comes from its motion estimate.
+    - name: Choose a move
+      signal: Contact
+      path: M241 175 Q187 208 134 161
+      action: A separate policy chooses the next sampling position. Changing that policy leaves the alignment problem in place.
+
+- id: wall
+  title: Searching around a wall
+  question: How does a wall change the next useful measurement?
+  phases:
+    - name: Approach
+      signal: Contact
+      path: M546 174 Q472 156 390 162
+      action: The robot detects odour downwind of a partition. A straight path upwind would meet the wall.
+    - name: Lose contact
+      signal: Blank
+      path: M390 162 Q344 165 343 121
+      action: Flow near the wall may have diverted the plume. A model that ignores the partition would misread this blank.
+    - name: Detour
+      signal: Blank
+      path: M343 121 C343 31 246 29 232 99
+      action: The robot takes a feasible path around the end of the wall to test the region on the other side.
+    - name: Resample
+      signal: Contact
+      path: M232 99 Q215 153 121 155
+      action: A new hit beyond the wall supports this route. The robot still needs a rule for declaring the source.

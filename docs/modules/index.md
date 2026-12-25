@@ -84,7 +84,7 @@ What can an array and a model legitimately claim?
 How does a machine find a smell, agree with people about it, and combine it with its other senses?
 
 16. [Plumes and fast sensing](16-olfaction-and-active-sampling.md): what a plume delivers in time, and how fast a sensor must be to read it.
-17. [Navigation by scent](17-navigation-by-scent.md): search strategies, gas distribution mapping, platforms.
+17. [Navigation by scent](17-navigation-by-scent.md) covers search strategies, gas distribution mapping and platforms. Explore the [scent navigation atlas](17-navigation-by-scent.md#scent-navigation-atlas).
 18. [Human–machine alignment in scent](18-human-machine-alignment.md): does a machine's description of a smell agree with what people perceive?
 19. [Multimodal fusion](19-multimodal-fusion.md): combining smell with wind, vision and position.
 20. [System design and evidence](20-system-design-and-evidence.md): requirements, budgets, verification, and how to weigh published claims.

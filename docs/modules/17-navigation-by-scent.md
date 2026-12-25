@@ -5,10 +5,10 @@ section: modules
 kicker: "Module 17 · Part 5: olfaction for robots"
 meta: "Graduate · about 5 hours · needs Modules 03, 14 and 16"
 math: true
-description: "Learn to split an odour-search problem into its sub-tasks, choose a strategy that the plume and the sensor allow, build a gas distribution map from point readings, and judge a published…"
+description: "Choose a search strategy, decide what to do when scent disappears, map a gas plume and evaluate a source declaration. Includes the interactive scent navigation atlas."
 ---
 
-**After this module you can** split an odour-search problem into its sub-tasks, choose a strategy that the plume and the sensor allow, build a gas distribution map from point readings, and judge a published localisation result.
+**After this module you can** split an odour search into its sub-tasks, choose a recovery strategy in the [scent navigation atlas](#scent-navigation-atlas), build a gas distribution map from point readings and judge a published localisation result.
 
 > **Path A · Scentience ODK (recommended)**
 >
@@ -40,7 +40,7 @@ A robot searching for a gas source gets one number at one place. In still air, c
 
 *Synthetic puff model. The sensor at the blue point reads nothing for almost half the time, and its peaks are several times the average.*
 
-The local gradient at any instant points across the edge of a filament, not toward the source. What does carry information is *whether* a whiff arrived, *how often* whiffs arrive, and *which way the wind was blowing* when one did. Whiff frequency alone can tell a metal-oxide sensor how far away the source is ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)).
+The steepest local rise can lead straight into the middle of a passing filament. Other clues include *whether* a whiff arrived, *how often* whiffs arrive and *which way the wind was blowing* when one did. In wind-tunnel recordings, the rate of sharp rises in a metal-oxide sensor's signal helped predict source distance ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)).
 
 ## Three sub-tasks
 
@@ -56,6 +56,45 @@ Odour-source localisation is three problems in sequence ([Kowadlo & Russell 2008
 
 **Alignment.** A person states the goal in words: find what smells of burning. The robot senses channels. Turning the first into a detection rule for the second is an alignment step, validated before the search is ([Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule)). A grounding model that returns image regions for a named smell ([Add a model](../odk.md#add-a-model)) gives a prior for where to look. It is not a detection.
 
+## Scent navigation atlas
+
+**The scent disappears. Should the robot turn?** Compare *Surge and cast* with *Surge and spiral*. Both start in the same place. Watch where each robot turns after the last whiff.
+
+{% include scent-navigation.html %}
+
+*The white arrow is the robot. The shading sketches drifting patches of odour. The line shows the detector reading, teal for contact and orange for a blank. The paths and readings are scripted. Only you can see the source.*
+{: .figure-note}
+
+**Start with the air and the sensors you have.**
+
+- **A smooth gradient.** With two matched inlets, steer towards the stronger reading (*tropotaxis*). With one, scan and compare successive readings (*klinotaxis*). Either can lead to a passing pocket of odour ([Macedo et al. 2019](https://doi.org/10.3390/s19102231)).
+- **Short whiffs in steady wind.** Surge upwind, then cast across the wind. If the wind bearing becomes unreliable, spiral out from the last contact. A drifting plume can escape that spiral ([Ojeda et al. 2020](https://doi.org/10.1145/3378184.3378220), simulation).
+- **A strong reading beside a wall.** Gas can collect far from the emitter. Sample on both sides of an opening. The wall changes both the route and the airflow ([Gongora et al. 2023](https://doi.org/10.3390/s23125387)).
+
+### What survives a blank?
+
+A **blank** is an interval of valid readings below threshold. If the logger drops a packet or the detector is still recovering, mark the reading as missing or unreliable.
+
+- **Surge and cast** remembers the last hit. A short blank leaves the heading unchanged. A longer one triggers a sweep.
+- **Olfactory inertial odometry (OIO)** ties each hit to the robot's pose at sampling time. During a blank the robot can still estimate its motion. A separate rule chooses the next move ([France & Daescu 2025](https://arxiv.org/abs/2506.02373), preprint).
+- **Infotaxis** can learn from the blank itself. A source that would almost certainly have produced a hit here becomes less likely.
+
+<details markdown="1">
+<summary>Worked example · a blank and a lost packet</summary>
+
+Suppose the source is equally likely to be at A or B. For one pass across a doorway, your model predicts an 80 % chance of a hit if the source is at A and 20 % if it is at B. A valid blank is four times as likely under B. Bayes' rule gives
+
+$$ P(A\mid\text{blank}) = \frac{0.5(1-0.8)}{0.5(1-0.8)+0.5(1-0.2)} = 0.20. $$
+
+If the logger lost the entire pass for a reason independent of the source, A stays at 50 %. Ten samples from the same gap can be highly correlated. Counting them as ten independent passes can make the robot overconfident ([Heinonen et al. 2025](https://doi.org/10.1103/9q6q-nlxc)).
+
+</details>
+
+> **Try it in Lab 09**
+>
+> After a hit, the robot travels another 0.30 m upwind. At 0.30 m/s it turns after one second. At 0.05 m/s it turns after six. [Change the surge distance](../labs/09-search-strategies.md#when-should-the-robot-turn) and see which of 60 synthetic searches end differently.
+{: .learning-break}
+
 ## Strategies for tracking
 
 | Family | Idea | Needs | Suits | Start with |
@@ -64,6 +103,8 @@ Odour-source localisation is three problems in sequence ([Kowadlo & Russell 2008
 | Reactive | Surge upwind on contact, cast crosswind on loss | Wind direction; a fast sensor | Steady wind, patchy plume | [Shigaki et al. 2018](https://doi.org/10.1109/LRA.2017.2730361); [Baker et al. 2018](https://doi.org/10.1523/JNEUROSCI.1668-18.2018) |
 | Probabilistic | Keep a belief map of the source; move to learn most | A plume model; computation | Sparse hits | [Vergassola et al. 2007](https://doi.org/10.1038/nature05464); [Wiedemann et al. 2019](https://doi.org/10.1016/j.robot.2019.03.014) |
 | Learned | Train a policy or predictor in simulation | A simulator that matches the site | Conditions seen in training | [Singh et al. 2023](https://doi.org/10.1038/s42256-022-00599-w); [Rigolli et al. 2022](https://doi.org/10.7554/eLife.72196) |
+
+For reference, the [Olfactory Navigation Field Guide](../olfactory-navigation-field-guide.md) sets these families side by side: an animation of each, its cost and memory, and what it does in a blank.
 
 **Reactive.** The moth's rule fits in three lines:
 
@@ -113,10 +154,10 @@ Kordel Kade France and collaborators connect three questions that a deployed sea
 | Question | Reading | Compare in your experiment |
 | --- | --- | --- |
 | How does scent inform motion? | [France & Daescu (2025), *Olfactory Inertial Odometry*](https://arxiv.org/abs/2506.02373), preprint | What the reported robot-arm setting establishes, and what would require a mobile field test |
-| Does the policy transfer? | [France, Daescu, Khan & Peddi (2026), *Chasing Ghosts*](https://arxiv.org/abs/2602.19577), preprint | Simulation and physical results separately; vision removed under the same trial conditions |
+| Does the policy transfer? | [France, Daescu, Khan & Peddi (2026), *Chasing Ghosts*](https://doi.org/10.3390/s26092849), *Sensors* | Compare simulation and indoor quadrotor trials separately. What does vision add under matched conditions? |
 | When should search stop? | [France (2026), *The German Tank Problem & Navigating by Scent*](https://arxiv.org/abs/2610.34583), preprint | Assumptions behind the proposed bound; empirical false declarations and timeouts |
 
-Use these as research proposals to evaluate against the established search baselines above. A source declaration needs its own evidence, even when the path looks plausible.
+Compare each study with the search baselines above. A source declaration needs its own evidence, even when the path looks plausible.
 
 </details>
 
@@ -131,6 +172,7 @@ Use these as research proposals to evaluate against the established search basel
 | --- | --- | --- | --- |
 | Ground robot | Carries an anemometer and larger sensors | Slow; samples one height | [Lilienthal & Duckett 2004](https://doi.org/10.1016/j.robot.2004.05.002) |
 | Nano-drone | Reaches any point in three dimensions | Rotors stir the air it samples; payload of a few grams | [Burgués et al. 2019](https://doi.org/10.3390/s19030478) |
+| Quadrotor with optional vision | Uses a camera to help decide when to stop searching by scent | Onboard computing limits how fast the vision model can run | [France et al. 2026, *Chasing Ghosts*](https://doi.org/10.3390/s26092849) |
 | Drone swarm | Several readings at once | Coordination and collision avoidance on tiny processors | [Duisterhof et al. 2021](https://doi.org/10.1109/IROS51168.2021.9636217) |
 | Bio-hybrid | A moth antenna as the sensor: fast and sensitive | Lives for hours | [Anderson et al. 2020](https://doi.org/10.1088/1748-3190/abbd81) |
 
@@ -197,6 +239,13 @@ There are three ways out: drive slower; thin the film, since $$\tau \propto L^2$
    Still air within centimetres of the source, where transport is by diffusion, the field is smooth and there is no wind direction to surge along.
    </details>
 
+4. The robot loses contact near a wall. Would a map that keeps its wheels out of the wall also make the source estimate trustworthy?
+
+   <details markdown="1"><summary>Answer</summary>
+
+   Only if the observation model also accounts for how the wall diverts the plume. A planner can route perfectly around a partition while the estimator wrongly predicts hits through it. Test the prediction on both sides of the opening.
+   </details>
+
 > **Key papers**
 >
 > - Kowadlo & Russell (2008), [Robot odor localization: a taxonomy and survey](https://doi.org/10.1177/0278364908095118), *Int. J. Robot. Res.* 27, 869–894.
@@ -207,4 +256,5 @@ There are three ways out: drive slower; thin the film, since $$\tau \propto L^2$
 > - Duisterhof, Li, Burgués, Reddi & de Croon (2021), [Sniffy Bug: a fully autonomous swarm of gas-seeking nano quadcopters in cluttered environments](https://doi.org/10.1109/IROS51168.2021.9636217), *IROS 2021*, 9099–9106.
 > - Francis, Li, Griffiths & Sienz (2022), [Gas source localization and mapping with mobile robots: a review](https://doi.org/10.1002/rob.22109), *J. Field Robot.* 39, 1341–1373.
 > - Singh, van Breugel, Rao & Brunton (2023), [Emergent behaviour and neural dynamics in artificial agents tracking odour plumes](https://doi.org/10.1038/s42256-022-00599-w), *Nat. Mach. Intell.* 5, 58–70.
-{: .key-papers}
+> - France, Daescu, Khan & Peddi (2026), [Chasing Ghosts: A Simulation-to-Real Olfactory Navigation Stack with Optional Vision Augmentation](https://doi.org/10.3390/s26092849), *Sensors* 26, 2849.
+{: #key-papers .key-papers}

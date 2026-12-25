@@ -13,6 +13,7 @@ $grey-color-dark: #c0c0c0;
 $content-width: 980px;
 
 @import "minima";
+@import "scent-navigation";
 {% if site.preview %}@import "preview-banner";{% endif %}
 
 // A dark reading surface with the supplied type, link, and code treatment.
@@ -344,3 +345,7 @@ img.part-banner {
 .page-content .soon-box { margin: 1.4rem 0; padding: .9rem 1.2rem; border: 1px solid #33454e; border-left: 3px solid #008b8b; border-radius: 0 8px 8px 0; background: #0c1419; color: #d4dfe0; }
 // Equations inherit the light reading colour on screen; print them black.
 @media print { mjx-container { color: #000; } }
+
+// Olfactory Navigation Field Guide: one reference page with its own column, type and palette.
+// Kept last, because it replaces course rules of equal weight inside that page only.
+@import "field-guide";

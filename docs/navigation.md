@@ -31,6 +31,7 @@ For a guided sequence, start with [Path A, the Scentience ODK](odk.md), or with 
 - [Course plan](curriculum.md): two practical paths with a data-only access mode
 - [Teaching guide](teaching-guide.md)
 - [Glossary](glossary.md) · [Mathematics reference](math-reference.md)
+- [Olfactory Navigation Field Guide](olfactory-navigation-field-guide.md): a reference to scent navigation algorithms, each with an animation, its cost and what it does in a blank
 
 ## Practical paths
 
@@ -98,6 +99,7 @@ For a guided sequence, start with [Path A, the Scentience ODK](odk.md), or with 
 
 - [16 · Plumes and fast sensing](modules/16-olfaction-and-active-sampling.md): intermittency, whiffs, sensor bandwidth, neuromorphic sensing
 - [17 · Navigation by scent](modules/17-navigation-by-scent.md): surge–cast, infotaxis, gas distribution mapping, drones
+  - [Scent navigation atlas](modules/17-navigation-by-scent.md#scent-navigation-atlas) · six animated examples and a Lab 09 experiment
 - [18 · Human–machine alignment in scent](modules/18-human-machine-alignment.md): odour perception, descriptors, representational similarity
 - [19 · Multimodal fusion](modules/19-multimodal-fusion.md): gas with wind, vision and semantics; Bayesian fusion
 - [20 · System design and evidence](modules/20-system-design-and-evidence.md): requirements, budgets, verification, evidence ladder
