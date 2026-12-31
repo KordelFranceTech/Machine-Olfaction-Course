@@ -30,7 +30,7 @@ description: "Learn to set a holding time for a stored gas sample, budget the co
 
 ## A stored sample keeps changing
 
-The build stores gas whenever you make a test atmosphere in a bag and use it later. A sealed container is a chemical environment with a clock running, not a frozen record.
+If I prepare a test atmosphere in a bag and seal it, how long can I wait before measuring it? The chemistry of the sample continues to evolve inside the sealed bag.
 
 | Process | What happens | How it shows | Test |
 | --- | --- | --- | --- |
@@ -39,15 +39,15 @@ The build stores gas whenever you make a test atmosphere in a bag and use it lat
 | Sorption | Molecules stick to the wall or dissolve in it, and return later | Loss at first, then carry-over into the next fill | A clean fill straight after a sample |
 | Reaction and background | The sample reacts, or the wall releases vapours of its own | Loss, or a signal from clean gas | A blank stored as long as the sample |
 
-A container that holds pressure can still lose a vapour by the last three. The simplest useful model lumps the losses into a rate $$k$$ and the wall's own emission into a source $$b$$:
+Even a bag that holds pressure can lose vapour through the last three processes. As a first approximation, we can combine the losses into a rate $$k$$ and represent the wall's own emission by a source $$b$$.
 
 $$ \frac{dc}{dt} = -k\,c + b, \qquad c(t) = c_0\,e^{-kt} + \frac{b}{k}\left(1 - e^{-kt}\right) $$
 
-**Worked example.** A vapour is lost at $$k = 0.015$$ per hour and you need 95 % of it. Then $$t \le -\ln(0.95)/k = 3.4$$ h. Overnight, 8 h, leaves 89 %. Now let the bag release 0.5 units per hour into a sample that started at 20 units. After 8 h the reading is 21.5 and still rising toward $$b/k = 33$$. The sample is being lost and replaced at once.
+**Worked example.** If we lose a vapour at $$k = 0.015$$ per hour and need to retain 95 % of it, we have $$t \le -\ln(0.95)/k = 3.4$$ h. Leaving it overnight for 8 h retains 89 %. Now suppose the bag releases 0.5 units per hour into a sample initially at 20 units. After 8 h we read 21.5 and the reading is still rising toward $$b/k = 33$$, even as we continue to lose the original sample.
 
 [![Left: vapour remaining in a stored sample against time, crossing the 95 percent limit at 3.4 hours. Right: the original sample falling, container background rising, and their sum rising slowly.](../assets/figures/m09-storage-loss.svg)](../assets/figures/m09-storage-loss.svg)
 
-A steady reading therefore proves nothing. Only a blank bag stored beside the sample separates $$b$$ from $$k$$.
+In general the two effects can cancel, leaving a steady reading. To distinguish $$b$$ from $$k$$ we need a blank bag stored alongside the sample.
 
 Measured rates depend on the compound and the bag. [Beauchamp et al. (2008)](https://doi.org/10.1088/1752-7155/2/4/046001) found compound-dependent losses, and changes in humidity, in Tedlar bags. [Mochalski et al. (2013)](https://doi.org/10.1039/C2AN36193K) compared three bag materials for 41 breath compounds and found that stability depended on the material and on how the bag was filled. There is no universal holding time. In the build, make a test atmosphere and use it in the same session.
 
@@ -57,7 +57,7 @@ A detachable sampler lets you collect in one place and measure in another. Use a
 
 [![Three stages for a stored sample: fill through the inlet, seal both ports and log storage, then draw the sample through the cell with a downstream pump. A matched blank and fresh reference distinguish background, storage change and drift.](../assets/figures/build-sample-fill-seal-replay.svg)](../assets/figures/build-sample-fill-seal-replay.svg)
 
-There are three clocks: **fill time**, **time in storage**, and **time of delivery to the sensor**. They belong to the sample record alongside its identifier, bag material, fill volume, temperature, humidity and every withdrawal. A sample identifier and a cartridge identifier describe different things; record both.
+We now have to distinguish **fill time**, **time in storage**, and **time of delivery to the sensor**. Record all three alongside the sample identifier, bag material, fill volume, temperature, humidity, and every withdrawal. The cartridge has its own identity, so record its identifier separately.
 
 For a two-port sampler, label the inlet and outlet and record the direction of each check valve. During filling the outlet is closed. During storage both ports are sealed. During analysis the inlet stays closed and the downstream pump draws through the outlet, cell and flow meter. Verify the valves and closures with the manufacturer's low-pressure test method before introducing a sample. A check valve's nominal direction does not guarantee a leak-tight storage seal.
 
@@ -67,7 +67,7 @@ Keep a blank bag with the same history. Measure a fresh reference immediately be
 
 ## Anatomy of a sampler
 
-Buy the sampler. Know what each feature is for, so you can specify it and test it.
+Although we purchase the sampler, we need to understand each feature to specify and test it.
 
 [![Side view of a two-port sampling bag: two welded polymer sheets, an inlet and an outlet each with a one-way valve and a cap, a flow-direction arrow and a coded label. Below, the bag delivered by a downstream pump and by a press plate.](../assets/figures/m09-sampler-anatomy.svg)](../assets/figures/m09-sampler-anatomy.svg)
 
@@ -93,7 +93,7 @@ A *single-port* bag fills and empties through one valve. It has fewer leak paths
 
 The sensing element is a consumable: films age, pick up contamination, and differ across an array. So the chip sits on a removable *cartridge*: a carrier with the electrode chip and its film on top, a rim around the film, and gold pads underneath that land on spring-loaded pins in the base. A gasket seals it under the flow lid.
 
-A removable part is an agreement with the base, and each clause can fail on its own.
+Every time we replace the cartridge, we re-establish several interfaces with the base. Each can fail independently.
 
 | Interface | What must hold | Tested in |
 | --- | --- | --- |
@@ -113,9 +113,9 @@ The second relation says the spot grows until the metal's hardness $$H$$ carries
 
 **Worked example.** For gold, $$\rho = 2.4\times10^{-8}$$ Ω·m. Take $$H \approx 1$$ GPa for hard gold plating and $$F = 1$$ N. Then $$a = \sqrt{F/\pi H} = 18$$ µm and $$R_c = 0.7$$ mΩ.
 
-Clean metal on metal is negligible. The 2 Ω or so that [stage B2](../build/b2-electrode-and-film.md) subtracts is leads, traces and the pin's own sliding joint, plus films on the surfaces: oxide, dust, a trace of ionic liquid. Films are what change from one insertion to the next. Gold is used because it forms no insulating oxide. Once the plating wears through, the metal beneath oxidises, and the resistance creeps and jumps.
+Where, then, do the roughly 2 Ω we subtract in [stage B2](../build/b2-electrode-and-film.md) come from? The clean metal contact contributes very little. Most of the resistance comes from leads, traces, the pin's sliding joint, and surface films of oxide, dust, or ionic liquid. Those films vary between insertions. Gold forms no insulating oxide, but once the plating wears through, the underlying metal oxidises and the resistance changes gradually or abruptly.
 
-Contact resistance is in series with the film, so it adds directly. The film is 9.0 Ω. A shift of 0.5 Ω is 5.6 % of that: a third of the B2 tolerance, and the size of a real vapour response read by impedance. That is the reason for the limit in stage B4.
+Since the contact is in series with the film, we measure the sum of their resistances. With a 9.0 Ω film, a change of 0.5 Ω at the contact amounts to 5.6 % of the film resistance, a third of the B2 tolerance. We could easily mistake this for a vapour response in impedance, hence the limit in stage B4.
 
 [![Left: a spring pin pressing on a gold pad, with the contact spot and its constriction resistance. Right: the pins in series with the film and the carrier surface in parallel with it.](../assets/figures/m09-contact-and-leakage.svg)](../assets/figures/m09-contact-and-leakage.svg)
 
@@ -123,7 +123,7 @@ Contact resistance is in series with the film, so it adds directly. The film is 
 
 The carrier's surface between two pads is a second path, in parallel with the film. Its current is $$i_\mathrm{leak} = V/R_\mathrm{leak}$$. At the stage B4 limit of 1 GΩ and 1 V that is 1 nA.
 
-Against the 27 µA that oxygen in air gives ([stage B3](../build/b3-choose-the-potential.md)), 1 nA is nothing. Against a trace target that yields nanoamps, it is the whole signal. Leakage also moves with humidity, because surfaces carry a thin layer of water, so it imitates a response.
+We can readily neglect this leakage when measuring the 27 µA that oxygen produces in air ([stage B3](../build/b3-choose-the-potential.md)). For a trace compound, 1 nA could account for the entire signal. Since surfaces carry a thin layer of water, leakage varies with humidity and can itself imitate a sensor response.
 
 **Worked example.** A smear of ionic liquid 1 µm thick and 1 mm wide bridges 2 mm between pads. With $$\kappa = 0.91$$ S/m its resistance is
 
@@ -150,7 +150,7 @@ It equals 1 at the *capillary length* $$\ell_c$$. For [EMIM][NTf₂] at 25 °C, 
 | 5 µL gathered into a drop | 1.06 mm | 0.47 | Still holds |
 | Film across the well | 3.45 mm | 4.9 | Gravity wins: a tilted film runs to the low side |
 
-So the rim keeps the liquid in the well at any orientation, but it does not keep the film flat. Tilted by $$\theta$$, a film of thickness $$h$$ and viscosity $$\mu$$ creeps downhill. Balancing viscous drag against the weight of the layer gives a mean speed
+The rim retains the liquid at any orientation. Whether the film stays flat is another question. At an inclination of $$\theta$$, a film of thickness $$h$$ and viscosity $$\mu$$ creeps downhill. Balancing viscous drag against the weight of the layer gives us a mean speed of
 
 $$ u = \frac{\rho\,g\,h^2 \sin\theta}{3\,\mu} $$
 
@@ -170,7 +170,7 @@ A film that has run to one side is thin at the top and thick at the bottom. Its 
 
 Report carry-over as the response to the blank divided by the response to the sample before it.
 
-A cartridge also carries an identity: chip and liquid lot, deposition date, cell constant, calibration. Two cartridges that fit the same socket are not interchangeable until their calibrations say so. Changing the cartridge must change the coefficients.
+Two cartridges may fit the same socket yet require different calibrations. Each cartridge carries its own identity, including chip and liquid lot, deposition date, cell constant, and calibration. Whenever we change cartridges we must also change the coefficients.
 
 
 > **Variants**

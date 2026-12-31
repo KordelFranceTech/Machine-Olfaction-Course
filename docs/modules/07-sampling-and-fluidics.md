@@ -30,7 +30,7 @@ description: "Learn to size a gas path for flow, delay and pressure drop, predic
 
 ## What reaches the film
 
-A sensor measures the molecules that reach it. Between the air you care about and the film sit a tube, a filter, a dryer and a cell. Each one delays the sample, smears it and may keep some of it. A perfectly calibrated film behind a poorly understood inlet gives precise readings of the wrong gas.
+If I calibrate my film perfectly, how accurately can I tell you what is in the air at the inlet? The film responds only to the molecules that reach it. The tube, filter, dryer, and cell each delay and disperse the sample and may retain some of it. I can therefore measure the gas at the film quite precisely and still misrepresent the gas at the inlet.
 
 [![Block diagram of the gas path: sample, inlet tube, particle filter, dryer or bypass, flow cell, flow meter and pump, with the volume, transit time and pressure drop of each element.](../assets/figures/m07-gas-path.svg)](../assets/figures/m07-gas-path.svg)
 
@@ -64,9 +64,9 @@ $$ \Delta p = \frac{128\,\mu\,L\,Q}{\pi\,d^4} $$
 | Transit time | 0.38 s |
 | Pressure drop | 16 Pa |
 
-Laminar does not mean uniform. Gas at the centre moves at twice the mean speed, and molecules change lanes only by diffusion, which takes about $$r^2/D = (1\ \mathrm{mm})^2/10^{-5}\ \mathrm{m^2/s} = 0.1$$ s across the radius.
+Even in laminar flow, gas at the centre of the tube travels at twice the mean speed. Molecules move between layers by diffusion alone, which takes about $$r^2/D = (1\ \mathrm{mm})^2/10^{-5}\ \mathrm{m^2/s} = 0.1$$ s across the radius.
 
-Halving the bore at fixed flow and length changes everything at once:
+Suppose we halve the bore to shorten the transit time. At fixed flow and length, what else changes?
 
 | Quantity | Scales as | Half the bore gives |
 | --- | --- | --- |
@@ -82,11 +82,11 @@ The pump and flow meter go last, after the cell, so the sample never touches the
 
 ## A mixing volume smears
 
-A chamber of volume $$V$$ that stirs itself obeys
+For a well-mixed chamber of volume $$V$$, conservation of mass gives us
 
 $$ V\,\frac{dc}{dt} = Q\,(c_\mathrm{in} - c), \qquad \tau = \frac{V}{Q} $$
 
-After a step at the inlet, $$c = c_\mathrm{in}\,(1 - e^{-t/\tau})$$, which reaches 90 % at $$t_{90} = 2.3\,\tau$$. A tube is the opposite limit: plug flow, a pure delay. Real elements sit between the two.
+After a step at the inlet, $$c = c_\mathrm{in}\,(1 - e^{-t/\tau})$$, reaching 90 % at $$t_{90} = 2.3\,\tau$$. At the other extreme, plug flow through a tube would reproduce the step with only a delay. Actual components fall between these extremes.
 
 [![Two panels: a step and a one-second pulse passing through a 5 mL dryer and a 0.5 mL filter housing at 100 mL/min.](../assets/figures/m07-mixing-volume.svg)](../assets/figures/m07-mixing-volume.svg)
 
@@ -95,9 +95,9 @@ After a step at the inlet, $$c = c_\mathrm{in}\,(1 - e^{-t/\tau})$$, which reach
 | Filter housing | 0.5 mL | 0.3 s | 0.7 s | 96 % of its height |
 | Dryer bed | 5 mL | 3.0 s | 6.9 s | 28 % |
 
-Compare these with the film, whose $$t_{90}$$ is about 2.5 s at 27 µm ([Module 05](05-ionic-liquids-and-materials.md)). On bypass the whole path takes 0.8 s and the film is the slow step. Through the dryer the path takes 3.8 s and the plumbing is. For stages in series the delays add; the 90 % times do not, so simulate the chain or measure it.
+Our film has a $$t_{90}$$ of about 2.5 s at 27 µm ([Module 05](05-ionic-liquids-and-materials.md)). On bypass the sample traverses the path in 0.8 s and the film limits our response. With the dryer in place the path takes 3.8 s and becomes the limiting factor. While successive delays add, the 90 % times do not. We have to simulate or measure the overall response.
 
-Sampling faster cannot recover a peak the path never delivered. That matters in Part 5: the information in a plume is carried by brief whiffs ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)), and a 3 s mixing volume averages them away.
+In Part 5 we will see how much information a robot can extract from brief whiffs in a plume ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)). Once a 3 s mixing volume has averaged them away, sampling the film more frequently cannot recover them.
 
 ## Walls keep and return
 
@@ -105,7 +105,7 @@ Vapour dissolves in or sticks to a wall, then comes off after the sample has pas
 
 $$ t_\mathrm{delay} = \frac{\pi\,d\,L\,K_w}{Q} $$
 
-[Pagonis et al. (2017)](https://doi.org/10.5194/amt-10-4687-2017) measured this scaling in PTFE tubing: delays proportional to length and bore, inversely proportional to flow, and longer for less volatile compounds. A sampling line behaves like a short chromatography column. The material decides what kind of column ([Deming et al. 2019](https://doi.org/10.5194/amt-12-3453-2019)):
+[Pagonis et al. (2017)](https://doi.org/10.5194/amt-10-4687-2017) measured delays in PTFE tubing proportional to length and bore, inversely proportional to flow, and longer for less volatile compounds. In effect, we have built a short chromatography column into our sampling line. Its behaviour depends on the material we chose for the tube ([Deming et al. 2019](https://doi.org/10.5194/amt-12-3453-2019)).
 
 | Wall | Mechanism | Delay depends on |
 | --- | --- | --- |
@@ -141,15 +141,15 @@ The flow lid has one channel, 8 mm wide, 1 mm high and 20 mm long, that runs acr
 | Pressure drop, $$\approx 12\mu L Q/(w h^3)$$ | 1 Pa |
 | Diffusion across the 1 mm of gas, $$h^2/D$$ | 0.1 s |
 
-The gas above the film is renewed, and vapour crosses it, about twenty-five times faster than the film responds. The cell adds nothing to the response time.
+The gas above the film is renewed, and vapour diffuses across it, about twenty-five times faster than the film responds. We can therefore neglect the cell's contribution to response time.
 
 [![Side views of a straight flow channel over the film, every part swept, and of a channel with a blind pocket that exchanges only by diffusion.](../assets/figures/m07-flow-cell.svg)](../assets/figures/m07-flow-cell.svg)
 
-The geometry is the reason. With inlet and outlet at opposite ends of one channel, every part of the volume lies on a path from one to the other and is swept by the flow. A pocket beside the stream is not. It exchanges by diffusion alone, in a time $$\ell^2/D$$: about 10 s for a pocket 10 mm deep, a hundred transit times. In the signal that is a slow tail, easily mistaken for sensor memory. Such dead volumes hide in tees, unused ports, oversized fittings and recessed sensor mounts.
+With the inlet and outlet at opposite ends of a single channel, the flow sweeps the entire volume. Suppose, however, that we leave a small pocket alongside the channel. Gas in the pocket can exchange with the stream only by diffusion, in a time $$\ell^2/D$$. For a pocket 10 mm deep this takes about 10 s, a hundred transit times. What we might interpret as sensor memory in the tail of a signal could be gas escaping from a tee, an unused port, an oversized fitting, or a recessed sensor mount.
 
 ## A breath inlet is a sampling system
 
-Exhaled breath arrives warm, saturated and carrying droplets, at a flow the person sets. A breath inlet turns that into the conditioned stream the film was calibrated on. It is the gas path above with six more jobs in front of it.
+Exhaled breath arrives warm, saturated, and carrying droplets, at a flow determined by the person exhaling. To reproduce the conditions under which we calibrated the film, the breath inlet has six additional functions upstream of our sampling path.
 
 [![Side view of a breath inlet: mouthpiece tube, one-way valve, droplet trap, pressure tap and vent, with a side-stream port feeding a filter, a dryer, the flow cell and a pump.](../assets/figures/m07-breath-inlet.svg)](../assets/figures/m07-breath-inlet.svg)
 

@@ -3,7 +3,7 @@ layout: course
 title: "Course plan"
 kicker: "For students and instructors · What goes with what, and when"
 meta: "Five parts · twenty modules · eleven labs · two practical paths"
-description: "Syllabus for Foundations of Machine Olfaction: two practical paths, twenty modules each tied to a testable skill, and a fourteen-week or ten-week plan."
+description: "Syllabus for Foundations of Machine Olfaction for Robotics: two practical paths, twenty modules each tied to a testable skill, and a fourteen-week or ten-week plan."
 ---
 
 **After this page you can** choose a practical path, connect each module to a testable skill, and plan fourteen weeks with hardware or ten weeks using datasets and simulation.
@@ -128,7 +128,7 @@ For a seminar using the data-only access mode. Work reference-build stages from 
 | 9 | 19 | | 11 |
 | 10 | | Dossier defence | 08 ends |
 
-Part 5 takes four of the ten weeks. That is deliberate: search, alignment and fusion are where a reader with no bench can do original work. Plan on 13 hours a week; weeks 2 and 3 are the heaviest.
+I have devoted four of the ten weeks to Part 5 because you can do original work in search, alignment, and fusion without a bench. Plan on 13 hours a week, with the heaviest workload in weeks 2 and 3.
 
 [![A ten-week timeline for the data-only plan: the five parts, the modules read, the stage datasets B0 to B9 and the labs in each week, with the capstone lab across weeks 8 to 10.](assets/figures/curriculum-ten-weeks.svg)](assets/figures/curriculum-ten-weeks.svg)
 

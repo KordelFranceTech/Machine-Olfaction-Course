@@ -30,11 +30,11 @@ description: "Learn to follow a molecule from the gas stream to the electrode, e
 
 ## The path of one molecule
 
-A molecule in the sample is carried by the flow, wanders across a layer of still gas, dissolves in the film, wanders again, and only then meets the gold.
+If we were to follow an oxygen molecule to the gold, the flow would carry it only part of the way. It must diffuse across a layer of still gas, dissolve in the film and diffuse through the liquid.
 
 [![The layers between gas stream and electrode, the time to cross each, and the oxygen concentration through them.](../assets/figures/m03-transport-path.svg)](../assets/figures/m03-transport-path.svg)
 
-Two mechanisms do the carrying. **Convection** moves molecules with the gas at its velocity $$u$$. **Diffusion** is the net drift of randomly moving molecules from where there are more to where there are fewer, at a rate set by the diffusion coefficient $$D$$ (Fick's first law):
+**Convection** carries molecules with the gas at its velocity $$u$$. **Diffusion** arises from random molecular motion, yet collectively we observe a net movement from higher to lower concentrations. Fick's first law relates this flux to the concentration gradient through the diffusion coefficient $$D$$.
 
 $$ J = -D\,\frac{\partial c}{\partial x} $$
 
@@ -48,9 +48,9 @@ $$J$$ is the flux in mol/(m²·s). A third mechanism, migration in an electric f
 | Film | Diffusion in liquid | $$L^2/D$$ | 1.0 s, for 27 µm |
 | Gold | Reaction | Set by the potential ([Module 02](02-thermodynamics-and-redox.md)) | Instant on the plateau |
 
-Diffusion coefficients in air are a few times 10⁻⁵ m²/s ([Massman 1998](https://doi.org/10.1016/S1352-2310%2897%2900391-9)); the table uses 2 × 10⁻⁵. In the ionic liquid, oxygen has $$D = 7.3\times10^{-10}$$ m²/s ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834)). The liquid is slower by more than four orders of magnitude, so the film is the slow diffusion step although it is almost forty times thinner than the gas layer.
+Diffusion coefficients in air are a few times 10⁻⁵ m²/s ([Massman 1998](https://doi.org/10.1016/S1352-2310%2897%2900391-9)). We used 2 × 10⁻⁵ in the table. For oxygen in the ionic liquid, $$D = 7.3\times10^{-10}$$ m²/s ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834)). Although the film is nearly forty times thinner than the gas layer, it takes longer to traverse because the diffusion coefficient has decreased by more than four orders of magnitude.
 
-The plumbing upstream can be slower than any of these. A well-mixed volume $$V$$ flushed at flow rate $$Q$$ obeys $$V\,dc/dt = Q(c_\mathrm{in} - c)$$, so after a step it reaches 90 % of the new level in $$2.3\,V/Q$$: 6.9 s for the 5 mL dryer of stage B5. A one-second film cannot be seen to respond faster than the volumes ahead of it fill ([Module 07](07-sampling-and-fluidics.md)).
+We may spend even longer waiting for the gas to reach the film. A well-mixed volume $$V$$ flushed at a flow rate $$Q$$ obeys $$V\,dc/dt = Q(c_\mathrm{in} - c)$$. After a step change, the concentration reaches 90 % of its new value in $$2.3\,V/Q$$, or 6.9 s for the 5 mL dryer of stage B5. A one-second film already responds faster than we can supply it with fresh gas ([Module 07](07-sampling-and-fluidics.md)).
 
 ## Diffusion and its clock
 
@@ -62,7 +62,7 @@ Its solutions share one scaling. A disturbance crosses a distance $$L$$ in a tim
 
 $$ t \sim \frac{L^2}{D} $$
 
-Halve the film and it responds four times faster. The numerical factor in front depends on what happens at the two faces of the film, and so on the readout.
+By halving the thickness of the film we accelerate its response fourfold. The numerical factor depends on what happens at either face of the film and consequently on how we read it.
 
 | Readout | Condition at the gold | Time to 90 % after a step in the gas |
 | --- | --- | --- |
@@ -73,9 +73,9 @@ Halve the film and it responds four times faster. The numerical factor in front 
 
 *Computed from the series solution of the diffusion equation in `tools/figures/part1.py`.*
 
-The current settles more than three times sooner because a consuming electrode needs only the straight-line profile, not a full film. For a 27 µm film that is 0.3 s for oxygen by amperometry, and 2.5 s by impedance for a vapour with $$D = 3\times10^{-10}$$ m²/s.
+The current settles more than three times as quickly because a consuming electrode needs only a linear concentration profile. With impedance we wait for the film to fill. For a 27 µm film we obtain 0.3 s for oxygen by amperometry and 2.5 s by impedance for a vapour with $$D = 3\times10^{-10}$$ m²/s.
 
-Before the profile reaches the top of the film, the electrode cannot tell that the film is thin. After a potential step the current then follows the Cottrell equation for an unbounded liquid ([IUPAC](https://goldbook.iupac.org/terms/view/09069/html)):
+Immediately after a potential step, the current tells us very little about the thickness of the film. Until the change in concentration reaches the upper surface, the Cottrell equation for an unbounded liquid applies ([IUPAC](https://goldbook.iupac.org/terms/view/09069/html)).
 
 $$ i(t) = nFAc\,\sqrt{\frac{D}{\pi t}} $$
 
@@ -91,7 +91,7 @@ At equilibrium a gas at partial pressure $$p$$ dissolves in a liquid to a concen
 
 $$ c_\mathrm{liquid} = H^{cp}\,p, \qquad K = \frac{c_\mathrm{liquid}}{c_\mathrm{gas}} = H^{cp}RT $$
 
-$$K$$ is the dimensionless **partition coefficient**. Other sources use the inverse constant, mole fractions or molality. Never copy a "Henry constant" without its defining equation and units; [Sander's conversion tables](https://henrys-law.org/henry/convert.html?Htype=HscpSI&Hval=1) list the conventions.
+Here $$K$$ is the dimensionless **partition coefficient**. What one author calls a "Henry constant" may be the reciprocal of what another reports, and others use mole fractions or molality. Retain the defining equation and units with the value ([Sander's conversion tables](https://henrys-law.org/henry/convert.html?Htype=HscpSI&Hval=1)).
 
 **Worked example.** [EMIM][NTf₂] holds 3.9 mol/m³ of oxygen under one atmosphere of oxygen ([Buzzeo et al. 2003](https://doi.org/10.1021/jp0304834), as tabulated by [Tanner et al. 2014](https://doi.org/10.1016/j.jelechem.2014.05.022)). Then $$H^{cp} = 3.9/101\,325 = 3.85\times10^{-5}$$ mol/(m³·Pa) and
 
@@ -115,7 +115,7 @@ Hold the electrode on the plateau, so that $$c = 0$$ at the gold. The top of the
 
 $$ J = \frac{DKc_g}{L} $$
 
-Each molecule delivers $$n$$ electrons over an electrode of area $$A$$:
+For $$n$$ electrons exchanged per molecule over an electrode of area $$A$$, the current is
 
 $$ i_\mathrm{ss} = \frac{nFADKc_g}{L} $$
 
@@ -123,7 +123,7 @@ $$ i_\mathrm{ss} = \frac{nFADKc_g}{L} $$
 
 $$ i_\mathrm{ss} = \frac{96\,485 \times 1.26\times10^{-5} \times 7.3\times10^{-10} \times 0.82}{27\times10^{-6}} \approx 27\ \mathrm{µA} $$
 
-The equation says four things.
+Four properties of the instrument follow from this expression.
 
 - **Linear in $$c_g$$.** The calibration is a straight line through zero: 1.3 µA per percent of oxygen.
 - **Inverse in $$L$$.** A thinner film gives more current, and gives it sooner.
@@ -134,7 +134,7 @@ The equation says four things.
 
 *Calculated from the equation above with the worked example's values. The current is a straight line in concentration and falls as $$1/L$$. Flow does not enter, because the film resists transport 8,000 times more than the gas layer.*
 
-The electrode also leaves the sample almost untouched. It consumes $$i_\mathrm{ss}/nF = 2.8\times10^{-10}$$ mol/s, while 100 mL/min of air delivers $$1.4\times10^{-5}$$ mol/s of oxygen.
+Measuring the oxygen consumes very little of it. The electrode uses $$i_\mathrm{ss}/nF = 2.8\times10^{-10}$$ mol/s, whereas 100 mL/min of air supplies $$1.4\times10^{-5}$$ mol/s of oxygen.
 
 
 > **Variants**

@@ -7,7 +7,7 @@ meta: "Read a module, then do its stage on the bench, with a ready-made kit, or 
 description: "Each module opens with two practical paths: Path A · Scentience ODK (recommended) uses a ready-to-use instrument for the experiment; Path B · Independent reference build develops the…"
 ---
 
-Each module opens with two practical paths: **Path A · Scentience ODK (recommended)** uses a ready-to-use instrument for the experiment; **Path B · Independent reference build** develops the teaching instrument through [B0–B9](../build-ladder.md). Begin with the [ODK setup](../odk.md) or [what you will build](../the-device.md), then follow the same scientific progression below. The [course plan](../curriculum.md) schedules one practical workload. Public data, replay and labelled synthetic datasets support either path when hardware is unavailable.
+We will approach the same scientific questions with two different instruments. In each module **Path A · Scentience ODK (recommended)** uses a ready-to-use kit, while **Path B · Independent reference build** develops the teaching instrument over stages [B0–B9](../build-ladder.md). Begin with the [ODK setup](../odk.md) or [what you will build](../the-device.md). The [course plan](../curriculum.md) schedules one practical workload. If you have neither instrument, you can follow either path using public data, replay, and labelled synthetic datasets.
 
 Ten modules carry a **case study** box that points to a worked application: leak localisation, emergency response, fixed networks, indoor air, food, breath, trace detection, the environment, scene understanding and scent for people. All ten are on the [applications page](../applications.md).
 
@@ -84,7 +84,7 @@ What can an array and a model legitimately claim?
 How does a machine find a smell, agree with people about it, and combine it with its other senses?
 
 16. [Plumes and fast sensing](16-olfaction-and-active-sampling.md): what a plume delivers in time, and how fast a sensor must be to read it.
-17. [Navigation by scent](17-navigation-by-scent.md): search strategies, gas distribution mapping, platforms.
+17. [Navigation by scent](17-navigation-by-scent.md) covers search strategies, gas distribution mapping and platforms. Explore the [scent navigation atlas](17-navigation-by-scent.md#scent-navigation-atlas).
 18. [Human–machine alignment in scent](18-human-machine-alignment.md): does a machine's description of a smell agree with what people perceive?
 19. [Multimodal fusion](19-multimodal-fusion.md): combining smell with wind, vision and position.
 20. [System design and evidence](20-system-design-and-evidence.md): requirements, budgets, verification, and how to weigh published claims.

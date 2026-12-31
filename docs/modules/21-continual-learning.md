@@ -10,7 +10,7 @@ description: "Coming soon: how a deployed olfactory model can keep learning as s
 **Coming soon.** This module is in preparation and will be added in a later release of the course.
 {: .soon-box}
 
-A chemical sensor never stops changing. Films age, baselines drift, new rooms bring new backgrounds, and a robot meets smells its model was never shown. Retraining from scratch each time is slow and needs every old recording. Updating on new data alone tends to overwrite what the model already knew, a failure known as catastrophic forgetting ([Kirkpatrick et al. 2017](https://doi.org/10.1073/pnas.1611835114)). This module will treat learning on a deployed instrument as an ongoing process with its own evidence rules.
+As a robot moves from room to room, the chemical background changes and it encounters odours it has never learned to recognise. Even if it stays put, its sensor films age and its baselines drift. Retraining from scratch each time is slow and requires every previous recording. Learning from new data alone tends to overwrite prior learning, a phenomenon known as catastrophic forgetting ([Kirkpatrick et al. 2017](https://doi.org/10.1073/pnas.1611835114)). How can a deployed machine continue to learn, and what evidence would convince us that it has retained what it knew?
 
 ## What it will cover
 

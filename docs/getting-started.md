@@ -4,7 +4,7 @@ title: "Prerequisite check"
 kicker: "Start here · Ten questions and a route"
 meta: "About 30 minutes · undergraduate STEM foundations · graduate study of machine olfaction"
 math: true
-description: "Start Foundations of Machine Olfaction: ten diagnostic questions that show which gaps to close before Module 01 and which practical path suits you."
+description: "Start Foundations of Machine Olfaction for Robotics: ten diagnostic questions that show which gaps to close before Module 01 and which practical path suits you."
 ---
 
 You can make your [first ODK recording](odk.md) before completing this diagnostic.

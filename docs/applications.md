@@ -8,7 +8,7 @@ math: true
 description: "Ten case studies in machine olfaction, from gas-leak localisation to breath analysis: the requirement, the published evidence and a first experiment for each."
 ---
 
-Machine olfaction earns its place where a chemical question has a deadline and a camera cannot answer it. The ten case studies below each state a requirement, weigh the published evidence and give a first experiment on either practical path. None is a product claim. Each ends with a capstone idea that can fail. Read [Scope and safe use](responsible-innovation.md) first.
+What can a machine infer from the chemistry of its environment that it cannot infer from an image, and how soon does it need to act? In each of the ten cases below we specify a requirement, examine the published evidence, and propose a first experiment on either path. Each ends with a testable capstone idea. None is a product claim. Read [Scope and safe use](responsible-innovation.md) first.
 
 <details markdown="1">
 <summary>On this page</summary>
@@ -24,7 +24,7 @@ Machine olfaction earns its place where a chemical question has a deadline and a
 
 ## Ten applications at a glance
 
-Two numbers shape every design: how little gas, and how fast. In the table, both are illustrative orders of magnitude unless the case study cites a source.
+How little gas must we detect, and how quickly? The table gives illustrative orders of magnitude for both quantities unless the case study cites a source.
 
 | Application | What must be measured | Concentration scale | Time scale that matters | Hardest confounder | Modules |
 | --- | --- | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ Two numbers shape every design: how little gas, and how fast. In the table, both
 
 **What must be measured.** Gas identity when the chemicals are not known beforehand, and a map of each: ppm to 0.1 %, within minutes (order of magnitude, illustrative).
 
-**Why it is hard.** An unknown site has no labelled training set. A supervised classifier names an unfamiliar gas as a familiar one ([Module 15](modules/15-machine-learning-and-domain-shift.md)). Open sampling gives transients, not plateaus.
+**Why it is hard.** At an unfamiliar site we have no labelled training set. A supervised classifier can assign a familiar label to a gas it has never encountered ([Module 15](modules/15-machine-learning-and-domain-shift.md)), and open sampling gives us transients in place of steady plateaus.
 
 **Evidence so far.** On a fire-brigade support robot, [Fan et al. (2019)](https://doi.org/10.3390/s19030685) learned gas classes online, unlabelled, and mapped each. [Fan et al. (2022)](https://doi.org/10.3389/fchem.2022.863838) detect a new gas after training on clean air alone. [Hernandez Bennetts et al. (2014)](https://doi.org/10.3390/s140917331) mapped two compounds released together.
 
@@ -110,7 +110,7 @@ Two numbers shape every design: how little gas, and how fast. In the table, both
 
 $$ t_i = t_0 + \mathbf m\cdot\mathbf p_i, \qquad v = 1/\lVert\mathbf m\rVert $$
 
-Four nodes leave one spare equation; signal strengths place the track sideways; one drifting unit spoils both.
+With four nodes we have one equation to spare. The signal strengths help us locate the track laterally, but drift in a single unit compromises both calculations.
 
 [![Plan of four fixed nodes with the true and estimated tracks of a drifting cloud, the four signal traces against time, and a cross-check that flags one drifting node.](assets/figures/applications-fixed-network.svg)](assets/figures/applications-fixed-network.svg)
 
@@ -162,7 +162,7 @@ $$ C(t) = C_\mathrm{out} + (C_0 - C_\mathrm{out})\,e^{-\lambda t} $$
 ## 5 · Food freshness, ripening and spoilage
 {: #food}
 
-**The problem.** Fruit ripens and fish spoils on its own schedule. A warehouse or kitchen robot sampling headspace could sort stock before the change shows.
+**The problem.** Could a warehouse or kitchen robot tell when fruit was ripening or fish was spoiling? By sampling the headspace it could sort the stock before the change became visible.
 
 **What must be measured.** Headspace markers: ethanol from fermentation, ammonia and amines from fish and meat, sulfides from protein breakdown, ethylene from ripening fruit. Roughly ppb to tens of ppm, over hours to days (order of magnitude, illustrative).
 
@@ -268,7 +268,7 @@ $$ C(t) = C_\mathrm{out} + (C_0 - C_\mathrm{out})\,e^{-\lambda t} $$
 ## 9 · Scene understanding for home and service robots
 {: #embodied-ai}
 
-**The problem.** A service robot sees a kitchen, not that the milk has turned. Smell could name an event, confirm a place or point to the object responsible.
+**The problem.** A robot may recognise a kitchen at a glance. How would it know that the milk had turned? Scent could help it infer what happened, confirm where it is, or identify the object responsible.
 
 **What must be measured.** A scene label, or an odour matched to an object in view, within the seconds a robot spends at one viewpoint (order of magnitude).
 
@@ -291,7 +291,7 @@ $$ C(t) = C_\mathrm{out} + (C_0 - C_\mathrm{out})\,e^{-\lambda t} $$
 ## 10 · Scent for people: quality control and olfactory displays
 {: #scent-for-people}
 
-**The problem.** In flavour and fragrance quality control, and in olfactory displays, the target is what a person perceives. The judge is a panel, not a concentration.
+**The problem.** In flavour and fragrance quality control, as in olfactory displays, we want to know what a person perceives. We need a panel to judge that. A concentration alone cannot tell us.
 
 **What must be measured.** Human descriptors: intensity, pleasantness, character. Detection thresholds span ppt to ppm between molecules; a sniff lasts about a second (order of magnitude, illustrative).
 

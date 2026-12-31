@@ -112,7 +112,9 @@ def cover_html(title, course, preview):
     if preview:
         lines.append(f'<p>{html.escape(preview["label"])}</p>')
     if doi:
-        lines.append(f'<p>DOI: <a href="https://doi.org/{doi}">https://doi.org/{doi}</a></p>')
+        archived = course.get('archive_title', title)
+        label = 'DOI' if archived == title else f'Archived as <em>{html.escape(archived)}</em>'
+        lines.append(f'<p>{label}: <a href="https://doi.org/{doi}">https://doi.org/{doi}</a></p>')
     lines += [f'<p>Read online: <a href="{PUBLIC}/">{PUBLIC}/</a></p>',
               f'<p>Text, figures and datasets: {html.escape(course["licence_name"])}. Code: MIT.</p>',
               '<p>This PDF is printed from the course website. Interactive pages (search, milestones) '

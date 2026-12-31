@@ -7,7 +7,7 @@ meta: "Build the reference instrument, change one thing, document it, defend it"
 description: "A project starts from a working instrument on either path, changes one thing, and ends with evidence that the change did what you claimed. Seven pages take you through it."
 ---
 
-A project starts from a working instrument, a characterised [ODK](../odk.md) on Path A or the [reference build](../the-device.md) on Path B. It changes one thing, and ends with evidence that the change did what you claimed. Seven pages take you through it.
+Begin with a working instrument, either an [ODK](../odk.md) you have characterised on Path A or the [reference build](../the-device.md) on Path B. If you change one aspect of it, how will you know whether the change had the effect you anticipated? The following seven pages take you through that experiment.
 
 | Step | Page | You leave with |
 | --- | --- | --- |

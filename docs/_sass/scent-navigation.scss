@@ -1,0 +1,61 @@
+// Module 17. Keep the decision list and figure on the same reading surface.
+.atlas-player {
+  margin: 1.5rem 0;
+  padding: 1.1rem;
+  border: 1px solid #33454e;
+  border-radius: 8px;
+  background: #0c1419;
+  color: #d4dfe0;
+  --contact: #56d9c9;
+  --blank: #ffbe78;
+
+  button, select {
+    min-height: 44px;
+    padding: .45rem .8rem;
+    color: #e5edf0;
+    border: 1px solid #405661;
+    border-radius: 6px;
+    background: #101d24;
+    font: inherit;
+    line-height: 1.4;
+    cursor: pointer;
+  }
+  select { color-scheme: dark; min-width: 0; font-weight: 600; }
+  button:hover, select:hover { border-color: orange; }
+  :focus-visible { outline: 2px solid orange; outline-offset: 3px; }
+  [data-signal="Contact"] { --signal: var(--contact); }
+  [data-signal="Blank"] { --signal: var(--blank); }
+  path[data-signal] { stroke: var(--signal); }
+  figcaption { font-size: 1rem; line-height: 1.55; border-top: 1px solid #33454e; padding-top: .9rem; }
+}
+.atlas-heading, .atlas-transport { display: flex; align-items: center; gap: .85rem; }
+.atlas-heading { margin-bottom: 1rem; }
+.atlas-heading span { margin-left: auto; color: #aebec7; font-size: .9rem; }
+.atlas-stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 1.25rem; margin-bottom: 1rem; }
+#atlas-map { display: block; width: 100%; background: #081015; border-radius: 6px; border: 1px solid #263a43; }
+.atlas-transport { margin-top: .7rem; }
+#atlas-play { min-width: 5rem; color: #56d9c9; background: #0f2a2a; font-weight: 600; }
+#atlas-time { min-width: 0; flex: 1; height: 32px; accent-color: #56d9c9; cursor: pointer; }
+#atlas-question { color: #fff; font-weight: 600; line-height: 1.4; margin-bottom: .8rem; }
+#atlas-steps {
+  display: grid;
+  gap: .45rem;
+  button { display: flex; align-items: center; justify-content: space-between; text-align: left; gap: .3rem; font-size: .93rem; }
+  em { color: var(--signal); font-size: .83rem; font-style: normal; }
+  [aria-pressed="true"] { background: #1b3038; border-color: var(--signal); box-shadow: inset 3px 0 var(--signal); }
+}
+@media (max-width: 760px) {
+  .atlas-player { padding: .75rem; }
+  .atlas-heading { display: grid; gap: .35rem; }
+  .atlas-heading span { margin-left: 0; }
+  .atlas-stage { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  #atlas-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #atlas-steps button { display: block; padding: .35rem .6rem; }
+  #atlas-steps em { display: block; }
+  #atlas-map text { font-size: 21px; }
+}
+@media print {
+  .atlas-player { display: none; }
+  #atlas-sequences[hidden] { display: block; }
+  #atlas-sequences section { break-inside: avoid; }
+}

@@ -7,7 +7,7 @@ meta: "Every lab runs offline on labelled synthetic data; a bench log or a kit r
 description: "Eleven computational labs in machine olfaction. Each asks one question about a sensing system and answers it with a notebook you can run again."
 ---
 
-A lab asks one question about the device and answers it with a calculation you can run again. Each has a short page that sets the tasks and a notebook with a working baseline. The data are synthetic and say so. Each notebook generates its own from fixed seeds or reads a stage's synthetic dataset, so the numbers on the page are the numbers you get.
+Each lab asks a question about the instrument that we can answer computationally. The page sets out the tasks and the accompanying notebook gives you a working baseline. The data are labelled synthetic. Each notebook either generates them from fixed seeds or reads a stage's synthetic dataset, so you can reproduce the results on the page.
 
 ## The labs
 

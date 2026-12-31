@@ -4,18 +4,18 @@ title: "About the course"
 short_title: "About"
 kicker: "About"
 meta: "Who wrote it, who it is for, and how to cite, correct and reuse it"
-description: "Foundations of Machine Olfaction is an open graduate course by Kordel Kade France of Scentience: who it is for, how to cite it, how to report an error, and its licence."
+description: "Foundations of Machine Olfaction for Robotics is an open graduate course by Kordel Kade France of Scentience: who it is for, how to cite it, how to report an error, and its licence."
 schema_type: AboutPage
 citation: false
 ---
 
-*Foundations of Machine Olfaction* is an open graduate course on how a machine measures a smell and acts on it. It follows one chain, from molecules through transport, an electrochemical measurement, calibration and statistical learning to a robot that searches by scent, in twenty modules and eleven computational labs.
+*Foundations of Machine Olfaction for Robotics* is an open graduate course on how a machine measures a smell and acts on it. It follows one chain, from molecules through transport, an electrochemical measurement, calibration and statistical learning to a robot that searches by scent, in twenty modules and eleven computational labs.
 
 [![Five tiles: 20 modules in five parts, 11 labs each with a notebook, 2 practical paths, 10 application case studies and 14 milestones to share.](assets/figures/about-course-in-numbers.svg)](assets/figures/about-course-in-numbers.svg)
 
 *The course at a glance.*
 
-**Why it exists.** Cameras and microphones gave machines sight and hearing, and each came with a body of teaching that anyone could pick up. Smell has had no equivalent. This course sets out the principles, the components and the open questions of machine olfaction in one place, so that a graduate student can go from first principles to a working olfactory application, and so that results in the field can be compared.
+**Why it exists.** A graduate student interested in giving a machine the ability to see or hear has a wealth of courses to choose from. Where would that same student begin if the machine needed to smell? I wrote this course to bring the principles, components, and open questions of machine olfaction together so that you can develop a working application from first principles and compare your results with those of others.
 
 **Author.** The course is written by Kordel Kade France, affiliated with Scentience. The author's papers and preprints in this field are listed in the [library](references/olfaction-and-data.md#kordel-kade-france-and-collaborators-from-sensing-to-embodied-systems), each with its publication status.
 
@@ -27,7 +27,7 @@ citation: false
 
 **Two practical paths.** [Path A](odk.md) uses the Scentience ODK and is recommended. [Path B](build-ladder.md) builds an independent reference instrument. Public data, replay and labelled synthetic datasets support laptop-only study.
 
-**Cite it.** Use the [citation guide](references/citing-the-course.md). {% if site.course.doi %}Version {{ site.course.version }} is archived on Zenodo: [doi.org/{{ site.course.doi }}](https://doi.org/{{ site.course.doi }}).{% else %}Version {{ site.course.version }} is unpublished and has no DOI.{% endif %}
+**Cite it.** Use the [citation guide](references/citing-the-course.md). {% if site.course.doi %}Version {{ site.course.version }} is archived on Zenodo as *{{ site.course.archive_title | default: site.title }}* at [doi.org/{{ site.course.doi }}](https://doi.org/{{ site.course.doi }}).{% else %}Version {{ site.course.version }} is unpublished and has no DOI.{% endif %}
 
 **Give feedback.** Use the [course feedback form](https://scentience.ai/course-feedback), which the banner on every page also links to. Reviewers with a GitHub account may open an issue in the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course/issues) instead.
 

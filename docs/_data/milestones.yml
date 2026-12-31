@@ -6,7 +6,7 @@
 #             ticked on the Milestones page only.
 # milestones  a badge unlocks when every id in `all` is ticked and, if `any_of` is present,
 #             when at least one of its lists is ticked in full.
-#             `share_as` completes the sentence "I just completed … in Foundations of Machine Olfaction".
+#             `share_as` completes the sentence "I just completed … in Foundations of Machine Olfaction for Robotics".
 #
 # After changing a milestone, run `python3 tools/figures/badges.py` from the repository root.
 # It redraws the badges and cards and rewrites the pages in docs/milestones/.

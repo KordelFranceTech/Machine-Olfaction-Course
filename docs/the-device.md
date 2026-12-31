@@ -7,7 +7,7 @@ math: true
 description: "Path B is organised around one instrument, the reference build: a hand-held electrochemical vapour sensor that you assemble and test in ten stages, with a synthetic dataset for each."
 ---
 
-Path B is organised around one instrument, the **reference build**: a hand-held electrochemical vapour sensor that you assemble and test in ten stages. No bench? Every stage ships a synthetic dataset, so you can do the same analysis without hardware. Most students should start with [Path A, the Scentience ODK](odk.md), which runs the same scientific progression on ready-to-use hardware with an app and APIs. Build this instrument when you want to understand, and measure, every layer yourself.
+On Path B you assemble and test a hand-held electrochemical vapour sensor, the **reference build**, in ten stages. Each includes a synthetic dataset so you can do the analysis without a bench. For most students I recommend starting with [Path A, the Scentience ODK](odk.md). You can study the same science with a ready-to-use instrument, an app, and APIs. Choose the reference build if you want to measure what happens at each stage yourself.
 
 The reference build below teaches generic electrochemical methods. Its materials, geometry, operating settings and numerical targets do not describe the ODK's internal design. Use the [ODK experiment checkpoints](odk-track.md) to evaluate your kit recordings.
 
@@ -31,9 +31,9 @@ $$ i_\mathrm{ss} = \frac{n F A D K c_g}{L} $$
 
 where $$n$$ is electrons per molecule, $$F$$ the Faraday constant, $$D$$ the diffusion coefficient in the film, $$K$$ the film-to-gas partition coefficient and $$c_g$$ the gas-phase concentration.
 
-**Impedance.** Apply a small alternating voltage and track the film's resistance and the capacitance at the gold surface. Any vapour that changes the film responds, electroactive or not. Selectivity then has to come from somewhere else: the film chemistry, an array, or timing.
+**Impedance.** With a small alternating voltage we can measure the film's resistance and the capacitance at the gold surface. Even a vapour that undergoes no electrochemical reaction can alter the film. We must then obtain selectivity through the film chemistry, an array, or the timing of the response.
 
-Separate what happens at the interface from what a recorded pattern lets you conclude. [Module 04](modules/04-electrode-interfaces.md#four-claims-that-need-different-tests) gives a test for each step: interfacial rearrangement, uptake, charge transfer and classification. None of these is established merely by observing the others.
+If we can classify a vapour from its electrical response, how much have we learned about what happened at the electrode? [Module 04](modules/04-electrode-interfaces.md#four-claims-that-need-different-tests) gives separate tests for interfacial rearrangement, uptake, charge transfer, and classification. Observing one establishes none of the others.
 
 [![Cross-section: gold fingers on a substrate under an ionic-liquid film held by a rim; vapour partitions in, diffuses down and reacts.](assets/figures/device-sensing-element.svg)](assets/figures/device-sensing-element.svg)
 

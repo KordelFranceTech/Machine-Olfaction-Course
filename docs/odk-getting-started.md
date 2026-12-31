@@ -12,7 +12,7 @@ description: "Get started with the Scentience Olfactory Development Kit (ODK): w
 
 The **Scentience Olfactory Development Kit (ODK)** is a ready-to-use olfactory sensor with a mobile app, four APIs and a family of AI models.
 
-This page is a shortcut, and it stands apart from the course. Everything on it needs a kit, a phone and, for some applications, a few lines of Python. Each application ends with a link to the part of the course that explains why it works.
+You can try these applications independently of the course. You will need a kit, a phone, and in some cases a few lines of Python. If you are curious as to why an application works, the link at the end takes you to the relevant part of the course.
 
 - **Senses** temperature, humidity and a set of gas channels
 - **Records** in the app and exports a file that stays with you
@@ -278,7 +278,7 @@ Fly only where you are allowed to, in a test space made for it. Track something 
 **Uses:** the models; the first step needs no kit · **First result:** 15 minutes
 {: .app-facts}
 
-A person describes a smell in words. A machine reports numbers. The models connect the two, in three steps of rising ambition:
+How might we relate the numbers a sensor reports to the words we use to describe a smell? We can approach this question in three steps with the models below.
 
 1. **A molecule to words.** The hosted model takes a molecule written as a SMILES string and returns ranked odour descriptors. The package documentation shows citrus, terpenic, herbal and woody for limonene.
 2. **A smell to a place in a photo.** `ground()` returns the regions of an image that best explain a smell. [Add a model](odk.md#add-a-model) has the call.

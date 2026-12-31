@@ -30,7 +30,7 @@ description: "Learn to separate charging current from reaction current, say how 
 
 ## Two currents at one surface
 
-Current crosses the boundary between gold and liquid in two ways. **Faradaic** current is electrons transferred in a reaction ([Module 02](02-thermodynamics-and-redox.md)). **Charging** current moves ions on the liquid side to balance charge on the metal; nothing reacts. The charge on the metal and the ions that balance it form the **double layer**, a capacitor with differential capacitance
+How much of the current at the gold electrode is attributable to a reaction? **Faradaic** current arises from electron transfer in a reaction ([Module 02](02-thermodynamics-and-redox.md)). **Charging** current flows without a reaction as ions rearrange to balance the charge on the metal. These charges constitute the **double layer**, a capacitor with differential capacitance
 
 $$ C = \frac{dQ}{dE} $$
 
@@ -44,7 +44,7 @@ $$ i_c = C\,v $$
 
 In a dilute salt solution, solvated counter-ions sit against the metal in a compact layer, and beyond it an excess of counter-ions fades smoothly over the Debye length. The Gouy–Chapman theory of that diffuse layer gives a capacitance that is smallest at the potential of zero charge and rises on either side.
 
-An ionic liquid has no solvent. Every neighbour of an ion is another ion, and theories built on dilution do not apply ([Kornyshev 2007](https://doi.org/10.1021/jp067857o); [Fedorov & Kornyshev 2014](https://doi.org/10.1021/cr400374x)). Three things replace them.
+In an ionic liquid every neighbour of an ion is itself an ion. Without a solvent, theories that assume dilution cease to apply ([Kornyshev 2007](https://doi.org/10.1021/jp067857o); [Fedorov & Kornyshev 2014](https://doi.org/10.1021/cr400374x)). Three features of this arrangement concern us here.
 
 - **Layers.** Ions stack against the surface in alternating layers of cations and anions, seen by X-ray reflectivity on charged sapphire ([Mezger et al. 2008](https://doi.org/10.1126/science.1164502)) and on graphene ([Uysal et al. 2014](https://doi.org/10.1021/jp4111025)).
 - **Overscreening at small voltage.** The first layer carries more counter-charge than the metal holds, and the second over-corrects with the opposite sign ([Bazant, Storey & Kornyshev 2011](https://doi.org/10.1103/PhysRevLett.106.046102)).
@@ -54,13 +54,13 @@ An ionic liquid has no solvent. Every neighbour of an ion is another ion, and th
 
 *Ion layers at a charged electrode. Schematic after Bazant, Storey & Kornyshev (2011).*
 
-No independent source gives the capacitance of your liquid on your chip. Measure it.
+Since no independent source gives the capacitance of your liquid on your chip, we have to measure it.
 
 ## A hypothesis, and a test that could sink it
 
-Layers that depend on potential must rearrange when the potential changes. Hence a hypothesis: **changing the potential restructures the ion layers slowly, so what the electrode sees depends on where its potential has been, not only on where it is.** If so, a sensor's baseline depends on how the electrode was last conditioned.
+If these layers rearrange with potential, how long does the rearrangement take? Consider the hypothesis that **changing the potential restructures the ion layers slowly, so what the electrode sees depends on where its potential has been, not only on where it is.** In this case, how we last conditioned the electrode would influence the sensor's baseline.
 
-There is evidence. On platinum in [EMIM][NTf₂], capacitance fitted from impedance spectra depended on the direction of the potential scan, through processes lasting minutes to hours ([Drüschler et al. 2010](https://doi.org/10.1021/jp911513k)). On graphene, X-ray reflectivity showed the layer structure answering a potential step with a slow component longer than 10 s ([Uysal et al. 2014](https://doi.org/10.1021/jp4111025)). Neither is gold under a thin sensing film, so for the build it remains a hypothesis.
+On platinum in [EMIM][NTf₂], the capacitance inferred from impedance spectra depended on the direction of the potential scan, with processes lasting minutes to hours ([Drüschler et al. 2010](https://doi.org/10.1021/jp911513k)). On graphene, X-ray reflectivity revealed a component of the rearrangement lasting longer than 10 s after a potential step ([Uysal et al. 2014](https://doi.org/10.1021/jp4111025)). Whether we would observe the same behaviour on gold beneath a thin sensing film remains an open question.
 
 **The test.** Use the three-electrode chip of stage B3, a dried film and nitrogen.
 
@@ -99,11 +99,11 @@ Put together, these give a working model of an ionic-liquid vapour sensor:
 3. A captured molecule reaches the gold by diffusion.
 4. There it transfers charge, or only displaces ions. Either changes the current or the capacitance against the baseline.
 
-The model is useful because it can fail. It predicts that selectivity shifts with potential even for a vapour that never reacts, and that the shift tracks molecular size and polarity. Each numbered step is a separate claim, and the next section gives each its own test.
+The model predicts that changing the potential should alter selectivity even for a vapour that never reacts, and that the shift should depend on molecular size and polarity. Each step is a separate claim we can test, as we will see in the next section.
 
 ## Four claims that need different tests
 
-A sensor response connects an interface to a decision, but the intermediate steps need their own evidence. Keep four propositions separate when selecting a material or changing its operating potential.
+Suppose we change the material or its operating potential and find that the sensor now distinguishes two vapours. How much have we learned about the interface? Each of the following four propositions requires its own evidence.
 
 | Proposition | Observable test | Essential comparison | What a positive result does not establish |
 | --- | --- | --- | --- |
@@ -114,11 +114,11 @@ A sensor response connects an interface to a decision, but the intermediate step
 
 The first row follows the interfacial studies above. The next two connect the transport and redox models of [Modules 03](03-transport-and-partitioning.md) and [06](06-electrochemical-methods.md) to measurements. The last is the validation problem of [Module 15](15-machine-learning-and-domain-shift.md).
 
-For the build, write the strongest proposition your apparatus can actually test. A potentiostat can establish a reproducible electrical response; that response alone does not measure molecular geometry or an uptake coefficient. If an independent chemical reference or structural measurement is unavailable, report the electrical result and keep the mechanism as a hypothesis. This distinction lets an unsuccessful mechanism test remain a useful engineering result.
+For the build, state the strongest proposition your apparatus can test. A potentiostat can establish the reproducibility of an electrical response. Molecular geometry and uptake coefficients require independent evidence. Without an independent chemical reference or structural measurement, report the electrical result and retain the mechanism as a hypothesis. We can learn how well an instrument works even when we fail to establish why.
 
 ## Two terminals or three
 
-[Module 02](02-thermodynamics-and-redox.md) set out who controls which potential. The build uses both layouts.
+[Module 02](02-thermodynamics-and-redox.md) examined which potentials we can control in each configuration. The build uses both.
 
 [![Plan views of an interdigitated chip and a three-electrode chip, each above a sketch of the potential along its current path.](../assets/figures/m04-electrode-layouts.svg)](../assets/figures/m04-electrode-layouts.svg)
 
@@ -130,7 +130,7 @@ For the build, write the strongest proposition your apparatus can actually test.
 
 **The split on two terminals.** With no reaction and equal combs, the interfaces are equal capacitors in series. Each takes half of any change in voltage, and the measured capacitance is half that of one comb. Once oxygen is reduced at one comb, the other must pass the same current by an oxidation of its own, and the split is no longer even. So B3 finds the potential on three electrodes and then transfers it.
 
-**Why a quasi-reference drifts.** A true reference holds its potential because a redox couple of fixed composition sits at its surface. The silver pad on a printed chip has none. Whatever the liquid presents to the silver sets its potential, so it moves when the film's composition moves, with water uptake for example. Expect it to hold through a session and to wander between sessions.
+**Why a quasi-reference drifts.** A true reference owes its stable potential to a redox couple of fixed composition at its surface. The silver pad on a printed chip has no such couple. Its potential depends on the composition of the film in contact with it and changes as the film absorbs water, for example. We expect it to remain stable during a session and drift between sessions.
 
 **Ferrocene as a ruler.** Ferrocene dissolved in the film gives a reversible one-electron wave in the same voltammogram as everything else. Quote potentials from the midpoint of that wave and the wander cancels ([Gritzner & Kůta 1984](https://doi.org/10.1351/pac198456040461)). The couple is characterised in eight ionic liquids, [EMIM][NTf₂] among them ([Rogers et al. 2008](https://doi.org/10.1021/jp710134e)), and the published potential limits of wet and dry liquids are quoted against it ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)). Ferrocene is electroactive, so use it on the chip that finds potentials, not in the sensing film.
 
@@ -147,7 +147,7 @@ with $$K(k)$$ the complete elliptic integral of the first kind.
 - **Only the ratio $$w/(s+w)$$ enters.** For equal lines and gaps, $$K_\mathrm{cell} = 2/[(N-1)L]$$.
 - **The current stays near the surface.** The comb's field decays into the liquid as $$e^{-\pi z/(w+s)}$$, so one pitch, $$w+s$$, above the gold only 4 % is left. The formula assumes a liquid much deeper than that. A 27 µm film over a 10 µm pitch qualifies. Over a 200 µm pitch it reads more resistive than $$K_\mathrm{cell}/\kappa$$.
 
-**Worked example.** A datasheet lists 50 fingers, each 4.3 mm long, with equal lines and gaps: $$K_\mathrm{cell} = 2/(49 \times 0.0043) = 9.5$$ m⁻¹. Stage B2 measures it instead. Filled with 0.01 mol/L potassium chloride ($$\kappa = 0.1413$$ S/m) the chip reads 57.7 Ω, so $$K_\mathrm{cell} = 57.7 \times 0.1413 = 8.16$$ m⁻¹, 14 % below the formula. Olthuis and colleagues also measured constants 10–20 % below prediction. Trust the measurement: under [EMIM][NTf₂] ($$\kappa = 0.91$$ S/m) it predicts $$8.16/0.91 = 9.0$$ Ω.
+**Worked example.** For 50 fingers, each 4.3 mm long, with equal lines and gaps as specified on the datasheet, we calculate $$K_\mathrm{cell} = 2/(49 \times 0.0043) = 9.5$$ m⁻¹. In stage B2 we measure it. With 0.01 mol/L potassium chloride ($$\kappa = 0.1413$$ S/m) the chip reads 57.7 Ω, giving $$K_\mathrm{cell} = 57.7 \times 0.1413 = 8.16$$ m⁻¹, 14 % below prediction. Olthuis and colleagues likewise obtained values 10–20 % below prediction. Using the measured constant for [EMIM][NTf₂] ($$\kappa = 0.91$$ S/m), we expect a resistance of $$8.16/0.91 = 9.0$$ Ω.
 
 
 > **Variants**

@@ -7,7 +7,7 @@ meta: "A ready-to-use kit, a mobile app and a local data file"
 description: "Start Path A with the Scentience Olfactory Development Kit (ODK): app setup, a first recording, an API map, first models and the route from a kit to a working olfactory application."
 ---
 
-The **Scentience Olfactory Development Kit (ODK)** adds a ready-to-use instrument to this course's progression from molecules to measurements to robots. Use it to observe the chemical environment, record repeatable experiments and develop applications for olfactory robotics. You can begin with the mobile app and add programming when your experiment needs it.
+How much can a robot learn about its environment from the chemistry of the air around it? With the **Scentience Olfactory Development Kit (ODK)** you can begin to answer this question by making repeatable observations with the mobile app. The kit is ready to use, and you can add programming as you develop your own olfactory robotics application.
 
 The ODK is a general olfactory sensor that quantifies representations of gases in the environment. It is not a laboratory analytical instrument. A labelled channel is an instrument output to investigate: its name alone does not establish the identity or concentration of every component of a mixture.
 
@@ -81,7 +81,7 @@ For Python, the published package documents sampling, streaming and CSV export. 
 
 ## Find the right API
 
-The [documentation site](https://scentience.github.io/docs-api/) is organised by what you want the kit to do. Start from the question, not the transport.
+The [documentation site](https://scentience.github.io/docs-api/) organises the APIs by what you would like the kit to do. Once you have decided that, you can choose a transport.
 
 [![Map of the Scentience developer stack: the ODK feeds the app, the Bluetooth API and the Sockets APIs; recordings and streams feed local embedding models, hosted models and simulation environments; all of them feed your application.](assets/figures/odk-api-map.svg)](assets/figures/odk-api-map.svg)
 

@@ -30,7 +30,7 @@ description: "Learn to state exactly what a gas sensor is asked to measure, conv
 
 ## Say what is measured
 
-A sensor never meets a label such as "coffee" or "leak". It meets molecules in moving air and returns an electrical record. Three stages lie between the two, and each fails in its own way: sampling, transduction and inference.
+If I tell you I smell coffee, you have a fairly good idea of what I mean. How would a machine arrive at the same conclusion? We sample the moving air, convert a molecular interaction into an electrical signal, and interpret that signal as evidence of coffee or, in another setting, a leak. Sampling, transduction, and inference each introduce their own sources of error.
 
 The **measurand** is the quantity you intend to measure ([International Vocabulary of Metrology](https://www.iso.org/sites/JCGM/VIM/JCGM_200e_FILES/MAIN_JCGM_200e/02_e.html)). Write it as one sentence with five slots.
 
@@ -42,11 +42,11 @@ The **measurand** is the quantity you intend to measure ([International Vocabula
 | Averaging time | 10 s |
 | Conditions | 20–30 °C, dry to 75 % relative humidity |
 
-"Detect smell accurately" fills none of the slots, so no experiment can show it true or false.
+A request to "detect smell accurately" leaves all five slots blank. How could we design an experiment to tell whether we had succeeded?
 
 [![Five stages from source to reported value; the measurand is defined at the inlet.](../assets/figures/m01-measurement-chain.svg)](../assets/figures/m01-measurement-chain.svg)
 
-The amount released at a source is not the amount at the sensor. Molecules stick to tubing, dissolve in condensed water and are removed by a dryer, so the gas above the film carries a fraction $$x'$$ that is lower than the fraction $$x$$ at the inlet. Defining the measurand at the inlet makes those losses part of the instrument, where a calibration can account for them.
+Some of the molecules released at the source adhere to the tubing, dissolve in condensed water or are removed by the dryer. Consequently, the fraction $$x'$$ above the film is lower than the fraction $$x$$ at the inlet. By defining the measurand at the inlet, we include these losses in the calibration of the instrument.
 
 Three terms need care. A **vapour** is a gas that can coexist with its own liquid at the working temperature: water and ethanol, not oxygen. A **volatile organic compound** is a carbon-based vapour, which excludes oxygen, carbon dioxide, water and ammonia ([US EPA overview](https://www.epa.gov/indoor-air-quality-iaq/technical-overview-volatile-organic-compounds)). An **odour** is a percept, not a quantity ([Module 18](18-human-machine-alignment.md)).
 
@@ -69,7 +69,7 @@ Here $$R = 8.314$$ J/(mol·K) and $$M_A$$ is the molar mass. In an ideal gas, fr
 
 $$ c = \frac{10^{-6} \times 101\,325}{8.314 \times 298.15} = 4.09\times10^{-5}\ \mathrm{mol/m^3} $$
 
-For ethanol (46.07 g/mol) that is 1.88 mg/m³. One litre of it holds $$2.5\times10^{16}$$ molecules. Trace detection is hard because few of those molecules reach an electrode and react there, not because they are scarce.
+For ethanol (46.07 g/mol) this amounts to 1.88 mg/m³, or $$2.5\times10^{16}$$ molecules of ethanol in a single litre of gas. The difficulty in trace detection lies in how few of these molecules reach the electrode and react there.
 
 [![Amount fraction from 1 ppb to 100 percent, aligned with partial pressure and concentration; the build's test gases sit at the percent level.](../assets/figures/m01-concentration-scales.svg)](../assets/figures/m01-concentration-scales.svg)
 
@@ -79,7 +79,7 @@ For ethanol (46.07 g/mol) that is 1.88 mg/m³. One litre of it holds $$2.5\times
 
 $$ c_g = \frac{0.21 \times 101\,325}{8.314 \times 298.15} = 8.58\ \mathrm{mol/m^3} $$
 
-At 84 kPa, a typical pressure 1,600 m above sea level, the same 21 % gives 17 % fewer molecules per volume and 17 % less current. A reading in percent holds only at the pressure and temperature of its calibration.
+Now take the instrument to 84 kPa, a typical pressure 1,600 m above sea level. We still have 21 % oxygen, yet at the same temperature we have 17 % fewer molecules per unit volume and 17 % less current. Our percentage reading presupposes the pressure and temperature at which we calibrated the instrument.
 
 **Humidity is a ratio, not a fraction.** Relative humidity is $$p_\mathrm{water}/p_\mathrm{sat}(T)$$, where the saturation pressure $$p_\mathrm{sat}$$ is 3.17 kPa at 25 °C. Room air at 50 % relative humidity is 1.6 % water by volume. Simulated breath, at 42–91 % relative humidity and 31–35 °C, carries 1.9–5.1 %: more water than carbon dioxide.
 
@@ -87,7 +87,7 @@ At 84 kPa, a typical pressure 1,600 m above sea level, the same 21 % gives 17 % 
 
 $$ x_\mathrm{dry} = \frac{x_\mathrm{wet}}{1 - x_\mathrm{water}} $$
 
-A wet-basis 2.00 ppm in gas holding 4 % water is 2.08 ppm dry. That is arithmetic. A real dryer also removes some of the analyte, and that has to be measured.
+A wet-basis reading of 2.00 ppm in a gas containing 4 % water becomes 2.08 ppm dry. In our calculation we removed only the water. A dryer also removes some of the analyte, a loss we must measure.
 
 ## A map of gas-sensor technologies
 
@@ -102,9 +102,9 @@ Six families cover almost every gas sensor you will meet ([Röck et al. 2008](ht
 | Mass-sensitive | Frequency of a coated quartz or surface-wave resonator | Any vapour that the coating absorbs | The coating sets selectivity, and ages |
 | Biological | Electrical or optical response from receptors, cells or tissue | Odorants that interact with the biological preparation | Stability and reproducibility depend on the preparation ([Deng & Nakamoto 2023](https://doi.org/10.3390/bios13121000)) |
 
-Do not call every electrical gas sensor electrochemical. The resistance of a hot oxide and a current across an electrode–electrolyte interface obey different physics.
+An electrical output alone does not make a sensor electrochemical. The resistance of a hot oxide and the current across an electrode–electrolyte interface arise from different physical processes.
 
-**Alignment.** Every row of this table reports a physical quantity. None reports a smell. People describe odours in words, and the map between a sensor's numbers and those words is a model that has to be tested: [Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule).
+**Alignment.** Which of the physical quantities in the table tells us what coffee smells like? To relate any of them to the words we use to describe an odour, we need a model whose agreement with human perception we can test ([Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule)).
 
 [![Response time and sensing-element power of six sensor families and the reference build.](../assets/figures/m01-technology-ranges.svg)](../assets/figures/m01-technology-ranges.svg)
 
@@ -114,7 +114,7 @@ Speed is partly a property of the package and the processing, not only of the ph
 
 ## The reference build on the map
 
-The reference build is electrochemical: a film of ionic liquid, a salt that is liquid at room temperature, on a gold electrode. It has two readouts. Amperometry measures the current at a fixed potential and sees only electroactive gases. Impedance measures the film's response to a small alternating voltage and sees any vapour that changes the film.
+In the electrochemical reference build we cover a gold electrode with a film of ionic liquid, here a salt that is liquid at room temperature. By measuring current at a fixed potential (amperometry) we detect only electroactive gases. By measuring the film's response to a small alternating voltage (impedance) we can detect any vapour that alters the film.
 
 | Property | Reference build | Set by | Module |
 | --- | --- | --- | --- |
@@ -123,7 +123,7 @@ The reference build is electrochemical: a film of ionic liquid, a salt that is l
 | Power | Tens of microwatts in the cell: about 27 µA at about a volt, and no heater | Current times voltage | [10](10-electronics-and-embedded-systems.md) |
 | Main weakness | Humidity changes the film and narrows its stable potential window ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)) | Water uptake | [05](05-ionic-liquids-and-materials.md), [08](08-humidity-filtration-and-conditioning.md) |
 
-It is faster than a commercial electrochemical cell, because an ionic-liquid film needs no membrane over it ([Buzzeo et al. 2004](https://doi.org/10.1021/ac040042w)), and it draws less than a thousandth of the power of a heated oxide. It is slower than a photoionisation detector or a well-driven metal-oxide sensor, which matters once it rides on a robot ([Module 16](16-olfaction-and-active-sampling.md)). Impedance responds to everything that enters the film, so selectivity has to come from the film chemistry, an array or timing ([Module 13](13-arrays-and-selectivity.md)).
+The reference build responds faster than a commercial electrochemical cell because the ionic-liquid film needs no membrane ([Buzzeo et al. 2004](https://doi.org/10.1021/ac040042w)). It draws less than a thousandth of the power of a heated oxide. Once we consider how far a robot travels while awaiting a reading, however, the speed advantage of a photoionisation detector or a well-driven metal-oxide sensor becomes apparent ([Module 16](16-olfaction-and-active-sampling.md)). Since everything entering the film affects its impedance, selectivity must come from the film chemistry, an array or timing ([Module 13](13-arrays-and-selectivity.md)).
 
 > **Did you know?**
 >

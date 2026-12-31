@@ -30,7 +30,7 @@ description: "Learn to turn a humidity reading into water content and dew point,
 
 ## Water content and dew point
 
-Water is usually the most abundant vapour in a sample and the one the film responds to most ([Module 05](05-ionic-liquids-and-materials.md)). Three numbers describe it.
+Of all the vapours in a sample, water is usually the most abundant and the one to which our film is most responsive ([Module 05](05-ionic-liquids-and-materials.md)). We use three quantities to describe it.
 
 *Relative humidity* compares the partial pressure of water, $$p_w$$, with the saturation pressure at the same temperature. The mole fraction $$y_w$$ compares it with the total pressure $$P$$:
 
@@ -40,13 +40,13 @@ The saturation pressure rises steeply with temperature. With $$T$$ in °C, the M
 
 $$ p_\mathrm{sat}(T) = 610.94\,\exp\!\left(\frac{17.625\,T}{T + 243.04}\right)\ \mathrm{Pa} $$
 
-The *dew point* $$T_d$$ is the temperature at which the water already in the gas would saturate it. Invert the same formula:
+At what temperature would the water already present saturate the gas? We obtain this temperature, the *dew point* $$T_d$$, by inverting the same expression.
 
 $$ T_d = \frac{243.04\,x}{17.625 - x}, \qquad x = \ln\frac{p_w}{610.94\ \mathrm{Pa}} $$
 
 [![Left: water content against temperature for four relative humidities, with simulated breath and the saturation level of a 22 °C surface marked. Right: water carried in, kept as vapour and condensed when breath-like gas cools in the line.](../assets/figures/m08-dew-point-map.svg)](../assets/figures/m08-dew-point-map.svg)
 
-So a relative humidity without a temperature says nothing about how much water there is. The build's test atmospheres at one atmosphere:
+If I give you the relative humidity without the temperature, you cannot infer the water content. Consider our test atmospheres at one atmosphere of pressure.
 
 | Atmosphere | $$p_w$$ (kPa) | Water (% by mole) | Dew point (°C) |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ At 4.7 % water outnumbers a 100 ppm vapour by 470 to 1.
 
 Water condenses on any surface colder than the dew point of the gas touching it.
 
-**Worked example.** Gas at 34 °C and 90 % enters a tube at 22 °C. To stay as vapour it would need $$4.78/2.64 = 181$$ % relative humidity at 22 °C, which cannot be. It leaves saturated, with 2.6 % water. Count per mole of *dry* gas, because the total changes as water drops out:
+**Worked example.** Gas at 34 °C and 90 % relative humidity enters a tube at 22 °C. Retaining all the water as vapour would require $$4.78/2.64 = 181$$ % relative humidity at 22 °C. The gas leaves saturated, with 2.6 % water. Since condensation changes the total number of moles, we account for water per mole of *dry* gas.
 
 | | Water per mole of dry gas | At 100 mL/min |
 | --- | --- | --- |
@@ -70,9 +70,9 @@ Water condenses on any surface colder than the dew point of the gas touching it.
 | Out as vapour | $$0.0260/(1-0.0260) = 0.0267$$ mol | 1.82 mg/min |
 | Condensed | 0.0228 mol | 1.55 mg/min |
 
-That is about 1.6 µL of liquid every minute, more than the whole 1 µL film.
+In a minute we have condensed about 1.6 µL of water, more than the volume of our entire 1 µL film.
 
-Liquid water in the path does damage in three ways. It blocks the filter, so pressure drop rises and flow falls ([Module 07](07-sampling-and-fluidics.md)). It bridges contacts if it reaches the cartridge ([Module 09](09-sample-storage-and-modularity.md)). And it holds polar vapours: at equilibrium, water holds $$K = H R T$$ times the gas-phase concentration, where $$H$$ is the Henry's law solubility ([Sander 2023](https://doi.org/10.5194/acp-23-10901-2023)). At 25 °C:
+Condensed water can obstruct the filter, increasing the pressure drop and reducing the flow ([Module 07](07-sampling-and-fluidics.md)), or bridge the cartridge contacts ([Module 09](09-sample-storage-and-modularity.md)). A less obvious consequence concerns the polar vapours we want to measure. At equilibrium their concentration in water is $$K = H R T$$ times that in the gas, where $$H$$ is the Henry's law solubility ([Sander 2023](https://doi.org/10.5194/acp-23-10901-2023)). Consider the values at 25 °C.
 
 | Vapour | $$H$$ (mol m⁻³ Pa⁻¹) | $$K$$, water over gas |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ Liquid water in the path does damage in three ways. It blocks the filter, so pre
 | Acetone | 0.27 | 670 |
 | Carbon dioxide | 3.3 × 10⁻⁴ | 0.8 |
 
-A droplet of 50 µL holds as much ethanol as $$4700 \times 0.05 = 235$$ mL of gas. At 100 mL/min it behaves as a mixing volume with $$\tau = 141$$ s, and it gives the ethanol back for minutes after the sample has gone. Carbon dioxide passes untouched.
+A 50 µL droplet holds as much ethanol as $$4700 \times 0.05 = 235$$ mL of gas. At 100 mL/min it behaves as a mixing volume with $$\tau = 141$$ s. We could still be measuring ethanol from that droplet minutes after the sample passed, while carbon dioxide traversed the same path essentially unaffected.
 
 There are three ways to keep a humid sample above its dew point:
 
@@ -115,11 +115,11 @@ Two consequences follow.
 - **Choose and place it for dryness.** Use a hydrophobic PTFE membrane and keep it above the dew point. A wet filter is the 50 µL droplet of the last section.
 - **It changes what is measured.** A droplet or particle can carry dissolved compounds. Behind a filter the instrument reports the gas phase only. For the build that is the intended quantity.
 
-A filter is not a dryer and a dryer is not a filter. Each needs its own recovery test.
+Since the filter removes particles and the dryer removes water vapour, we need a separate recovery test for each.
 
 ## Drying, and what it costs
 
-Drying steadies the film's baseline. Every method takes something else with the water.
+Drying stabilises the film's baseline. How much of the vapour we intend to measure does each method remove along with the water?
 
 | Method | How water leaves | What else leaves |
 | --- | --- | --- |
@@ -145,7 +145,7 @@ Three things follow from the model, and none depends on its numbers.
 - **What is held comes back.** After the exposure the bed releases the vapour into the next sample. A recovery above 100 % is carry-over or background.
 - **The bed ages.** If the datasheet gives a capacity of 0.2 g of water per gram, 8 g of silica gel holds 1.6 g. Simulated breath delivers 3.37 mg/min, so the bed is spent in about 8 h. A half-wet bed does not treat vapours as a fresh one does.
 
-A dryer that removes water also removes polar vapours. Recovery is a measured number for each vapour, never an assumption.
+To know how much of each polar vapour the dryer removes with the water, we have to measure its recovery.
 
 ## Simulated breath
 
@@ -161,7 +161,7 @@ Exhaled breath is the hardest humid sample the build will meet, so the gas path 
 
 Gas that bubbles through water at $$T_d$$ leaves saturated at $$T_d$$. Warmed to $$T$$, its relative humidity is $$p_\mathrm{sat}(T_d)/p_\mathrm{sat}(T)$$. So the bath temperature *is* the dew point: 32.1 °C gives 90 % at 34 °C. Supply more than the build draws and vent the rest, so that the inlet never pulls on the bubbler.
 
-The European Respiratory Society's technical standard sets out how breath should be collected and what must be reported ([Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016)). The build borrows its discipline, not its subjects.
+The European Respiratory Society's technical standard specifies how to collect breath and what to report ([Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016)). We apply the same discipline to our simulated samples.
 
 
 > **Variants**

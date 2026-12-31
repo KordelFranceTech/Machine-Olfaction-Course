@@ -31,6 +31,7 @@ description: "Lab 9: compare three odour-source search rules in the same plume: 
 
 - The notebook [`lab09-search-strategies.ipynb`](../assets/notebooks/lab09-search-strategies.ipynb). It uses numpy, scipy, pandas and matplotlib, generates its own data from fixed seeds and runs offline in under a minute. The same code is in the repository as `tools/labs/lab09_search_strategies.py`. {% include colab-badge.html notebook="lab09-search-strategies.ipynb" %}
 - [Module 17](../modules/17-navigation-by-scent.md), for the three sub-tasks of a search and the smear $$d = v\tau$$.
+- In the [scent navigation atlas](../modules/17-navigation-by-scent.md#scent-navigation-atlas), step through *Surge and cast* and *Infotaxis*. Predict how each will respond to a long interval below threshold.
 
 Everything in the notebook is synthetic: a toy plume, a toy sensor and point robots. No result is a measurement.
 
@@ -85,6 +86,44 @@ The onset rule arrives in all 60 trials, and in every trial of the sweep. Its me
 >
 > [Stage B9](../build/b9-two-units-on-a-mobile-base.md) drives at 0.05 m/s and counts a hit only when a reading rises. This lab is the argument for both choices. The stage's own synthetic trials, [`b9-trials.csv`](../assets/data/build/b9-trials.csv), add what this simulator leaves out: baseline drift and a control with the source capped.
 {: .build-box}
+
+## When should the robot turn?
+
+In the [surge-and-cast animation](../modules/17-navigation-by-scent.md#scent-navigation-atlas), the robot holds its heading through a short blank. The notebook sets that surge in metres. Slowing down reduces sensor smear but also gives the robot more time to catch another whiff before turning. Can you change one effect without changing the other?
+
+<details markdown="1">
+<summary>Optional experiment · change just the surge distance</summary>
+
+In the notebook, run through section 4 with the original level detector. Add this cell. Each distance gets the same 60 synthetic plumes and starts. Predict which failures a shorter surge might prevent.
+
+```python
+trials = {}
+for distance in (0.15, 0.30, 0.60):
+    trials[distance] = run_trials(SurgeCast(surge=distance), n=60,
+                                  seed=2, speed=0.3, t90=2.5)
+    print(distance, summarise(trials[distance]))
+
+short, long = trials[0.15], trials[0.60]
+print(pd.crosstab(short.found, long.found,
+                  rownames=["Short surge"], colnames=["Long surge"]))
+```
+
+</details>
+
+<details markdown="1">
+<summary>Check the 60 paired trials</summary>
+
+| Surge | Reached within budget | 95 % Wilson interval | Median path among successes |
+| --- | --- | --- | --- |
+| 0.15 m | 56 of 60 | 84–97 % | 10.245 m |
+| 0.30 m | 54 of 60 | 80–95 % | 10.140 m |
+| 0.60 m | 53 of 60 | 78–94 % | 10.950 m |
+
+The shortest and longest surges both succeeded on 51 starts. Five starts favoured the shorter surge and two favoured the longer. Both failed twice. Only seven pairs separate the rules on success. The path medians also cover different sets of starts. Repeat with fresh seeds before choosing a setting.
+
+**Who called it a success?** The evaluator knows when the robot gets within 0.25 m of the source. A robot in a new room has no such answer key. Propose a stopping rule based on observations it can make, then describe how you would test for false declarations with the source absent.
+
+</details>
 
 ## Going further
 

@@ -1,0 +1,143 @@
+// Olfactory Navigation Field Guide (docs/olfactory-navigation-field-guide.md).
+//
+// The page keeps its own reading column, typeface and palette inside the course frame.
+// Its front matter sets `page_class: field-guide-page`, which _layouts/course.html puts on a
+// wrapper around the whole page column. The page's own HTML sits in <div class="field-guide">.
+// Every rule below is scoped to one of those two classes, so no other page changes.
+// Imported last in assets/main.scss: several rules replace course rules of equal weight.
+
+// The column, the palette and the title. Breadcrumb and page foot keep the course styles.
+.field-guide-page {
+  --fg-ink: #f4f4f4;
+  --fg-soft: #b9b9b9;
+  --fg-mute: #8a8a8a;
+  --fg-rule: #2a2a2a;
+  --fg-teal: #2dd4bf;
+  --fg-teal-dim: #12766b;
+  --fg-mono: #d9fbf5;
+  --fg-face: Optima, "Optima Nova", "URW Classico", Candara, "Gill Sans", "Segoe UI", system-ui, sans-serif;
+
+  // A 720px reading column with a 20px gutter on a narrow screen. The padding set below this
+  // rule tops up the course wrapper's own padding to 20px, so content-box keeps the 720px.
+  box-sizing: content-box;
+  max-width: 720px;
+  margin: 0 auto;
+
+  .page-head { margin: 0; }
+  .page-head h1 {
+    margin: 8px 0 14px;
+    color: var(--fg-ink);
+    font-family: var(--fg-face);
+    font-size: clamp(34px, 8.5vw, 54px);
+    font-weight: 400;
+    line-height: 1.04;
+    letter-spacing: .01em;
+    font-kerning: auto;
+    font-feature-settings: normal;
+    text-wrap: balance;
+  }
+}
+// The course wrapper's padding is 15px up to 800px wide and 18px up to 600px.
+@media screen and (max-width: 800px) { .field-guide-page { padding: 0 5px; } }
+@media (max-width: 600px) { .field-guide-page { padding: 0 2px; } }
+
+.field-guide {
+  padding-bottom: 40px;
+  color: var(--fg-ink);
+  color-scheme: dark;
+  font-family: var(--fg-face);
+  font-size: 17px;
+  line-height: 1.55;
+  // The course theme forces kerning on; this page leaves it to the browser.
+  font-kerning: auto;
+  font-feature-settings: normal;
+
+  h2, h3 { color: var(--fg-ink); text-wrap: balance; }
+  h2 { margin: 64px 0 6px; font-size: 29px; font-weight: 400; line-height: 1.15; letter-spacing: .01em; }
+  h3 { margin: 44px 0 8px; font-size: 21px; font-weight: 600; line-height: 1.55; }
+  p { max-width: 40em; margin: 0 0 14px; }
+  strong { color: inherit; }
+  ul { max-width: 40em; margin: 0 0 14px; padding-left: 1.1em; }
+  li { margin: 0 0 8px; }
+
+  a, a:visited, a:hover, a:active { color: var(--fg-teal); text-decoration: underline; text-decoration-color: var(--fg-teal-dim); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--fg-teal); outline-offset: 2px; border-radius: 0; }
+
+  // A short teal rule under the title and under each section heading.
+  .bar { width: 40px; height: 2px; margin: 0 0 16px; background: var(--fg-teal); }
+  > .bar:first-child { width: 64px; margin-bottom: 18px; }
+  .lede { max-width: 38em; margin: 0 0 10px; color: var(--fg-soft); font-size: 19px; }
+  .meta { margin: 0 0 26px; color: var(--fg-mute); font-size: 14.5px; }
+
+  // Figures run edge to edge on a phone: the negative margin equals the gutter.
+  figure { margin: 18px -20px; background: #000; }
+  figure picture { display: block; }
+  figure img { display: block; width: 100%; max-width: 100%; height: auto; margin: 0; border: 0; border-top: 1px solid var(--fg-rule); border-bottom: 1px solid var(--fg-rule); border-radius: 0; }
+  figcaption { max-width: 44em; padding: 8px 20px 0; color: var(--fg-mute); font-size: 14.5px; }
+
+  // One row per property under each algorithm family.
+  dl.spec { margin: 14px 0 4px; border-top: 1px solid var(--fg-rule); }
+  dl.spec div { display: grid; grid-template-columns: 8.2em 1fr; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--fg-rule); }
+  dl.spec dt { color: var(--fg-teal); font-size: 15px; }
+  dl.spec dd { margin: 0; color: var(--fg-ink); font-size: 16px; }
+
+  // Wide tables scroll inside their own box, which reaches into the gutter on both sides.
+  .scroll { margin: 14px -20px; padding: 0 20px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { display: table; width: 100%; min-width: 680px; margin: 0; border: 0; border-collapse: collapse; color: inherit; font-size: 15px; }
+  table tr:nth-child(even) { background: none; }
+  th, td { padding: 9px 12px 9px 0; border: 0; border-bottom: 1px solid var(--fg-rule); background: none; text-align: left; vertical-align: top; }
+  th { border-bottom-color: var(--fg-teal-dim); color: var(--fg-teal); font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td:first-child { color: var(--fg-ink); white-space: nowrap; }
+
+  .m { color: var(--fg-mono); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .88em; }
+  .note { max-width: 40em; margin: 16px 0; padding: 2px 0 2px 14px; border-left: 2px solid var(--fg-teal); color: var(--fg-soft); font-size: 16px; }
+  .nr { color: var(--fg-mute); font-size: .8em; line-height: 0; vertical-align: super; }
+  .refs li { margin-bottom: 9px; color: var(--fg-soft); font-size: 15px; }
+  .refs .tag { color: var(--fg-mute); }
+  .toc { max-width: 40em; margin: 8px 0 0; padding: 0; columns: 2; column-gap: 28px; font-size: 16px; list-style: none; }
+  .toc li { margin: 0 0 6px; break-inside: avoid; }
+  .prop { margin-top: 30px; padding-top: 4px; border-top: 1px solid var(--fg-rule); }
+}
+
+@media (max-width: 480px) {
+  .field-guide dl.spec div { grid-template-columns: 1fr; gap: 1px; }
+  .field-guide .toc { columns: 1; }
+}
+// From 800px the column is narrower than the page, so figures stay inside it with a full border.
+@media (min-width: 800px) {
+  .field-guide figure { margin-left: 0; margin-right: 0; }
+  .field-guide figure img { border: 1px solid var(--fg-rule); }
+  .field-guide figcaption { padding-left: 0; }
+}
+
+// Ink on paper, for the browser's Print command and the PDF edition (tools/make_pdf.py).
+@media print {
+  .field-guide-page { --fg-ink: #000; --fg-soft: #222; --fg-mute: #444; --fg-rule: #999; --fg-teal: #00594f; --fg-teal-dim: #00594f; --fg-mono: #000; }
+  .field-guide figure { margin-left: 0; margin-right: 0; background: none; break-inside: avoid; }
+  .field-guide figure img { border: 1px solid var(--fg-rule); }
+  .field-guide figcaption { padding-left: 0; }
+  .field-guide .scroll { margin-left: 0; margin-right: 0; padding: 0; overflow: visible; }
+  .field-guide table { min-width: 0; }
+  .field-guide dl.spec div, .field-guide .refs li { break-inside: avoid; }
+
+  // Paper cannot animate. Each figure prints its still, laid over the animation's frame, so the
+  // frame is what prints if the still has not loaded.
+  .field-guide figure picture { position: relative; }
+  .field-guide figure picture::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    bottom: 1px;
+    left: 1px;
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  @each $name in race, chemotaxis, surge_cast, surge_spiral, oio, infotaxis, blank_clock {
+    .field-guide picture:has(img[src$="/#{$name}.gif"])::after { background-image: url("field-guide/#{$name}.png"); }
+  }
+}

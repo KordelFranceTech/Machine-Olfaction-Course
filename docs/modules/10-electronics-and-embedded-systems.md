@@ -30,7 +30,7 @@ description: "Learn to draw a potentiostat as two amplifiers, budget its noise f
 
 ## Two amplifiers around a cell
 
-A potentiostat holds an electrode at a chosen potential and measures the current that flows. It is built from two operational amplifiers, circuits that drive their output until their two inputs sit at the same voltage.
+How do we hold an electrode at a given potential while measuring the current through it? Our potentiostat uses two operational amplifiers, each driving its output until its two inputs are at the same voltage.
 
 [![Block diagram of a potentiostat: set potential, control amplifier, three-electrode cell, transimpedance amplifier, filter and converter.](../assets/figures/m10-potentiostat-blocks.svg)](../assets/figures/m10-potentiostat-blocks.svg)
 
@@ -57,7 +57,7 @@ Buy the potentiostat as a module or build an open design: [DStat](https://doi.or
 
 ## A noise budget
 
-Refer every error to a current at the amplifier input. Random terms add in quadrature and grow with the measurement bandwidth $$B$$.
+We can compare errors by expressing each as an equivalent current at the amplifier input. Random contributions add in quadrature and increase with measurement bandwidth $$B$$.
 
 | Source | Expression | 1 MΩ range, $$B$$ = 5 Hz |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ Refer every error to a current at the amplifier input. Random terms add in quadr
 | Leakage, 1 V across 10 GΩ | $$V/R$$ | 100 pA, steady |
 | Mains pickup, 0.1 pF to a 230 V conductor | $$2\pi f C V$$ | 7.2 nA at 50 Hz |
 
-Values: 25 °C; $$e_n$$ = 20 nV/√Hz, a datasheet-class figure that real amplifiers exceed below a few hertz; $$C$$ = 0.5 µF, illustrative, to be replaced by your B2 fit. The amplifier's input (bias) current, under a picoamp for a suitable part, adds a steady offset.
+At 25 °C we assume $$e_n$$ = 20 nV/√Hz, a typical datasheet value that actual amplifiers exceed below a few hertz. Replace the illustrative $$C$$ = 0.5 µF with your B2 fit. The amplifier's input (bias) current, under a picoamp for a suitable part, adds a steady offset.
 
 - **A larger $$R_f$$ is quieter.** Thermal current noise ([Johnson 1928](https://doi.org/10.1103/PhysRev.32.97); [Nyquist 1928](https://doi.org/10.1103/PhysRev.32.110)) falls as $$1/\sqrt{R_f}$$ while the signal voltage grows as $$R_f$$. Use the largest resistor that the biggest expected current will not saturate.
 - **The cell is part of the amplifier.** A capacitive cell turns voltage noise into current, more so at high frequency. Narrowing the bandwidth pays as $$B^{1.5}$$.
@@ -79,13 +79,13 @@ Values: 25 °C; $$e_n$$ = 20 nV/√Hz, a datasheet-class figure that real amplif
 
 *Calculated, not measured. On the oxygen range the converter sets the floor. On the most sensitive range the amplifier's voltage noise takes over above about 2 Hz.*
 
-The budget is a floor. Stage B1 measures the real noise, and blanks add fluctuations of flow, temperature and film on top ([Module 11](11-calibration-and-uncertainty.md)).
+This calculation gives us a lower bound. Stage B1 measures the actual noise, and blanks include fluctuations in flow, temperature, and the film itself ([Module 11](11-calibration-and-uncertainty.md)).
 
 ## From volts to numbers
 
 **Resolution.** One code is the converter span divided by $$2^N$$, then by $$R_f$$: 3.8 nA on the 100 µA range, or 0.003 % oxygen. Rounding to a code acts as noise of one code$$/\sqrt{12}$$ only if the signal wanders across several codes ([Bennett 1948](https://doi.org/10.1002/j.1538-7305.1948.tb01340.x)). A signal quieter than one code returns the same number every time, and averaging gains nothing.
 
-**Sampling.** A converter sampling at rate $$f_s$$ cannot tell a frequency $$f$$ from $$\lvert f - k f_s \rvert$$ for any whole number $$k$$ ([Shannon 1949](https://doi.org/10.1109/JRPROC.1949.232969)). Content above $$f_s/2$$ must be removed before conversion; no digital filter can find it afterwards. Mains at 49.98 Hz, sampled instantaneously ten times a second, appears at 0.02 Hz: a 50 s swell that looks exactly like drift.
+**Sampling.** At a sampling rate $$f_s$$, the converter cannot distinguish a frequency $$f$$ from $$\lvert f - k f_s \rvert$$ for any whole number $$k$$ ([Shannon 1949](https://doi.org/10.1109/JRPROC.1949.232969)). We must therefore remove frequencies above $$f_s/2$$ before conversion. No subsequent digital filter can distinguish them. If we take instantaneous samples of 49.98 Hz mains interference ten times a second, we observe a 0.02 Hz oscillation with a period of 50 s, easily mistaken for drift.
 
 **Filtering.** Averaging over a window $$T$$ multiplies a sine of frequency $$f$$ by
 
@@ -99,7 +99,7 @@ which is zero at every multiple of $$1/T$$. A 0.1 s window removes both 50 Hz an
 
 ## Time, records and flags
 
-A sample can have separate request, acquisition, receipt and display times. Use acquisition time for physical alignment, while retaining receipt time to diagnose transport latency. Measure jitter for your interface. In the reference build, stamp each sample with a counter and the unit's own clock. A clock error of 20 ppm accumulates to 0.58 s in eight hours.
+If I ask when a measurement was made, you may have four timestamps for it, one each for request, acquisition, receipt, and display. Use acquisition time for physical alignment and retain receipt time to diagnose transport latency. Measure your interface's jitter. In the reference build, stamp each sample with a counter and the unit's own clock. A 20 ppm error accumulates to 0.58 s in eight hours.
 
 Keep the available timestamps and document their meaning. A skipped counter can indicate dropped records; a clock jump can indicate a reset, clock adjustment or acquisition pause. Resolve the cause from the event log. An ODK interface may expose only some of these fields; record that limit.
 
@@ -150,7 +150,7 @@ Raising the cartridge seat by $$\Delta T$$ through a thermal resistance $$R_\mat
 
 $$ P = \frac{\Delta T}{R_\mathrm{th}} $$
 
-With $$R_\mathrm{th}$$ = 100 K/W, a design value to confirm by measurement, 25 K costs 0.25 W: 68 mA from a 3.7 V cell. Short pulses are cheap; continuous heating would dominate the battery.
+Assuming $$R_\mathrm{th}$$ = 100 K/W, a design value to verify by measurement, a rise of 25 K requires 0.25 W, or 68 mA from a 3.7 V cell. Short pulses consume little energy, although continuous heating would dominate the battery budget.
 
 - **50 °C at the film.** A design value, 10 K under the temperature at which B2 dries the same film. Check your cartridge material's softening point too.
 - **Never a tetrafluoroborate film.** Its hydrolysis speeds up when warm and releases hydrogen fluoride ([Freire et al. 2010](https://doi.org/10.1021/jp903292n)). The firmware heats only when the cartridge record names an [NTf₂]⁻ film.
@@ -161,7 +161,7 @@ Heater, pump and radio share one battery. Unless you stagger them their peaks co
 
 ## The rest of the base unit
 
-A measuring circuit becomes an instrument when it can also say who it is, where and when it measured, whether it is working, and what the operator should do next. Each block below is a purchased module with a datasheet. The engineering is in the budget and in the failure cases.
+Imagine receiving a measurement from an unattended instrument. We would like to know which instrument made it, where and when, whether it was working properly, and what the operator should do next. We purchase each module below with its own datasheet. The engineering lies in budgeting for their combined operation and anticipating failures.
 
 [![Block diagram of a base unit: analogue front end and cartridge at the centre, surrounded by power, radio, position and time, storage and security, operator interface, auxiliary sensors and self-check, all inside a shielded enclosure.](../assets/figures/m10-base-unit.svg)](../assets/figures/m10-base-unit.svg)
 
@@ -190,7 +190,7 @@ A measuring circuit becomes an instrument when it can also say who it is, where 
 | Bluetooth Low Energy | 8 mA | 5 % | 0.4 mA |
 | **Total** | | | **14.8 mA** |
 
-A 1,000 mAh cell lasts $$1000/14.8 = 68$$ h. Swap the radio for Wi-Fi at 120 mA and the same 5 % duty, and the total becomes 20.4 mA: 49 h. A continuous satellite receiver at 25 mA would outdraw everything else together. These currents are illustrative; measure yours in [stage B6](../build/b6-base-electronics.md).
+A 1,000 mAh cell lasts $$1000/14.8 = 68$$ h. If we substitute Wi-Fi at 120 mA and the same 5 % duty, the average rises to 20.4 mA and battery life falls to 49 h. A satellite receiver operating continuously at 25 mA would draw more than everything else combined. These currents are illustrative. Measure yours in [stage B6](../build/b6-base-electronics.md).
 
 [![Left: stacked average current for four configurations of the base unit. Right: battery life against average current for three cell capacities.](../assets/figures/m10-power-budget.svg)](../assets/figures/m10-power-budget.svg)
 

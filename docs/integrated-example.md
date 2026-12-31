@@ -36,7 +36,7 @@ description: "You follow one synthetic reading through the reference build: gas 
 
 $$ \frac{i(t)}{i_\mathrm{ss}} = 1 + 2\sum_{n=1}^{\infty}(-1)^n \exp\!\left(-\frac{n^2\pi^2 D t}{L^2}\right) $$
 
-and reaches 90 % at $$0.30\,L^2/D = 0.30$$ s in the 27 µm film. That is quicker than the $$1.03\,L^2/D$$ of stage B2, where nothing is consumed at the base. The gas cell is slower: a 3 s flush needs 14 s to come within 1 %. So B3 holds each step for 60 s and averages the last 20 s.
+and reaches 90 % at $$0.30\,L^2/D = 0.30$$ s in the 27 µm film. This is faster than the $$1.03\,L^2/D$$ we obtained in stage B2, where the base consumed nothing. However, the gas cell with a 3 s flush time needs 14 s to come within 1 %. This is why in B3 we hold each step for 60 s and average the last 20 s.
 
 **Uncertainty.** A straight-line fit to $$n$$ standards, with residual standard deviation $$s$$, gives
 

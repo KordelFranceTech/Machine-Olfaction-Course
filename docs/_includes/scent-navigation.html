@@ -1,0 +1,88 @@
+<figure class="atlas-player" hidden>
+  <div class="atlas-heading">
+    <label for="atlas-choice" class="kicker">Mechanism</label>
+    <select id="atlas-choice">
+      {% for example in site.data.scent_navigation %}
+      <option value="{{ example.id }}">{{ example.title | escape }}</option>
+      {% endfor %}
+    </select>
+    <span>Press Play or choose a step.</span>
+  </div>
+  <div class="atlas-stage">
+    <div>
+      <svg id="atlas-map" viewBox="0 0 600 300" role="img" aria-labelledby="atlas-description">
+        <title id="atlas-description">Robot path through an intermittent plume in a wind from left to right</title>
+        <defs>
+          <pattern id="atlas-grid" width="50" height="50" patternUnits="userSpaceOnUse">
+            <path d="M50 0 H0 V50" fill="none" stroke="#20323b" stroke-width="1"/>
+          </pattern>
+          <pattern id="atlas-hatch" width="9" height="9" patternUnits="userSpaceOnUse">
+            <path d="M0 9 L9 0" stroke="#aebec7"/>
+          </pattern>
+          <radialGradient id="atlas-puff">
+            <stop stop-color="#39b2aa" stop-opacity=".55"/>
+            <stop offset=".58" stop-color="#28908c" stop-opacity=".23"/>
+            <stop offset="1" stop-color="#28908c" stop-opacity="0"/>
+          </radialGradient>
+          <g id="atlas-marker">
+            <circle r="16" fill="#0c1419" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 0 L-9 -9 L-5 0 L-9 9 Z" fill="currentColor"/>
+          </g>
+        </defs>
+        <rect width="600" height="300" fill="url(#atlas-grid)"/>
+        <g id="atlas-plume" fill="url(#atlas-puff)"></g>
+        <g fill="#e5edf0" font-size="19">
+          <text x="429" y="36">Wind</text>
+          <path d="M485 29 H572 M560 22 L572 29 L560 36" stroke="#e5edf0" stroke-width="2" fill="none"/>
+          <text x="21" y="122">Source</text>
+          <circle cx="54" cy="154" r="11" fill="#0c1419" stroke="#fff" stroke-width="2"/>
+          <circle cx="54" cy="154" r="5"/>
+          <text x="524" y="211">Start</text>
+          <circle cx="546" cy="174" r="5"/>
+        </g>
+        <g data-scene="wall">
+          <rect x="278" y="89" width="25" height="179" fill="url(#atlas-hatch)" stroke="#aebec7" stroke-width="2"/>
+          <text x="273" y="290" fill="#e5edf0" font-size="19">Wall</text>
+        </g>
+        <g data-scene="taxis">
+          <ellipse cx="248" cy="215" rx="56" ry="41" fill="url(#atlas-puff)"/>
+          <ellipse cx="248" cy="215" rx="21" ry="15" stroke="#56d9c9" fill="none" stroke-dasharray="4 3"/>
+          <text x="206" y="272" fill="#e5edf0" font-size="19">Local peak</text>
+        </g>
+        <g data-scene="infotaxis" fill="#c1a5ff" stroke="#c1a5ff" fill-opacity=".18" stroke-width="2" stroke-dasharray="6 4">
+          <ellipse id="atlas-upper" cx="148" cy="80" rx="64" ry="37"/>
+          <ellipse id="atlas-lower" cx="105" cy="182" rx="80" ry="53"/>
+        </g>
+        <g id="atlas-route" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></g>
+        <g id="atlas-hits" stroke="#b4fff5" stroke-width="2" fill="#0c1419"></g>
+        <use id="atlas-robot" href="#atlas-marker" color="white"/>
+      </svg>
+      <div class="atlas-transport">
+        <button type="button" id="atlas-play">Play</button>
+        <input type="range" id="atlas-time" min="0" step="0.01" aria-label="Position in the illustrated sequence">
+      </div>
+    </div>
+    <div>
+      <p id="atlas-question"></p>
+      <div id="atlas-steps" role="group" aria-label="Jump to a decision"></div>
+    </div>
+  </div>
+  <figcaption id="atlas-comment" aria-live="polite" aria-atomic="true"></figcaption>
+</figure>
+
+{% comment %}The printed and script-free lesson also supplies the player's text and paths.{% endcomment %}
+<div id="atlas-sequences">
+  {% for example in site.data.scent_navigation %}
+  <section data-example="{{ example.id }}">
+    <h3>{{ example.title | escape }}</h3>
+    <p>{{ example.question | escape }}</p>
+    <ol>
+      {% for phase in example.phases %}
+      <li data-path="{{ phase.path }}"><strong>{{ phase.name | escape }}</strong> · <em>{{ phase.signal }}</em>. <span>{{ phase.action | escape }}</span></li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+</div>
+
+<script defer src="{{ '/assets/scent-navigation.js' | relative_url }}"></script>

@@ -49,7 +49,7 @@ description: "You make the gas path: inlet, particle filter, dryer with bypass, 
 6. **Log the dryer.** Feed simulated breath at 34 °C and 90 % relative humidity through the dryer, with the inlet and filter warmed to 37 °C. Log both humidity sensors once a minute until the dew point after the dryer passes 12 °C. Weigh the dryer before and after.
 7. **Check for condensation.** Switch to bypass with the inlet, filter and cell at 37 °C and repeat the ethanol step in simulated breath. Watch the humidity at the filter.
 
-Step 4 uses dry air on purpose. The humidity at the film is then the same on every path, so a difference between paths is the element and not the water.
+Why use dry air in step 4? By keeping the humidity at the film the same on every path, we can attribute a difference in response to the element under test.
 
 [![Three test paths drawn as straight rows of blocks ending at the flow cell, flow meter and pump: bag direct to the cell; bag, filter and bypass; bag, filter and dryer. Filter recovery is the filter plateau over the direct one, and dryer recovery is the dryer plateau over the bypass one.](../assets/figures/b5-three-routes.svg)](../assets/figures/b5-three-routes.svg)
 

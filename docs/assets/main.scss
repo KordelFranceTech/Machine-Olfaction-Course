@@ -13,6 +13,7 @@ $grey-color-dark: #c0c0c0;
 $content-width: 980px;
 
 @import "minima";
+@import "scent-navigation";
 {% if site.preview %}@import "preview-banner";{% endif %}
 
 // A dark reading surface with the supplied type, link, and code treatment.
@@ -136,6 +137,7 @@ pre code { padding: 0; background: none; color: inherit; white-space: pre; overf
 .crumbs a:hover { color: orange; }
 .crumbs span[aria-hidden] { margin: 0 .35rem; color: #555; }
 .page-head { margin-bottom: 1.6rem; }
+.lecture-title { display: none; }
 .page-head h1 { margin: 0 0 .5rem; }
 .kicker { margin: 0 0 .35rem; color: #56d9c9; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
 .page-meta { margin: 0; color: #aebec7; font-size: .95rem; }
@@ -185,6 +187,7 @@ mjx-container { color: #e5edf0; }
 .stage-grid p { margin: .35rem 0 0; font-size: .93rem; }
 @media print {
   .crumbs, .pager, .page-foot { display: none; }
+  .lecture-title { display: block; font-size: 10pt; margin: 0 0 .5rem; }
   .page-content .build-box, .page-content .variants-box, .page-content .claim-box, .page-content .key-papers, .page-content .safety-box, .page-content .odk-box { background: #fff; color: #000; border-color: #555; break-inside: avoid; }
 }
 @media print {
@@ -344,3 +347,7 @@ img.part-banner {
 .page-content .soon-box { margin: 1.4rem 0; padding: .9rem 1.2rem; border: 1px solid #33454e; border-left: 3px solid #008b8b; border-radius: 0 8px 8px 0; background: #0c1419; color: #d4dfe0; }
 // Equations inherit the light reading colour on screen; print them black.
 @media print { mjx-container { color: #000; } }
+
+// Olfactory Navigation Field Guide: one reference page with its own column, type and palette.
+// Kept last, because it replaces course rules of equal weight inside that page only.
+@import "field-guide";

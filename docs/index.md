@@ -1,11 +1,11 @@
 ---
 layout: default
-title: 'Foundations of Machine Olfaction'
+title: 'Foundations of Machine Olfaction for Robotics'
 ---
 
 <a id="page-top"></a>
 
-# Foundations of Machine Olfaction
+# {{ site.title }} {#foundations-of-machine-olfaction}
 
 **Build a chemical sensor from first principles, then teach a robot to use it.**
 
@@ -14,7 +14,7 @@ By [Kordel K. France](about.md) · [Scentience](https://scentience.ai) · a grad
 
 ![A ripple across a liquid surface becomes an electrical signal.](assets/scenes/hero.webp){: width="1600" height="901"}
 
-A camera receives light and a microphone receives pressure. A chemical sensor has to bring molecules to a material, let them react, and measure the change. Smell is the sense that robots and physical AI systems still lack. This course follows that chain from molecule to measurement to robot, and ends with machines that find a smell, describe it in terms people share, and combine it with sight. There are two ways through. **Path A**, recommended, uses the Scentience ODK: a ready-to-use kit, an app and APIs that let you run every experiment without building hardware. **Path B** builds an independent instrument, an ionic-liquid electrochemical vapour sensor, from purchased parts. The course is written for first-year graduate students in mathematics, computer science, engineering and the physical sciences.
+We have equipped robots with cameras and microphones so they can see and hear. What would it take to give them a sense of smell? A camera receives light and a microphone responds to changes in pressure. To sense a vapour we have to bring molecules into contact with a material and measure the change they produce. We will follow those molecules from the air to the sensor, then ask how a robot can locate their source, describe the smell in terms we understand, and relate it to what it sees. I recommend **Path A**, which uses the Scentience ODK, its app, and its APIs to run every experiment without building hardware. On **Path B** you build an independent ionic-liquid electrochemical vapour sensor from purchased parts. The course is for first-year graduate students in mathematics, computer science, engineering, and the physical sciences.
 
 | Start here | What you will find |
 | --- | --- |
@@ -42,7 +42,7 @@ Both paths share twenty modules and eleven labs. Public data, replay and labelle
 
 [![Block diagram of the reference build from sample inlet to calibrated reading, each block labelled with its build stage.](assets/figures/device-signal-chain.svg)](assets/figures/device-signal-chain.svg)
 
-A thin film of ionic liquid on a gold electrode absorbs vapour. A potentiostat reads the film by current and by impedance. Everything else in the instrument exists to deliver an unaltered sample to that film and to turn its response into a number with an uncertainty.
+A vapour dissolves in a thin film of ionic liquid on a gold electrode. We measure the current and impedance with a potentiostat. Much of the work in building the instrument goes into getting the sample to the film unchanged and determining how much uncertainty to attach to the result.
 
 The reference build illustrates public electrochemical methods. Its materials and numerical targets do not describe the ODK's internal design. With the kit, apply the same experimental reasoning to its documented outputs and measure its behaviour.
 
