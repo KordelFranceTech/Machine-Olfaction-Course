@@ -30,7 +30,7 @@ description: "Learn to say why exhaled breath is a hard sample, work out the res
 
 ## Why breath is a hard sample
 
-A breath test looks for a few parts per billion (ppb, molecules per 10⁹ molecules of gas) of one compound, in gas that is nothing like the dry air of a calibration.
+In a breath test we may be looking for a few parts per billion (ppb, molecules per 10⁹ molecules of gas) of one compound. How much can we infer about the sensor's response from a calibration in dry air?
 
 | What arrives | How much | What it does |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ A breath test looks for a few parts per billion (ppb, molecules per 10⁹ molecu
 | Heat | 31–35 °C into a cell near 25 °C | Changes the film's viscosity and every diffusion coefficient |
 | The person | Food and exercise; the room air just inhaled ([Unterkofler et al. 2015](https://doi.org/10.1088/1752-7155/9/3/036002)) | Moves the reading with no change in health |
 
-None of this averages away: each effect is systematic and differs between people, rooms and days. So collection is standardised ([Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016)); exhaled nitric oxide, for instance, is read at a fixed exhalation flow of 50 mL/s ([Olin et al. 2007](https://doi.org/10.1378/chest.06-2928)).
+We cannot average away systematic differences between people, rooms and days. This is why breath collection is standardised ([Horváth et al. 2017](https://doi.org/10.1183/13993003.00965-2016)). Exhaled nitric oxide, for instance, is measured at a fixed exhalation flow of 50 mL/s ([Olin et al. 2007](https://doi.org/10.1378/chest.06-2928)).
 
 ## What travels with a breath reading
 
@@ -69,7 +69,7 @@ These are covariates. They explain variance in the chemical reading; none of the
 | Small alkanes | Ethane, pentane | Oxidation of membrane lipids ([Kneepkens et al. 1994](https://doi.org/10.1016/0891-5849(94)90110-4)) |
 | Ketones, aldehydes and alcohols | Acetone, short aldehydes | Metabolism; reported to shift in a feasibility study of respiratory infection ([Ruszkiewicz et al. 2020](https://doi.org/10.1016/j.eclinm.2020.100609)) |
 
-A proposed origin is a hypothesis about biology. Whether a sensor reading tracks it is the measurement question of the next section, and whether that helps a patient is the evidence question after it.
+A proposed biological origin is a hypothesis. We have yet to establish whether our sensor tracks the process in question and, if it does, whether knowing the result benefits the patient.
 
 ## How fine a sensor: exhaled nitric oxide
 
@@ -97,7 +97,7 @@ where $$\Phi$$ is the standard normal distribution function. Keeping $$P$$ below
 - At $$u = 5$$ ppb only true values from 33 to 42 ppb are safely "intermediate". At $$u = 10$$ ppb none are.
 - A useful instrument needs $$u$$ near 3 ppb, in gas that is up to 5 % water.
 
-As a current, that is very little. In stage B3, 21 % oxygen gives 27 µA, and 25 ppb is $$1.2\times10^{-7}$$ of that fraction. If nitric oxide behaved in the film as oxygen does, which no source shows, 25 ppb would give about 3 pA and 3 ppb about 0.4 pA: the bottom of the potentiostat's range, beside an oxygen current eight million times larger.
+What current would we measure? In stage B3, 21 % oxygen gives 27 µA, and 25 ppb is $$1.2\times10^{-7}$$ of that fraction. If nitric oxide behaved in the film as oxygen does (an unsupported assumption), 25 ppb would give about 3 pA and 3 ppb about 0.4 pA. We would be at the bottom of the potentiostat's range alongside an oxygen current eight million times larger.
 
 **Published case.** [Banga, Paul, France et al. (2022)](https://doi.org/10.1038/s41598-022-08321-x) report an electrochemical breath-sensing prototype and a human pilot study. Read the analytical experiment and the clinical comparison as separate evidence. A group difference motivates validation; it does not by itself establish diagnostic usefulness. This is a reading exercise, not a human-participant lab.
 
@@ -127,15 +127,15 @@ For a yes-or-no test, count true positives (TP), false negatives (FN), false pos
 
 $$ \text{sensitivity} = \frac{TP}{TP+FN}, \qquad \text{specificity} = \frac{TN}{TN+FP}, \qquad \text{PPV} = \frac{TP}{TP+FP} $$
 
-Sensitivity and specificity describe the test among people whose status is known. The positive predictive value (PPV) is what a positive result means to the person holding it, and it depends on *prevalence*, the fraction of those tested who have the condition.
+To estimate sensitivity and specificity, we start by knowing who has the condition. The person receiving a positive result asks, “How likely am I to have it?” The answer, the positive predictive value (PPV), depends on *prevalence*, the fraction of those tested who have the condition.
 
 [STARD 2015](https://doi.org/10.1136/bmj.h5527) lists what a report of diagnostic accuracy must state. [QUADAS-2](https://doi.org/10.7326/0003-4819-155-8-201110180-00009) asks where bias enters: the selection of participants, the conduct of the test and the choice of its cut-off, the reference standard, and whether everyone enrolled is analysed. An array that separates two groups has found a pattern, not a molecule.
 
 ## Three traps in one study
 
-Take an invented study. A breath sensor is tried on 200 people at a specialist clinic; by the reference standard, 100 have the condition. The paper reports sensitivity 90 % and specificity 95 %.
+Consider a fictitious study of a breath sensor at a specialist clinic. Of 200 people tested, 100 have the condition by the reference standard. The authors report 90 % sensitivity and 95 % specificity.
 
-**Trap 1: prevalence.** In the clinic, 90 of 95 positives are true, a PPV of 94.7 %. Now screen 10,000 people of whom 1 % have the condition. The 100 affected give 90 true positives and the 9,900 unaffected give 495 false ones, so the PPV is 90/585 = 15.4 %. With prevalence $$\pi$$,
+**Trap 1: prevalence.** In the clinic, 90 of 95 positive results are correct, a PPV of 94.7 %. Suppose we use the same test on 10,000 people of whom 1 % have the condition. Of the 100 who have it, 90 test positive. Of the 9,900 who do not, 495 also test positive. Our PPV is now 90/585 = 15.4 %. For prevalence $$\pi$$,
 
 $$ \text{PPV} = \frac{\text{sens}\cdot\pi}{\text{sens}\cdot\pi + (1-\text{spec})(1-\pi)} $$
 
@@ -143,9 +143,9 @@ $$ \text{PPV} = \frac{\text{sens}\cdot\pi}{\text{sens}\cdot\pi + (1-\text{spec})
 
 *Synthetic data. The same test, with the same sensitivity and specificity. Only the population changed.*
 
-**Trap 2: exclusions made after unblinding.** The methods say 240 people were enrolled and 40 runs with a "defective sensor response" were excluded. The 40 were picked after the reference results were known, and every one was a run the sensor got wrong: 20 missed cases and 20 false alarms. Put them back: sensitivity 90/120 = 75 %, specificity 95/120 = 79 %, accuracy 77 % instead of 92.5 %, and a PPV of 3.5 % at 1 % prevalence. A fault rule is legitimate only if written before the study, applied without sight of the answer, and reported with the number of runs it removed.
+**Trap 2: exclusions made after unblinding.** The methods tell us that the authors enrolled 240 people and excluded 40 runs for a "defective sensor response". How did they decide? They selected the 40 runs after seeing the reference results. The sensor was wrong every time, with 20 missed cases and 20 false alarms. Restoring those runs gives sensitivity 90/120 = 75 %, specificity 95/120 = 79 %, accuracy 77 % instead of 92.5 %, and a PPV of 3.5 % at 1 % prevalence. A valid fault rule must be written before the study, applied blind to the answer and reported with the number of runs excluded.
 
-**Trap 3: a cut-off chosen by the test runs.** The cut-off between positive and negative was "the value that best separated the groups", in the same runs it was scored on. Such a cut-off fits their noise ([Leeflang et al. 2008](https://doi.org/10.1373/clinchem.2007.096032)). In simulation, a sensor whose best real accuracy is 77 % reports 79 % with 120 runs per group and 81 % with 20; a sensor with no information reports 59 % with 20. The same circle closes when a "healthy baseline" is computed from the readings being classified. Fix every constant on one set of people and test on another.
+**Trap 3: a cut-off chosen by the test runs.** The authors used "the value that best separated the groups" on the very runs they scored, thereby fitting some of the noise ([Leeflang et al. 2008](https://doi.org/10.1373/clinchem.2007.096032)). In simulation, a sensor whose best real accuracy is 77 % appears to achieve 79 % with 120 runs per group and 81 % with 20. Even a sensor conveying no information scores 59 % with 20. We introduce the same circularity in deriving a "healthy baseline" from the readings we are classifying. Fix every constant on one group of people and test on another.
 
 [![Left: reported accuracy rises from 77 to 100 percent as wrong runs are excluded after unblinding, but stays flat under a blind rule. Right: accuracy reported with a self-chosen cut-off exceeds accuracy on new runs, most at small study sizes.](../assets/figures/m12-exclusion-and-threshold.svg)](../assets/figures/m12-exclusion-and-threshold.svg)
 

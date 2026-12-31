@@ -1,4 +1,4 @@
-# Foundations of Machine Olfaction
+# Foundations of Machine Olfaction for Robotics
 
 **Build a chemical sensor from first principles, then teach a robot to use it.**
 

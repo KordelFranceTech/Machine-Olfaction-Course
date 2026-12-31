@@ -30,7 +30,7 @@ description: "Choose a search strategy, decide what to do when scent disappears,
 
 ## Why the gradient is not there
 
-A robot searching for a gas source gets one number at one place. In still air, close to the source, that number rises smoothly toward it and climbing the gradient works. Almost everywhere else the air is moving, and three things change.
+How would you program a robot to find a gas source if it could measure only the concentration at its present location? In still air, close to the source, the concentration rises smoothly as we approach it, and we can follow the gradient. Usually, however, the air is moving. This complicates matters in three respects.
 
 - **Filaments.** Turbulence stretches the odour into thin strands separated by clean air ([Crimaldi & Koseff 2001](https://doi.org/10.1007/s003480000263); [Connor et al. 2018](https://doi.org/10.1007/s00348-018-2591-3)).
 - **Intermittency.** At a fixed point the signal arrives as whiffs separated by blanks, and both vary widely in length ([Celani et al. 2014](https://doi.org/10.1103/PhysRevX.4.041015)).
@@ -40,7 +40,7 @@ A robot searching for a gas source gets one number at one place. In still air, c
 
 *Synthetic puff model. The sensor at the blue point reads nothing for almost half the time, and its peaks are several times the average.*
 
-The steepest local rise can lead straight into the middle of a passing filament. Other clues include *whether* a whiff arrived, *how often* whiffs arrive and *which way the wind was blowing* when one did. In wind-tunnel recordings, the rate of sharp rises in a metal-oxide sensor's signal helped predict source distance ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)).
+In following the steepest local rise in concentration, our robot may have navigated directly into the middle of a passing filament. What else can it infer from a measurement? Consider *whether* a whiff arrived, *how often* whiffs arrive, and *which way the wind was blowing* at the time. In wind-tunnel recordings, the frequency of sharp rises in a metal-oxide sensor's signal helped predict source distance ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)).
 
 ## Three sub-tasks
 
@@ -54,7 +54,7 @@ Odour-source localisation is three problems in sequence ([Kowadlo & Russell 2008
 | Track it | Loses contact and wanders | Sensor too slow for the robot's speed |
 | Declare the source | Circles, or stops early | No stopping rule |
 
-**Alignment.** A person states the goal in words: find what smells of burning. The robot senses channels. Turning the first into a detection rule for the second is an alignment step, validated before the search is ([Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule)). A grounding model that returns image regions for a named smell ([Add a model](../odk.md#add-a-model)) gives a prior for where to look. It is not a detection.
+**Alignment.** If I ask the robot to find what smells of burning, which combination of sensor readings should prompt it to act? We have to validate this translation of my request into a detection rule before evaluating the search ([Module 18](18-human-machine-alignment.md#two-readers-of-one-molecule)). A grounding model that associates a named smell with regions of an image ([Add a model](../odk.md#add-a-model)) gives us a prior for where to look. We still have to detect the odour.
 
 ## Scent navigation atlas
 
@@ -104,7 +104,7 @@ If the logger lost the entire pass for a reason independent of the source, A sta
 | Probabilistic | Keep a belief map of the source; move to learn most | A plume model; computation | Sparse hits | [Vergassola et al. 2007](https://doi.org/10.1038/nature05464); [Wiedemann et al. 2019](https://doi.org/10.1016/j.robot.2019.03.014) |
 | Learned | Train a policy or predictor in simulation | A simulator that matches the site | Conditions seen in training | [Singh et al. 2023](https://doi.org/10.1038/s42256-022-00599-w); [Rigolli et al. 2022](https://doi.org/10.7554/eLife.72196) |
 
-For reference, the [Olfactory Navigation Field Guide](../olfactory-navigation-field-guide.md) sets these families side by side: an animation of each, its cost and memory, and what it does in a blank.
+The [Olfactory Navigation Field Guide](../olfactory-navigation-field-guide.md) animates each method and compares its computational cost, memory requirements, and response to a blank.
 
 **Reactive.** The moth's rule fits in three lines:
 
@@ -122,9 +122,9 @@ else:                          move crosswind, reversing after ever-longer legs
 
 $$ \overline{\Delta S}(\mathbf r \to \mathbf r_j) = P(\mathbf r_j)\,[-S] + \big[1 - P(\mathbf r_j)\big]\sum_k \rho_k(\mathbf r_j)\,\Delta S_k $$
 
-The first term rewards going where the source probably is. The second rewards going where the next reading, $$k$$ hits with probability $$\rho_k$$, will be most informative. No gradient appears anywhere.
+The first term favours locations where we are likely to find the source. The second favours those where we expect to learn the most from our next observation, $$k$$ hits with probability $$\rho_k$$. We can thus navigate without computing a gradient.
 
-**Learned.** Agents trained by reinforcement learning in simulated plumes rediscover surging and casting without being told to ([Singh et al. 2023](https://doi.org/10.1038/s42256-022-00599-w)). They inherit every assumption of the simulator.
+**Learned.** Agents trained by reinforcement learning in simulated plumes rediscover surging and casting on their own ([Singh et al. 2023](https://doi.org/10.1038/s42256-022-00599-w)). What they learn depends, of course, on the assumptions we made in simulating the plume.
 
 [![Observation updates a belief, a policy chooses movement and movement changes the next observation.](../assets/figures/m17-active-sensing-loop.svg)](../assets/figures/m17-active-sensing-loop.svg)
 
@@ -132,13 +132,13 @@ The first term rewards going where the source probably is. The second rewards go
 
 ## Map instead of seek
 
-For a leak survey you often want the whole distribution, not one point. The Kernel DM+V algorithm builds it from readings $$r_i$$ taken at positions $$\mathbf x_i$$ ([Lilienthal et al. 2009](https://doi.org/10.1109/IROS.2009.5354304)). For each map cell $$k$$:
+In a leak survey we often want to know how the gas is distributed throughout the site. Kernel DM+V estimates this distribution from readings $$r_i$$ at positions $$\mathbf x_i$$ ([Lilienthal et al. 2009](https://doi.org/10.1109/IROS.2009.5354304)). For each map cell $$k$$ we compute
 
 $$ w_{ik} = \exp\!\left(-\frac{\lVert \mathbf x_i - \mathbf x_k \rVert^2}{2\sigma^2}\right), \qquad \Omega_k = \sum_i w_{ik}, \qquad \alpha_k = 1 - e^{-\Omega_k^2/\sigma_\Omega^2} $$
 
 $$ \hat r_k = \alpha_k\,\frac{\sum_i w_{ik}\,r_i}{\Omega_k} + (1-\alpha_k)\,\bar r $$
 
-The kernel width $$\sigma$$ sets how far one reading speaks, and $$\sigma_\Omega$$ sets how much nearby data counts as enough. The confidence $$\alpha_k$$ falls to zero where the robot has not been, and the map falls back to a prior, here the overall mean $$\bar r$$. The kernel's normalising constant is left out above; [Hernandez Bennetts et al. (2014)](https://doi.org/10.3390/s140917331) restate the equations with open access. A second map, built the same way from squared residuals, shows the *variance*.
+The kernel width $$\sigma$$ determines how far from the robot a reading influences our estimate, and $$\sigma_\Omega$$ how much nearby data we require. Where the robot has yet to sample, the confidence $$\alpha_k$$ falls to zero and our estimate reverts to the prior, here the overall mean $$\bar r$$. We have omitted the kernel's normalising constant. [Hernandez Bennetts et al. (2014)](https://doi.org/10.3390/s140917331) give an open-access formulation of the equations. Repeating the calculation with squared residuals gives us a map of the *variance*.
 
 [![Four panels: reference time-averaged plume, readings along one sweep, the kernel mean map and the kernel variance map.](../assets/figures/nav-gas-distribution-map.svg)](../assets/figures/nav-gas-distribution-map.svg)
 
@@ -194,9 +194,9 @@ A sensor with response time $$\tau$$ on a robot moving at speed $$v$$ smears the
 
 $$ d = v\,\tau $$
 
-**Worked example.** The reference build's 27 µm film has $$t_{90} \approx 2.5$$ s for a vapour with $$D = 3\times10^{-10}$$ m²/s (stage B2). At 0.3 m/s that is 0.75 m of smear, wider than a filament a few metres from the source. Two whiffs merge into one, and the robot believes it is still in contact after it has left.
+**Worked example.** The reference build's 27 µm film has $$t_{90} \approx 2.5$$ s for a vapour with $$D = 3\times10^{-10}$$ m²/s (stage B2). At 0.3 m/s the robot travels 0.75 m in that time, more than the width of a filament a few metres from the source. Two whiffs merge into one and the robot infers it is still in the plume after leaving it.
 
-There are three ways out: drive slower; thin the film, since $$\tau \propto L^2$$; or recover the fast signal in software by detecting onsets in the derivative rather than levels ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098); [Drix & Schmuker 2021](https://doi.org/10.1021/acssensors.0c02006)).
+We can slow the robot down or, since $$\tau \propto L^2$$, speed up the sensor by thinning the film. We can also recover the timing of whiffs in software by detecting onsets in the derivative of the signal ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098), [Drix & Schmuker 2021](https://doi.org/10.1021/acssensors.0c02006)).
 
 [![Top: two filaments of vapour, each 0.1 m wide, along a robot path. Bottom: the reading of a sensor that needs 2.5 s to reach 90 percent, at two speeds. At 0.05 m/s there are two separate peaks; at 0.3 m/s they run together and the reading lasts 0.75 m past the plume.](../assets/figures/m17-smear.svg)](../assets/figures/m17-smear.svg)
 

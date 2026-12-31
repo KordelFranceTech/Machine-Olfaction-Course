@@ -30,7 +30,7 @@ description: "Learn to describe what a turbulent plume delivers to one point in 
 
 ## What a plume delivers
 
-Stand a sensor at one point downwind of a source. Turbulence has drawn the vapour into thin filaments separated by clean air, so the sensor records **whiffs**, runs of signal above a threshold, separated by **blanks**. Laser-induced fluorescence resolves this structure in space and time ([Crimaldi & Koseff 2001](https://doi.org/10.1007/s003480000263)), and has been applied to odour plumes in air ([Connor et al. 2018](https://doi.org/10.1007/s00348-018-2591-3)).
+Even if we hold a sensor perfectly still downwind of a source, the vapour reaching it varies considerably. Turbulence draws the vapour into thin filaments separated by clean air. We record **whiffs**, intervals above a signal threshold, interspersed with **blanks**. Laser-induced fluorescence resolves this structure in space and time ([Crimaldi & Koseff 2001](https://doi.org/10.1007/s003480000263)), including in airborne odour plumes ([Connor et al. 2018](https://doi.org/10.1007/s00348-018-2591-3)).
 
 | Quantity | Definition | Why it matters |
 | --- | --- | --- |
@@ -48,11 +48,11 @@ The mean converges slowly. If whiffs arrive at random at rate $$r$$ with exponen
 
 $$ \frac{\sigma}{\mu} = \sqrt{\frac{2}{rT}} $$
 
-One whiff every 2 s needs 100 s of averaging for 20 %. A searcher cannot afford that at every step.
+At one whiff every 2 s, a robot needs 100 s for a relative standard error of 20 %. It cannot wait that long at every step.
 
 ## Where the information is
 
-Three things a searcher wants are carried by the fluctuations, not the mean.
+Averaging out the fluctuations costs our robot information about the source.
 
 - **Distance.** The farther the source, the more intermittent the encounters. In wind-tunnel recordings the rate of *bouts*, large and consistent rises in the signal, predicted source distance using ordinary metal-oxide sensors, and the variance of the bout count indicated crosswind offset from the centreline ([Schmuker et al. 2016](https://doi.org/10.1016/j.snb.2016.05.098)). The estimate is largely independent of concentration, so the source strength need not be known.
 - **Direction.** The order in which an onset reaches two sensors gives a bearing, if onsets can be timed precisely enough ([Drix & Schmuker 2021](https://doi.org/10.1021/acssensors.0c02006)).
@@ -94,11 +94,11 @@ where $$f_c$$ is the half-power corner. For $$L = 27$$ µm and $$D = 3\times10^{
 
 *Synthetic data in the top panel. Half the plume's variance lies above 3 Hz; the 27 µm film keeps 9 % of the total. Film bars are derived; the mouse and electronic-nose bars are published values.*
 
-There are two ways to buy bandwidth.
+We can increase the effective bandwidth in two ways.
 
 **Thin the film.** The corner scales as $$1/L^2$$. One third of the dose gives nine times the bandwidth and three times the steady current ([Module 05](05-ionic-liquids-and-materials.md)), until the flow cell's flush time takes over as the slowest step.
 
-**Undo the filter in software.** Dividing by $$H$$ restores the waveform and multiplies the noise by $$1/\lvert H(f)\rvert$$: 8 at 1 Hz, 25 at 2 Hz, about 3,000 at 10 Hz for the 27 µm film. Deconvolution therefore buys a factor of a few, not a hundred. The practical route gives up the waveform and keeps *events*: bouts, or onset times. [Dennler et al. (2025)](https://doi.org/10.1088/2634-4386/add0dc) argue that such event-driven processing suits odour signals, which are sparse in time and not band-limited by turbulence.
+**Undo the filter in software.** Dividing by $$H$$ restores the waveform while amplifying noise by $$1/\lvert H(f)\rvert$$. This factor is 8 at 1 Hz, 25 at 2 Hz and about 3,000 at 10 Hz for the 27 µm film. Deconvolution can therefore increase bandwidth only a fewfold. In practice we can often limit ourselves to recovering *events* such as bouts or onset times. [Dennler et al. (2025)](https://doi.org/10.1088/2634-4386/add0dc) argue that event-driven processing suits odour signals, which are sparse in time and not band-limited by turbulence.
 
 [![Noise gain against frequency on logarithmic axes: for the 27 µm film it is 8 at 1 Hz, 25 at 2 Hz and about 3,000 at 10 Hz; for a film one third as thick it is 9 at 10 Hz.](../assets/figures/m16-deconvolution-cost.svg)](../assets/figures/m16-deconvolution-cost.svg)
 
@@ -106,15 +106,15 @@ There are two ways to buy bandwidth.
 
 ## What animals do
 
-Animals sample actively. Mammals sniff, insects sweep their antennae, and both move through the plume, so the stimulus is partly of their own making ([Crimaldi et al. 2022](https://doi.org/10.1007/s10827-021-00798-1)).
+Mammals sniff, insects sweep their antennae, and both move through a plume. In sampling actively, they influence the very stimulus they perceive ([Crimaldi et al. 2022](https://doi.org/10.1007/s10827-021-00798-1)).
 
 Their receptors are fast enough to use the fine structure. Odour pulse patterns ten milliseconds long produce distinct responses in mouse olfactory receptor neurons, and mice discriminate correlated from uncorrelated odour pairs at fluctuation rates up to 40 Hz ([Ackels et al. 2021](https://doi.org/10.1038/s41586-021-03514-2)).
 
-Two lessons carry over. Sampling is part of the sensor: pump, tubing and flow cell all belong to $$h$$ ([Module 07](07-sampling-and-fluidics.md)). And bandwidth is worth paying for: the electronic nose of [Dennler et al. (2024)](https://doi.org/10.1126/sciadv.adp1764) was built to match animal time scales, and exceeds those reported for mice. What animals *do* with a whiff, surging and casting, is the subject of [Module 17](17-navigation-by-scent.md).
+In a similar manner, a robot's pump, tubing and flow cell influence what it perceives. All three contribute to $$h$$ ([Module 07](07-sampling-and-fluidics.md)). The electronic nose of [Dennler et al. (2024)](https://doi.org/10.1126/sciadv.adp1764) illustrates the value of bandwidth. Designed to match animal time scales, it resolves faster fluctuations than those reported for mice. What animals *do* upon encountering a whiff, surging and casting, is the subject of [Module 17](17-navigation-by-scent.md).
 
 ## A case study in reading claims
 
-Fast, event-based olfaction attracts neuromorphic hardware, chips that compute with spikes. One exchange shows how to read the claims.
+Neuromorphic chips compute with spikes, making them of interest for fast, event-based olfaction. Consider what one such system learned.
 
 | Step | What was reported |
 | --- | --- |
@@ -134,7 +134,7 @@ Fast, event-based olfaction attracts neuromorphic hardware, chips that compute w
 
 ## The reference build on this axis
 
-The film responds in seconds. Whiffs last tens of milliseconds. The build is a slow sensor and should be used as one.
+Given that a whiff lasts tens of milliseconds and our film responds in seconds, what can a robot infer with a sensor this slow?
 
 | A 27 µm film allows | and forbids |
 | --- | --- |

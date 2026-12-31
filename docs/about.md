@@ -15,7 +15,7 @@ citation: false
 
 *The course at a glance.*
 
-**Why it exists.** Cameras and microphones gave machines sight and hearing, and each came with a body of teaching that anyone could pick up. Smell has had no equivalent. This course sets out the principles, the components and the open questions of machine olfaction in one place, so that a graduate student can go from first principles to a working olfactory application, and so that results in the field can be compared.
+**Why it exists.** A graduate student interested in giving a machine the ability to see or hear has a wealth of courses to choose from. Where would that same student begin if the machine needed to smell? I wrote this course to bring the principles, components, and open questions of machine olfaction together so that you can develop a working application from first principles and compare your results with those of others.
 
 **Author.** The course is written by Kordel Kade France, affiliated with Scentience. The author's papers and preprints in this field are listed in the [library](references/olfaction-and-data.md#kordel-kade-france-and-collaborators-from-sensing-to-embodied-systems), each with its publication status.
 

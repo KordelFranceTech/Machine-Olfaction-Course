@@ -30,7 +30,7 @@ description: "Learn to read a current transient, a voltammogram and an impedance
 
 ## Three measurements
 
-Each method controls one electrical quantity and records another ([IUPAC terminology](https://doi.org/10.1515/pac-2018-0109)).
+In each method we control one electrical quantity and record another ([IUPAC terminology](https://doi.org/10.1515/pac-2018-0109)).
 
 | Method | You control | You record | It tells you | It cannot tell you |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Each method controls one electrical quantity and records another ([IUPAC termino
 | Cyclic voltammetry | Potential, swept there and back | Current against potential | Where each reaction starts, and where the liquid gives out | A continuous reading |
 | Impedance spectroscopy | A small sine wave on a steady potential | Voltage over current, against frequency | Film resistance and interfacial capacitance | Anything outside the measured band; which interface changed |
 
-The build sweeps once a session to find its potential, then holds that potential and reads a current. Impedance checks the film and senses vapours that do not react.
+We sweep once per session to determine the operating potential, then hold it fixed and measure current. With impedance we check the film and detect vapours that do not react.
 
 [![A comparison of the controlled variable, observation and unresolved questions for cyclic voltammetry, amperometry and impedance.](../assets/figures/m06-measurement-choice.svg)](../assets/figures/m06-measurement-choice.svg)
 
@@ -60,9 +60,9 @@ and from then on the gas holds the supply up. The current levels at the thin-fil
 - **A plot of $$i$$ against $$t^{-1/2}$$ is straight only before $$t^{*}$$.** Fit a line beyond it and $$D$$ comes out wrong.
 - **A step in potential is not a step in gas.** In use the potential is fixed and the gas changes. The current then reaches 90 % in $$0.30\,L^2/D$$, which is 0.30 s here. A slower response is the gas cell flushing, not the film.
 
-The plateau is the sum of everything that reacts at that potential. Chronoamperometry cannot say which species supplied it. Blanks do that.
+Every species reacting at this potential contributes to the plateau current. To infer which species contributed, we have to compare the chronoamperometric trace with blanks.
 
-**Early inference.** [France (2025)](https://arxiv.org/abs/2506.04540) studies prediction from the early portion of a chronoamperometric transient. The inference window, chemical response time and recovery time are different quantities. Test prediction error on held-out exposures before shortening the observation window.
+**Early inference.** [France (2025)](https://arxiv.org/abs/2506.04540) examines how early in a chronoamperometric transient we can make a prediction. The inference window, chemical response time and recovery time are distinct. Test prediction error on held-out exposures before shortening the observation window.
 
 ## Cyclic voltammetry: sweep and return
 
@@ -72,11 +72,11 @@ Sweep the potential at a steady rate $$v$$ to a limit and back. Three things app
 - **The window.** At each end the liquid, or the water in it, starts to react and the current runs away ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)).
 - **A wave** for each dissolved species that reacts.
 
-The wave's shape shows how the species is supplied. In a deep liquid the depleted layer keeps growing, supply falls, and the wave is a peak, given for a fast couple by the Randles–Ševčík equation:
+We can infer how the reactant reaches the electrode from the shape of the wave. In a deep liquid the depleted layer continues to grow, the supply diminishes and the current peaks. For a fast couple the Randles–Ševčík equation gives
 
 $$ i_p = 0.4463\,nFAc\,\sqrt{\frac{nFvD}{RT}} $$
 
-In a thin film fed from the gas, the wave levels at $$i_\mathrm{ss}$$. The film counts as thin when it relaxes, in a time $$L^2/\pi^2 D$$, faster than the sweep crosses the wave, a time of order $$RT/Fv$$.
+In a thin film supplied by the gas, the current levels off at $$i_\mathrm{ss}$$. What qualifies as thin depends on how rapidly we sweep. The relaxation time $$L^2/\pi^2 D$$ must be shorter than the time we take to traverse the wave, of order $$RT/Fv$$.
 
 | Current | Grows with sweep rate as |
 | --- | --- |
@@ -92,7 +92,7 @@ In a thin film fed from the gas, the wave levels at $$i_\mathrm{ss}$$. The film 
 
 ## Choosing the potential
 
-The operating potential is measured, not looked up ([Module 02](02-thermodynamics-and-redox.md)). [Stage B3](../build/b3-choose-the-potential.md) finds it with four runs on a three-electrode chip. Each run adds one thing.
+We must measure the operating potential for our particular film and reference ([Module 02](02-thermodynamics-and-redox.md)). In [Stage B3](../build/b3-choose-the-potential.md) we do so in four runs on a three-electrode chip, introducing one component at a time.
 
 | Run | Atmosphere | Adds | You take from it |
 | --- | --- | --- | --- |
@@ -127,7 +127,7 @@ The second term is a **constant-phase element**. With $$\alpha = 1$$ it is a cap
 
 *Synthetic data. The good film of stage B2: $$R_s = 11.1$$ Ω including 2.1 Ω of contacts, $$\alpha = 0.90$$. Spreads are the central 90 % of 300 fits with 1 % noise.*
 
-A fit always returns a number. **Identifiability** asks whether the data could have fixed it. For this film, measured from 1 Hz to 100 kHz:
+**Identifiability** concerns a question we can easily overlook once a fit returns a number. Could a different value explain the observations equally well? Consider this film measured from 1 Hz to 100 kHz.
 
 | Parameter | The band must reach | What 1 Hz to 100 kHz gives |
 | --- | --- | --- |
@@ -147,7 +147,7 @@ Three checks come before any fit. Halve the amplitude: $$Z$$ must not change. Re
 | [Wan et al. 2018](https://doi.org/10.1016/j.snb.2017.08.109) | Planar platinum electrodes sputtered on porous PTFE | One miniature chip measured several gases, with an electrochemical method selected for the task |
 | [Wang et al. 2016](https://doi.org/10.1021/acs.analchem.5b04677) | Capacitance against potential in place of current | The change peaks at a potential particular to the gas; interferents gave under 1.8 % of the signal |
 
-The first three hold a potential and read a current; the fourth reads the interface itself. [Banga et al. (2020)](https://doi.org/10.3390/s20041124), from Shalini Prasad’s group, add a useful comparison: square-wave voltammetry tests electrochemical activity under a different excitation. A peak, a current transient and an impedance change answer different questions. Reviews by [Silvester (2011)](https://doi.org/10.1039/C1AN15699C), [Rehman & Zeng (2012)](https://doi.org/10.1021/ar200330v) and [Silvester (2019)](https://doi.org/10.1016/j.coelec.2019.03.001) cover the field. The last names what is still missing: long-term operation in real air, at varying temperature and humidity.
+In the first three studies the investigators held a potential and measured current. In the fourth they measured interfacial capacitance. [Banga et al. (2020)](https://doi.org/10.3390/s20041124), from Shalini Prasad’s group, used a different excitation to test electrochemical activity by square-wave voltammetry. Each observation, whether a peak, a current transient or an impedance change, answers a different question. Reviews by [Silvester (2011)](https://doi.org/10.1039/C1AN15699C), [Rehman & Zeng (2012)](https://doi.org/10.1021/ar200330v) and [Silvester (2019)](https://doi.org/10.1016/j.coelec.2019.03.001) survey the field. The last identifies an outstanding problem in long-term operation in real air under varying temperature and humidity.
 
 [![Four schematic panels of potential against time: a step that is then held, a sweep down and back, a small sine wave on a steady potential, and square pulses on a staircase.](../assets/figures/m06-excitations.svg)](../assets/figures/m06-excitations.svg)
 

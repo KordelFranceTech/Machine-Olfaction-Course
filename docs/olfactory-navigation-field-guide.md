@@ -63,19 +63,19 @@ keywords:
 
 <h2 id="physics">The physics that decides the ranking</h2>
 <div class="bar"></div>
-<p>Three regimes account for most of the disagreement in the literature about which algorithm is best.</p>
+<p>Why does the literature disagree on which search algorithm works best? Much of the answer lies in the differences between three flow regimes.</p>
 <ul>
 <li><strong>Gradient regime.</strong> Close to the source, in still or slow air, or in viscous flow, the time-averaged concentration rises smoothly toward the emitter. Gradient climbing works and is cheap.</li>
 <li><strong>Intermittent regime.</strong> In turbulent flow at range, odour arrives as whiffs separated by blanks. The instantaneous gradient does not point at the source, and a zero reading is the common case. Wind direction and the timing of whiffs carry the information.</li>
 <li><strong>Recirculating regime.</strong> Indoors and around obstacles, the local wind does not point at the source either, and gas pools in dead zones. High concentration stops implying proximity.</li>
 </ul>
-<p>An algorithm's treatment of a blank is the quickest way to tell which regime it was designed for. It can treat the blank as missing data (chemotaxis), as a trigger (surge and cast, and the bout detector in the OIO flight stack), or as evidence in its own right (infotaxis).</p>
+<p>One way to infer which regime an algorithm was designed for is to observe what it does when the scent disappears. Chemotaxis treats a blank as missing data. In surge and cast, as in the bout detector of the OIO flight stack, it triggers an action. In infotaxis the absence of a detection is itself evidence.</p>
 
 <h2>The algorithm families</h2>
 <div class="bar"></div>
 
 <h3 id="chemo">Chemotaxis</h3>
-<p>Climb the concentration gradient, estimated either across two sensors (tropotaxis) or from successive readings along the path (klinotaxis). Extremum-seeking control and most swarm optimisers used for odour search are the same idea with different machinery.</p>
+<p>To climb a concentration gradient we first have to estimate it. We can compare two sensors at different locations (tropotaxis) or successive readings along the robot's path (klinotaxis). Extremum-seeking control and most swarm optimisers for odour search implement variations of this idea.</p>
 <figure>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/field-guide/chemotaxis.png' | relative_url }}"><img src="{{ '/assets/field-guide/chemotaxis.gif' | relative_url }}" alt="A robot with two sensors steers within the plume, then random-walks once it meets a blank." width="720" height="540" loading="lazy"></picture>
 <figcaption>In a filament plume the bilateral difference steers the robot along individual puffs, not toward the source. Once a blank arrives there is nothing to follow.</figcaption>
@@ -91,7 +91,7 @@ keywords:
 </dl>
 
 <h3 id="anemo">Surge, cast and spiral</h3>
-<p>The moth strategy, formalised as cast-and-surge by Balkovsky &amp; Shraiman (2002, PNAS). A whiff triggers an upwind surge; losing the plume triggers a crosswind search. The search is either a zigzag of growing width (cast) or an outward spiral, compared head to head by Lochmatter and colleagues in 2008. Odour serves only as a gate, and wind supplies all the direction.</p>
+<p>In the moth strategy, formalised as cast-and-surge by Balkovsky &amp; Shraiman (2002, PNAS), a whiff prompts the robot to surge upwind. When it loses contact it searches across the wind in an expanding zigzag (cast) or an outward spiral. Lochmatter and colleagues compared the two in 2008. Notice that scent tells the robot when to change its behaviour. All of the directional information comes from the wind.</p>
 <figure>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/field-guide/surge_cast.png' | relative_url }}"><img src="{{ '/assets/field-guide/surge_cast.gif' | relative_url }}" alt="Robot surges upwind on each whiff and zigzags crosswind when the plume is lost." width="720" height="540" loading="lazy"></picture>
 <figcaption>Teal dots mark whiffs. Each crosswind leg is the robot recovering a plume that meandered away.</figcaption>
@@ -112,7 +112,7 @@ keywords:
 </dl>
 
 <h3 id="oio">Olfactory inertial odometry</h3>
-<p>The framework of France &amp; Daescu (2025): fuse the chemical signal with inertial or joint kinematics through an extended Kalman filter, by analogy with visual-inertial odometry, then run a localisation policy on the fused state. The two hardware papers run different policies on it.</p>
+<p>By analogy with visual-inertial odometry, France &amp; Daescu (2025) use an extended Kalman filter to combine chemical measurements with inertial or joint kinematics. A localisation policy then acts on the estimated state. The two hardware papers use different policies.</p>
 <ul>
 <li><strong>Arm.</strong> A 5-DoF arm carries two sensors on its fingertip and averages them into an RSSI-style signal. Three policies are compared: climb that signal directly; a belief map that treats each reading as a sphere of possible source positions and intersects the last five; and Expected SARSA over six acceleration directions (<a href="https://arxiv.org/abs/2506.02373">France &amp; Daescu 2025</a><span class="nr">s</span>).</li>
 <li><strong>UAV.</strong> A ballasted DJI Tello carries stereo sensors. A bout detector built from a fast and a slow exponential moving average and a signal line chooses surge or cast, the delay between the two sensors sets the heading, and the German-tank bound decides when to land (<a href="https://arxiv.org/pdf/2602.19577">France et al. 2026</a><span class="nr">s</span>).</li>
@@ -134,7 +134,7 @@ keywords:
 <p>The toy stop rule is not Algorithm S1 of the German-tank paper: it counts only above-threshold readings, on every third step, and proposes landing after 80 steps without a new maximum. It ended within 40 px of the source in 36 of 60 runs. The misses were not diagnosed, so read that as a statement about the toy climber.</p>
 
 <h3 id="belief">Infotaxis and belief-based search</h3>
-<p>Keep a probability map of where the source could be, update it with every detection and every non-detection through a model of encounter rates, and move to whichever neighbouring position is expected to shrink the map's entropy most (Vergassola, Villermaux &amp; Shraiman 2007, Nature). Source-term estimation with particle filters is the same loop with a continuous parameter vector that also carries release rate, and entrotaxis is its information-driven planner.</p>
+<p>Where should the robot move to learn the most about the location of the source? In infotaxis we use a model of encounter rates to update a probability map with every detection and non-detection. We then move to the neighbouring position that most reduces the expected entropy of the map (Vergassola, Villermaux &amp; Shraiman 2007, Nature). Particle filters for source-term estimation extend this reasoning to a continuous parameter vector that includes release rate. Entrotaxis plans the next move using the information we expect to gain.</p>
 <figure>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/field-guide/infotaxis.png' | relative_url }}"><img src="{{ '/assets/field-guide/infotaxis.gif' | relative_url }}" alt="A white probability map over source location contracts as the robot moves on a grid." width="720" height="540" loading="lazy"></picture>
 <figcaption>The white cells are the robot's belief. Blanks reshape it as much as whiffs do: each silent step rules out sources that should have been smelled from there.</figcaption>
@@ -207,11 +207,11 @@ keywords:
 </tbody>
 </table>
 </div>
-<p>Offline costs sit outside this table and dominate for three rows: point-based value iteration for POMDP policies, training for the RL rows, and building or learning the likelihood model for every belief method. Mission time is a separate axis from compute. Reactive methods spend time linearly in distance when contact is frequent; belief methods spend extra path on exploration; mapping methods spend a fixed survey before any approach.</p>
+<p>The table omits the dominant offline costs of point-based value iteration for POMDP policies, training for RL agents, and constructing or learning a likelihood model for each belief method. Computation alone tells us little about how long a search takes. With frequent contact, reactive search time grows linearly with distance. Belief methods require additional travel to explore, while mapping methods require a fixed survey before the approach.</p>
 
 <h2 id="toy">Toy benchmark</h2>
 <div class="bar"></div>
-<p>To keep the animations honest, each controller was run 150 times from random downwind starts, some outside the plume, with an 800-step budget, on two versions of the simulator: a dense plume and a sparse one with a third of the puff rate and more meander. Success is arriving within 15 px of the source. The 95% interval on each rate is about ±7 points.</p>
+<p>How representative are the trajectories in the animations? Each controller ran 150 times from random downwind starts, some outside the plume, with an 800-step budget. The simulator produced a dense plume and a sparse one with a third of the puff rate and more meander. We counted a trial as successful if the robot arrived within 15 px of the source. The 95% interval for each rate is about ±7 points.</p>
 <div class="scroll">
 <table>
 <thead><tr><th>Controller</th><th class="n">Dense plume</th><th class="n">Sparse plume</th><th class="n">Median path, dense</th><th class="n">Median path, sparse</th></tr></thead>
@@ -229,7 +229,7 @@ keywords:
 </tbody>
 </table>
 </div>
-<p>Paths are in pixels over successful runs only, so long timeouts look fast because only their lucky runs count. Two patterns match the literature: reactive search wins when signal is plentiful and belief-based search holds up when it is not, and no single cast timeout is good in both regimes. Infotaxis had an advantage here that it would not have in the field, since its likelihood model was measured from the same simulator. These numbers say nothing quantitative about real plumes.</p>
+<p>We report path lengths in pixels for successful runs only. A controller that often times out can therefore appear fast on the few occasions it succeeds. Two observations agree with the literature. Reactive search fares best with frequent detections, while belief-based search holds up when detections are sparse. No single cast timeout works well in both regimes. Infotaxis also had the advantage of a likelihood model estimated from the very simulator in which we tested it. We cannot extrapolate these numbers to real plumes.</p>
 
 <h2 id="new">Four algorithms worth trying</h2>
 <div class="bar"></div>
@@ -243,7 +243,7 @@ keywords:
 <figcaption>The ring fills as a blank runs toward the learned limit. On this sparse plume the limit settles near 2 to 3 steps close to the source.</figcaption>
 </figure>
 <p>In the toy benchmark α = 0.5 scored 77% dense and 45% sparse: level with the best hand-tuned timeout on the sparse plume, and 6 points under the best on the dense one, which is inside the noise. That α was chosen after α = 0.2 scored 64% and 44% on the same seeds, so the dense figure is optimistic. It did not beat tuned baselines. What it removed was the need to know the regime in advance. The arm paper lists automatic calibration of the detector's window as future work, and this is one candidate for the plume-lost decision. Rando and colleagues' adaptive memory is the closest prior work found and uses the single previous blank.</p>
-<p>What would kill it: blank durations in real turbulence are broadly distributed, so the uniform assumption behind the bound is worse for time than it is for concentration. A Pareto-tail version of the estimator is the first thing to try, on recorded MOX bout trains before any flight.</p>
+<p>In real turbulence, blank durations vary so widely that the uniform assumption behind the bound is even less appropriate for time than for concentration. I would test a Pareto-tail estimator on recorded MOX bout trains before considering a flight.</p>
 </div>
 
 <div class="prop">
@@ -255,13 +255,13 @@ keywords:
 <div class="prop">
 <h3>3. Two-key stop rule</h3>
 <p>The German-tank gate answers whether the air here is near the strongest the plume plausibly contains. It cannot tell a source from a pocket where gas pools, as the German-tank paper notes, and Chasing Ghosts uses the camera as its second check. For sources that cannot be seen, add a second key that needs no vision: fly one small closed loop and require net outward flux across it, the STAR criterion shrunk to a single robot and a one-metre circle. With no anemometer, the odour velocity from proposal 2 can stand in for wind. A cheaper second key is bout rate, which Schmuker, Bahr &amp; Huerta (2016) showed encodes source distance for MOX sensors: require that it has stopped rising.</p>
-<p>What would kill it: the loop itself disturbing the plume on a UAV, which is the problem the German-tank bound was built to avoid. On a ground robot or an arm that objection mostly goes away.</p>
+<p>The UAV may disturb the very plume we want to measure as it flies the loop, precisely the difficulty the German-tank bound was designed to avoid. This objection largely disappears with a ground robot or an arm.</p>
 </div>
 
 <div class="prop">
 <h3>4. Amortised belief</h3>
 <p>Infotaxis is expensive because it carries a likelihood model and updates a map every step. Train a small recurrent network in simulation to output the posterior over source range and bearing directly from the whiff time series and odometry, then run any information-driven planner on that output. The arm paper's sphere-intersection belief map is a hand-built, geometric relative. Feed it rank-transformed readings, as in the 2026 calibration-free work, so it survives sensor drift and transfers across sensor types. Run-time cost falls to <span class="m">O(h²)</span>, and unlike a model-free policy it yields an uncertainty to stop on.</p>
-<p>What would kill it: the same sim-to-real gap that limits learned policies, now hidden inside a belief that looks calibrated. A 2026 preprint titled Distill-Belief appears to work in this direction for physical fields in general; only its title and reference list were read, so check it before investing.</p>
+<p>The discrepancy between simulation and reality that limits learned policies could now be hidden in a belief that appears well calibrated. A 2026 preprint titled Distill-Belief appears to explore this idea for physical fields in general. Only its title and reference list were consulted, so check the paper before pursuing the idea.</p>
 </div>
 
 <h2 id="refs">Sources</h2>

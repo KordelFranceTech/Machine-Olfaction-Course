@@ -30,7 +30,7 @@ description: "Learn to say what wind, vision and position each add to a gas read
 
 ## Gas alone is weak evidence
 
-A gas reading says that vapour was here, a while ago. Three things are missing.
+When a robot registers a whiff, it has learned that vapour reached its sensor some time ago. What else does it need to know to find the source?
 
 - **Continuity.** A plume arrives in whiffs, and a point sensor reads nothing much of the time ([Module 17](17-navigation-by-scent.md)).
 - **Timeliness.** The vapour left the source a transit time ago, and the film adds about 2.5 s of its own.
@@ -40,7 +40,7 @@ A gas reading says that vapour was here, a while ago. Three things are missing.
 
 *Synthetic data. The three gaps in a gas reading: blanks between whiffs, a delay of transit plus film (the 4 s transit is an example), and no direction.*
 
-Other senses fill the gaps.
+Consider what we can infer by combining this reading with the robot's other observations.
 
 | Sense | Adds | Cannot | Shown by |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Insects fuse the same senses.
 - **Mosquitoes** that detect carbon dioxide become strongly attracted to visual features, which brings them close enough to sense heat. The responses are controlled independently and linked only by the layout of the world ([van Breugel et al. 2015](https://doi.org/10.1016/j.cub.2015.06.046)).
 - **Silkmoths** in virtual reality found the source most often when odour, wind and vision were all supplied correctly. When the wind disagreed with the odour, success fell and the moths moved more cautiously ([Yamada et al. 2021](https://doi.org/10.7554/eLife.72001)). A robot given that rule, fast when odour and wind agree and slow when they do not, beat earlier moth-inspired rules in three environments ([Shigaki et al. 2023](https://doi.org/10.3390/s23031475)).
 
-Two ideas carry over. One sense can gate another: smell switches vision on. And disagreement between senses is information: slow down.
+For a robot, as for an insect, a smell can determine which visual features merit attention. Even disagreement between senses gives us information on which to act. In this instance it prompts the robot to slow down.
 
 [![Block diagram: camera, two gas units, wind sensor and odometry each feed one belief update on a grid, then a planner; the robot moves and all senses read again.](../assets/figures/m19-fusion-architecture.svg)](../assets/figures/m19-fusion-architecture.svg)
 
@@ -78,7 +78,7 @@ $$ P(z_t = 1 \mid k) = p_f + (p_0 - p_f)\,e^{-d/\lambda}\exp\!\left(-\frac{c^2}{
 
 and $$p_f$$, the false-hit rate, for $$d \le 0$$. The examples below use $$p_f = 0.02$$, $$p_0 = 0.60$$, $$\lambda = 4$$ m, $$\sigma_0 = 0.15$$ m and $$\beta = 0.15$$. These are design values to confirm by measurement; fit them to the parked-robot records of stage B9.
 
-**Movement, from odometry.** The source does not move, so the belief needs no prediction step. The robot does. Its pose $$\mathbf x_t$$ fixes $$d$$ and $$c$$, and if the pose is uncertain the likelihood is averaged over it: $$P(z_t \mid k) = \sum_{\mathbf x} P(z_t \mid k, \mathbf x)\,P(\mathbf x_t = \mathbf x)$$.
+**Movement, from odometry.** Since the source is stationary, its location requires no prediction step. The robot, however, moves. Its pose $$\mathbf x_t$$ determines $$d$$ and $$c$$. If we are uncertain of that pose, we average the likelihood over possible poses, giving $$P(z_t \mid k) = \sum_{\mathbf x} P(z_t \mid k, \mathbf x)\,P(\mathbf x_t = \mathbf x)$$.
 
 **Update.**
 
@@ -95,7 +95,7 @@ In logarithms each reading adds one term per cell. The sum is valid only if the 
 | Product | 0.010 | 0.105 | 0.022 | 0.137 |
 | Posterior | 0.07 | 0.77 | 0.16 | 1 |
 
-One hit moved B from 0.30 to 0.77. A miss at the same place would have lowered it only to 0.23: most readings in a plume are misses anyway.
+A single hit raised the probability that B was the source from 0.30 to 0.77. Why would a miss there have lowered it only to 0.23? Even in the plume, most readings are misses.
 
 [![Three maps of a lane: the camera's prior on three objects, the chance of a hit for each possible source cell, and the posterior after one hit.](../assets/figures/m19-bayes-step.svg)](../assets/figures/m19-bayes-step.svg)
 
@@ -112,9 +112,9 @@ One hit moved B from 0.30 to 0.77. A miss at the same place would have lowered i
 
 ## Olfaction, vision and language
 
-[France’s COLIP-2 (2026)](https://arxiv.org/abs/2607.17559) is a preprint/model card proposing a shared representation of molecular structure, sensor readings, images and language. It provides a research example for asking whether olfactory input improves scene interpretation. A coherent description is still a model prediction; chemical identity needs independent evidence.
+[France’s COLIP-2 (2026)](https://arxiv.org/abs/2607.17559) is a preprint and model card proposing a shared representation of molecular structure, sensor readings, images, and language. It gives us a way to ask how much more a machine can infer about a scene if it can smell. Its description is still a prediction. Chemical identity requires independent evidence.
 
-For Path A, [O7](../odk-track.md#o7) evaluates the documented Scentience OVLM interface. Record the deployed model and inference mode; the paper does not establish which version your app runs. Hold out complete sessions, compare each input alone and together, and include misleading or missing visual context. Measure the benefit of the gas input rather than assuming it.
+On Path A we can ask this question of the documented Scentience OVLM interface in [O7](../odk-track.md#o7). Record the deployed model and inference mode, since we cannot infer from the paper which model version the app runs. To measure what olfaction contributes, hold out entire sessions and compare inputs individually and together, including cases where vision is misleading or absent.
 
 The hosted grounding call in [Add a model](../odk.md#add-a-model) returns scored image regions for a molecule or a sensor window. That makes it a test bed for this module: treat its heat map as one more likelihood on the grid above, with a false-positive rate you measure on scenes where the source is absent.
 
@@ -129,7 +129,7 @@ The hosted grounding call in [Add a model](../odk.md#add-a-model) returns scored
 
 *Evaluating fusion against independent reference evidence.*
 
-A fused system has to beat its parts. Run the same trials with each sense removed, then with each sense wrong.
+Does the robot perform better with its senses combined than it does with each sense alone? Repeat the same trials first with each input removed in turn, then with each supplying incorrect information in turn.
 
 [![Left: a lane with three seen objects, one unseen source and a sweep path. Right: share of trials localised within 0.3 m for eight combinations of senses.](../assets/figures/m19-ablation.svg)](../assets/figures/m19-ablation.svg)
 

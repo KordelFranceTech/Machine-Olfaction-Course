@@ -30,17 +30,17 @@ description: "Learn to contrast how people and machines read a smell, say how hu
 
 ## Smell has no coordinates
 
-Colour has a coordinate system. Light has a physical measure, wavelength, and its link to perceived colour is understood well enough to design two different spectra that look identical ([Ravia et al. 2020](https://doi.org/10.1038/s41586-020-2891-7)). Three numbers specify a colour.
+I can communicate a colour to you with three numbers in an agreed coordinate system. In fact, we understand the relationship between wavelength and perceived colour well enough to design two different spectra that look identical to us ([Ravia et al. 2020](https://doi.org/10.1038/s41586-020-2891-7)).
 
-Smell has no such system. The stimulus is a molecule or a mixture, with no single physical axis, and the nose reads it with about 400 receptor types ([Mainland et al. 2014](https://doi.org/10.1038/nn.3598)). The ratings of 480 molecules published by [Keller & Vosshall (2016)](https://doi.org/10.1186/s12868-016-0287-2) provide a shared empirical target for predicting perception from chemistry.
+How would I communicate a smell to you in a similar manner? We perceive a molecule or mixture through some 400 types of olfactory receptors, with no single physical axis along which to arrange the stimuli ([Mainland et al. 2014](https://doi.org/10.1038/nn.3598)). The ratings of 480 molecules published by [Keller & Vosshall (2016)](https://doi.org/10.1186/s12868-016-0287-2) give us a common empirical basis for predicting perception from chemistry.
 
-So a machine cannot report a smell in coordinates that everyone accepts. It can be asked a weaker question that has an answer: do stimuli that people judge alike also look alike to the machine?
+In the absence of generally accepted coordinates for smell, we can ask a simpler question. If two things smell alike to us, how similar do they appear to a machine?
 
 [![Diagram: molecules map to a human percept and to an array response; this module compares the geometry of the last two.](../assets/figures/m18-three-spaces.svg)](../assets/figures/m18-three-spaces.svg)
 
 ## Two readers of one molecule
 
-A person reads a smell into words. A machine reads it into a physical signal. Neither reading contains the other, and the map between them is the alignment problem.
+A person may describe a molecule's odour in words, whereas a sensor returns a physical signal. Neither observation tells us what the other will be. Relating the two is the alignment problem.
 
 [![One molecule read two ways. Left: receptors, brain and words. Right: four families of transducer giving a resistance, a time course, a frequency or spectrum, and a colour or absorbed wavelength. A learned map joins the two, tested by held-out agreement.](../assets/figures/m18-two-readers.svg)](../assets/figures/m18-two-readers.svg)
 
@@ -58,7 +58,7 @@ No machine row contains a word, and the human row contains no number that a sens
 - **Machines sense what people cannot.** Carbon monoxide and water vapour have no odour and large sensor responses. Alignment is asked only where both readers respond.
 - **People sense what a given machine cannot.** An odorant below the array's detection limit, or outside its chemistry, does not exist for that array.
 
-The reference build is one transducer family: chemical interaction, read as current and impedance, with kinetics from the film ([Module 16](16-olfaction-and-active-sampling.md)). The rest of this module asks how to test a map between any such signal and human judgement.
+In the reference build we measure a chemical interaction through current and impedance, with kinetics determined by the film ([Module 16](16-olfaction-and-active-sampling.md)). How can we test the correspondence between any such signal and human judgement?
 
 ## How perception is measured
 
@@ -72,9 +72,9 @@ People differ in vocabulary, receptor function and sensory state.
 - **Words.** Familiarity strongly affected how well Keller and Vosshall's subjects could describe a smell.
 - **Receptors.** Two people differ in function at more than 30 % of their odorant-receptor alleles ([Mainland et al. 2014](https://doi.org/10.1038/nn.3598)). Across 332 sequenced people, variation in a single receptor was often tied to a change in how strong or how pleasant an odorant seemed ([Trimmer et al. 2019](https://doi.org/10.1073/pnas.1804106115)).
 
-Valentina Parma and colleagues' [SCENTinel 1.0 study (2021)](https://doi.org/10.1093/chemse/bjab012) measures detection, intensity and identification separately. Preserve that distinction in a human-labelled dataset: identifying a stimulus and judging its strength are different targets. SCENTinel is a human smell test, unrelated to the Scentience ODK.
+In their [SCENTinel 1.0 study (2021)](https://doi.org/10.1093/chemse/bjab012), Valentina Parma and colleagues measure detection, intensity, and identification separately. I can tell you how strong an odour is without being able to identify it. We should preserve this distinction in our labels. SCENTinel is a human smell test unrelated to the Scentience ODK.
 
-The target is therefore a panel mean, and a panel mean is noisy. Model each rater's score as a shared signal plus that rater's own noise, scaled to unit variance, and let two raters correlate at $$\rho$$. The signal then has variance $$\rho$$, the mean of $$n$$ raters has variance $$\rho + (1-\rho)/n$$, and the two correlate at
+How accurately can we predict a panel's mean rating when the panellists themselves disagree? Let each rating, scaled to unit variance, consist of a shared signal and noise specific to the rater. If two raters correlate at $$\rho$$, the signal has variance $$\rho$$, the mean of $$n$$ ratings has variance $$\rho + (1-\rho)/n$$, and the two correlate at
 
 $$ r_n = \sqrt{\frac{n\rho}{1+(n-1)\rho}} $$
 
@@ -88,7 +88,7 @@ Under this independent-noise model, $$r_n$$ is the population correlation ceilin
 
 ## Predicting perception from structure
 
-Most work on digitising smell maps molecular structure to perception, with no sensor involved.
+Much of the work on digitising smell dispenses with the sensor altogether. Given a molecule's structure, how will a person perceive it?
 
 | Study | Input | Predicts | Result |
 | --- | --- | --- | --- |
@@ -98,11 +98,11 @@ Most work on digitising smell maps molecular structure to perception, with no se
 | [Ravia et al. 2020](https://doi.org/10.1038/s41586-020-2891-7) | 21 physicochemical features | Similarity, as an angle | Pairs within 0.05 rad were very hard to tell apart, even pairs built with no component in common |
 | [Tom et al. 2025](https://doi.org/10.1088/2632-2153/adfffc) | Molecular graphs of a mixture's components | Distance between mixtures | Extends Lee's map from molecules to mixtures |
 
-Brian K. Lee, Joel Mainland and their coauthors scored the principal odor map as a panellist is scored, against the panel mean. Snitz and Ravia predicted similarity, which needs no vocabulary. Copy both habits.
+We can borrow two ideas here. Brian K. Lee, Joel Mainland, and their coauthors scored the principal odor map against the panel mean just as they would a panellist. Snitz and Ravia predicted similarity, which requires no shared vocabulary.
 
 ## Models built to bridge the two
 
-The studies above run from structure to words. A robot needs two more maps: from a sensor signal to meaning, and from meaning to a place in the scene. A recent family of models learns one embedding space for molecules, sensor readings, images and text, in the way vision–language models joined images and captions.
+Even if we could predict how a person would describe a molecule from its structure, a robot would still have to interpret its sensor readings and locate the source in the scene. Much as vision–language models relate images to captions, a recent family of models learns a common embedding space for molecules, sensor readings, images, and text.
 
 | Question | Input | Output | Where to try it |
 | --- | --- | --- | --- |
@@ -127,7 +127,7 @@ for a, b in itertools.combinations(words, 2):
     print(a, b, 1 - len(words[a] & words[b]) / len(words[a] | words[b]))   # descriptor distance
 ```
 
-The printed distances form a model matrix. Compare it with a panel matrix by the method of the next section, with the same ceiling and the same baselines. A model that returns fluent descriptors has made a prediction about people; it has not measured the air.
+The distances form a model matrix. We can compare it with the panel matrix using the method below, with the same ceiling and baselines. However fluently the model describes the odour, it has predicted what people might say without measuring the air.
 
 [![Left: ratings of one stimulus on five descriptors by an invented panel of 20, scattered widely around the panel mean. Right: each rater's correlation with the mean of the other 19, from 0.30 to 0.70 with a median of 0.58, below a ceiling of 0.95.](../assets/figures/m18-rater-against-panel.svg)](../assets/figures/m18-rater-against-panel.svg)
 
@@ -138,7 +138,7 @@ The printed distances form a model matrix. Compare it with a panel matrix by the
 
 A second line of work takes a trained animal as the judge. In a double-blinded pilot, two dogs detected an aggressive grade of prostate cancer in urine samples with 71 % sensitivity and 70–76 % specificity, and their calls trained a neural network to find regions of interest in chromatograms (compound-by-compound traces) of the same samples ([Guest et al. 2021](https://doi.org/10.1371/journal.pone.0245530)). A later study classified whole chromatograms, with no compound identified, at a recall of 88 %, on a par with similarly trained dogs ([Rotteveel et al. 2025](https://doi.org/10.1371/journal.pone.0314742)).
 
-That study first removed bias from the source of each sample. A machine can agree with a judge because both smell the same thing, or because both follow where the sample came from.
+The latter study first removed bias associated with sample origin. Otherwise, how would we know whether the machine and the judge perceived the same odour or simply recognised where the sample came from?
 
 > **Case study · Scent for people**
 >
@@ -147,7 +147,7 @@ That study first removed bias from the source of each sample. A machine can agre
 
 ## Representational similarity analysis
 
-The array gives four numbers per stimulus and the panel a profile of ratings. The two share no axes. *Representational similarity analysis* compares distances within each space instead of values across them ([Kriegeskorte et al. 2008](https://doi.org/10.3389/neuro.06.004.2008)). For $$m$$ stimuli:
+Which of the four numbers the array returns for each stimulus should we compare with a particular panel rating? The spaces have no common axes. *Representational similarity analysis* compares distances within each space ([Kriegeskorte et al. 2008](https://doi.org/10.3389/neuro.06.004.2008)). For $$m$$ stimuli we proceed as follows.
 
 1. **Array matrix.** From mean response vectors $$\mathbf x_i$$, compute $$D^S_{ij} = \lVert \mathbf x_i - \mathbf x_j \rVert$$.
 2. **Panel matrix.** From mean profiles $$\mathbf p_i$$, compute $$D^H_{ij} = \lVert \mathbf p_i - \mathbf p_j \rVert$$, or use rated dissimilarity directly.
@@ -163,7 +163,7 @@ The array gives four numbers per stimulus and the panel a profile of ratings. Th
 
 *Synthetic data. Each matrix drawn as a map by multidimensional scaling. The panel hears acetone as far from both alcohols. The array puts isopropanol halfway between ethanol and acetone.*
 
-A high $$\rho_{SH}$$ says one thing: on these stimuli, at these concentrations, the array orders differences as the panel does. Four limits apply.
+A high $$\rho_{SH}$$ tells us that for these stimuli at these concentrations the array ranks differences much as the panel does. Four qualifications apply.
 
 - **The array transduces chemistry, not perception.** A film responds to what dissolves in it. Water vapour has no smell and dominates the response ([Module 13](13-arrays-and-selectivity.md)). An odorant below the detection limit of stage B7 does not exist for the array.
 - **Agreement can come free.** In the figure, a table of what was in each bottle scores 0.70 against the panel, as much as the array's 0.67. Most of the agreement comes from one fact both spaces share: a mixture lies between its components.
@@ -178,7 +178,7 @@ A high $$\rho_{SH}$$ says one thing: on these stimuli, at these concentrations, 
 4. **Score.** Report $$\rho_{SH}$$, its p-value, both reliabilities and the ceiling.
 5. **Baselines.** Score composition alone. Score the array again without E3, then without E4, to see whether diversity matters.
 
-A score without its ceiling and its baseline is not a result.
+We need both the ceiling and the baseline to interpret the score.
 
 [![Left: the contents of six bottles, three pure vapours and their three equal mixtures. Centre: the dissimilarity matrix of those contents, which takes only three values. Right: panel dissimilarity against composition distance for the 15 pairs, Spearman correlation 0.70.](../assets/figures/m18-composition-baseline.svg)](../assets/figures/m18-composition-baseline.svg)
 

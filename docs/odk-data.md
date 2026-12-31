@@ -54,7 +54,7 @@ Do not fill missing readings with zero. Some software versions may suppress cert
 
 *Synthetic data: the shipped example file, not kit performance. The timing check works in the order the rows arrived, so a repeated time and a backward step stay visible. The two unusable cells stay missing.*
 
-The expected recording interval and a chemical response time answer different questions. Timing between exported rows says when observations arrived; measuring rise and recovery requires the repeat-response protocol in [O3](odk-track.md#o3).
+How often do we receive a reading? The intervals between exported rows tell us that much. To determine how quickly the sensor responds and recovers we need the repeat-response protocol in [O3](odk-track.md#o3).
 
 ## Run the same checks from the repository
 

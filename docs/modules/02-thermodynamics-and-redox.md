@@ -30,7 +30,7 @@ description: "Learn to read an electrode potential as an energy for electrons, a
 
 ## An electrode sets the energy of electrons
 
-An **electrode** is an electron conductor, here gold, in contact with an ion conductor, the **electrolyte**, here the ionic-liquid film. At their interface a molecule can gain electrons (**reduction**) or lose them (**oxidation**):
+When we bring gold into contact with a film of ionic liquid, we join an **electrode** that conducts electrons to an **electrolyte** that conducts ions. A molecule at this interface can gain electrons (**reduction**) or lose them (**oxidation**).
 
 $$ \mathrm{Ox} + n\,e^- \rightleftharpoons \mathrm{Red} $$
 
@@ -38,11 +38,11 @@ The reference build uses one such reaction. In a dry ionic liquid, oxygen takes 
 
 $$ \mathrm{O_2} + e^- \rightleftharpoons \mathrm{O_2^{\bullet-}} $$
 
-The electrode **potential** $$E$$ is energy per unit charge. Making it more negative raises the energy of electrons in the gold until moving one onto an oxygen molecule is downhill. For a complete cell that passes $$n$$ electrons per reaction, the Gibbs energy change is
+The electrode **potential** $$E$$ is energy per unit charge. As we make it more negative, we raise the energy of the electrons in the gold until transfer to oxygen becomes energetically favourable. For a complete cell transferring $$n$$ electrons per reaction, the change in Gibbs energy is
 
 $$ \Delta G = -nFE_\mathrm{cell} $$
 
-with $$F = 96\,485$$ C/mol, the Faraday constant. One electron moved through 1.0 V is 96.5 kJ/mol, so a few volts span the energies of chemical bonds. An adjustable potential is a chemical reagent with a dial.
+where $$F = 96\,485$$ C/mol is the Faraday constant. Moving one electron through 1.0 V amounts to 96.5 kJ/mol, so a few volts span the energies of chemical bonds. In this sense, our adjustable potential acts as a chemical reagent.
 
 Whether a current flows, and how large it is, depends on three separate questions.
 
@@ -68,13 +68,13 @@ At 25 °C, $$RT/F = 25.69$$ mV, so each tenfold change in the ratio moves the po
 
 [![Left: the Nernst slope, 59.2 millivolts per decade for one electron. Right: one electrode potential read as three numbers against three references.](../assets/figures/m02-nernst-and-references.svg)](../assets/figures/m02-nernst-and-references.svg)
 
-A sensor that reads potential at zero current therefore covers many decades, but a 1 mV error is a 4 % error in concentration. The reference build works differently: it runs far from equilibrium and reads a current proportional to concentration.
+This logarithmic dependence allows us to measure concentrations spanning many decades at zero current. However, an error of only 1 mV translates into a 4 % error in concentration. In the reference build we operate far from equilibrium and measure a current proportional to concentration.
 
 ## A potential is always against something
 
-A voltmeter has two leads. Only differences of potential can be measured, so "held at −1.25 V" means nothing until the second electrode is named.
+If I told you I held the gold at −1.25 V, where would you put the second lead of your voltmeter? Since we can measure only potential differences, I must also specify the second electrode.
 
-A **reference electrode** is that second electrode: one whose own potential stays put, because its redox couple has fixed activities and almost no current passes through it. The same working electrode gives a different number against each reference.
+We choose as our **reference electrode** one whose potential remains constant because the activities of its redox couple are fixed and it carries almost no current. The same working electrode gives a different reading against each reference.
 
 | Reference, in water at 25 °C | Position on the hydrogen scale |
 | --- | --- |
@@ -86,13 +86,13 @@ None of these fits inside a 27 µm film, so the build's three-electrode chip use
 
 [![Left: a three-electrode chip, where the potentiostat controls one interface. Right: a two-terminal chip, where the applied voltage is shared between two interfaces and the film.](../assets/figures/m02-three-electrode-cell.svg)](../assets/figures/m02-three-electrode-cell.svg)
 
-A **potentiostat** uses three electrodes to control one interface. It senses the potential between the **working** electrode and the reference, and drives whatever current is needed through a third, **counter** electrode to hold that potential at the set value. The reference carries no current, so it stays put.
+A **potentiostat** uses three electrodes to control one interface. It measures the potential of the **working** electrode relative to the reference and drives the current needed to maintain that potential through a third, **counter** electrode. In this way the reference carries no current and its potential remains fixed.
 
 An interdigitated chip has two terminals. The applied voltage is then shared:
 
 $$ V = \Delta\phi_1 + iR_\mathrm{film} + \Delta\phi_2 $$
 
-Neither interfacial drop $$\Delta\phi$$ is known on its own. This is why stage B3 finds potentials on a three-electrode chip first. The middle term, the **ohmic drop**, is small in the build: 9 Ω of film at 30 µA is 0.27 mV ([Module 05](05-ionic-liquids-and-materials.md)). In a film that has pulled back from the electrode it need not be.
+Since we cannot determine either interfacial drop $$\Delta\phi$$ individually, we first establish the potentials on a three-electrode chip in stage B3. The middle term, the **ohmic drop**, is small in the build. A film resistance of 9 Ω at 30 µA accounts for only 0.27 mV ([Module 05](05-ionic-liquids-and-materials.md)). It can become appreciable if the film recedes from the electrode.
 
 ## Kinetics: what a current costs
 
@@ -100,9 +100,9 @@ Driving a net current takes a departure from equilibrium, the **overpotential** 
 
 $$ j = j_0\left[\exp\!\left(\frac{\alpha_a F\eta}{RT}\right) - \exp\!\left(-\frac{\alpha_c F\eta}{RT}\right)\right] $$
 
-The **exchange current density** $$j_0$$ is the rate at which the couple swaps electrons in both directions at equilibrium; it measures how fast the reaction is on this surface. The transfer coefficients $$\alpha_a$$ and $$\alpha_c$$ are both near 0.5 for a simple step.
+The **exchange current density** $$j_0$$ measures how rapidly the couple exchanges electrons with this surface at equilibrium, when the reaction proceeds at equal rates in both directions. For a simple step the transfer coefficients $$\alpha_a$$ and $$\alpha_c$$ are both near 0.5.
 
-**Worked example.** Take $$j_0 = 1$$ A/m² and $$\alpha_a = \alpha_c = 0.5$$. At $$\eta = 10$$ mV, $$j = 0.392$$ A/m², or 4.9 µA on the build's 12.6 mm² disc. The linear rule $$j \approx j_0 F\eta/RT$$ gives 0.389: close. At 100 mV the equation gives 6.86 A/m² and the linear rule 3.89: not close.
+**Worked example.** Take $$j_0 = 1$$ A/m² and $$\alpha_a = \alpha_c = 0.5$$. At $$\eta = 10$$ mV, $$j = 0.392$$ A/m², or 4.9 µA on the build's 12.6 mm² disc. The linear approximation $$j \approx j_0 F\eta/RT$$ gives nearly the same result, 0.389. At 100 mV, however, the equation gives 6.86 A/m² and the linear approximation only 3.89.
 
 Two limits are worth keeping.
 
@@ -111,7 +111,7 @@ Two limits are worth keeping.
 
 ## From wave to plateau
 
-Push the potential far enough and the reaction outruns the supply. Every oxygen molecule that reaches the gold reacts, the concentration there falls to zero, and the current stops rising. That **plateau** is set by transport alone ([Module 03](03-transport-and-partitioning.md)):
+As we make the potential more negative, eventually every oxygen molecule that reaches the gold reacts. The surface concentration falls to zero and the current ceases to increase. The **plateau** we observe is determined entirely by transport ([Module 03](03-transport-and-partitioning.md)).
 
 $$ i_\mathrm{ss} = \frac{nFADKc_g}{L} $$
 
@@ -123,7 +123,7 @@ $$ \frac{i}{i_\mathrm{ss}} = \frac{1}{1 + \exp\!\big[F(E - E_{1/2})/RT\big]} $$
 
 where the **half-wave potential** $$E_{1/2}$$ is where the current is half the plateau. Slow electron transfer moves the wave to more negative potentials and stretches it, but leaves the plateau where it was. In the figure, a standard rate constant $$k^0$$ of one hundredth of the film's mass-transfer coefficient $$D/L$$ shifts the half-wave by 237 mV.
 
-Three consequences decide how stage B3 is run.
+Three consequences follow for stage B3.
 
 1. **The operating potential is measured, not looked up.** $$E_{1/2}$$ depends on the kinetics on your gold, on the water in your film, and on your reference.
 2. **Sit on the plateau.** There the current reports concentration and nothing else. At 150 mV beyond $$E_{1/2}$$ a fast wave has reached 99.7 % of its plateau and a slow one about 95 %. A 10 mV drift of the reference changes the current by 9.7 % of the plateau at the half-wave, and by 0.1 % at 150 mV beyond it.

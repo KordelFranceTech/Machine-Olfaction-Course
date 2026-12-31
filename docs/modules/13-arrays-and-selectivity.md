@@ -30,13 +30,13 @@ description: "Learn to write the response matrix of a sensor array, tell from it
 
 ## One element, several causes
 
-A film read by impedance responds to anything that dissolves in it. Water and organic solvents both lower an ionic liquid's viscosity ([Seddon et al. 2000](https://doi.org/10.1351/pac200072122275)), so both raise its conductance. One film gives one number, the percentage change in conductance $$y$$:
+If I tell you a film's conductance increased, what can you infer about the vapour? Impedance responds to anything that dissolves in the film. Water and organic solvents both lower the ionic liquid's viscosity ([Seddon et al. 2000](https://doi.org/10.1351/pac200072122275)), increasing its conductance. With one film we obtain a single measurement, the percentage change in conductance $$y$$.
 
 $$ y = s_\mathrm{e}\,c_\mathrm{e} + s_\mathrm{a}\,c_\mathrm{a} + s_\mathrm{w}\,c_\mathrm{w} $$
 
-for ethanol, acetone and water, each with its own sensitivity $$s$$. Take the design values for a thin [EMIM][NTf₂] film: 1.0 % per 1000 ppm of ethanol, 1.3 % per 1000 ppm of acetone and 4.4 % per 10 % of relative humidity (RH). A reading of +2.0 % is then 2000 ppm of ethanol, or 1540 ppm of acetone, or air 4.5 % RH wetter, or any blend of the three. That is one equation in three unknowns.
+Here we consider ethanol, acetone and water, each with its own sensitivity $$s$$. For a thin [EMIM][NTf₂] film, assume the design values of 1.0 % per 1000 ppm of ethanol, 1.3 % per 1000 ppm of acetone and 4.4 % per 10 % of relative humidity (RH). I could account for +2.0 % with 2000 ppm of ethanol, 1540 ppm of acetone, a humidity increase of 4.5 % RH or a combination of the three. We have one equation in three unknowns.
 
-*Selectivity*, a response to one vapour only, is rare in a film. The alternative is an *array*: several elements that all respond to everything, each in different proportions. Noses work this way ([Malnic et al. 1999](https://doi.org/10.1016/S0092-8674%2800%2980581-4)), and the first electronic nose copied them ([Persaud & Dodd 1982](https://doi.org/10.1038/299352a0)).
+*Selectivity*, a response to one vapour only, is rare in a film. In an *array*, however, each element can respond to every vapour in different proportions. Our noses operate on this principle ([Malnic et al. 1999](https://doi.org/10.1016/S0092-8674%2800%2980581-4)), as did the first electronic nose ([Persaud & Dodd 1982](https://doi.org/10.1038/299352a0)).
 
 ## The response matrix
 
@@ -44,7 +44,7 @@ Stack the readings of $$m$$ elements into a vector:
 
 $$ \mathbf y = S\,\mathbf c + \boldsymbol\varepsilon $$
 
-Entry $$S_{ij}$$ is the response of element $$i$$ per unit of vapour $$j$$, and $$\boldsymbol\varepsilon$$ is noise. The model is a first-order expansion about clean carrier air. Films saturate, vapours compete and yesterday's exposure lingers, so $$S$$ is measured and re-measured, never looked up.
+Entry $$S_{ij}$$ is the response of element $$i$$ per unit of vapour $$j$$, and $$\boldsymbol\varepsilon$$ is noise. This model is a first-order expansion about clean carrier air. Films saturate, vapours compete and yesterday's exposure can still affect today's reading. We have to measure and remeasure $$S$$ for our array.
 
 The reference build's array is four films in one plane on a flat carrier.
 
@@ -63,7 +63,7 @@ Entries are percentage changes in conductance. They are placeholders, the values
 
 *Synthetic data. Design values, not measurements. Three arrows in one plane cannot be independent; the thick film lifts them out of it.*
 
-**A biological comparison.** [Singh, Murphy, Balasubramanian & Mainland (2019)](https://doi.org/10.1073/pnas.1813230116) model nonlinear receptor responses through competitive binding. This is a reason to test mixture additivity, not a mechanism to assume for an electrochemical film. Compare measured mixture responses with the sum predicted by the linear model before trusting its inversion.
+**A biological comparison.** [Singh, Murphy, Balasubramanian & Mainland (2019)](https://doi.org/10.1073/pnas.1813230116) model nonlinear receptor responses through competitive binding. Without assuming the same mechanism in an electrochemical film, we can ask whether its response to a mixture equals the sum of the individual responses. Compare the two experimentally before inverting the linear model.
 
 ## Rank and conditioning
 
@@ -72,7 +72,7 @@ To recover $$p$$ concentrations, $$S$$ needs $$p$$ linearly independent columns:
 - **E1, E2 and E3 give rank 2** for three vapours. Acetone at 1000 ppm produces the same three readings as 1880 ppm of ethanol arriving in air 1.3 % RH drier. No averaging separates them.
 - **E4 raises the rank to 3.** Acetone gives 0.50 % on E4 and the ethanol blend gives 0.13 %.
 
-Rank says whether a mixture can be recovered. Conditioning says how well. Let $$s_1 \ge \dots \ge s_p$$ be the singular values of $$S$$; the condition number is $$\kappa = s_1/s_p$$. With independent noise of standard deviation $$\sigma_y$$ on each element, least squares gives
+Rank tells us whether we can recover a mixture. Conditioning tells us how accurately we can do so. If $$s_1 \ge \dots \ge s_p$$ are the singular values of $$S$$, the condition number is $$\kappa = s_1/s_p$$. With independent noise of standard deviation $$\sigma_y$$ on each element, least squares gives
 
 $$ \hat{\mathbf c} = (S^\mathsf{T} S)^{-1} S^\mathsf{T}\,\mathbf y, \qquad \operatorname{Cov}(\hat{\mathbf c}) = \sigma_y^2\,(S^\mathsf{T} S)^{-1} $$
 
@@ -84,7 +84,7 @@ and the worst-determined blend has standard deviation $$\sigma_y/s_p$$.
 
 *Synthetic data. Each band is the set of mixtures one element's reading allows. For two patterns of equal length at angle $$\theta$$, $$\kappa = \cot(\theta/2)$$.*
 
-The build's matrix has singular values 14.9, 1.32 and 0.17, so $$\kappa = 90$$. With $$\sigma_y = 0.06$$ %, ethanol is recovered to ±320 ppm, acetone to ±170 ppm and humidity to ±0.24 % RH, at one standard deviation. The rank is 3, but only just: timing is weak diversity. Since $$\kappa$$ depends on units, scale each column to the step that matters before comparing designs.
+The build's matrix has singular values 14.9, 1.32 and 0.17, so $$\kappa = 90$$. With $$\sigma_y = 0.06$$ %, we recover ethanol to ±320 ppm, acetone to ±170 ppm and humidity to ±0.24 % RH, at one standard deviation. The difference in timing gives us rank 3, although it contributes little independent information. Since $$\kappa$$ depends on units, scale each column to the step of interest before comparing designs.
 
 ## What the array cannot tell you
 
@@ -92,9 +92,9 @@ The build's matrix has singular values 14.9, 1.32 and 0.17, so $$\kappa = 90$$. 
 
 **Anything outside the linear range.** Check with known mixtures; stage B8 supplies eight.
 
-**That a stranger is present.** Least squares forces an unknown vapour onto the three known columns. Four elements and three unknowns leave one spare dimension, but here it is E1 − E2, which no vapour moves. The array can catch a faulty element; it cannot catch a fourth vapour. A negative estimate is the only hint. A three-class classifier has the same blind spot unless you add the "unknown" rule of [Module 15](15-machine-learning-and-domain-shift.md).
+**That a stranger is present.** Least squares explains an unfamiliar vapour in terms of the three known ones. With four elements and three unknowns we might expect one dimension left to detect it. However, that dimension is E1 − E2, which no vapour changes. This difference reveals a faulty element. Our only hint of a fourth vapour is a negative estimate. A three-class classifier has the same limitation unless we add the "unknown" rule of [Module 15](15-machine-learning-and-domain-shift.md).
 
-**What it smells like.** The response matrix lives in sensor space. "Fruity" lives in a perceptual space measured on people. A map from one to the other is a separate model with its own test ([Module 18](18-human-machine-alignment.md#representational-similarity-analysis)).
+**What it smells like.** To infer that a mixture smells "fruity" we have to relate the sensor space of our response matrix to a perceptual space measured on people. That relationship requires a separate model and test ([Module 18](18-human-machine-alignment.md#representational-similarity-analysis)).
 
 > **Case study · Food quality**
 >
@@ -103,7 +103,7 @@ The build's matrix has singular values 14.9, 1.32 and 0.17, so $$\kappa = 90$$. 
 
 ## Redundancy and shared error
 
-A twin adds two things, and no rank.
+Why duplicate an element if the rank remains unchanged?
 
 **Precision.** The mean of $$n$$ identical elements whose errors have variance $$\sigma^2$$ and pairwise correlation $$\rho$$ has
 
@@ -113,9 +113,9 @@ Two independent elements give $$0.71\sigma$$. Four with $$\rho = 0.6$$ give $$0.
 
 **A fault check.** E1 − E2 cancels everything the twins share and exposes what they do not: a bad contact, or a film pulling back from its electrode.
 
-What the twins share is the problem. All four elements sit in one gas stream, at one temperature, behind one switch. A dilution error or a warm afternoon moves them together. This *common-mode* error leaves the twins in perfect agreement, and wrong. Only a different kind of measurement sees it: a humidity and temperature sensor, a reference step, or a diverse element.
+Suppose I diluted the sample incorrectly. Since the four elements share one gas stream, one temperature, and one switch, this error or a warm afternoon affects them all. With such a *common-mode* error the twins can agree perfectly and both be wrong. We need a different measurement to detect it, such as a humidity and temperature sensor, a reference step, or a diverse element.
 
-**Voting** fails for the same reason. Three independent detectors, each wrong with probability $$p = 0.10$$, give a wrong majority with probability $$3p^2(1-p) + p^3 = 2.8$$ %. Add a shared event that fools all three 5 % of the time, and the vote is wrong $$0.05 + 0.95 \times 0.028 = 7.7$$ % of the time. Voting helps only against errors shown to be independent, by correlations measured across days and conditions. A pair cannot vote at all: when E1 and E2 disagree, the pair does not say which is wrong.
+**Voting** presents the same difficulty. Three independent detectors, each wrong with probability $$p = 0.10$$, give a wrong majority with probability $$3p^2(1-p) + p^3 = 2.8$$ %. If a shared event misleads all three 5 % of the time, this probability rises to $$0.05 + 0.95 \times 0.028 = 7.7$$ %. Before relying on a vote, we need evidence that the errors are independent. Measure their correlations across days and conditions. With only a pair we have no majority when E1 and E2 disagree.
 
 [![Noise of the mean against number of elements for four error correlations, and majority-vote error against the chance of a shared event.](../assets/figures/m13-redundancy-errors.svg)](../assets/figures/m13-redundancy-errors.svg)
 

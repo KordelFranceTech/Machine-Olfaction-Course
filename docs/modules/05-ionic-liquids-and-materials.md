@@ -30,15 +30,15 @@ description: "Learn to choose an ionic liquid for a vapour-sensing film from pro
 
 ## Three jobs for one liquid
 
-An ionic liquid is a salt that melts below 100 °C. A *room-temperature* ionic liquid is one that is liquid at the temperature you use it. In the sensing film it does three jobs at once.
+An ionic liquid is a salt that melts below 100 °C. For our purposes a *room-temperature* ionic liquid must remain liquid at the temperature at which we operate the sensor. The film serves three functions simultaneously.
 
 1. **Electrolyte.** It carries ionic current between the gold fingers. Its conductivity $$\kappa$$ sets the ohmic drop.
 2. **Collector.** Vapour dissolves in it. The partition coefficient $$K = c_\mathrm{film}/c_\mathrm{gas}$$ sets how much target reaches the electrode.
 3. **A film that stays.** Its vapour pressure is negligible, so a layer tens of micrometres thick does not dry out as water or an organic solvent would. That is why [ionic-liquid gas sensors can work without a membrane](https://doi.org/10.1021/ac040042w).
 
-These are separate properties. A liquid can conduct well and still dissolve the target poorly. A fourth property, how the ions arrange themselves at the charged gold surface, is the subject of [Module 04](04-electrode-interfaces.md).
+These properties are distinct. A liquid may conduct ions readily and yet dissolve very little of the target vapour. A fourth property, the arrangement of ions at the charged gold surface, is the subject of [Module 04](04-electrode-interfaces.md).
 
-A useful materials comparison holds the measurement question fixed while changing the liquid. [Banga, Paul, Muthukumar & Prasad (2020)](https://doi.org/10.3390/s20041124) compare electrochemical behaviour across ionic liquids using nitro compounds. Read this as a published materials study; its response ordering does not establish a universal best film or an ODK specification.
+To compare liquids we must hold the measurement question fixed. [Banga, Paul, Muthukumar & Prasad (2020)](https://doi.org/10.3390/s20041124) compared electrochemical behaviour across ionic liquids using nitro compounds. The ordering of responses in this study establishes neither a universally superior film nor an ODK specification.
 
 ## Four candidates and one impostor
 
@@ -56,16 +56,16 @@ Imidazolium salts are the usual starting point: fluid, conductive and well chara
 
 Values are medians at 25 °C across datasets in [NIST ILThermo](https://ilthermo.boulder.nist.gov). Water and halide impurities move them by tens of percent, so treat a supplier's certificate as part of the specification.
 
-Two patterns are worth remembering:
+Two patterns emerge from this comparison.
 
 - **The cation's chain sets the pace.** Going from ethyl to butyl with the same anion triples the viscosity and cuts conductivity fourfold.
 - **The anion sets the water behaviour.** Bis(trifluoromethylsulfonyl)imide repels water; tetrafluoroborate and triflate welcome it.
 
-[BMIM]Cl appears on many lists of room-temperature ionic liquids, yet its stable crystal melts near 67–69 °C. It stays liquid at 25 °C only when supercooled or when it has absorbed water, and then its properties depend on how much. Check the melting point before you trust the name.
+How can [BMIM]Cl appear on lists of room-temperature ionic liquids when its stable crystal melts near 67–69 °C? At 25 °C it remains liquid only if supercooled or if it has absorbed water, in which case its properties depend on how much. Check the melting point before relying on the designation.
 
 ## Water decides more than the name does
 
-A vapour sensor breathes humid air, so water is an ingredient, not a contaminant.
+Since we sample humid air, we have to consider water a constituent of the film.
 
 - **Uptake.** Every candidate absorbs water from humid air. [EMIM][NTf₂] stops near 2 % by mass ([Jacquemin et al. 2006](https://doi.org/10.1039/b513231b)); the miscible ones have no such ceiling. Water lowers viscosity and raises conductivity, so the baseline moves with humidity.
 - **A narrower window.** The potential range in which the liquid itself is inert shrinks as water content rises ([O'Mahony et al. 2008](https://doi.org/10.1021/je800678e)). A potential that is safe in a dried film can sit on a water wave in a humid one. Stage B3 measures this directly.
@@ -93,7 +93,7 @@ to reach the electrode. For small gases in these liquids $$D$$ is of order 10⁻
 
 [![Left: diffusion time against film thickness for three diffusion coefficients. Right: how steady current, capacity and response time scale with deposited volume.](../assets/figures/il-film-tradeoffs.svg)](../assets/figures/il-film-tradeoffs.svg)
 
-Thickness trades three things against each other:
+In choosing the thickness we have to weigh three quantities against one another.
 
 | Quantity | Scales as | A film five times thicker gives |
 | --- | --- | --- |
@@ -101,11 +101,11 @@ Thickness trades three things against each other:
 | Vapour held at equilibrium, $$K c_g A L$$ | $$L$$ | five times the capacity |
 | Response time, $$L^2/D$$ | $$L^2$$ | twenty-five times the wait |
 
-So "thicker is more sensitive" holds only for a readout that integrates what the film has absorbed. For steady amperometry the thinner film gives more current, sooner.
+Would a thicker film make our sensor more sensitive? Only if we integrate the amount of vapour absorbed. In steady amperometry a thinner film gives us more current and does so sooner.
 
 **Worked example.** The instrument must respond within 5 s to a vapour with $$D = 3\times10^{-10}$$ m²/s. Then $$L \le \sqrt{D t} = \sqrt{3\times10^{-10}\times5} = 39$$ µm, which on 37 mm² is at most 1.4 µL. The build uses 1 µL.
 
-Diffusion slows roughly in proportion to viscosity, so expect [BMIM][BF₄] to be about three times slower than the [EMIM] liquids at equal thickness. That is an estimate to test, not a law.
+Diffusion slows roughly in proportion to viscosity. At equal thicknesses we would therefore expect [BMIM][BF₄] to respond about three times more slowly than the [EMIM] liquids. This estimate requires experimental verification.
 
 ### Ways to lay the film down
 

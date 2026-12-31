@@ -28,7 +28,7 @@ Change one thing at a time, and only after the stage it touches has passed. The 
 
 ## A map of the design space
 
-A list of examples cannot exhaust every useful derivative. Use these axes to propose another one, then state which physical assumption it changes and which observation could reject it. Combining two improvements can also combine their errors; verify each change separately before testing the combination.
+What other variants might you derive by varying one of these parameters? State which physical assumption would change and what observation could disprove it. Two improvements can compound each other's errors, so verify each separately before testing them together.
 
 | Axis | Alternatives to compare | First evidence needed |
 | --- | --- | --- |

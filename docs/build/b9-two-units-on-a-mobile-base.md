@@ -48,7 +48,7 @@ description: "You make a slow wheeled robot carrying two calibrated units and a 
 7. **Search.** Run the three-line rule of [Module 17](../modules/17-navigation-by-scent.md). A hit is a bout: the smoothed reading of either unit rising by more than five times its noise within one second. After a hit, drive 0.3 m upwind. Otherwise cast crosswind on legs that lengthen by 0.3 m at each turn, first toward the unit that was hit. Run ten trials from 3 m downwind on the axis and ten from 0.8 m to one side.
 8. **Control.** Repeat ten trials with the dish capped.
 
-Lag matching rests on one line. If unit A records $$y_A = h_A \ast c$$ and unit C records the same vapour a transit time $$\Delta$$ later, $$y_C = h_C \ast c(t-\Delta)$$, then $$h_C \ast y_A$$ and $$h_A \ast y_C$$ have passed through the same two filters and differ only by $$\Delta$$.
+Why does matching the lags work? If unit A records $$y_A = h_A \ast c$$ and the vapour reaches unit C a transit time $$\Delta$$ later, we have $$y_C = h_C \ast c(t-\Delta)$$. By filtering each record with the other unit's response, we obtain $$h_C \ast y_A$$ and $$h_A \ast y_C$$. Both have now passed through the same two filters and differ only by $$\Delta$$.
 
 [![Three panels: step responses of three units, one slower; cross-correlation peaks at 1.0, 1.9 and, after matching, 1.0 seconds; lag estimates from short windows scattering in a patchy plume.](../assets/figures/b9-lag-matching.svg)](../assets/figures/b9-lag-matching.svg)
 

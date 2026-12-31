@@ -30,7 +30,7 @@ description: "Learn to remove a drifting baseline, choose a causal filter and st
 
 ## The film is the first filter
 
-Before any software runs, the film has smoothed the signal: vapour must diffuse through a thickness $$L$$ to reach the gold. With the gas fixing the concentration at the top and no flux through the base, the slowest diffusion mode decays as $$\exp(-\pi^2 D t/4L^2)$$. After a short dead time the film is therefore a first-order lag:
+By the time our software receives a signal, the film has already filtered it. Vapour must diffuse a distance $$L$$ to reach the gold. With the gas fixing the surface concentration and no flux through the base, the slowest diffusion mode decays as $$\exp(-\pi^2 D t/4L^2)$$. We can model the response as a short dead time followed by a first-order lag.
 
 $$ \tau\,\frac{dy}{dt} + y = G\,c(t - t_d), \qquad \tau = \frac{4L^2}{\pi^2 D} \approx 0.41\,\frac{L^2}{D}, \qquad t_d \approx 0.10\,\frac{L^2}{D} $$
 
@@ -43,13 +43,13 @@ Here $$c$$ is the concentration at the film, $$y$$ the signal above baseline and
 
 Both rows take $$D = 3\times10^{-10}$$ m²/s, a design value to confirm at B2.
 
-A lag attenuates fast changes. With $$\tau = 1$$ s the corner frequency $$1/(2\pi\tau)$$ is 0.16 Hz, and a whiff 0.3 s long peaks at about a fifth of its plateau. The flow cell and the amplifier add lags in series ([Module 07](07-sampling-and-fluidics.md), [Module 10](10-electronics-and-embedded-systems.md)); their delays add, and the slowest sets the tail.
+With $$\tau = 1$$ s the corner frequency $$1/(2\pi\tau)$$ is 0.16 Hz. A whiff lasting 0.3 s peaks at about a fifth of the response we would observe if the vapour remained there. The flow cell and amplifier introduce further lags in series ([Module 07](07-sampling-and-fluidics.md), [Module 10](10-electronics-and-embedded-systems.md)). Their delays add, and the slowest determines the tail.
 
 The record is $$x(t) = b(t) + y(t) + n(t)$$: a baseline, the lagged response and noise.
 
 ## Baseline and drift
 
-The baseline is what the instrument reads with no target present: charging current, the oxygen background of stage B3, the film's water content. It moves, so it is a measurement, not a constant.
+Even in the absence of the target, we observe a baseline due to charging current, the oxygen background of stage B3, and the film's water content. As these vary, so does the baseline, which is why we have to measure it.
 
 | Baseline estimate | Samples it needs | Use |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ It delays by about $$\tau_f$$. With $$\alpha = 2/(M+1)$$ it leaves the same nois
 
 ## Undoing the film
 
-The lag can be inverted. Rearranging the first-order model,
+Can we infer the concentration from this delayed response? Rearranging our first-order model gives
 
 $$ \hat c(t) = \frac{1}{G}\left(y + \tau\,\frac{dy}{dt}\right) $$
 
@@ -109,7 +109,7 @@ It cannot recover everything.
 - **Dead time.** Nothing reaches the gold before $$t_d$$.
 - **Saturation.** The model is linear; a saturated film is not.
 
-The method is established on metal-oxide sensors. A digital differentiator ([Burgués & Marco 2019](https://doi.org/10.1109/ACCESS.2019.2940936)) and an inverse model fitted from two sensors with different dynamics ([Martinez et al. 2019](https://doi.org/10.3390/s19184029)) each recovered turbulent-plume signals close to those of a fast photo-ionisation detector. For an ionic-liquid film it is a design to confirm by measurement.
+On metal-oxide sensors, both a digital differentiator ([Burgués & Marco 2019](https://doi.org/10.1109/ACCESS.2019.2940936)) and an inverse model fitted from two sensors with different dynamics ([Martinez et al. 2019](https://doi.org/10.3390/s19184029)) recovered turbulent-plume signals close to those recorded by a fast photo-ionisation detector. How well this works with an ionic-liquid film remains to be measured.
 
 ## Transient and steady-state features
 
@@ -122,15 +122,15 @@ A feature is one number computed from one exposure.
 | Onset time | First crossing of a slope threshold | About $$t_d + \tau_f$$ | Arrival time |
 | Rise time | From 10 % to 90 % of the plateau | About $$2.2\,\tau$$ | $$D$$, hence which vapour |
 
-Steady-state features need the stimulus to hold still for several $$\tau$$. In a plume it does not. Transient features arrive sooner, and [Muezzinoglu et al. (2009)](https://doi.org/10.1016/j.snb.2008.10.065) used them to speed up classification with chemical sensors.
+To use a steady-state feature we have to assume that the concentration remains constant for several $$\tau$$. In a plume it rarely does. Transient features are available sooner, allowing [Muezzinoglu et al. (2009)](https://doi.org/10.1016/j.snb.2008.10.065) to accelerate classification with chemical sensors.
 
 [![Top: the signal after a step in vapour, with the onset flagged at 0.4 s, the 90 percent point at 2.5 s and a settled window from about 5 s. Bottom: bars showing when onset time, peak slope, rise time and plateau are each ready.](../assets/figures/m14-feature-timeline.svg)](../assets/figures/m14-feature-timeline.svg)
 
 *Calculated from the first-order model with the 27 µm film's values, $$\tau = 1.0$$ s and $$t_d = 0.24$$ s, and $$\tau_f = 0.15$$ s. The transient features are ready in 0.4 s; the plateau needs a stimulus that holds still for about five seconds.*
 
-The slope carries more than speed. [Schmuker et al. (2016)](https://doi.org/10.1016/j.snb.2016.05.098) counted "bouts", events of large and consistent change in a metal-oxide signal. In a wind tunnel the bout rate predicted distance to the source, largely independent of concentration, on processing light enough for a microcontroller. [Module 16](16-olfaction-and-active-sampling.md) starts from that result.
+The slope also carries information about distance. [Schmuker et al. (2016)](https://doi.org/10.1016/j.snb.2016.05.098) counted "bouts", periods of large and consistent change in a metal-oxide signal. In a wind tunnel the bout rate predicted distance to the source largely independently of concentration, with computation simple enough for a microcontroller. We return to this result in [Module 16](16-olfaction-and-active-sampling.md).
 
-On a robot every feature must be causal. Four offline habits break the rule.
+A robot deciding where to move next can use only measurements it has already made. Four common offline practices violate this requirement of causality.
 
 | Offline habit | What it takes from the future | Causal replacement |
 | --- | --- | --- |

@@ -30,9 +30,9 @@ description: "Learn to split sensor data so that the test matches the claim, rec
 
 ## Count experiments, not rows
 
-A classifier can learn the circumstances of an experiment instead of its chemistry. If one vapour was measured on Monday and another on Friday, it can learn the day.
+If I measured one vapour on Monday and another on Friday, how would I know whether my classifier had learned to distinguish the vapours or the days of the week?
 
-One exposure cut into 100 windows is one experiment, not 100: the windows share the dose, the film's state and the day. With 20 such exposures, a random split of rows, 1,600 to train and 400 to test, puts every exposure on both sides. A grouped split trains on 16 whole exposures and tests on four.
+I can divide a single exposure into 100 windows without having conducted 100 experiments. The windows share the dose, the film's state and the day. With 20 exposures, randomly assigning 1,600 windows to training and 400 to testing almost certainly puts each exposure in both sets. A grouped split trains on 16 whole exposures and tests on four.
 
 What you hold out decides what the test asks.
 
@@ -50,13 +50,13 @@ Hold out the largest unit that will be new in use.
 
 *Synthetic data: a four-element array, three classes, ten days, with sensitivities that fall from day to day. The nearest-neighbour model scores 100 % on random windows because it has memorised their siblings.*
 
-Two things stand out. The model that memorises gains most from a leaky split. And holding out a day in the middle of the record is easier than predicting forward, because the model has seen days on both sides. Test on days after the last training day.
+A model adept at memorising benefits most from leakage. Even withholding a day midway through the record gives it an advantage, since it has seen what happened both before and afterwards. To test its ability to predict ahead, use days following the last training day.
 
 The same rule applies inside the pipeline. Fit every scaling constant, feature choice and threshold on the training groups only, and keep one test set that you use once.
 
 ## Drift is a change in the input distribution
 
-Training assumes that the data met in use are drawn like the training data. [Moreno-Torres et al. (2012)](https://doi.org/10.1016/j.patcog.2011.06.019) name three ways this fails.
+We assume that future observations will come from the same distribution as our training data. [Moreno-Torres et al. (2012)](https://doi.org/10.1016/j.patcog.2011.06.019) describe three ways this assumption can fail.
 
 | Shift | What changes | In a sensor |
 | --- | --- | --- |
@@ -70,25 +70,25 @@ Sensor drift is the third. Water uptake, ageing and electrode fouling change sen
 
 *Synthetic data. Axes are in within-class standard deviations. The frozen model falls from 99 % on day 1 to 61 % on day 10.*
 
-The standard public test of this is a [metal-oxide dataset](https://doi.org/10.24432/C5RP6W): 16 sensors, six gases, 13,910 measurements in ten batches spanning 36 months, each reduced to two steady-state and six transient features per sensor ([Module 14](14-signal-processing-and-features.md)). [Vergara et al. (2012)](https://doi.org/10.1016/j.snb.2012.01.074) released it to test drift compensation by an ensemble of classifiers. It teaches method. It says nothing about ionic-liquid films.
+A standard public [metal-oxide dataset](https://doi.org/10.24432/C5RP6W) follows 16 sensors exposed to six gases over 13,910 measurements in ten batches spanning 36 months. Each measurement yields two steady-state and six transient features per sensor ([Module 14](14-signal-processing-and-features.md)). [Vergara et al. (2012)](https://doi.org/10.1016/j.snb.2012.01.074) released these data to test drift compensation with an ensemble of classifiers. We can study their method without drawing conclusions about ionic-liquid films.
 
 ## Calibration transfer
 
-Retraining needs a new labelled campaign. Transfer needs a few standards. Measure the same standard on the reference days and on day $$d$$, and rescale each element $$j$$:
+Retraining requires new labelled exposures. To transfer the calibration with a few standards, measure the same standard on the reference days and on day $$d$$, then rescale each element $$j$$.
 
 $$ \hat g_j(d) = \frac{s_j(d)}{s_j(\mathrm{ref})}, \qquad x_j' = \frac{x_j}{\hat g_j(d)} $$
 
 In the figure above, four ethanol standards at the start of each day hold accuracy between 91 % and 95 % through day 10.
 
-That works because the synthetic drift scales every vapour alike on a given element. A real film need not, so check with a second standard. The general form, direct standardisation, fits a matrix that maps new responses onto reference responses; it is determined only with at least as many standards as features ([Wang et al. 1991](https://doi.org/10.1021/ac00023a016); for sensor arrays, [Fonollosa et al. 2016](https://doi.org/10.1016/j.snb.2016.05.089)).
+Why should ethanol tell us how to correct for another vapour? Here the synthetic drift scales every vapour alike on a given element. Check that assumption on a real film with a second standard. More generally, direct standardisation fits a matrix mapping new responses onto reference responses. Determining it requires at least as many standards as features ([Wang et al. 1991](https://doi.org/10.1021/ac00023a016) and, for sensor arrays, [Fonollosa et al. 2016](https://doi.org/10.1016/j.snb.2016.05.089)).
 
-A blank is not a transfer standard. It corrects an offset and leaves the slope wrong. Nor are the model's own predictions: updating on them reinforces its errors.
+A blank corrects an offset but tells us nothing about the slope. Neither it nor the model's predictions can serve as transfer standards. Updating on predictions reinforces errors.
 
-**Continual learning.** [France & Daescu (2026)](https://arxiv.org/abs/2605.25170) propose grow–prune–freeze adaptation for olfactory navigation in a workshop contribution. Evaluate adaptation and retention separately: compare with a frozen policy on the new environment, then revisit old environments to measure forgetting. State exactly when new observations or labels become available.
+**Continual learning.** [France & Daescu (2026)](https://arxiv.org/abs/2605.25170) propose grow–prune–freeze adaptation for olfactory navigation in a workshop contribution. As the robot learns about a new environment, how much does it forget about previous ones? Measure adaptation against a frozen policy in the new environment, then revisit old ones to assess retention. Specify exactly when new observations or labels become available.
 
 ## Unknown inputs and abstention
 
-A model trained on three classes will label anything as one of them. Give it two ways to decline. With class means $$\boldsymbol\mu_k$$ and a pooled covariance $$\Sigma$$, the squared distance of a feature vector to class $$k$$ is
+Given only three possible answers, our classifier will choose one even for an unfamiliar vapour. We can allow it to abstain in two cases. With class means $$\boldsymbol\mu_k$$ and a pooled covariance $$\Sigma$$, the squared distance of a feature vector to class $$k$$ is
 
 $$ D_k^2(\mathbf x) = (\mathbf x - \boldsymbol\mu_k)^{\top}\,\Sigma^{-1}\,(\mathbf x - \boldsymbol\mu_k) $$
 
@@ -99,7 +99,7 @@ $$ D_k^2(\mathbf x) = (\mathbf x - \boldsymbol\mu_k)^{\top}\,\Sigma^{-1}\,(\math
 
 *Synthetic data. Without the distance rule, every isopropanol exposure would have been reported as ethanol.*
 
-The distance rule catches the unknown vapour: 96 % rejected. It does not catch drift. On days 8 to 10 it rejects 28 % of exposures while 34 % are misclassified, because drift carries a cluster toward another class's mean. Abstention is a safety net, not a drift correction.
+The distance rule rejects 96 % of exposures to the unknown vapour. However, as a cluster drifts towards another class's mean, the readings look increasingly familiar to the classifier. On days 8 to 10 it rejects 28 % of exposures while 34 % are misclassified. Abstention cannot correct drift.
 
 Always report coverage with accuracy ([Chow 1970](https://doi.org/10.1109/TIT.1970.1054406)). On days 4 to 10 the frozen model is 78 % right when it answers everything and 90 % right when the gap rule lets it answer 60 %.
 
@@ -110,11 +110,11 @@ Robots meet unknowns routinely. For emergency response, where the gases cannot b
 > After a fire or spill nobody can list the gases in advance. A classifier trained on known gases will name a stranger as a friend unless it is allowed to say "unknown". [Read the case](../applications.md#emergency-response): the requirement, the published evidence and a first experiment on either path.
 {: .case-box}
 
-**Two kinds of label.** A chemical label, such as ethanol at 40 ppm, can be checked against a reference instrument. A perceptual label, such as "fruity", can be checked only against people and carries their disagreement. Pretrained olfaction–vision–language embeddings such as [COLIP](https://huggingface.co/kordelfrance/Olfaction-Vision-Language-Embeddings) are useful features for both kinds. They are also one more thing that shifts between domains, so score them on held-out sessions like any other feature ([Module 18](18-human-machine-alignment.md#models-built-to-bridge-the-two)).
+**Two kinds of label.** We can check a chemical label, such as ethanol at 40 ppm, against a reference instrument. For a perceptual label like "fruity", we have to ask people, who may disagree. Pretrained olfaction–vision–language embeddings such as [COLIP](https://huggingface.co/kordelfrance/Olfaction-Vision-Language-Embeddings) provide useful features for both. These, too, can shift between domains, so evaluate them on held-out sessions ([Module 18](18-human-machine-alignment.md#models-built-to-bridge-the-two)).
 
 ## Benchmark hygiene
 
-A second public dataset shows how a benchmark fails: [72 metal-oxide sensors in a wind tunnel](https://doi.org/10.24432/C5JP5N), ten gases, recorded over 16 months ([Vergara et al. 2013](https://doi.org/10.1016/j.snb.2013.05.027)). [Dennler et al. (2022)](https://doi.org/10.1016/j.snb.2022.131668) read the time stamps and found that the gases were recorded in clusters in time. The sensor response *before* the gas was released often sufficed to predict which gas would come. Subtracting that offset did not remove the leak. On a subset with little drift, accuracy was substantially lower.
+Consider our example of telling one day from another. A second public dataset covers [72 metal-oxide sensors in a wind tunnel](https://doi.org/10.24432/C5JP5N) exposed to ten gases over 16 months ([Vergara et al. 2013](https://doi.org/10.1016/j.snb.2013.05.027)). Examining the time stamps, [Dennler et al. (2022)](https://doi.org/10.1016/j.snb.2022.131668) found that recordings of each gas clustered in time. One could often predict the gas from the sensor response *before* its release. Subtracting the offset failed to eliminate the leakage, and accuracy was substantially lower on a subset with little drift.
 
 [![Whole recording groups are separated into training, validation and test sets; preprocessing is fitted on training data only.](../assets/figures/m15-grouped-evaluation.svg)](../assets/figures/m15-grouped-evaluation.svg)
 

@@ -82,9 +82,9 @@ The columns of $$S$$ are per 1000 ppm, 1000 ppm and 10 % RH. The noise $$\sigma_
 
 *Synthetic data. The same classifier on the same runs scores 99 % or 71 %. Only the split changed.*
 
-A random split does not test the array. Each test run has same-day twins in the training set, and the classifier matches them. Between days the [EMIM][BF₄] film's gain and the thick film's speed change with water content. Leaving a day out removes the twins; the reference step measures each element's gain on the day.
+How well would the classifier perform on an unfamiliar day? A random split lets it match each test run to similar runs from the same day. As water content changes, so do the gain of the [EMIM][BF₄] film and the speed of the thick film. We withhold an entire day to eliminate these matches and use the reference step to measure each element's gain that day.
 
-Expect less on a bench. The synthetic drift is mostly gain, and real films change in other ways too.
+The drift we simulated was mostly a change in gain. Since real films change in other ways too, I would expect less improvement on the bench.
 
 ## When it fails
 

@@ -97,7 +97,7 @@ The [integrated example](../integrated-example.md) is a starting point for model
 
 The model is a product of powers, so each input's relative error passes straight to the current. In 2,000 draws the prediction has a median of 27 µA and a 5th to 95th percentile range of 14 to 53 µA: about a factor of two either way. Nine draws in ten fall within a factor of two of the nominal value, which is why the acceptance test asks for no more.
 
-Temperature does not appear, because it cancels in $$Kc_g$$. It still acts through $$D$$ and $$S$$, which is one reason their ranges are wide.
+We appear to have eliminated temperature because it cancels in $$Kc_g$$. However, it still influences $$D$$ and $$S$$, which partly explains their wide ranges.
 
 [![Left: predicted oxygen current against film volume with its uncertainty band and the full scale of two current ranges. Right: diffusion time against film volume.](../assets/figures/b0-design-chart.svg)](../assets/figures/b0-design-chart.svg)
 

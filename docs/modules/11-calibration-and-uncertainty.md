@@ -30,7 +30,7 @@ description: "Learn to prepare standards whose values you can defend, fit and in
 
 ## Reference values and blanks
 
-A current is an observation. A concentration is an inference, and calibration is the rule that connects them. The rule is only as good as the standards behind it. A value is *traceable* when it rests on a documented chain of comparisons, each with a stated uncertainty.
+When we say we have measured the concentration of oxygen, what we have actually observed is a current. We infer the concentration through a calibration that depends on the quality of our standards. A value is *traceable* when we can document each comparison in that chain and its uncertainty.
 
 | Standard in the build | Chain | Weakest link |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ $$ \frac{u(x)}{x} = (1 - x)\,\sqrt{2}\,u_Q $$
 
 Two meters good to 2 % give 5 % oxygen ($$x = 0.24$$) to 2.2 % of its value. Ethanol at 25 °C has a vapour pressure of 7.87 kPa ([NIST Chemistry WebBook](https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4)), so saturated headspace is 7.8 % by volume before dilution.
 
-A *blank* is the whole measurement with no analyte in it: same path, flow, humidity and timing. Blanks fix the zero, and their scatter decides everything about detection. They must be independent. Twenty separate exposures qualify; twenty consecutive samples of one trace share its drift and do not.
+To obtain a *blank* we repeat the entire measurement without the analyte, preserving the path, flow, humidity, and timing. Blanks establish our zero, and their scatter governs detection. We need independent blanks. Twenty separate exposures qualify, whereas twenty successive readings from one exposure share its drift.
 
 ## The calibration function
 
@@ -67,7 +67,7 @@ It fails where scatter changes with level (weight the fit), where the slope appr
 
 ## Detection limit
 
-Detecting is deciding, and a decision can be wrong in two ways ([Currie 1968](https://doi.org/10.1021/ac60259a007); [Currie 1995](https://doi.org/10.1351/pac199567101699)).
+A detection decision can be wrong in two ways. We can report a compound in a blank or miss it when it is present ([Currie 1968](https://doi.org/10.1021/ac60259a007); [Currie 1995](https://doi.org/10.1351/pac199567101699)).
 
 [![Two normal curves, blanks and samples at the detection limit, separated by a critical value; the tails on the wrong side of it are the false-positive and false-negative rates.](../assets/figures/m11-detection-limit.svg)](../assets/figures/m11-detection-limit.svg)
 
@@ -94,7 +94,7 @@ The *quantification limit*, by convention $$10\,\sigma_0/s$$, is the level at wh
 
 ## Two concentrations and a t-test
 
-A common shortcut exposes the sensor to a blank and one low level, runs a t-test, and reports the low level as the detection limit if $$p < 0.05$$. Try it on a synthetic sensor whose single readings scatter by $$\sigma_0 = 60$$ ppm, so that $$L_C = 99$$ ppm and $$L_D = 197$$ ppm.
+Suppose I compare a blank with one low concentration using a t-test and obtain $$p < 0.05$$. Can I report that concentration as my detection limit, as is often done? Consider a synthetic sensor with a standard deviation of $$\sigma_0 = 60$$ ppm for individual readings, giving us $$L_C = 99$$ ppm and $$L_D = 197$$ ppm.
 
 [![Left: thirty blank readings and thirty readings at 50 ppm overlap, most below the critical value. Right: the smallest level a t-test calls significant falls with the number of readings; the detection limit stays fixed.](../assets/figures/m11-two-concentration-fallacy.svg)](../assets/figures/m11-two-concentration-fallacy.svg)
 
@@ -107,9 +107,9 @@ A common shortcut exposes the sensor to a blank and one low level, runs a t-test
 | About false positives only | About false positives and misses |
 | About the levels you happened to test | For the level that meets the criterion |
 
-The smallest difference the test calls significant is about $$t\,\sigma_0\sqrt{2/n}$$: 136 ppm with three readings per level, 31 ppm with thirty, 17 ppm with a hundred. The "limit" follows your patience, not the sensor. Meanwhile a single reading at 50 ppm exceeds $$L_C$$ only 21 % of the time.
+The smallest significant difference is about $$t\,\sigma_0\sqrt{2/n}$$, or 136 ppm with three readings per level, 31 ppm with thirty, and 17 ppm with a hundred. I appear to have improved my sensor simply by taking more readings. Yet a single reading at 50 ppm still exceeds $$L_C$$ only 21 % of the time.
 
-If decisions in use will rest on the mean of $$m$$ readings, say so and use $$\sigma_0/\sqrt{m}$$ throughout. That is legitimate, and it is not what the shortcut does.
+Of course, we may intend to base each decision on the mean of $$m$$ readings. In that case we must say so and use $$\sigma_0/\sqrt{m}$$ throughout, a distinction the shortcut overlooks.
 
 **Calibration on a moving platform.** [France, Daescu, Paul & Prasad (2025)](https://arxiv.org/abs/2506.04539) study olfactory/inertial calibration and drift compensation with a robot-arm setup. Separate chemical calibration, coordinate registration and timing: evidence for one does not establish the other two. Use the paper to audit the assumptions behind a moving-sensor experiment.
 
@@ -142,13 +142,13 @@ List every input. Give each a standard uncertainty, convert it to concentration,
 
 Report 10.0 ± 0.8 % oxygen ($$k = 2$$), in dry gas.
 
-Averaging shrinks only the first row. The largest term was invisible on day 1 and appeared only because the calibration was checked on another day. Humidity is absent: stage B3 showed that the current changes in humid air, so the result holds for dry gas and says so.
+Had we confined our measurements to day 1, we would have missed the largest source of uncertainty. Only a calibration check on another day revealed it. Averaging reduces the first row alone. Our result applies to dry gas because humidity changes the current, as stage B3 showed, and our budget makes no allowance for it.
 
 [![Left: bars of the four standard uncertainties in the budget, 0.048, 0.012, 0.148 and 0.36 percent oxygen, and the combined 0.39. Right: their shares of the combined variance, 84 percent of it from the day-to-day term.](../assets/figures/m11-uncertainty-budget.svg)](../assets/figures/m11-uncertainty-budget.svg)
 
 *Calculated from the table. Squares add, so the day-to-day term supplies 84 % of the variance and the repeatability of one reading 1.5 %.*
 
-Drift over weeks and months is well documented in gas-sensor arrays ([Vergara et al. 2012](https://doi.org/10.1016/j.snb.2012.01.074); [Dennler et al. 2022](https://doi.org/10.1016/j.snb.2022.131668)). A blank tests the offset. Only a standard away from zero tests the slope.
+Drift over weeks and months is well documented in gas-sensor arrays ([Vergara et al. 2012](https://doi.org/10.1016/j.snb.2012.01.074); [Dennler et al. 2022](https://doi.org/10.1016/j.snb.2022.131668)). We could check the offset with a blank every day and still miss a change in slope. To check the slope we need a standard with a nonzero concentration.
 
 
 > **Variants**

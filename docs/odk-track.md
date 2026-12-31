@@ -8,7 +8,7 @@ math: true
 description: "Eight ODK experiment stages, O0 to O7, from a first app recording to a trustworthy dataset, a model that survives a new session, an application, a robot and a defended evaluation."
 ---
 
-**Path A · Scentience ODK (recommended).** These activities accompany the existing modules and labs, connecting their scientific questions to a working Scentience ODK. You can use them as your hardware route or select individual activities alongside the reference build. Each stage produces an artefact another student can inspect. Begin with [the app setup](odk.md); the [course plan](curriculum.md) places the stages alongside the scientific modules.
+**Path A · Scentience ODK (recommended).** Use the ODK to investigate the questions raised in the modules and labs. You can follow this path throughout the course or try selected experiments alongside the reference build. Each stage produces an artefact another student can examine. Begin with [the app setup](odk.md). The [course plan](curriculum.md) shows where each stage fits.
 
 The checkpoints below assess your experiment, not a promised level of ODK performance. A limitation or failed hypothesis is a useful result when the record explains it. Numerical examples in the B0–B9 bench track belong to that reference instrument and are not ODK specifications.
 

@@ -26,7 +26,7 @@ description: "You make a potentiostat you can trust, with its current ranges che
 
 ## Why a dummy cell
 
-A potentiostat holds the potential of an electrode and measures the current ([Module 02](../modules/02-thermodynamics-and-redox.md)). A real film adds its own unknowns to every reading. A **dummy cell** is a network of ordinary components with known values that stands in for the film, so that any error you find belongs to the instrument, its settings or its leads.
+A potentiostat holds an electrode at a given potential and measures the current ([Module 02](../modules/02-thermodynamics-and-redox.md)). If we connect it to a film whose properties we have yet to measure, how will we recognise an error in the instrument? We substitute a **dummy cell**, a network of known components, to isolate errors in the instrument, its settings, or its leads.
 
 The two measurements tested here are the two the build uses. **Chronoamperometry** records current against time after a step in potential. **Impedance** applies a small alternating voltage and records the ratio of voltage to current at each frequency.
 

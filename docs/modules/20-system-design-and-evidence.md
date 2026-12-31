@@ -30,9 +30,9 @@ description: "Learn to write a requirement that a test can fail, split an error,
 
 ## Requirements a test can fail
 
-Start from the decision the reading supports. Then write each requirement as a sentence that a measurement can prove false. A requirement names a quantity, a limit, the conditions and the test.
+What decision will we make on the basis of this reading? State each requirement in terms of a quantity, a limit, the conditions, and a test that could show the instrument failed to meet it.
 
-A requirement often arrives in human terms: alert when it smells burnt. Translate it into a condition on sensor outputs, and record how that translation was validated against people's judgements ([Module 18](18-human-machine-alignment.md)). An untested translation is the first requirement to fail.
+If I ask a machine to alert me when something smells burnt, I have stated the requirement in terms of my own perception. We have to translate it into a condition on sensor outputs and document how we validated that correspondence against human judgements ([Module 18](18-human-machine-alignment.md)). Without this test we fail the first requirement.
 
 For an ODK application, start with the following testable deliverables. Choose numerical thresholds for your intended task before the evaluation; these are course evidence requirements, not manufacturer specifications.
 
@@ -61,7 +61,7 @@ Every reading is then a value with its uncertainty, "below the detection limit",
 
 ## Budgets across the signal chain
 
-A requirement binds the whole instrument, but you build one stage at a time. A budget splits the limit into shares, so that each acceptance test checks its own.
+The requirement applies to the entire instrument. How much error, delay, or power consumption can we afford at each stage? A budget allocates each stage a share of the limit to verify in its acceptance test.
 
 [![Three stacked bars: shares of the error, time and power budgets of the reference build, each drawn against its limit.](../assets/figures/m20-budgets.svg)](../assets/figures/m20-budgets.svg)
 
@@ -79,15 +79,15 @@ $$ u = \sqrt{u_1^2 + u_2^2 + \dots + u_m^2} $$
 | Gas standard blended with two flow meters | 3 | B3, B7 |
 | Readout gain | 2 | B1 |
 
-The total is $$\sqrt{36+16+16+9+4} = 9.0$$ %, inside the 10 % limit. Humidity alone carries 44 % of the variance. Halving the readout share gives 8.8 %; halving the humidity share gives 7.4 %. Work on the largest share first.
+The total of $$\sqrt{36+16+16+9+4} = 9.0$$ % falls within our 10 % limit. Humidity alone accounts for 44 % of the variance. Halving the readout contribution brings the total to 8.8 %, whereas halving the humidity contribution brings it to 7.4 %. We gain the most by addressing the largest contributor first.
 
 At stage B7, [Module 11](11-calibration-and-uncertainty.md) measures two of these, 1.5 % for the standard and about 3.5 % for the slope from day to day. Both fit their shares.
 
-The sum assumes independence. If one temperature reading feeds both the recovery and the humidity corrections, those errors move together and add before squaring: $$\sqrt{(4+6)^2+16+9+4} = 11.4$$ %, over the limit.
+We have assumed independence. If we use the same temperature reading to correct for recovery and humidity, the errors vary together. Adding them before squaring gives $$\sqrt{(4+6)^2+16+9+4} = 11.4$$ %, which exceeds our limit.
 
 **Time.** The 27 µm film needs $$1.03\,L^2/D = 2.5$$ s to reach 90 % for a vapour with $$D = 3\times10^{-10}$$ m²/s. On bypass the gas path adds 0.8 s ([Module 07](07-sampling-and-fluidics.md)). Allow 0.5 s for a moving-average filter and 0.5 s for processing and radio: 4.3 s against 6 s. Through the dryer the path takes 3.8 s and the total is 7.3 s, so this requirement decides the path. Delays add, but 90 % times do not: simulated in series, the bypass chain reaches 90 % in 4.1 s. Treat the sum as the budget and a step test through the whole instrument as the proof.
 
-**Power.** The loads in the figure, averaged over their duty cycles, total 200 mW. A 3.7 V, 1 Ah cell stores 3.7 Wh. With 80 % usable that is 2.96 Wh, or $$2.96/0.200 = 14.8$$ h against the 8 h required. The pump is three quarters of the load; halving the potentiostat's 12 mW adds 3 % to the runtime.
+**Power.** Averaged over their duty cycles, the loads in the figure consume 200 mW. A 3.7 V, 1 Ah cell stores 3.7 Wh. With 80 % usable we have 2.96 Wh, or $$2.96/0.200 = 14.8$$ h against the 8 h required. Since the pump consumes three quarters of the power, even halving the potentiostat's 12 mW extends runtime by only 3 %.
 
 ## Verification against acceptance tests
 
@@ -118,7 +118,7 @@ The sum assumes independence. If one temperature reading feeds both the recovery
 
 [![Five rungs of evidence, from model or simulation up to independent replication, each with the claim it supports and the build stage that reaches it.](../assets/figures/m20-evidence-ladder.svg)](../assets/figures/m20-evidence-ladder.svg)
 
-The rung a claim stands on, not the size of the effect, sets how far it reaches.
+The magnitude of an effect tells us little about how far we can generalise it. For that we have to examine the evidence.
 
 - **Rung 1 is not rung 2.** A search policy that works in a simulated plume inherits the simulator's assumptions. [Gumaste et al. (2020)](https://doi.org/10.1523/ENEURO.0212-19.2019) compared plume navigation by mice, simulated agents and a robot, and found advantages in the mice.
 - **"Consistent with" is not "shows".** A current change consistent with the analyte may also be consistent with humidity, temperature or a drifting reference. Rung 3 separates them: blanks, a humidity-only control, and chemical neighbours of the target.
@@ -145,7 +145,7 @@ $$ \sigma(T) = \sqrt{\sigma_s^2\,\frac{\Delta t}{T} + \frac{(rT)^2}{2}} $$
 
 *Synthetic data. The detection limit is* $$3.3\,\sigma(T)$$ *over a slope of 1.28 µA per percent oxygen.*
 
-The limit is 0.12 % at 1 s, 0.034 % near 18 s and 0.11 % at 100 s, not the 0.012 % that white noise alone predicts. Before ranking two detection limits, compare their averaging times and the length of their blanks.
+The limit falls from 0.12 % at 1 s to 0.034 % near 18 s, then rises to 0.11 % at 100 s. White noise alone would have led us to predict 0.012 %. Before comparing detection limits, check both the averaging times and the lengths of the blanks.
 
 **What was held out.** [Dennler et al. (2022)](https://doi.org/10.1016/j.snb.2022.131668) found that in a widely used wind-tunnel dataset the gases were recorded in batches clustered in time, so the sensor baseline before exposure was often enough to predict the gas. They conclude that earlier studies on it very likely overestimate accuracy. Hold out the unit you claim to generalise over: the day in B8, then the device.
 
