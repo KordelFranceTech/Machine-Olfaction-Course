@@ -11,12 +11,19 @@ Cite the course when you reuse an explanation, exercise, original teaching figur
 
 ## Cite the version you used
 
-{% assign doi = site.course.doi %}{% if doi %}The **v{{ site.course.version }}** edition credits **Kordel Kade France**, affiliated with **Scentience**. It is archived on Zenodo with the DOI [{{ doi }}](https://doi.org/{{ doi }}). Use:
+{% assign doi = site.course.doi %}
+{% assign citation_title = site.title %}
+{% if doi and site.course.archive_title %}
+{% assign citation_title = site.course.archive_title %}
+The online course is titled *{{ site.title }}*. Cite the archived preview under its original title, *{{ citation_title }}*.
+{% endif %}
 
-> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Course materials]. Scentience. https://doi.org/{{ doi }}
+{% if doi %}The **v{{ site.course.version }}** edition credits **Kordel Kade France**, affiliated with **Scentience**. It is archived on Zenodo with the DOI [{{ doi }}](https://doi.org/{{ doi }}). Use:
+
+> France, K. K. (2026). *{{ citation_title }}* (Version {{ site.course.version }}) [Course materials]. Scentience. https://doi.org/{{ doi }}
 {% else %}The prepared **v{{ site.course.version }}** edition credits **Kordel Kade France**, affiliated with **Scentience**. It has not been published as an archived release, and no DOI or publication date is assigned. For this local edition, use:
 
-> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials]. Scentience.
+> France, K. K. (2026). *{{ citation_title }}* (Version {{ site.course.version }}) [Unpublished course materials]. Scentience.
 {% endif %}
 
 
@@ -39,7 +46,7 @@ For a paper, put the short citation in the text and the full record in its bibli
 ```bibtex
 @misc{france2026machineolfaction,
   author       = {France, Kordel Kade},
-  title        = {Foundations of Machine Olfaction},
+  title        = { {{- citation_title -}} },
   year         = {2026},
   version      = { {{- site.course.version -}} },
   organization = {Scentience},
@@ -52,15 +59,15 @@ For a paper, put the short citation in the text and the full record in its bibli
 
 **APA**
 
-{% if doi %}> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Course materials]. Scentience. https://doi.org/{{ doi }}{% else %}> France, K. K. (2026). *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [Unpublished course materials; no DOI assigned]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/{% endif %}
+{% if doi %}> France, K. K. (2026). *{{ citation_title }}* (Version {{ site.course.version }}) [Course materials]. Scentience. https://doi.org/{{ doi }}{% else %}> France, K. K. (2026). *{{ citation_title }}* (Version {{ site.course.version }}) [Unpublished course materials; no DOI assigned]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/{% endif %}
 
 ### Cite a single page
 
 Give the page title, the course title, the page's own address and the date you read it, because the reading copy can change.
 
-> **Pattern:** France, K. K. (2026). *Page title*. In *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [{% if doi %}Course materials{% else %}Unpublished course materials{% endif %}]. Scentience. *Page address* (accessed *date*).
+> **Pattern:** France, K. K. (2026). *Page title*. In *{{ site.title }}* [{% if doi %}Course materials{% else %}Unpublished course materials{% endif %}]. Scentience. *Page address* (accessed *date*).
 >
-> **Example:** France, K. K. (2026). *Calibration and uncertainty*. In *Foundations of Machine Olfaction* (Version {{ site.course.version }}) [{% if doi %}Course materials{% else %}Unpublished course materials{% endif %}]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/modules/11-calibration-and-uncertainty.html (accessed 5 December 2026).
+> **Example:** France, K. K. (2026). *Calibration and uncertainty*. In *{{ site.title }}* [{% if doi %}Course materials{% else %}Unpublished course materials{% endif %}]. Scentience. https://kordelfrancetech.github.io/Machine-Olfaction-Course/modules/11-calibration-and-uncertainty.html (accessed *date*).
 
 Each course page also carries this record as citation metadata in its header, for reference managers that read it.
 

@@ -86,6 +86,9 @@ layout: default
 {%- endif %}
 
 <header class="page-head">
+  {%- if page.section == "modules" and page.kicker contains "Module " %}
+  <p class="lecture-title">{{ site.title | escape }}</p>
+  {%- endif %}
   {%- if page.kicker %}
   <p class="kicker">{{ page.kicker }}</p>
   {%- endif %}

@@ -4,12 +4,12 @@ title: "About the course"
 short_title: "About"
 kicker: "About"
 meta: "Who wrote it, who it is for, and how to cite, correct and reuse it"
-description: "Foundations of Machine Olfaction is an open graduate course by Kordel Kade France of Scentience: who it is for, how to cite it, how to report an error, and its licence."
+description: "Foundations of Machine Olfaction for Robotics is an open graduate course by Kordel Kade France of Scentience: who it is for, how to cite it, how to report an error, and its licence."
 schema_type: AboutPage
 citation: false
 ---
 
-*Foundations of Machine Olfaction* is an open graduate course on how a machine measures a smell and acts on it. It follows one chain, from molecules through transport, an electrochemical measurement, calibration and statistical learning to a robot that searches by scent, in twenty modules and eleven computational labs.
+*Foundations of Machine Olfaction for Robotics* is an open graduate course on how a machine measures a smell and acts on it. It follows one chain, from molecules through transport, an electrochemical measurement, calibration and statistical learning to a robot that searches by scent, in twenty modules and eleven computational labs.
 
 [![Five tiles: 20 modules in five parts, 11 labs each with a notebook, 2 practical paths, 10 application case studies and 14 milestones to share.](assets/figures/about-course-in-numbers.svg)](assets/figures/about-course-in-numbers.svg)
 
@@ -27,7 +27,7 @@ citation: false
 
 **Two practical paths.** [Path A](odk.md) uses the Scentience ODK and is recommended. [Path B](build-ladder.md) builds an independent reference instrument. Public data, replay and labelled synthetic datasets support laptop-only study.
 
-**Cite it.** Use the [citation guide](references/citing-the-course.md). {% if site.course.doi %}Version {{ site.course.version }} is archived on Zenodo: [doi.org/{{ site.course.doi }}](https://doi.org/{{ site.course.doi }}).{% else %}Version {{ site.course.version }} is unpublished and has no DOI.{% endif %}
+**Cite it.** Use the [citation guide](references/citing-the-course.md). {% if site.course.doi %}Version {{ site.course.version }} is archived on Zenodo as *{{ site.course.archive_title | default: site.title }}* at [doi.org/{{ site.course.doi }}](https://doi.org/{{ site.course.doi }}).{% else %}Version {{ site.course.version }} is unpublished and has no DOI.{% endif %}
 
 **Give feedback.** Use the [course feedback form](https://scentience.ai/course-feedback), which the banner on every page also links to. Reviewers with a GitHub account may open an issue in the [source repository](https://github.com/KordelFranceTech/Machine-Olfaction-Course/issues) instead.
 

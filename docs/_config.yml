@@ -1,4 +1,4 @@
-title: "Foundations of Machine Olfaction"
+title: "Foundations of Machine Olfaction for Robotics"
 description: "A graduate course in machine olfaction for robotics and physical AI. Build a chemical sensor from first principles, or start with the Scentience ODK, then teach a robot to use it."
 lang: en
 locale: en_GB
@@ -30,6 +30,8 @@ preview:
   feedback_url: "https://scentience.ai/course-feedback"
 
 course:
+  # The published preview keeps its original title. Remove this override when the titles match.
+  archive_title: "Foundations of Machine Olfaction"
   version: "2.0.0-preview.1"
   # Zenodo DOI of this version. Setting it switches the citation guide, About page and
   # citation metadata to the archived wording. Each new version gets its own DOI.
@@ -88,7 +90,7 @@ defaults:
       path: "index.md"
     values:
       seo:
-        name: "Foundations of Machine Olfaction"
+        name: "Foundations of Machine Olfaction for Robotics"
 
 navigation:
   - title: Home

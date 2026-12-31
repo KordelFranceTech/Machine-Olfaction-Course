@@ -5,7 +5,7 @@
 {%- endcomment -%}
 {%- assign m = include.milestone -%}
 {%- assign share_url = '/milestones/' | append: m.id | append: '.html' | absolute_url -%}
-{%- capture share_text -%}I just completed {{ m.share_as }} in Foundations of Machine Olfaction, the open graduate course on machine olfaction by Kordel Kade France and Scentience. #MachineOlfaction #Robotics{%- endcapture -%}
+{%- capture share_text -%}I just completed {{ m.share_as }} in {{ site.title }}, the open graduate course on machine olfaction by Kordel Kade France and Scentience. #MachineOlfaction #Robotics{%- endcapture -%}
 {%- capture share_post -%}{{ share_text }} {{ share_url }}{%- endcapture -%}
 {%- assign q_text = share_text | url_encode | replace: '+', '%20' -%}
 {%- assign q_url = share_url | url_encode -%}

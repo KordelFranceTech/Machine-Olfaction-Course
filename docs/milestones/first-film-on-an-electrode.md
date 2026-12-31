@@ -5,10 +5,10 @@ title: "First film on an electrode"
 title_category: "Milestone"
 section: milestones
 kicker: "Milestone · Path B · Reference build"
-meta: "Self-declared progress in Foundations of Machine Olfaction"
+meta: "Self-declared progress in Foundations of Machine Olfaction for Robotics"
 description: "Stage B2 of the reference build: an electrode carrying a film of known thickness."
 image: /assets/badges/first-film-on-an-electrode-card.png
-image_alt: "Milestone card: First film on an electrode. Foundations of Machine Olfaction, Kordel Kade France · Scentience."
+image_alt: "Milestone card: First film on an electrode. Foundations of Machine Olfaction for Robotics, Kordel Kade France · Scentience."
 schema_type: WebPage
 citation: false
 ---
@@ -29,4 +29,4 @@ A reader unlocks this milestone by ticking the items above on the [Milestones pa
 
 ## Start the course
 
-*Foundations of Machine Olfaction* is an open graduate course by Kordel Kade France and Scentience: build a chemical sensor from first principles, then teach a robot to use it. Begin at the [course home](../index.md), choose [Path A · Scentience ODK](../odk.md) or [Path B · the reference build](../the-device.md), and [track your own milestones](../milestones.md).
+*Foundations of Machine Olfaction for Robotics* is an open graduate course by Kordel Kade France and Scentience: build a chemical sensor from first principles, then teach a robot to use it. Begin at the [course home](../index.md), choose [Path A · Scentience ODK](../odk.md) or [Path B · the reference build](../the-device.md), and [track your own milestones](../milestones.md).

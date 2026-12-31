@@ -137,6 +137,7 @@ pre code { padding: 0; background: none; color: inherit; white-space: pre; overf
 .crumbs a:hover { color: orange; }
 .crumbs span[aria-hidden] { margin: 0 .35rem; color: #555; }
 .page-head { margin-bottom: 1.6rem; }
+.lecture-title { display: none; }
 .page-head h1 { margin: 0 0 .5rem; }
 .kicker { margin: 0 0 .35rem; color: #56d9c9; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
 .page-meta { margin: 0; color: #aebec7; font-size: .95rem; }
@@ -186,6 +187,7 @@ mjx-container { color: #e5edf0; }
 .stage-grid p { margin: .35rem 0 0; font-size: .93rem; }
 @media print {
   .crumbs, .pager, .page-foot { display: none; }
+  .lecture-title { display: block; font-size: 10pt; margin: 0 0 .5rem; }
   .page-content .build-box, .page-content .variants-box, .page-content .claim-box, .page-content .key-papers, .page-content .safety-box, .page-content .odk-box { background: #fff; color: #000; border-color: #555; break-inside: avoid; }
 }
 @media print {

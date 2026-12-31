@@ -3,7 +3,7 @@ layout: course
 title: "Teaching guide"
 kicker: "For instructors · Running the build, marking it, and doing without a lab"
 meta: "Two practical paths · shared outcomes · hardware or dataset access"
-description: "Teach Foundations of Machine Olfaction: staff and stock the build for a class, mark against evidence, anticipate failures, and run it with kits or no hardware."
+description: "Teach Foundations of Machine Olfaction for Robotics: staff and stock the build for a class, mark against evidence, anticipate failures, and run it with kits or no hardware."
 ---
 
 **After this page you can** staff and stock the build for a class, mark it against evidence, anticipate where each part goes wrong, and run the course with kits or with no hardware at all.

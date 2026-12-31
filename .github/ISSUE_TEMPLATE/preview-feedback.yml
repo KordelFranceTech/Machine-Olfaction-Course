@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for reviewing the preview of Foundations of Machine Olfaction. One page per issue helps. For a factual error, the Erratum template asks for the same evidence.
+        Thank you for reviewing the preview of Foundations of Machine Olfaction for Robotics. One page per issue helps. For a factual error, the Erratum template asks for the same evidence.
   - type: input
     id: page
     attributes:

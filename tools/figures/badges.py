@@ -2,7 +2,7 @@
 
     python3 tools/figures/badges.py
 
-Reads docs/_data/milestones.yml and writes, for each milestone:
+Reads docs/_config.yml and docs/_data/milestones.yml and writes, for each milestone:
 
     docs/assets/badges/<id>.svg        square badge, shown on the Milestones page and offered for download
     docs/assets/badges/<id>-card.png   1200 x 630 card shown when a link to the milestone's page is shared
@@ -35,7 +35,7 @@ BADGES = ROOT / 'docs/assets/badges'
 PAGES = ROOT / 'docs/milestones'
 SOCIAL = ROOT / 'docs/assets/social-card.png'
 
-COURSE = 'Foundations of Machine Olfaction'
+COURSE = yaml.safe_load((ROOT / 'docs/_config.yml').read_text())['title']
 TAGLINE = 'Build a chemical sensor from first principles, then teach a robot to use it.'
 BYLINE = 'Kordel Kade France · Scentience'
 PANEL = '#101b21'
@@ -262,7 +262,7 @@ def badge(m):
     ax.text(50, 90, label.upper(), ha='center', va='center', color=colours[0], fontsize=14.5, fontweight='bold')
     emblem(ax, 50, 55.5, 27.5, k, m)
     fitted(ax, 50, 18.5, m['title'], 86, 24, ha='center', va='center', color=FG, fontweight='bold')
-    ax.text(50, 9, COURSE, ha='center', va='center', color=MUTED, fontsize=12.5)
+    fitted(ax, 50, 9, COURSE, 86, 12.5, ha='center', va='center', color=MUTED)
     write_svg(fig, BADGES / f"{m['id']}.svg", f"Milestone badge: {m['title']}",
               f"{m['title']}. {m['summary']} A milestone in {COURSE}.")
 
@@ -287,7 +287,7 @@ def card(m):
         fitted(ax, x, y, line, width, 17, ha='left', va='center', color=MUTED)
         y -= 3.7
     ax.plot([x, x + width], [16.2, 16.2], color=GRID, lw=0.25 * k)
-    ax.text(x, 11.6, COURSE, ha='left', va='center', color=FG, fontsize=18.5, fontweight='bold')
+    fitted(ax, x, 11.6, COURSE, width, 18.5, ha='left', va='center', color=FG, fontweight='bold')
     ax.text(x, 7.0, BYLINE, ha='left', va='center', color=MUTED, fontsize=15)
     write_png(fig, BADGES / f"{m['id']}-card.png")
 
@@ -298,11 +298,11 @@ def social_card():
     course = {'track': 'course', 'glyph': 'trace'}
     emblem(ax, 97, 33.5, 17, k, course)
     x, width = 8, 68
-    ax.text(x, 51.5, 'A GRADUATE COURSE', ha='left', va='center', color=TEAL, fontsize=15.5, fontweight='bold')
-    for n, line in enumerate(('Foundations of', 'Machine Olfaction')):
-        fitted(ax, x, 43 - 8.2 * n, line, width, 47, ha='left', va='center', color=FG, fontweight='bold')
+    ax.text(x, 54, 'A GRADUATE COURSE', ha='left', va='center', color=TEAL, fontsize=15.5, fontweight='bold')
+    for n, line in enumerate(textwrap.wrap(COURSE, 17)):
+        fitted(ax, x, 46.5 - 7.5 * n, line, width, 43, ha='left', va='center', color=FG, fontweight='bold')
     for n, line in enumerate(textwrap.wrap(TAGLINE, 42)):
-        fitted(ax, x, 25.6 - 4.2 * n, line, width, 19.5, ha='left', va='center', color=MUTED)
+        fitted(ax, x, 22.5 - 4.2 * n, line, width, 19.5, ha='left', va='center', color=MUTED)
     ax.plot([x, 112], [13.4, 13.4], color=GRID, lw=0.25 * k)
     ax.text(x, 8.6, BYLINE, ha='left', va='center', color=FG, fontsize=18.5)
     write_png(fig, SOCIAL)
@@ -319,7 +319,7 @@ title: "{title}"
 title_category: "Milestone"
 section: milestones
 kicker: "Milestone · {label}"
-meta: "Self-declared progress in Foundations of Machine Olfaction"
+meta: "Self-declared progress in {course}"
 description: "{summary}"
 image: /assets/badges/{id}-card.png
 image_alt: "Milestone card: {title}. {course}, {byline}."
@@ -343,7 +343,7 @@ A reader unlocks this milestone by ticking the items above on the [Milestones pa
 
 ## Start the course
 
-*Foundations of Machine Olfaction* is an open graduate course by Kordel Kade France and Scentience: build a chemical sensor from first principles, then teach a robot to use it. Begin at the [course home](../index.md), choose [Path A · Scentience ODK](../odk.md) or [Path B · the reference build](../the-device.md), and [track your own milestones](../milestones.md).
+*{course}* is an open graduate course by Kordel Kade France and Scentience: build a chemical sensor from first principles, then teach a robot to use it. Begin at the [course home](../index.md), choose [Path A · Scentience ODK](../odk.md) or [Path B · the reference build](../the-device.md), and [track your own milestones](../milestones.md).
 '''
 
 

@@ -1,11 +1,11 @@
 ---
 layout: default
-title: 'Foundations of Machine Olfaction'
+title: 'Foundations of Machine Olfaction for Robotics'
 ---
 
 <a id="page-top"></a>
 
-# Foundations of Machine Olfaction
+# {{ site.title }} {#foundations-of-machine-olfaction}
 
 **Build a chemical sensor from first principles, then teach a robot to use it.**
 

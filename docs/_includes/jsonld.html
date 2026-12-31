@@ -28,7 +28,9 @@
   "url": {{ home_url | jsonify }},
   "image": {{ '/assets/social-card.png' | absolute_url | jsonify }},
   "version": {{ course.version | jsonify }},
-  {%- if course.doi %}
+  {%- if course.doi and course.archive_title and course.archive_title != site.title %}
+  "isBasedOn": {"@type": "Course", "name": {{ course.archive_title | jsonify }}, "url": {{ course.doi | prepend: "https://doi.org/" | jsonify }}},
+  {%- elsif course.doi %}
   "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ course.doi | jsonify }}, "url": {{ course.doi | prepend: "https://doi.org/" | jsonify }}},
   {%- endif %}
   {%- if site.preview %}

@@ -1,5 +1,5 @@
 /*
- * Progress and milestones for Foundations of Machine Olfaction.
+ * Progress and milestones for Foundations of Machine Olfaction for Robotics.
  *
  * No dependencies and no network requests. A reader's ticks are kept in this browser's
  * localStorage under one key and are never sent anywhere. If storage is unavailable
@@ -304,7 +304,7 @@
 
   function exportProgress() {
     var payload = {
-      course: 'Foundations of Machine Olfaction',
+      course: 'Foundations of Machine Olfaction for Robotics',
       version: 1,
       exported: new Date().toISOString(),
       done: Object.keys(done).sort()

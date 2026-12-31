@@ -5,10 +5,10 @@ title: "Course complete"
 title_category: "Milestone"
 section: milestones
 kicker: "Milestone · The whole course"
-meta: "Self-declared progress in Foundations of Machine Olfaction"
+meta: "Self-declared progress in Foundations of Machine Olfaction for Robotics"
 description: "All twenty modules, all eleven labs and one practical path from start to finish."
 image: /assets/badges/course-complete-card.png
-image_alt: "Milestone card: Course complete. Foundations of Machine Olfaction, Kordel Kade France · Scentience."
+image_alt: "Milestone card: Course complete. Foundations of Machine Olfaction for Robotics, Kordel Kade France · Scentience."
 schema_type: WebPage
 citation: false
 ---
@@ -35,4 +35,4 @@ A reader unlocks this milestone by ticking the items above on the [Milestones pa
 
 ## Start the course
 
-*Foundations of Machine Olfaction* is an open graduate course by Kordel Kade France and Scentience: build a chemical sensor from first principles, then teach a robot to use it. Begin at the [course home](../index.md), choose [Path A · Scentience ODK](../odk.md) or [Path B · the reference build](../the-device.md), and [track your own milestones](../milestones.md).
+*Foundations of Machine Olfaction for Robotics* is an open graduate course by Kordel Kade France and Scentience: build a chemical sensor from first principles, then teach a robot to use it. Begin at the [course home](../index.md), choose [Path A · Scentience ODK](../odk.md) or [Path B · the reference build](../the-device.md), and [track your own milestones](../milestones.md).

@@ -3,7 +3,7 @@ layout: course
 title: "Course plan"
 kicker: "For students and instructors · What goes with what, and when"
 meta: "Five parts · twenty modules · eleven labs · two practical paths"
-description: "Syllabus for Foundations of Machine Olfaction: two practical paths, twenty modules each tied to a testable skill, and a fourteen-week or ten-week plan."
+description: "Syllabus for Foundations of Machine Olfaction for Robotics: two practical paths, twenty modules each tied to a testable skill, and a fourteen-week or ten-week plan."
 ---
 
 **After this page you can** choose a practical path, connect each module to a testable skill, and plan fourteen weeks with hardware or ten weeks using datasets and simulation.
